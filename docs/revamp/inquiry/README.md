@@ -35,3 +35,14 @@ A folded corner can appear when you visit the table after a difficult word on th
 Each first attempt stores a single digit for any wrong answer and any explicit help, and a small number for the open turn. The school log never keeps typed prose. A journey file checks the shape and limits of the log. A second tab with an older copy must first read the current one. The existing private activity sample observes only explicit first reveals and the first uninterrupted playback. Retrying a passage cannot increase it. The activity samples are partial. They do not establish the length of a course.
 
 From the project root, run `node scripts/revamp/inquiry/audit.mjs` with the optional local List 9 TSV as the argument for title matching. The report separates displayed words, original replies and actual recordings. The quiet Firefox scripts use `http://127.0.0.1:3131` by default. The walk script accepts pattern IDs, while play follows a wrong answer, reload and rehearsal. Listen requests the V4 files in a muted disposable browser and deliberately withholds one.
+## At the Palace
+
+After helping Lina with two petitions, look at the session notice in the Consultation court. Sadiqa also has a place in The inquiry desk. Arriving at the Palace with two petitions already delivered through Careers opens the same door.
+
+The dog with two families has two sittings. Read Huda, Marwan and Sahar’s accounts. For each question, pick out words the speaker actually used. A word can be in the account and still answer the wrong question. Reassemble the written summary to get a nod. All three replies are needed before choosing what to pursue.
+
+In the second sitting, a piece of paper turns up. Put the people’s accounts beside it. Decide on a fair arrangement. Both endings can be kept, one per save. Rehearsing the difficult pages later preserves both earlier choices. A finding carries across with the journey copy. A written sentence stays private.
+
+The first case contains 1,135 words across its accounts and replies, 30 questions and 211 words across 24 lines to write. The decision and alternative ending are outside the counts. These are written drafts. There is no listening credit. The room offers an example of settling a disagreement in the story. It gives no legal or animal care advice.
+
+The local check at `scripts/revamp/inquiry/matters.mjs` accepts the List 9 TSV path. The quiet Firefox walk at `scripts/revamp/inquiry/hearing.mjs` accepts a list of case IDs. It reaches the session notice from a fixture with earlier trials passed, opens the first sitting, checks help, closes and reopens a file, uses the word tray and keyboard, and returns to difficult pages.

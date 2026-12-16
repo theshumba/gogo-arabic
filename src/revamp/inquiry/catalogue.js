@@ -84,8 +84,7 @@ export function optionsFor(id, i) {
   // A stable shelf. On reload the same slip goes back into the same column.
   return t.kind === 'sort' ? t.labels : mix(t.labels, id + ':' + i);
 }
-export function pieces(id, i) {
-  const t = index[id].tasks[i];
+export function pieces(id, i, t = index[id].tasks[i]) {
   if (t.kind !== 'ink') return [];
   const words = canonical(t.ar).split(' ');
   const distractors = t.extras.flatMap((x) => canonical(x).split(' '));

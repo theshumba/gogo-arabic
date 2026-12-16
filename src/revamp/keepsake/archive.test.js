@@ -298,7 +298,8 @@ it('keeps the school slip and first attempts but refuses private notes or imposs
   const k = key('inquiry-v1');
   const before = snapshot(o, storage);
   const slip = { marks: '1230', now: 1 };
-  const data = { v: 1, files: { 'PAT-001': slip } };
+  const hearing = { marks: '0'.repeat(28) + '13', choices: '1', now: 2 };
+  const data = { v: 1, files: { 'PAT-001': slip, 'HRG-01': hearing } };
   storage.setItem(k, JSON.stringify(data));
   const saved = await decode(await encode(snapshot(o, storage)));
   restore(before, saved, () => {}, storage);
@@ -306,6 +307,8 @@ it('keeps the school slip and first attempts but refuses private notes or imposs
   restore(saved, before, () => {}, storage);
   expect(JSON.parse(f.get(k))).toEqual(data);
   for (const files of [
+    { 'HRG-01': { ...hearing, choices: '12' } },
+    { 'HRG-01': { ...hearing, words: 'a private report' } },
     { 'PAT-999': slip },
     { 'PAT-001': { ...slip, ownText: 'home' } },
     { 'PAT-001': { ...slip, marks: '4' } },

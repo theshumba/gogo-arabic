@@ -12,6 +12,7 @@ import { titles, openVolume } from '../../../src/revamp/bookshelf/volumes.js';
 import { works } from '../../../src/revamp/writers/cases.js';
 import { requests } from '../../../src/revamp/careers/requests/list.js';
 import { limits } from '../../../src/revamp/inquiry/progress.js';
+import { docket, readMatter } from '../../../src/revamp/inquiry/docket.js';
 const dir = dirname(fileURLToPath(import.meta.url));
 const text = (f) => readFileSync(resolve(dir, f), 'utf8');
 const b64 = (f) => readFileSync(resolve(dir, '../../../public/assets', f)).toString('base64');
@@ -35,7 +36,10 @@ const subjects = [
   requests.map((r) => r.id),
   topics.map((t) => t.id),
   works.map((w) => w.id),
-  Object.keys(limits),
+  [
+    ...Object.keys(limits),
+    ...(await Promise.all(docket.map((c) => readMatter(c.id)))).map((m) => m.id),
+  ],
 ];
 assert.equal(state.steps.length, 8);
 assert.equal(state.writing.length, 9);

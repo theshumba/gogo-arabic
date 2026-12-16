@@ -7,6 +7,10 @@ import { Line } from '../thread/Reading.jsx';
 import { readDesk, saveDesk, resultOf, step } from './progress.js';
 import { lessons } from './catalogue.js';
 import { invite } from './invitations.js';
+import { courtOpen, metTeacher, knownPlace } from './entrance.js';
+import { questions, isHearing } from './progress.js';
+import { Sections, Docket, Hearing } from './Hearings.jsx';
+import { matterById } from './docket.js';
 import { Scene } from './Scene.jsx';
 import { Work, SortedSlips } from './Work.jsx';
 import '../reading/reading.css';
@@ -167,19 +171,36 @@ function Kept({ lesson, marks, practise, next, open }) {
     </>
   );
 }
-export default function Desk({ opening, onClose, onSection, entry }) {
+export default function Desk({ opening, onClose, onSection, entry, placeId }) {
   const [snapshot, setSnapshot] = useState(() => readDesk());
   const live = useRef(snapshot);
   const { log, locked } = snapshot;
-  const [code, select] = useState(entry);
+  const [canHear] = useState(() => courtOpen(opening, placeId));
+  const teacher = metTeacher(opening);
+  const fallback = teacher ? 'all' : questions > 0 ? 'traces' : 'court';
+  const [code, select] = useState(entry || fallback);
   const [style, swap] = useState('tray');
   const [byEar, setEar] = useState(false);
   const [queue, review] = useState(null);
   const [filter, find] = useState(''),
     [scope, take] = useState('All'),
     [page, seek] = useState(0);
-  const lesson = !locked && lessons.find((l) => l.id === code);
-  const file = lesson && resultOf(log, code);
+  const lesson = !locked && teacher && lessons.find((l) => l.id === code);
+  const selected = Object.hasOwn(matterById, code) && matterById[code];
+  const card =
+    !locked &&
+    selected &&
+    (isHearing(code) ? canHear : knownPlace(selected.world, opening, placeId)) &&
+    selected;
+  const section =
+    (code === 'court' || (card && isHearing(code))) && canHear
+      ? 'court'
+      : (code === 'traces' || (card && !isHearing(code))) && questions > 0
+        ? 'traces'
+        : lesson
+          ? 'all'
+          : fallback;
+  const file = lesson || card ? resultOf(log, code) : undefined;
   const at = queue?.[0] ?? file?.marks.length;
   const done = lesson && at === lesson.tasks.length;
   function open(id) {
@@ -188,7 +209,7 @@ export default function Desk({ opening, onClose, onSection, entry }) {
     select(id);
     onSection?.(id);
   }
-  const back = () => (queue ? review(null) : lesson ? open('all') : onClose());
+  const back = () => (queue ? review(null) : lesson || card ? open(section) : onClose());
   const pane = useRef(null);
   useMenuPad(pane, true, back);
   useNavKeys(pane, {
@@ -207,13 +228,13 @@ export default function Desk({ opening, onClose, onSection, entry }) {
     const first = el.querySelector('[data-nav-first]:not(:disabled)') || el.querySelector('h2');
     first?.focus?.({ preventScroll: true });
   }, [code, at, locked, page]);
-  function submit(outcome) {
+  function submit(outcome, choice) {
     if (queue) {
       if (outcome === 'right') review(queue.length > 1 ? queue.slice(1) : null);
       return;
     }
     if (live.current.locked) return;
-    const change = step(live.current.log, code, at, outcome);
+    const change = step(live.current.log, code, at, outcome, choice);
     if (change === live.current.log) return;
     const state = saveDesk(live.current, change);
     live.current = state;
@@ -223,12 +244,18 @@ export default function Desk({ opening, onClose, onSection, entry }) {
     <div className="rr-veil" role="dialog" aria-label="The inquiry desk" aria-modal="true">
       <section className="ppanel rr-sheet iq-desk" ref={pane}>
         <header className="rr-row">
-          {lesson ? (
+          {lesson || card ? (
             <Button flat onClick={back}>
-              {queue ? 'End rehearsal' : 'All patterns'}
+              {queue ? 'End rehearsal' : card ? 'All files' : 'All patterns'}
             </Button>
           ) : (
-            <span className="rr-by">Script court</span>
+            <span className="rr-by">
+              {section === 'all'
+                ? 'Script court'
+                : section === 'court'
+                  ? 'Palace'
+                  : 'The field desk'}
+            </span>
           )}
           <Button flat onClick={onClose}>
             Close
@@ -251,20 +278,39 @@ export default function Desk({ opening, onClose, onSection, entry }) {
               Read the latest copy
             </Button>
           </div>
-        ) : !lesson ? (
-          <Table
-            items={lessons}
-            opening={opening}
-            {...{ log, open, scope, filter, page, seek }}
-            find={(x) => {
-              seek(0);
-              find(x);
-            }}
-            take={(x) => {
-              seek(0);
-              take(x);
-            }}
+        ) : card ? (
+          <Hearing
+            key={code}
+            {...{ card, at, file, open, style, swap }}
+            send={submit}
+            practise={review}
+            review={!!queue}
           />
+        ) : !lesson ? (
+          <>
+            <Sections {...{ section, open, opening, canHear }} />
+            {section !== 'all' ? (
+              <Docket
+                key={section}
+                court={section === 'court'}
+                {...{ opening, placeId, log, open }}
+              />
+            ) : (
+              <Table
+                items={lessons}
+                opening={opening}
+                {...{ log, open, scope, filter, page, seek }}
+                find={(x) => {
+                  seek(0);
+                  find(x);
+                }}
+                take={(x) => {
+                  seek(0);
+                  take(x);
+                }}
+              />
+            )}
+          </>
         ) : (
           <div key={lesson.id}>
             <div className="rr-row rr-head">

@@ -4026,4 +4026,10 @@ Jaddah’s first long story travelled with the final two sets of short evenings.
 
 The public copy at b7854f2f has the twelve commissions, 24 personal books and all 120 of Tasnim’s school puzzles. It travels in sixteen offline packs with 543 registered recordings. The draft writing still needs language review.
 
-Where the story stands, 1,431 subjects in the nine lists have a playable adaptation on the public journey. The harbour counts 35 of the 64 milestones. The long routes still lack evidence of 2,200 active hours.
+### 476. Two breakfasts
+
+A dog goes home to one family in the morning and another at night. A woman delivering milk saw him at both doors. Sadiqa wants to know what the woman actually saw him do. In the Palace, read the session notice or take a seat in the small court.
+
+The words to choose from are all on the page. Only one extract answers the question. Write back the account and get a nod from the person who gave it. The first choice brings out a folded paper. The second determines what happens when the two families meet again.
+
+Where the story stands, the first hearing has two sittings, thirty questions and twenty-four lines to write. The journey keeps both choices. It leaves the actual words out. These are draft accounts to read.

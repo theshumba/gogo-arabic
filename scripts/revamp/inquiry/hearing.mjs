@@ -1,0 +1,207 @@
+// Use a fresh local save. Earlier trials are fixtures. The board, invitation,
+// new evidence, summaries, typed answers and returns use the game's controls.
+import { firefox } from '../silent-firefox.mjs';
+import { passTrials } from '../trial-fixture.mjs';
+import { OASIS_AND_LIBRARY, WORLDS } from '../worlds.mjs';
+import { docket, readMatter } from '../../../src/revamp/inquiry/docket.js';
+import { currentTurn } from '../../../src/revamp/inquiry/testimony.js';
+import { canonical } from '../../../src/revamp/study/text.js';
+import { deskKey, isInquiry } from '../../../src/revamp/inquiry/progress.js';
+import { mkdirSync } from 'node:fs';
+import assert from 'node:assert/strict';
+const args = process.argv.slice(2);
+const selected = docket.filter((l) => !args.length || args.includes(l.id));
+assert(selected.length);
+const root = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
+assert(['localhost', '127.0.0.1'].includes(new URL(root).hostname));
+const dir = process.env.GOGO_SHOTS || '/tmp/gogo-inquiry/hearing';
+mkdirSync(dir, { recursive: true });
+const browser = await firefox.launch();
+try {
+  const p = await browser.newPage({ hasTouch: true, viewport: { width: 390, height: 828 } });
+  const errors = [];
+  p.setDefaultTimeout(8500);
+  p.on('pageerror', (e) => errors.push(e.message));
+  p.on('request', (r) => {
+    if (r.url().includes('/voices/')) errors.push('voice in quiet mode');
+  });
+  await p.clock.install();
+  await p.addInitScript(() => {
+    localStorage.setItem(
+      'gogo-revamp:settings',
+      JSON.stringify({ reducedMotion: true, largeText: true })
+    );
+    window.pad = {
+      connected: true,
+      buttons: Array.from({ length: 16 }, () => ({ pressed: false })),
+      axes: [0, 0],
+    };
+    Object.defineProperty(navigator, 'getGamepads', { value: () => [window.pad] });
+  });
+  const press = async (id) => {
+    // A newly opened menu deliberately ignores buttons held on entry.
+    // Allow at least one full neutral frame before, during and after input.
+    const frames = () =>
+      p.evaluate(
+        () =>
+          new Promise((resolve) =>
+            requestAnimationFrame(() => requestAnimationFrame(() => resolve(true)))
+          )
+      );
+    await frames();
+    for (const state of [true, false]) {
+      await p.evaluate(
+        ([i, on]) => {
+          window.pad.buttons[i].pressed = on;
+        },
+        [id, state]
+      );
+      await frames();
+    }
+  };
+  const shot = async (name) => p.screenshot({ path: dir + '/' + name + '.png' });
+  const btn = (name) => p.getByRole('button', { name, exact: typeof name === 'string' }).first();
+  try {
+    await p.goto(root + '/play?quiet&skip-title', { timeout: 60000 });
+    await p.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 60000 });
+    assert.deepEqual(
+      await passTrials(p, [
+        ...OASIS_AND_LIBRARY,
+        ...Object.values(WORLDS).flatMap((w) => w.trials),
+      ]),
+      []
+    );
+    await p.waitForFunction(() => !window.__gogoRevamp.scene().frozen);
+    await p.evaluate(() => {
+      window.__gogoRevamp.scene().scene.restart({ placeId: 'consultation-court' });
+    });
+    await p.waitForFunction(() => {
+      const s = window.__gogoRevamp.scene();
+      return s?.place?.id === 'consultation-court' && s.walker && !s.leaving && !s.frozen;
+    });
+    await p.waitForTimeout(500);
+    await p.evaluate(() => {
+      const s = window.__gogoRevamp.scene();
+      s.tap(...s.looks.find((o) => o.name === 'the session notice').squares[0]);
+    });
+    await p.locator('.tb').waitFor({ timeout: 35000 });
+    for (let i = 0; i < 6 && !(await p.locator('.tb-trip').count()); i++) {
+      await p.keyboard.press('Space');
+      await p.waitForTimeout(200);
+    }
+    const invite = p.locator('.tb-trip');
+    await invite.waitFor();
+    await shot('invitation');
+    assert.match(await invite.innerText(), /Sadiqa/);
+    await invite.tap();
+    const panel = p.locator('.iq-desk');
+    const fits = async () =>
+      assert(await panel.evaluate((el) => el.scrollWidth <= el.clientWidth + 1));
+    await panel.waitFor();
+    await btn('The small court').waitFor();
+    for (const [index, card] of selected.entries()) {
+      const id = card.id,
+        book = await readMatter(id);
+      const heading = book.court ? 'The small court' : 'Long questions';
+      const enter = async () => {
+        if ((await btn(heading).getAttribute('aria-pressed')) !== 'true') await btn(heading).tap();
+        const query = panel.locator('input[type=search]');
+        if (await query.count()) await query.fill(id);
+        await panel.locator('[data-matter="' + id + '"] button').tap();
+        await btn('All files').waitFor();
+      };
+      await enter();
+      const manual = index === 0;
+      const choices = [];
+      for (let at = 0; at < book.goal; at++) {
+        const { t, i, slot, part, n, carry } = currentTurn(book, at, choices.join(''));
+        const task = panel.locator('[data-current="' + at + '"] .iq-task');
+        await task.waitFor();
+        if (t.kind === 'choose' || (i === 0 && slot > 0)) {
+          const node = task.locator('.iq-echo');
+          assert((await node.textContent()).includes(part.sources[slot - 1].nod));
+          if (manual && at === book.width) await shot(id + '-first-nod');
+          await task.locator('button.primary').click();
+        }
+        if (at > 0 && i === 0 && !slot) assert((await panel.textContent()).includes(carry.after));
+        if (t.kind === 'choose') {
+          const pick = (index + n) % 2;
+          assert(await task.locator('button.primary').isDisabled());
+          await task.locator('.iq-options button').nth(pick).click();
+          if (manual && n === 0) await shot(id + '-finding');
+          await task.locator('button.primary').click();
+          choices.push(pick);
+        } else if (t.kind === 'page') {
+          await btn(/^Read the page/).click();
+          if (manual && at === 0) {
+            await fits();
+            await shot(id + '-phone');
+            await btn(t.labels[1]).tap();
+            await task.locator('[role=status]').waitFor();
+            await btn('See the meaning').tap();
+            await btn('All files').tap();
+            await enter();
+            await btn(/^Read the page/).click();
+            await p.setViewportSize({ width: 1220, height: 860 });
+            await fits();
+            await shot(id + '-desk');
+            await btn(t.labels[0]).focus();
+            await press(0);
+          } else await btn(t.labels[0]).click();
+        } else {
+          if (manual && at === 5) {
+            const chips = task.locator('.rr-rack button');
+            for (const word of canonical(t.ar).split(' ')) {
+              const pos = await chips.evaluateAll(
+                (els, w) => els.findIndex((b) => !b.disabled && b.innerText === w),
+                word
+              );
+              assert(pos >= 0);
+              await chips.nth(pos).click();
+            }
+            await shot(id + '-tray');
+            await btn('Check the line').tap();
+          } else {
+            if (t.n <= 2 && (await btn('Type').getAttribute('aria-pressed')) !== 'true')
+              await btn('Type').tap();
+            const box = task.locator('textarea');
+            await box.fill(t.ar);
+            await box.press('Control+Enter');
+          }
+        }
+        const file = await p.evaluate(
+          ([k, id]) => JSON.parse(localStorage.getItem(k))?.files[id],
+          [deskKey, id]
+        );
+        assert.equal(file?.marks.length, at + 1, id + ' step ' + at);
+        assert.equal(file.choices, choices.join(''));
+        if (manual) assert.equal(file.marks[0], '3');
+        await fits();
+      }
+      await btn('Try every page again').waitFor();
+      const final = book.parts.at(-1).ways[choices.at(-1)];
+      assert((await panel.textContent()).includes(final.after));
+      if (manual) {
+        await shot(id + '-kept');
+        await btn(/^Try the tricky parts/).tap();
+        await btn(/^Read the page/).tap();
+        await btn(book.parts[0].sources[0].pages[0].labels[0]).tap();
+        await btn('Try every page again').waitFor();
+        await p.setViewportSize({ width: 390, height: 828 });
+      }
+      await btn('All files').click();
+      console.log(id, book.goal, choices.join(''));
+    }
+    const kept = await p.evaluate((k) => JSON.parse(localStorage.getItem(k)), deskKey);
+    assert(isInquiry(kept));
+    assert.deepEqual(errors, []);
+    console.log('Done', selected.length);
+  } catch (e) {
+    console.log(errors);
+    console.log((await p.locator('body').textContent()).slice(-560));
+    await shot('problem');
+    throw e;
+  }
+} finally {
+  await browser.close();
+}

@@ -47,7 +47,7 @@ function ChoicePicture({ id, n }) {
     />
   );
 }
-function useMoment(token, enabled) {
+export function useMoment(token, enabled) {
   const [moment] = useState(() => (enabled ? observe(token) : null));
   useEffect(() => {
     function stop() {
@@ -67,7 +67,7 @@ function useMoment(token, enabled) {
   }, [moment]);
   return moment;
 }
-function Fold({ children, label = 'See the meaning', onOpen }) {
+export function Fold({ children, label = 'See the meaning', onOpen }) {
   const [open, show] = useState(false);
   return (
     <>
@@ -263,10 +263,21 @@ function After({ t, moment, aid, visible, show }) {
     </div>
   );
 }
-function Writer({ id, at, t, style, swap, answer, hint, mistake, help }) {
+export function Writer({
+  id,
+  at,
+  t,
+  style,
+  swap,
+  answer,
+  hint,
+  mistake,
+  help,
+  model = 'See Tasnim’s line',
+}) {
   const [typed, edit] = useState('');
   const [ord, choose] = useState([]);
-  const rack = pieces(id, at),
+  const rack = pieces(id, at, t),
     tray = style === 'tray';
   const phrase = tray ? ord.map((i) => rack[i]).join(' ') : typed;
   const first = rack.findIndex((_, i) => !ord.includes(i));
@@ -390,7 +401,7 @@ function Writer({ id, at, t, style, swap, answer, hint, mistake, help }) {
           {mistake === 'words' && 'Compare word ' + compareWords(t.ar, phrase) + '.'}
         </p>
       )}
-      <Fold onOpen={help} label="See Tasnim’s line">
+      <Fold onOpen={help} label={model}>
         <div className="rr-quote">
           <Line ar={t.ar} />
         </div>

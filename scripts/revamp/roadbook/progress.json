@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-16T22:57:43Z",
+  "stamp": "2026-12-16T23:03:26Z",
   "release": "b7854f2f",
   "next": ["2026-12-17T00:30:00Z", "2026-12-17T02:00:00Z"],
-  "note": "All 216 single evenings are public. The new copy also includes 120 language puzzles, 62 books, one circle and 185 works in the writing room. Next up are Sadiqa’s court and the new plays.",
+  "note": "Visit Sadiqa in the Palace. Pick the words that settle each question, write back what the witnesses meant and see if they nod. The second sitting depends on what you send back.",
   "recent": "Look for Jaddah’s 24 nights in Evening stories. Visit The long shelf for The night copyist. At the end of the journey find The door she came home to in Writing room.",
-  "headline": "The first serial has reached the harbour",
+  "headline": "A dog with two families",
   "writing": [
     ["Story scenes", 2, 2, 182, "Sentences and Faris’s account. Existing trials only count when their story is adapted."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -14,16 +14,16 @@
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 185, 185, 192, "Books, visitors, issues, commissions and plays."],
-    ["Inquiries", 120, 120, 192, "Language patterns, hearings and six-part investigations."]
+    ["Inquiries", 120, 121, 192, "Language patterns, hearings and six-part investigations."]
   ],
   "trail": [
+    ["2026-12-16T22:57:43Z", "b7854f2f", "The first serial has reached the harbour", "All 216 single evenings are public. The new copy also includes 120 language puzzles, 62 books, one circle and 185 works in the writing room. Next up are Sadiqa’s court and the new plays.", 35, 1431, 1431],
     ["2026-12-16T22:48:50Z", "9ce08193", "A letter from Mum", "All twelve projects are in the writing room. Follow the thread of one of Mum’s 48 memories, choose a line to keep and make a paragraph of your own. There are seven more plays to bring across.", 35, 1431, 1254],
     ["2026-12-16T22:46:22Z", "9ce08193", "A night copying by hand", "Dima has a book with eight long chapters and a shorter story about getting lost. Keep the pages separate or read a chapter straight through, with a ribbon to mark the spot.", 35, 1420, 1254],
     ["2026-12-16T22:46:01Z", "9ce08193", "Twenty-four nights at one well", "Jaddah’s first serial remembers a choice from every night. At six-night intervals, put the story together again. The longer first night has a bookmark of its own.", 35, 1418, 1254],
     ["2026-12-16T22:44:28Z", "9ce08193", "The printer’s last page", "All 120 school puzzles are in the local build. The last story begins with the vowel marks hidden. Bring them back if needed and find the one thing left off the packing list. Hearings and long investigations are still to come.", 35, 1417, 1254],
     ["2026-12-16T22:28:18Z", "9ce08193", "A baker with a stopped clock", "The cart is coming and the first loaf has only just gone in. Two notes tell you what to do next. At Tasnim’s desk you can now open 100 language puzzles, including the six questions about a jug.", 35, 1397, 1254],
-    ["2026-12-16T22:20:52Z", "9ce08193", "A hidden book at the mountain", "All sixty books in the first three reading grades have reached their intended reading lengths. Dima also has a shorter reading circle. Open a drawer to look for one of her hidden books.", 35, 1377, 1254],
-    ["2026-12-16T22:19:14Z", "9ce08193", "Twenty-four evenings after you get home", "All 216 individual evening stories have short playable drafts. Return with the bound book to find Home’s letters and little things that have changed around the house. The longer serials are next.", 35, 1370, 1254]
+    ["2026-12-16T22:20:52Z", "9ce08193", "A hidden book at the mountain", "All sixty books in the first three reading grades have reached their intended reading lengths. Dima also has a shorter reading circle. Open a drawer to look for one of her hidden books.", 35, 1377, 1254]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "steps": [

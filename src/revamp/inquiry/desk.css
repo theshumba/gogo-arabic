@@ -144,3 +144,92 @@
   padding-top: 10px;
   border-top: 1px solid var(--p-parch-shade);
 }
+.iq-desk .iq-sections {
+  flex-wrap: wrap;
+  margin: 0 0 0.5em;
+}
+.iq-desk .iq-sections + small {
+  display: inline-block;
+  line-height: 1.3;
+  margin-bottom: 1em;
+}
+.iq-desk .iq-options {
+  display: grid;
+  gap: 8px;
+  margin-block: 0.45em 1em;
+}
+.iq-desk .iq-options > .pbtn {
+  display: grid;
+  gap: 0.2em;
+  align-items: center;
+  justify-items: center;
+  padding: 0.45em;
+}
+.iq-desk .iq-options .kt-ar {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-family: var(--font-ar);
+  font-size: 1.46em;
+  margin: 0;
+  line-height: 1.7;
+}
+.iq-desk .iq-options > .pbtn[aria-pressed='true'] {
+  outline: 3px solid var(--accent-dark);
+  outline-offset: -4px;
+}
+.iq-desk .iq-leaf {
+  margin-block: 0.6em;
+  border-top: 2px solid var(--p-parch-shade);
+}
+.iq-desk .iq-roll {
+  display: grid;
+  gap: 0.3em;
+  font-size: 0.86em;
+  color: var(--ink-muted);
+  margin: 0 0 0.8em;
+}
+.iq-desk .iq-roll > span {
+  border-left: 5px solid var(--p-parch-shade);
+  padding-left: 0.6em;
+}
+.iq-desk .iq-roll .iq-full {
+  border-color: var(--accent-dark);
+}
+.iq-desk .iq-roll [aria-current] {
+  border-color: var(--surface-koi);
+  color: var(--ink);
+  font-weight: bold;
+}
+@media (max-width: 909px) {
+  .iq-desk .iq-work[data-current] .iq-strip {
+    width: min(100%, 44vh);
+    margin: 0.45em auto;
+  }
+  .iq-desk .iq-roll {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35em 0.8em;
+  }
+  .iq-desk .iq-roll [aria-current] {
+    display: none;
+  }
+  .iq-desk .iq-work[data-current] .iq-task {
+    border-top: 2px solid var(--p-parch-shade);
+    padding-top: 0.4em;
+  }
+}
+.iq-desk .iq-quotes {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 154px), 1fr));
+}
+.iq-desk .iq-quotes .pbtn:only-child {
+  grid-column: 1/-1;
+}
+@media (max-width: 540px) {
+  .iq-desk .iq-quotes {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .iq-desk .iq-quotes .pbtn {
+    padding: 0.24em 0.48em;
+  }
+}
