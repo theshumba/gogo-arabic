@@ -115,6 +115,40 @@
   }
   const esc = (s) =>
     String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  function shelf(d, expanded) {
+    if (!d.inventory || d.inventory[0] !== d.release) return '';
+    const rows = d.inventory.slice(1);
+    if (!rows.length || rows.some(([, a, b]) => ![a, b].every(Number.isSafeInteger))) return '';
+    const total = (k) => fmt(rows.reduce((t, row) => t + row[k], 0));
+    const t = (key, label) =>
+      '<div><strong>' + total(key) + '</strong><span>' + label + '</span></div>';
+    return (
+      '<section class="shelf" aria-label="Selected Arabic words"><span class="eyebrow">In the published game · ' +
+      esc(d.release) +
+      '</span>' +
+      '<div class="shelf-counts">' +
+      t(1, 'words of reading') +
+      t(2, 'words in model replies') +
+      '</div>' +
+      '<details id="shelf-ledger"' +
+      (expanded ? ' open' : '') +
+      '><summary><span class="label">See the count by room</span></summary>' +
+      '<table><thead><tr><th scope="col">Room</th><th scope="col">Reading</th><th scope="col">Replies</th></tr></thead><tbody>' +
+      rows
+        .map(
+          ([k, r, m]) =>
+            '<tr><th scope="row">' +
+            esc(k) +
+            '</th><td>' +
+            fmt(r) +
+            '</td><td>' +
+            (m ? fmt(m) : '0') +
+            '</td></tr>'
+        )
+        .join('') +
+      '</tbody></table><p>This counts selected Arabic passages and model answers in the released copy. We follow one choice at a fork, skip bonus pages and count a repeated sentence once. A zero means that kind of text was left out of the count. Your own writing stays private.</p></details></section>'
+    );
+  }
   function refresh() {
     if (!current) return;
     const { steps, writing, estimates } = current;
@@ -135,7 +169,8 @@
       meter(3, count, count + ' of 3 routes confirmed', count ? '' : 'Open');
       insert('legend', 'A route needs 2,200 active hours on one save. Playing quietly counts too.');
       content.innerHTML =
-        '<p class="note">These hours come from the original writing plan. Most of the plan consisted of short ideas. Playable Arabic and time spent learning are measured separately.</p><table><thead><tr><th>Journey</th><th>On paper</th><th>2,200 hours in play</th></tr></thead><tbody>' +
+        shelf(current, $('shelf-ledger')?.open) +
+        '<p class="note">The hours below come from the original writing plan. We still need actual learners to time the three journeys. Word counts alone cannot tell us how long they take.</p><table id="hours-table"><thead><tr><th>Journey</th><th>On paper</th><th>2,200 hours in play</th></tr></thead><tbody>' +
         estimates
           .map(
             ([k, s], i) =>
@@ -148,7 +183,7 @@
               '</td></tr>'
           )
           .join('') +
-        '</tbody></table><p class="note">Only active reading, writing, speaking and listening count. Overlapping speech and text count once. Walking, waiting, repeat attempts and alternative endings add no time. We cannot yet put a reliable number on the hours left to build.</p>';
+        '</tbody></table><p class="note">Each journey still needs evidence for all 2,200 hours. Only active reading, writing, speaking and listening count. Overlapping speech and text count once. Walking, waiting, repeat attempts and alternative endings add no time.</p>';
       return;
     }
     if (mode === 'game') {

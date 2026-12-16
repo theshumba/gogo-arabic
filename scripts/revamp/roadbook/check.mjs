@@ -75,7 +75,22 @@ try {
     await p.evaluate(() => window.scrollTo(0, 0));
     await shot('writing-' + target);
     await p.locator('[data-mode=time]').tap();
-    assert.equal(await p.locator('tbody tr').count(), 3);
+    assert.equal(await p.locator('#hours-table tbody tr').count(), 3);
+    if (state.inventory) {
+      const [published, ...roomCounts] = state.inventory;
+      assert.equal(published, state.release);
+      await p.locator('#shelf-ledger summary').tap();
+      const total = (n) => roomCounts.reduce((v, row) => v + row[n], 0).toLocaleString('en-GB');
+      assert.deepEqual(await p.locator('.shelf-counts strong').allTextContents(), [
+        total(1),
+        total(2),
+      ]);
+      assert.equal(await p.locator('#shelf-ledger tbody tr').count(), roomCounts.length);
+      await p.setViewportSize({ width: 320, height: 740 });
+      await p.locator('.shelf').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+      await shot('shelf-' + target);
+      await p.locator('#shelf-ledger summary').tap();
+    }
     await p.setViewportSize({ width: 320, height: 684 });
     await shot('hours-' + target);
     await p.locator('[data-mode=game]').tap();

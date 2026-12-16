@@ -4082,4 +4082,10 @@ At the end of the book, look at the downstairs table. Mum can tell six evenings 
 
 After Mum’s first errand, tap a date palm. Omar has a map to finish. Six visits follow one stone through the washing steps, the old rope, Khalaf’s beans and Maryam’s sketch. The 90 questions and 54 written lines lead to six decisions. The last leaves a memory on the tree. A small model in each visit has three positions and a written alternative. Played from an errand fixture through the six visits to the pebble trail, including help, a mistake and a return to the harder pages.
 
-Where the story stands, two ordinary objects in the Oasis open twelve new visits. The hearing desk in the Palace still needs an introduction. Arabic is draft and there is no new audio.
+### 486. A count of Arabic already on the public shelf
+
+Open Arabic hours in the harbour. See a count by room of selected reading and model replies in the published copy. The first inventory follows b7854f2f and records 125,733 words of reading and 23,275 in reply models. It chooses one answer at each fork. It does not count alternative answers, optional rereading, glossary words or personal text. Repeated sentences count once across the selection, including when they appear under another heading or carry different vowel marks.
+
+The next inventory travels with the next published release. The Desktop and local pages agree at phone and laptop widths. Text counts cannot establish learning time. The three proposed route durations and the need for evidence from actual learners remain visible.
+
+Where the story stands, 36 of 64 milestones and 1,456 of 1,850 subjects in playable draft here. The pending release has more work than the one in the inventory.

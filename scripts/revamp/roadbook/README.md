@@ -17,3 +17,10 @@ Keep up to seven preceding checkpoints in the trail array, newest first. Each en
 Run `node scripts/revamp/roadbook/build.mjs` from the project. It checks the record against the available catalogues, then embeds the art, game font, traveller and current data in a single file. A window left open reads the new record within 45 seconds while visible. The Desktop page checks its own file and works without the development server.
 
 Run `node scripts/revamp/roadbook/check.mjs` with the server open to exercise both views and a changed snapshot in disposable Firefox. The script only alters its own temporary copy.
+## Arabic pages in the public copy
+
+Run `node scripts/revamp/roadbook/pages.mjs path/to/frozen-source` for the exact release used on Pages. Keep `inventory` in progress.json as an array starting with the eight-character release, then rows with room name, reading words and model words. Keep these figures unchanged between releases.
+
+The count uses the shared text of Mum’s evenings, the main case letters and reports, single evenings and serial nights, long letters following the first reply, shelf readings, the first path through each work request, both visits of a conversation, witness lines and the first phrasing of the writing pieces, patterns, hearings and field investigations. It excludes optional bonuses, free writing, unrelated story paths, opening scenes and drills. Model replies include lines built from word tiles. They are available to players and say nothing about what any individual has written.
+
+We split on sentence endings, strip marks, spacing differences and punctuation, keep Arabic, then count words in only the first occurrence of a sentence across the selection. Two lines that differ only by vowel marks count once here even where the distinction has an important use in the story. This is a measure of text volume. No reading speed or seconds per word are assumed.

@@ -11,6 +11,7 @@ import { topics } from '../../../src/revamp/conversations/table.js';
 import { titles, openVolume } from '../../../src/revamp/bookshelf/volumes.js';
 import { works } from '../../../src/revamp/writers/cases.js';
 import { requests } from '../../../src/revamp/careers/requests/list.js';
+import { ids as mumEvenings } from '../../../src/revamp/mumsRoad/archive.js';
 import { limits } from '../../../src/revamp/inquiry/progress.js';
 import { docket, readMatter } from '../../../src/revamp/inquiry/docket.js';
 const dir = dirname(fileURLToPath(import.meta.url));
@@ -20,7 +21,7 @@ const state = JSON.parse(text('progress.json'));
 const totals = [182, 160, 264, 180, 176, 256, 248, 192, 192];
 const books = await Promise.all(titles.map(openVolume));
 const subjects = [
-  null,
+  ['STO-LIB-3', 'STO-PAL-6', ...mumEvenings],
   cases.filter((b) => b.source?.startsWith('CAS-')).map((b) => b.source),
   [
     ...evenings.map((b) => b.id),
@@ -70,6 +71,13 @@ for (const [stamp, rev, title, note, score, drafts, live] of state.trail) {
   assert([score, drafts, live].every((x) => Number.isInteger(x) && x >= 0));
   assert(score <= 64 && drafts <= 1850 && live <= drafts);
   lastStamp = Date.parse(stamp);
+}
+if (state.inventory) {
+  const [release, ...rows] = state.inventory;
+  assert.equal(release, state.release, 'Inventory is from a different release');
+  assert.equal(new Set(rows.map(([k]) => k)).size, rows.length);
+  for (const [name, r, m] of rows)
+    assert(name && r > 0 && m >= 0 && [r, m].every(Number.isSafeInteger));
 }
 const all = state.steps.flatMap(([, s]) => s);
 const pieces = state.writing.map((r) => r[2]).reduce((s, n) => s + n);

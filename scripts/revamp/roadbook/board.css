@@ -630,3 +630,55 @@ th {
     flex-wrap: wrap;
   }
 }
+.shelf {
+  padding: clamp(12px, 2.5vw, 24px);
+  background: var(--shade);
+  border-top: 2px solid var(--brass);
+  box-shadow: 0 4px var(--shadow);
+}
+.shelf-counts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 16px 0;
+  gap: 14px;
+  font-size: clamp(14px, 1.7vw, 16px);
+  color: var(--body);
+}
+.shelf-counts strong {
+  font: clamp(20px, 5vw, 32px)/1.3 var(--pix);
+  display: block;
+  color: var(--mint);
+  margin-bottom: 3px;
+}
+.shelf-counts div + div strong {
+  color: var(--gold-lite);
+}
+#shelf-ledger {
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+#shelf-ledger summary {
+  padding: 7px 0;
+  color: var(--gold);
+}
+#shelf-ledger table {
+  font-size: clamp(13px, 1.6vw, 16px);
+  font-variant-numeric: tabular-nums;
+}
+#shelf-ledger td,
+#shelf-ledger th {
+  padding: 8px 2px;
+}
+#shelf-ledger td,
+#shelf-ledger thead th:not(:first-child) {
+  text-align: right;
+}
+#shelf-ledger tbody th {
+  color: var(--body);
+}
+#shelf-ledger p {
+  margin-left: 0;
+  max-width: 74ch;
+}
