@@ -3562,4 +3562,10 @@ In the bee garden a jar now keeps the flower that fed the bees. When the clover 
 
 The orchard changes through four seasons. The kitchen beds, hives and grazing each have work of their own. A morning round points to places where your attention will make a difference. The animals are the same ones Melusi wanted to keep.
 
-Where the story stands, crop names, quality, place and day travel with up to 120 recent lots still in the pantry. Other stock stays usable. The work is in the local game.
+### 389. The whistle came from where?
+
+Asma spoke about a noise by the jar. By the time it reached the yard, the jar itself had made the sound. With all four jars outside and the shelf still whistling, the carpenter has just enough time to catch the wind.
+
+An orchard ladder, three growers on a single channel, two kinds of red thread and a borrowed tool also leave signs when you come back. A pair of bands or a tiny school door can tell you which tree the children tend.
+
+Where the story stands, seventy of the 160 cases from RETURN have a place on the walk. Forty more reports in draft Arabic and ten possible changes are in the local game. The comparison is in GoGo-Arabic-Returns.html on the Desktop.
