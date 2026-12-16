@@ -21,7 +21,7 @@ import {
 import { scene, width, height } from './halls.js';
 import { Note, Inference, Match, Assemble, Answer, Recall, Ar } from './Slate.jsx';
 import { Rounds } from './Rounds.jsx';
-import { reverseTitles, challenge } from './rounds.js';
+import { reverseTitles, exerciseFor } from './rounds.js';
 import './circle.css';
 
 function Hall({ topic, speaker, visit, kind = topic?.kind }) {
@@ -132,7 +132,7 @@ function Sitting({ topic, visit, book, record, back, again, practice, journal })
           {place[topic.region]} · {stage(topic, visit)}
           {practice ? ' · Practice' : ''}
         </p>
-        {teach && (
+        {teach && page !== 'rounds' && (
           <div>
             <strong>{caseFor.name}</strong>
             <p>{caseFor.pupil.note}</p>
@@ -347,7 +347,7 @@ function Sitting({ topic, visit, book, record, back, again, practice, journal })
 function OpenFloor({ topic, again, back }) {
   const [done, finish] = useState(false);
   const pane = useRef(null);
-  const exercise = challenge[topic.kind];
+  const exercise = exerciseFor(topic);
   useEffect(() => {
     const root = pane.current;
     root.closest('.tc-frame').scrollTop = 0;
@@ -405,7 +405,7 @@ function Record({ topic, book, again }) {
         </p>
         <button data-nav className="tc-next" onClick={() => again(3, true)}>
           <small>Try a third view · Without a model</small>
-          {challenge[topic.kind].title}
+          {exerciseFor(topic).title}
         </button>
       </aside>
       <div className="tc-paper">

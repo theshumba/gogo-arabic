@@ -141,3 +141,24 @@ export function independent(text, topic) {
   );
   return { count, copy, ready: count >= 4 && !copy };
 }
+
+export const lastQuestion = {
+  title: 'One question leaves the Palace',
+  prompt:
+    'Ask two questions. Let the first name something precise and let the second make room for an answer you didn’t expect.',
+  task: 'The listener can tell what I am asking about.',
+  second: 'A different answer could change my mind.',
+  ending: 'The last questions are yours. Which one would you carry home in the basket?',
+};
+export const exerciseFor = (topic) =>
+  topic.id === 'DEB-100' ? lastQuestion : challenge[topic.kind];
+// Punctuation and script only. The learner retains responsibility for meaning.
+export function questionForm(text, topic, openFloor) {
+  if (topic.id !== 'DEB-100') return true;
+  const parts = text.trim().split(/[؟?]/u);
+  return (
+    parts.pop() === '' &&
+    parts.length >= (openFloor ? 2 : 1) &&
+    parts.every((p) => scriptWords(p).length >= 2 && !/[.!]/u.test(p))
+  );
+}

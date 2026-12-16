@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { challenge, independent } from './rounds.js';
+import { exerciseFor, independent, questionForm } from './rounds.js';
 import { mix, canonical } from '../study/text.js';
 import { bankFor, reflect, evidenceOptions } from './table.js';
 
@@ -255,6 +255,9 @@ function wordShelf(topic, i, openFloor) {
   const side = topic.sides[i];
   const rows = [
     ...starters,
+    ...(topic.id === 'DEB-100'
+      ? ['مَنْ', 'أَيْنَ', 'مَتَى', 'كَيْفَ', 'مَاذَا', 'أَيُّ', '؟']
+      : []),
     ...(openFloor
       ? [
           'عِنْدِي',
@@ -291,7 +294,9 @@ export function Answer({ topic, index, visit, finish, guide, openFloor = false }
     [reason, check] = useState(false);
   const { enough, same, echoed } = reflect(text, side);
   const checkOwn = openFloor && independent(text, topic);
-  const exercise = challenge[topic.kind];
+  const exercise = exerciseFor(topic);
+  const ask = topic.id === 'DEB-100';
+  const validForm = questionForm(text, topic, openFloor);
   const issue = openFloor
     ? exercise.task
     : {
@@ -446,6 +451,8 @@ export function Answer({ topic, index, visit, finish, guide, openFloor = false }
                   ? 'Use four different Arabic words or more. Compose a fresh line. There’s no model this time.'
                   : 'Try three or more different Arabic words, then compare.'}{' '}
                 Your words stay on this screen and are never saved.
+                {ask &&
+                  ' End each question with a question mark. You can add ؟ from the word tray.'}
               </p>
               <textarea
                 dir="rtl"
@@ -468,7 +475,7 @@ export function Answer({ topic, index, visit, finish, guide, openFloor = false }
                 <button
                   data-nav
                   className="tc-next"
-                  disabled={openFloor ? !checkOwn.ready : !enough}
+                  disabled={!validForm || (openFloor ? !checkOwn.ready : !enough)}
                   onClick={() => review(true)}
                 >
                   Compare my reply

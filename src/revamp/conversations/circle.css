@@ -225,3 +225,7 @@
     font-size: 1.5em;
   }
 }
+
+.tc-frame [data-claim] button:disabled {
+  opacity: 1;
+}

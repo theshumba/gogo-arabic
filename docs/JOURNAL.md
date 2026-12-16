@@ -3834,4 +3834,8 @@ Visitors in the kitchen are enjoying the soup and asking for more pepper. In the
 
 A family wants Salim to come home. You can add a question about when he will be back or tell him he is missed. A boy wants to draw his chair on the page. The last line can still change until the letter goes in the post.
 
-Where the story stands, all 256 requests from the work list have a place, including 48 hidden finds. The last 96 are letters with a choice of endings. The workshops have 116 further tasks, 26 hearings and now a link from every request to a different world. The Arabic still needs language review.
+### 442. Only questions
+
+The last discussion at court lets you speak only in questions. A small clay nail comes back into the story. It matters which part of the earlier claim someone supported, and which part they were only willing to hear.
+
+Where the story stands, all 256 entries in the conversation list are accounted for. There are 248 subjects with two visits apiece and eight pupil profiles. A player can read 2,493 distinct captioned passages across these discussions. A self-assessed answer stays private and the game makes no claim to judge its argument.

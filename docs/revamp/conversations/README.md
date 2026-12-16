@@ -14,3 +14,9 @@ Choose “Try a third view” after both visits for a private rehearsal without 
 A finished visit records one integer under `gogo-revamp:conversations-v1`. The three bits indicate side, use of own wording and use of assistance. Two visits fill a topic. Later rehearsals cannot replace that record. There is no real-time waiting period.
 
 Use `node scripts/revamp/conversations/audit.mjs --repeated` for actual counts across both visits. Pass `--complete` to require every List 7 subject. A local index can be compared by setting `GOGO_TALK_INDEX` to the TSV path. The topic index and RETURN time estimates are planning material. The text still needs teacher and subject review. The silent local playthrough in `scripts/revamp/conversations/play.mjs` uses a disposable Firefox context on port 3198.
+
+The full index now contains 64 talks, 36 exchanges, 100 debates and 48 lessons. The eight pupil entries are profiles. The 248 subjects give 496 visits and 248 optional third-view prompts using the original texts. The 2,493 distinct captioned Arabic passages include 496 claims to test and 13 longer afterwords. The teacher review still matters. Word checks do not establish correct vocalisation, naturalness or scholarly accuracy.
+
+The closing debate asks questions about the opening clay nail. A typed answer there needs a question mark and two or more Arabic words per question. The third view calls for at least two questions. Both Arabic and English question marks work. A guided visit remains possible and the independent rehearsal stays optional.
+
+The dialogue is original fiction. The Palace cases use the proposed themes with family-safe adjustments, including morning sunshine in place of a draw, the feelings of a goodbye in place of a physical complaint, a temporary sanctuary record instead of pet confinement and the public garden’s key return rule in place of legal instruction. These are exercises in interpreting a text, not real-life advice.

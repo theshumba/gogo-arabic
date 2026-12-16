@@ -1,5 +1,5 @@
 import { it, expect } from 'vitest';
-import { independent, challenge, rounds } from './rounds.js';
+import { independent, challenge, rounds, questionForm, exerciseFor } from './rounds.js';
 import {
   topics,
   pupils,
@@ -192,4 +192,29 @@ it('keeps the independent floor model-free and rejects copied replies with or wi
     for (const s of subject.sides)
       for (const l of [s.meaning, s.reply, s.voice, s.test, s.clue])
         if (independent(l.ar, subject).ready) throw Error(subject.id + ' copied line');
+});
+
+it('includes all 248 two-sided topics and leaves all eight pupils distinct from them', () => {
+  expect(topics).toHaveLength(248);
+  for (const [kind, n] of Object.entries({ DEB: 100, TAL: 64, MED: 36, TEA: 48 }))
+    expect(topics.filter((t) => t.kind === kind)).toHaveLength(n);
+  const writings = topics.flatMap((t) => [
+    ...t.more,
+    ...t.sides.flatMap((s) => [s.voice, s.clue, s.meaning, s.reply, s.test]),
+  ]);
+  expect(new Set(writings.map((l) => l.ar)).size).toBe(writings.length);
+  expect(topics.reduce((n, t) => n + t.sides.length, 0)).toBe(496);
+  expect(new Set(topics.flatMap((t) => t.sides.map((s) => s.pupil?.id).filter(Boolean))).size).toBe(
+    8
+  );
+});
+it('asks for questions at the last mat and offers a pair in free rehearsal', () => {
+  const t = byId.get('DEB-100');
+  expect(exerciseFor(t)).not.toBe(exerciseFor(byId.get('DEB-001')));
+  for (const s of t.sides) expect(questionForm(s.reply.ar, t, false)).toBe(true);
+  expect(questionForm('هل سمعت؟', t, true)).toBe(false);
+  expect(questionForm('هل سمعت؟ ما الخبر؟', t, true)).toBe(true);
+  expect(questionForm('هل سمعت؟؟', t, true)).toBe(false);
+  expect(questionForm('هل سمعت؟ ما الخبر', t, true)).toBe(false);
+  expect(questionForm('لم أسمع', byId.get('DEB-099'), true)).toBe(true);
 });
