@@ -13,6 +13,7 @@ import { SettingsScreen } from './shell/Settings.jsx';
 import { Moment } from './shell/Moment.jsx';
 import { PANELS, panelFor } from './shell/panels/index.js';
 import { loadTrailBonuses } from './nature/companion.js';
+import { memoryAt } from './reading/kept.js';
 import { stopAt, tripAvailable, rememberTrip, lastTrip } from './story/activities.js';
 import { readyForHome } from './returning/road.js';
 import { resumeTrial } from './story/resume.js';
@@ -99,7 +100,10 @@ function World({ soundScape, playerRow, onQuit }) {
       store.dispatch(hearOpeningWord({ id: page.wordId, at: Date.now() }));
       if (!before) { setToast({ text: `${page.word.en} added to your word book`, at: Date.now() }); sound.current.shot('word-added'); }
     }
-    const trip = offer || (type === 'look' && stopAt(placeId.current, detail.name));
+    const memory = type==='look' && memoryAt(placeId.current,detail.name,openingState()?.facts);
+    if(memory) next.push({en:memory.en});
+    const trip = offer || (type === 'look' && stopAt(placeId.current, detail.name)) ||
+      (memory&&{id:'reading',entry:memory.book,label:'Read the account'});
     if (trip && tripAvailable(trip.id, openingState(), panelFor)) next.at(-1).trip = trip;
     setPages(next);
   }, []);

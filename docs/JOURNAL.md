@@ -3308,4 +3308,12 @@ At the pear press the timber can make a passing bay. The next cart leaves enough
 
 Thirty-six residents have a rota. Bring back the replies from their different destinations and a resident can ask whether to share them with the apprentices or the runners. Of 300 jobs, 120 use exchanges from the course, 120 use descriptions and 60 ask for an ordered sequence. The twenty-four possible public outcomes come in pairs. The saved decision changes later visits. Field records and fares remain in the old chart save.
 
-Where the story stands, a player can take work in port as well as follow the five field stops. GoGo-Arabic-Harbours.html on the desktop includes the revised plans, play screens and the phone layout. The new written reply desk is next.
+### 349. Whose ladder was it?
+
+Omar asked Husna where his ladder had gone. Husna had lent it to her neighbour. It took the third account to establish who had carried it away. After the reader worked it out there was a blank space for a message back to Omar. An early attempt to send it revealed that walking was catching every space between the words. The walking keys now stand aside when a player writes.
+
+Four of the returned case outlines have become playable investigations. The fifth file belongs to Mum and stays folded until the conversation on the road. Together they contain 100 different lines of evidence. The player can solve 35 questions and send 35 replies on the direct or quiet route. A further four messages come from finding the hidden sheets. The choice at the end changes what a familiar object brings back.
+
+The game remembers if a translation or word tray helped, keeps the task through Continue and leaves private drafts out of the save. The local samples separate the first reading and writing attempts. These written scenes await Arabic review and have no assigned recordings. The counts tell us what can be done. A real person’s time is still unknown.
+
+Where the story stands, The reading room opens with Mum’s errand. GoGo-Arabic-Messages.html on the desktop shows the notes and the reply.

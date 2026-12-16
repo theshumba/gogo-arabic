@@ -19,10 +19,12 @@ export function useNavKeys(ref, { onBack, onKey, axis = 'both', active = true } 
     const start = ref.current?.querySelector('[data-nav-first]') || items()[0];
     start?.focus({ preventScroll: true });
 
+    const editor = (e) => e.target?.matches?.('input,textarea,select,audio,[contenteditable=true]');
     const onDown = (e) => {
       const list = items();
       const at = list.indexOf(document.activeElement);
       if (opts.current.onKey?.(e, at >= 0 ? list[at] : null)) return;
+      if (editor(e) && e.code !== 'Escape') return;
       if (opts.current.axis === 'grid' && at >= 0 && ['ArrowUp', 'ArrowDown'].includes(e.code)) {
         e.preventDefault();
         const column = list.filter((el) => Math.abs(el.offsetLeft-list[at].offsetLeft) <= 1);
@@ -43,7 +45,7 @@ export function useNavKeys(ref, { onBack, onKey, axis = 'both', active = true } 
       }
       if (BACK.includes(e.code) && opts.current.onBack) { e.preventDefault(); if (!e.repeat) opts.current.onBack(); }
     };
-    const onUp = (e) => { if (CONFIRM.includes(e.code)) e.preventDefault(); };
+    const onUp = (e) => { if (!editor(e) && CONFIRM.includes(e.code)) e.preventDefault(); };
     window.addEventListener('keydown', onDown);
     window.addEventListener('keyup', onUp);
     return () => { window.removeEventListener('keydown', onDown); window.removeEventListener('keyup', onUp); };

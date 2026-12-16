@@ -2,6 +2,7 @@
 // account or Redux persistence into a file. Device preferences stay on the device.
 import { WORDS, freshOpeningLearning, reuseOpeningToolWord } from '../../data/opening/learning.js';
 import { NATIVE_TRIALS } from '../../data/oasis/districtTrials.js';
+import { restoreLog } from '../reading/log.js';
 import { restore as readKnots } from '../thread/journal.js';
 import { BUILT_PLACES } from '../places.js';
 
@@ -134,6 +135,7 @@ function checkField(key, value) {
     valid(record(data.visited) && record(data.done) && record(data.health));
   if (key === 'beacons-v1') valid(record(data.results) && Number.isInteger(data.runner));
   if (key === 'journal-v1') readKnots(data);
+  if (key === 'library-v1') restoreLog(data);
   if (key === 'vault-v1') valid(record(data.bests) && Number.isInteger(data.course));
   if (key === 'practice-v1')
     for (const values of [data.units, data.seen]) {

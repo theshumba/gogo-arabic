@@ -459,6 +459,16 @@ export class PlaceScene extends Phaser.Scene {
 
   // ---------------------------------------------------------------- shell link
   emit(type, detail) { this.bus?.dispatchEvent(new CustomEvent(type, { detail })); }
-  freeze() { this.frozen = true; this.walker.path = []; }
-  release() { refreshWardrobe(this); this.frozen = false; }
+  freeze() {
+    this.frozen = true;
+    this.walker.path = [];
+    // Phaser captures Space, WASD and the arrows globally. A letter, a
+    // shop search or a native select needs those keys while the world rests.
+    this.input.keyboard.disableGlobalCapture();
+  }
+  release() {
+    refreshWardrobe(this);
+    this.input.keyboard.enableGlobalCapture();
+    this.frozen = false;
+  }
 }

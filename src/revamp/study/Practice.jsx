@@ -7,7 +7,7 @@ import { skills } from './starting.js';
 
 // The learner may choose to hear their own reply. The recording never enters the save,
 // an external service, a persistent object URL, or automatic assessment.
-function OwnVoice({ stopModel }) {
+export function OwnVoice({ stopModel }) {
   const [live, set] = useState(false);
   const [url, change] = useState('');
   const [error, show] = useState('');
@@ -48,7 +48,7 @@ function OwnVoice({ stopModel }) {
     let stream;
     try {
       stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      if (!mounted.current || document.hidden) {
+      if (!mounted.current || document.hidden || !document.hasFocus()) {
         stream.getTracks().forEach((t) => t.stop());
         return;
       }
@@ -116,7 +116,7 @@ export function Arabic({ ar, large = true }) {
 }
 
 const layout = ['ضصثقفغعهخحجد', 'شسيبلاتنمكط', 'ئءؤرلىةوزظ', 'أإآٱًٌٍَُِّْٰ'];
-function LetterTray({ press }) {
+export function LetterTray({ press }) {
   return (
     <section aria-label="Letter tray" className="letter-tray">
       {layout.map((line, k) => (

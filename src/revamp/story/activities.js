@@ -1,5 +1,9 @@
 // Optional side trips. Story actions always have first refusal on the same object.
 export const stops = [
+  ['downstairs', 'shelf', 'reading', 'Open the reading room'],
+  ['date-store', 'storage jars', 'reading', 'Ask about the ladder'],
+  ['courier-desk', 'paper', 'reading', 'Read the messages'],
+  ['archive-hall', 'boxes', 'reading', 'Find an old paper'],
   ['bedroom', 'chest', 'wardrobe', 'Try on an outfit'],
   ['bedroom', 'writing desk', 'study', 'Sit at the long table'],
   ['kuttab', 'slate board', 'study', 'Find your letters'],
@@ -61,6 +65,7 @@ export function stopAt(place, object) {
   if (!row) return undefined;
   const [, , id, label] = row;
   let entry;
+  if (id === 'reading' && object === 'storage jars') entry = 'ladder';
   if (id === 'homestead')
     entry = object === 'bed' ? 'home' : object === 'hearth' ? 'kitchen' : 'garden';
   if (id === 'nature') entry = ['pond', 'fish', 'the ferry'].includes(object) ? 'fish' : 'paddocks';

@@ -279,7 +279,7 @@ function Track({ progress, open, review }) {
   );
 }
 
-export default function Desk({ opening, placeId, onClose, entry, onSection, sound }) {
+export default function Desk({ opening, placeId, onClose, entry, onSection, sound, onActivity }) {
   const [progress, set] = useState(loadStudy);
   const [starting, change] = useState(readStart);
   const start = starting || fromOpening(opening);
@@ -454,6 +454,9 @@ export default function Desk({ opening, placeId, onClose, entry, onSection, soun
                   </button>
                 </div>
                 <p>Choose what you want to do. You can stop after any page.</p>
+                {opening?.facts?.errand && onActivity && (
+                  <button className="desk-inline" onClick={()=>onActivity('reading')}>Take a case in the reading room</button>
+                )}
                 <div className="desk-grid">
                   {modes.map((mode) => {
                     const total = forMode(book, mode);
