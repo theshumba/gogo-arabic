@@ -4,6 +4,7 @@ import { docket } from './docket.js';
 import { turns, longLimits, isHearing } from './progress.js';
 import { deskLooks, fieldNote, trailFor, fieldStops } from './table.js';
 import { readFileSync } from 'node:fs';
+import { WORLDS } from '../atlas.js';
 import { exhibit } from './models.js';
 it('lets the player distinguish the evidence by its description and its painted state', () => {
   const prints = new Set();
@@ -49,6 +50,21 @@ it('keeps every edge of the hearing table off the door, seats and existing invit
 });
 
 it('leaves a clue on an existing object only once the last reply is kept', () => {
+  const names = [
+    'Oasis',
+    'Library',
+    'Marketplace',
+    'Farmland',
+    'Camp',
+    'Mountain',
+    'Coast',
+    'Palace',
+  ];
+  for (const [id, place] of fieldStops) {
+    const index = WORLDS.findIndex((w) => w.districts.some((d) => d.places.includes(place)));
+    expect(index, id).toBeGreaterThanOrEqual(0);
+    expect(trailFor(id), id).toContain(names[index]);
+  }
   const notes = new Set();
   expect(fieldStops.map(([id]) => id).sort()).toEqual(docket.map(({ id }) => id).sort());
   for (const [id, place, name] of fieldStops.filter(([id]) => isHearing(id))) {

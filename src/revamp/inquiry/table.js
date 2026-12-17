@@ -31,6 +31,24 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'weigh-house|scale',
+    [
+      'HRG-27',
+      'A little card swings from the scale. Two handles and a stripe near the bottom. A child has brought up the matching basket before anyone has read its number.',
+      'Rana’s menu has a very small onion beside a cucumber. A strip of red palm leaf holds the card to the upright of the scale. Twelve little onions have gone into the jar.',
+      'In the Desert Marketplace, look at the scale in the weigh house.',
+    ],
+  ],
+  [
+    'keepers-yard|trough',
+    [
+      'HRG-26',
+      'A brass bell with no clapper hangs over the board. The first name the neighbours wrote is beside Friday, the day when Filfil carries nothing.',
+      'Six small baskets sit by the trough. A green thread marks the first one. Beyond the fig trees a teacher is opening the little gate on the canal.',
+      'In Farmland, look at the trough in the keeper’s yard.',
+    ],
+  ],
+  [
     'library-welcome|chair',
     [
       'HRG-25',
@@ -234,7 +252,7 @@ const memories = new Map([
       'HRG-03',
       'Beside the oven is the new card for Rim’s cakes. Under Zayd’s name someone has hung a drawing almost as big as the door. Salwa’s brother has signed it in red.',
       'A second card hangs beside the oven. Under the two lines about Rim and Zayd there is a picture of a cup. Two small hands have signed the drawing.',
-      'In the Marketplace, look at the oven in the Souk bakery.',
+      'In Oasis Village, look at the oven in the Souk bakery.',
     ],
   ],
   [

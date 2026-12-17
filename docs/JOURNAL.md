@@ -4788,4 +4788,10 @@ The pilot has 10,853 draft Arabic story words in twelve sittings. A grandmotherâ
 
 The index has 4,088 words across all twenty sittings in this original short edition. The sittings run 200 to 212 words against a proposed 1,200. Readers can collect evidence on the way, try twenty repairs and pass the book on. The 121 passages and twenty questions ran through to a recommendation. The seventeen shelf checks passed.
 
-Where the story stands, the local shelf has 92 books and 14 reading circles across 522 sittings with 273,744 draft Arabic story words. 10 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 620. Two afternoons and one basket
+
+Help the keeper make a rest visible to anyone who calls for Filfil the donkey. At the weigh house fit two baskets into one window and balance six white onions against the ones Rana points to.
+
+Two spots of sky along the left edge were missing in the first picture of the farm. A full band of sky under the ridge fixed both. All 112 turns ran in a silent game. Both choices at the end of each hearing left a note in the correct place. The oven from the third hearing is in the Oasis Souk. A clue had previously sent people to the Desert Marketplace. Every clue now has to name the right world as well as the right object.
+
+Where the story stands, The two new hearings add 2,594 draft reading words and 503 model words. There are 27 hearings and one longer inquiry. Look at the trough in the keeperâ€™s yard and the scale in the weigh house to see where the two listeners went next.

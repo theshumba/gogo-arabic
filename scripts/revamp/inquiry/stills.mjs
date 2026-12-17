@@ -19,6 +19,8 @@ import { paintFrame } from '../../../src/revamp/inquiry/emptyFrame.js';
 import { paintWatch } from '../../../src/revamp/inquiry/nightWatch.js';
 import { paintBlueCord } from '../../../src/revamp/inquiry/blueCord.js';
 import { paintReaderSeat } from '../../../src/revamp/inquiry/readerSeat.js';
+import { paintPastureBell } from '../../../src/revamp/inquiry/pastureBell.js';
+import { paintOnionPans } from '../../../src/revamp/inquiry/onionPans.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -28,13 +30,16 @@ import { resolve } from 'node:path';
 import { drawChoice } from '../../../src/revamp/inquiry/objects.js';
 import { drawRoom, size } from '../../../src/revamp/inquiry/scene.js';
 const { PNG } = createRequire(import.meta.url)('playwright-core/lib/utilsBundle');
-const dest = resolve(process.argv[2] || '/tmp/gogo-inquiry');
+const family = process.argv[3] || '';
+if (family && !/^[a-z0-9]+$/i.test(family)) throw Error('Invalid scene name');
+const dest = resolve(process.argv[2] || '/tmp/gogo-inquiry', family);
 mkdirSync(dest, { recursive: true });
 const read = (name) => PNG.sync.read(readFileSync(name));
 const cast = read('public/assets/opening/people.png');
 const screens = {};
 const dir = 'public/revamp/places/';
 function sheet(id, label, width, height, render, zoom = 4) {
+  if (family && !id.startsWith(family + '-')) return;
   const scene = new PNG({ width: width * zoom, height: height * zoom });
   const things = [];
   function object({ label, x, y, width, height }) {
@@ -66,6 +71,7 @@ for (const [current, id, label] of [
   ['small-council', 'court', 'A second sitting'],
   ['palm-groves', 'grove', 'The crooked row of palms'],
 ]) {
+  if (family) break;
   const root = dir + current + '/';
   const p = JSON.parse(readFileSync(root + 'place.json')),
     ground = read(root + 'ground.png'),
@@ -253,6 +259,22 @@ for (let j = 0; j < 2; j++)
       'A place for the reader',
       ...size,
       (plot, _paste, _actor, take) => paintReaderSeat(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'pasture-' + j + '-' + pos,
+      'A morning of his own',
+      ...size,
+      (plot, _paste, _actor, take) => paintPastureBell(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'onions-' + j + '-' + pos,
+      'The basket in the window',
+      ...size,
+      (plot, _paste, _actor, take) => paintOnionPans(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

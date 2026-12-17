@@ -143,3 +143,7 @@ Twenty-four hearings and the grove investigation now span 54 sittings. Rafi’s 
 ## The reader’s chair
 
 The twenty-fifth hearing has 1,260 Arabic reading words and 246 words in the models. The clerk’s envelope and a boy’s bookshelf travel to the chair in the welcome reading room at the Ancient Library. Language review is open.
+
+## Two afternoons and one basket
+
+The two new hearings add 2,594 draft reading words and 503 model words. There are 27 hearings and one longer inquiry. Look at the trough in the keeper’s yard and the scale in the weigh house to see where the two listeners went next.

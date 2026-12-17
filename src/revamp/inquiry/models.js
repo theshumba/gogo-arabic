@@ -3,6 +3,95 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-27': [
+    {
+      title: 'The handle in the street',
+      clue: both(
+        'ضَعْ سَلَّةَ رَنَا عَلَى حَافَّةِ السَّلَّةِ الَّتِي تَحْجُبُ الشَّمْسَ عَنِ الدُّكَّانِ.',
+        'Put Rana’s basket on the edge of the one that shades the shop.'
+      ),
+      action: 'Where can two people point to the same place and mean different baskets?',
+      moves: ['Left of the window', 'One inside the other', 'Under the lamp'],
+      captions: [
+        'The little basket is on the left end of the counter.',
+        'Two small handles rise in front of the bigger basket in the window.',
+        'The basket with the red stripe sits on the far right below the lamp.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Kamil meant people outside to see a handle sticking out over the sill.',
+      found: both(
+        'كَانَتْ فِي النَّافِذَةِ سَلَّتَانِ وَظَنَّتْ كُلُّ وَاحِدَةٍ مِنْهُمَا أَنَّهَا وَاحِدَةٌ.',
+        'There were two baskets in the window. Each woman thought there was only one.'
+      ),
+    },
+    {
+      title: 'One row on the mat',
+      clue: both(
+        'أَعِدِ الْبَصَلَ الْأَحْمَرَ إِلَى الْكِفَّةِ الْيُمْنَى حَتَّى يَقِفَ لِسَانُ الْمِيزَانِ فِي الْوَسَطِ.',
+        'Put the red onions back in the right pan until the needle rests in the middle.'
+      ),
+      action: 'How many of Anwar’s first red onions matched that row of six?',
+      moves: ['Two', 'Three', 'Four'],
+      captions: [
+        'Two red onions. The white ones weigh the left pan down.',
+        'Three red onions. The pans hang level and the needle points straight up.',
+        'Four red onions. The pan on the right sinks below the white ones.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'Add one to the pair. Look at the height of the pans before reaching for another.',
+      found: both(
+        'اِسْتَوَتِ الْكِفَّتَانِ بِهَذِهِ الْبَصَلَاتِ وَقَدْ يَخْتَلِفُ الْوَزْنُ إِنْ بَدَّلْنَا وَاحِدَةً مِنْهَا.',
+        'The pans are level with these onions. Change one of them and the weight may be different.'
+      ),
+    },
+  ],
+  'HRG-26': [
+    {
+      title: 'A little time for a leaf',
+      clue: both(
+        'أَرِنِي مَا كَانَتْ عَلَيْهِ الْوَرَقَةُ حِينَ عَادَتْ سُمَيَّةُ تَحْمِلُ الْخَيْطَ وَقَدْ ذَهَبَ فُلْفُلٌ.',
+        'Show me the leaf when Sumayya came back with the string and Filfil was already gone.'
+      ),
+      action: 'How far had Yumna got when Filfil left?',
+      moves: ['Look in the basket', 'Bring out the half', 'Tie the two halves'],
+      captions: [
+        'Half a leaf sticks up inside the basket and the soil is on the ground.',
+        'Both halves are on the ground beside the plant. A loose coil of string lies ready.',
+        'The pot has been mended. A length of string holds it together.',
+      ],
+      start: 2,
+      answer: 0,
+      retry:
+        'Yumna was still gathering the soil. Where did Sumayya find the other half when she came to court?',
+      found: both(
+        'مَضَى فُلْفُلٌ قَبْلَ أَنْ تَرْبِطَا الْوَرَقَةَ وَنِصْفُهَا فِي السَّلَّةِ.',
+        'Filfil had gone before they could tie the leaf. Half of it was in the basket.'
+      ),
+    },
+    {
+      title: 'The silent signal',
+      clue: both(
+        'عَلِّقِ الْجَرَسَ فَوْقَ الْأَسْمَاءِ لِيَعْرِفَ الصِّغَارُ أَنَّ فُلْفُلًا يَسْتَرِيحُ.',
+        'Hang the bell over the names so the children know that Filfil is resting.'
+      ),
+      action: 'Which peg gives the children Sumayya’s signal?',
+      moves: ['Above the water', 'On the gate', 'Over the board'],
+      captions: [
+        'The bell hangs above the water at the trough.',
+        'The bell hangs at the left edge of the pasture gate.',
+        'The silent bell hangs just above the seven evenings on the care board.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Even a day without a load has a place on the board. Where is the list of names?',
+      found: both(
+        'مَنْ نَظَرَ إِلَى أَسْمَاءِ الْجَارَيْنِ رَأَى الْجَرَسَ فَوْقَهَا.',
+        'Anyone who looks at the neighbours’ names sees the bell above them.'
+      ),
+    },
+  ],
   'HRG-25': [
     {
       title: 'Two bright nails',
