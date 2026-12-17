@@ -1,7 +1,8 @@
 import { mix } from '../study/text.js';
 
-const stoppers = 'ادذرزو';
-const tails = stoppers + 'ءأإآؤةى';
+export const stoppers = ['ا', 'د', 'ذ', 'ر', 'ز', 'و'];
+const tails = [...stoppers, 'ء', 'أ', 'إ', 'آ', 'ؤ', 'ة', 'ى'];
+const formsOfHamza = ['أ', 'إ', 'ؤ', 'ئ', 'ء'];
 const little = /[\u064b-\u0652\u0670]/u;
 const plain = (s) =>
   s
@@ -53,7 +54,7 @@ export function spots(l, text) {
       case 32:
         return /[ًٌٍ]/u.test(p) ? [i] : [];
       case 34:
-        return 'أإؤئء'.includes(g) ? [i] : [];
+        return formsOfHamza.includes(g) ? [i] : [];
       case 35:
         return g === 'ل' && parts[i + 1]?.[0] === 'ا' ? [i, i + 1] : [];
       case 36:

@@ -2,7 +2,7 @@ export const teeth = [
   [
     'Shīn',
     'ش',
-    'سث',
+    ['س', 'ث'],
     'A roof above three teeth',
     'On the cloth merchant’s receipt the dots make a tiny roof. In quick writing they might make one short cap. Find the teeth with three dots above.',
     'shay shams suq satr khashab shart dars qumash kis shita shiraa sath',
@@ -18,7 +18,7 @@ export const teeth = [
   [
     'Ṣād',
     'ص',
-    'ضس',
+    ['ض', 'س'],
     'The tooth after the loop',
     'Wafa says the loop looks like a wool basket. She draws one short tooth after it to keep it from rolling. Find the long loops without a dot.',
     'suf saff dars dayf hisn samgh asal saab sadr daw basal sir',
@@ -34,7 +34,7 @@ export const teeth = [
   [
     'Ḍād',
     'ض',
-    'صظ',
+    ['ص', 'ظ'],
     'Let Wafa listen',
     'Wafa tells these sounds apart with her eyes shut. With them open she forgets the one high dot on the long loop. Look for a tooth after the loop, no tall mast.',
     'dayf ard hisn suf hawd daw asal diffa sabr marad basal ghumud',
@@ -50,7 +50,7 @@ export const teeth = [
   [
     'Ṭāʾ',
     'ط',
-    'ظت',
+    ['ظ', 'ت'],
     'A mast in the rain',
     'The loop carries a mast. Look for the upright without a dot. At Wafa’s desk listen for the deep sound and how the vowel opens beside it.',
     'tin tul tamr zill matar satr tibn zahr khata khayt zayt hatab',
@@ -66,7 +66,7 @@ export const teeth = [
   [
     'Ẓāʾ',
     'ظ',
-    'طض',
+    ['ط', 'ض'],
     'The dot in the shade',
     'Watch the shadow of the mast stretch across the yard. Look for the mast and the dot together. The loop with a dot but no mast belongs elsewhere.',
     'zill tin hifz daw zahr nazif hawd manzhar satr zalam dayf palaceChanceryEnvelope',
@@ -82,7 +82,7 @@ export const teeth = [
   [
     'ʿAyn',
     'ع',
-    'غح',
+    ['غ', 'ح'],
     'Four disguises',
     'Look at this letter alone, leading, between two neighbours and trailing. Sometimes the head closes. A dot above would give it away as a different letter.',
     'raai asal gharb baad sir khayt ghanam qaaBottom qalam ilm inab sham',
@@ -98,7 +98,7 @@ export const teeth = [
   [
     'Ghayn',
     'غ',
-    'عخ',
+    ['ع', 'خ'],
     'Eight dotted heads',
     'The binder has put eight dotted heads among four bare ones. Sort out all eight. Look inside the words too, where the head can close up.',
     'ghadan ghanam asal samgh sir ghilaf ilm gharb saghir inab mighzal farigh',
@@ -114,7 +114,7 @@ export const teeth = [
   [
     'Fāʾ',
     'ف',
-    'قغ',
+    ['ق', 'غ'],
     'A shelf stays level',
     'The shelf edge marks the line. Find a small round head with just one dot on top. At the end its tail runs along the shelf.',
     'raff qalam ful qamar suf safar suq furn shart katif fawq saff',
@@ -130,7 +130,7 @@ export const teeth = [
   [
     'Qāf',
     'ق',
-    'فغ',
+    ['ف', 'غ'],
     'The coffee cup',
     'Two dots above the head. At the end of a word the bowl drops below the line. Try finding the first letter of the drink the guests ordered.',
     'qahwa suq saff qalam ful sharq safar qamar raqam furn thuqb raff',
@@ -146,7 +146,7 @@ export const teeth = [
   [
     'Kāf',
     'ك',
-    'لؤ',
+    ['ل', 'ؤ'],
     'The sign and the quick note',
     'One tall stroke with a small mark inside on the sign, a sloping arm reaching out in the note. Watch how the same letter changes when followed by a neighbour.',
     'kam dhalika qalam shakl kitab lawha sumk jumal shukran khubz kabir kis',
@@ -162,7 +162,7 @@ export const teeth = [
   [
     'Lām',
     'ل',
-    'اك',
+    ['ا', 'ك'],
     'Hold on to the pen',
     'The pen makes a tall upright like alif. This time let the line run on into the following letter. At the end a long bowl turns up to catch it.',
     'jamal raml maa qalam kitab bab wadi lawn asal tamr jild habl',
@@ -178,7 +178,7 @@ export const teeth = [
   [
     'Mīm',
     'م',
-    'هف',
+    ['ه', 'ف'],
     'Rafiq’s slip',
     'Rafiq folded the list so tightly the ink came off in spots. Pick every word with the little knot. One slip has it twice. Can you find both?',
     'kam mawj shay sumk asal maalam jild qalam shams inab matn maa',

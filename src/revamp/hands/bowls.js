@@ -4,7 +4,7 @@ export const bowls = [
   [
     'Alif',
     'ا',
-    'لك',
+    ['ل', 'ك'],
     'Salim’s long line',
     'Salim joined the two halves of a door. Alif can take a hand from its right. It always lets go on its left. Find the plain tall stroke.',
     'bab bayt habl wadi ism ajin maa kitab dars milh sadaa yawm',
@@ -20,7 +20,7 @@ export const bowls = [
   [
     'Bāʾ',
     'ب',
-    'تنث',
+    ['ت', 'ن', 'ث'],
     'Bread at the centre',
     'Hamid lifts a warm loaf. Underneath is one dark crumb. Look under each bowl for one dot, even when it flattens to a tooth in the middle of bread.',
     'khubz tamr tibn milh habl khayt bayt tall bir dhahab birka thalj',
@@ -36,7 +36,7 @@ export const bowls = [
   [
     'Tāʾ',
     'ت',
-    'بنث',
+    ['ب', 'ن', 'ث'],
     'Two spots of light',
     'Hamid put his dots so close together they look like one. Check for two dots above an open bowl or tooth. The round tied ending gets its own lesson.',
     'tamr tibn nabta bayt bab bir matn waqt thalj shita khatm birka',
@@ -52,7 +52,7 @@ export const bowls = [
   [
     'Thāʾ',
     'ث',
-    'تنب',
+    ['ت', 'ن', 'ب'],
     'Cold chalk',
     'The courtyard is white this morning. Three dots sit over the bowl like a tiny snowdrift. A single word may have two of these little drifts.',
     'thaman thalj bayt tathbit tamr milh thuqb num_3 bir thumma hadath waqt',
@@ -68,7 +68,7 @@ export const bowls = [
   [
     'Jīm',
     'ج',
-    'حخ',
+    ['ح', 'خ'],
     'A dot inside',
     'A curl of thread has fallen onto the carpet. Hamid puts a bead inside its curve. Even in a joined word, look for a dot below the top stroke.',
     'jild khayt jamal najm harr hibr thalj mawj dars nasij khubz daraj',
@@ -84,7 +84,7 @@ export const bowls = [
   [
     'Ḥāʾ',
     'ح',
-    'جخ',
+    ['ج', 'خ'],
     'Leave a little air',
     'Somebody has gone along adding dots to every curve. Yusra says a deep breath needs a little room. Find the bare curves, with no dot at all.',
     'rih khayt hibr jarra milh khubz mawj lawh sath qamh jild jurh',
@@ -100,7 +100,7 @@ export const bowls = [
   [
     'Khāʾ',
     'خ',
-    'جح',
+    ['ج', 'ح'],
     'Supper on the roof',
     'The old supper order has lost its dots again. Start with the curve. A dot above it gives the first sound of bread. At the end, check the dot again.',
     'khubz jamal hibr khabar nakhla habl khayt jazar sakhra wasikh nasikh rih',
@@ -116,7 +116,7 @@ export const bowls = [
   [
     'Dāl',
     'د',
-    'رذز',
+    ['ر', 'ذ', 'ز'],
     'A bent peg',
     'Salim uses the foot of a tent peg as a model. The small bend rests on the line. Rāʾ sweeps below. Neither letter takes a hand on the left.',
     'watad jild dars rih matar qamar daraj baad sir safar qadam adas',
@@ -132,7 +132,7 @@ export const bowls = [
   [
     'Dhāl',
     'ذ',
-    'درز',
+    ['د', 'ر', 'ز'],
     'The shopping list',
     'The seller sees a bend. Salim sees a speck above it. That speck matters on the shopping list. Look for a dot above the short, level foot.',
     'jadhr adad dhalika nafidha qadam dars dhahab watad udhun badhra dhiraa mawqid',
@@ -148,7 +148,7 @@ export const bowls = [
   [
     'Rāʾ',
     'ر',
-    'دزذ',
+    ['د', 'ز', 'ذ'],
     'Below the ruled line',
     'The bottom of a shelf is a good writing line. Dāl sits on it. Rāʾ slips down like a ribbon hanging off the edge. Look for the low curve without a dot.',
     'raff qadam tamr zabib bir hadath qamar matar jild zayt birka sarir',
@@ -164,7 +164,7 @@ export const bowls = [
   [
     'Zāy',
     'ز',
-    'رذد',
+    ['ر', 'ذ', 'د'],
     'The stray spark',
     'A spark seems to hang above a curved stroke in Idris’s writing. Find the dot over a low tail. A taller bend with a dot would be dhāl.',
     'ruzz dhahab jazar juz raff rih khubz khabar wazn zabib bir zahra',
@@ -180,7 +180,7 @@ export const bowls = [
   [
     'Sīn',
     'س',
-    'شص',
+    ['ش', 'ص'],
     'Najwa’s low teeth',
     'Najwa writes so fast the three teeth flatten to a short run along the line. Look for the run without three dots above it. Try finding it at both ends.',
     'suq shay safar asal shita khatt ism shams satr jazar dars sath',

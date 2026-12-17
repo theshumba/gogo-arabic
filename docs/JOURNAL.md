@@ -4386,4 +4386,8 @@ The same clothes now travel through the field, inside the outpost and along the 
 
 The public journey now starts from a custom family memory in the release exercise. It also opens the Library sheets. Those pictures join the December gallery.
 
-Where the story stands, 43 of 64 milestones are playable here and 40 are on the public pier. The tracker counts 1,601 of the 1,850 subjects as local drafts.
+### 543. Six separate keys
+
+The release check read the extra handwriting keys as unvowelled words. Store each as its own letter. The six letters that let go now share one list between the classroom label and the joining rule. The keyboard, answers and Arabic checks keep the same rules.
+
+Where the story stands, the selected lessons retain all 144 tasks. Language and pronunciation still await human review.

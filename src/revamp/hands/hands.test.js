@@ -110,3 +110,14 @@ it('walks through the centre of the rug', () => {
   expect(journey(a, b, 450)).toMatchObject({ dir: 'left', y: 114 });
   expect(journey(a, b, 9999)).toBe(b);
 });
+it('treats each spare letter as its own key, including the six non-joining letters', () => {
+  for (const lesson of lessons) {
+    expect(Array.isArray(lesson.near)).toBe(true);
+    for (const ch of lesson.near) expect(Array.from(ch)).toHaveLength(1);
+    for (const sample of lesson.copy) {
+      const { keys } = keysFor(lesson, sample);
+      for (const ch of lesson.near) expect(keys).toContain(ch);
+    }
+  }
+  expect(lessons[35].glyph).toBe('ا د ذ ر ز و');
+});

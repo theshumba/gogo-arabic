@@ -1,3 +1,4 @@
+import { stoppers } from './writing.js';
 // Local examples for contrasts. Registered recordings are always used whole,
 // in the original speaker’s voice. A cue is a word from that same take.
 export const extras = {
@@ -66,7 +67,7 @@ export const joins = [
   [
     'Nūn',
     'ن',
-    'تبث',
+    ['ت', 'ب', 'ث'],
     'A dot gone missing',
     'Hamid thinks he has made a mistake on the middle tooth. A single dot above it is exactly right here. Find that tooth, or the deep bowl at the end.',
     'tin matn tamr furn Hamid bir tibn tall najm ghanam wazn khubz',
@@ -82,7 +83,7 @@ export const joins = [
   [
     'Hāʾ',
     'ه',
-    'حة',
+    ['ح', 'ة'],
     'A small breath',
     'Look for the light breath. There are four shapes, from two tiny windows to a little loop. The two dots on tied tāʾ are never part of this letter.',
     'hadha shahr nabta jiha milh hadi nafidha sahl nahar side hibr wroteIt',
@@ -98,7 +99,7 @@ export const joins = [
   [
     'Wāw',
     'و',
-    'رف',
+    ['ر', 'ف'],
     'And something sweet',
     'One little hook can sound like w, lengthen ū or carry the meaning “and” onto the next word. Find all its jobs, including the hook at the start.',
     'watad suq asal ful khayt wateA qalam lawn mawj shay tul wamilh',
@@ -114,7 +115,7 @@ export const joins = [
   [
     'Yāʾ',
     'ي',
-    'بنى',
+    ['ب', 'ن', 'ى'],
     'Two dots at the end',
     'Some writers leave out the dots at the end. In this script we keep the pair below yāʾ. A similar tail with no dots can be the short-looking alif pronounced ā.',
     'rih shay dhikra bayt maa layl Najwa myDoor yawm raai myHand myPen',
@@ -130,7 +131,7 @@ export const joins = [
   [
     'Three short vowels',
     '◌َ ◌ِ ◌ُ',
-    'ب',
+    ['ب'],
     'Yusra’s blurred note',
     'Read the stroke above as a, the stroke below as i and the curl as u. Find the words with a single stroke below. Leave out doubled endings.',
     'written books wrote tin tamr milh jild jarra rih kis hadha raai',
@@ -146,7 +147,7 @@ export const joins = [
   [
     'Sukūn',
     '◌ْ',
-    'بع',
+    ['ب', 'ع'],
     'The little circle',
     'A circle tells you there is no vowel after that consonant. Look for the circle. In the two short copies notice what changes under the first letter.',
     'hair verse barley milh jamal asal waqt tamr kitab khubz daw raml',
@@ -162,7 +163,7 @@ export const joins = [
   [
     'Shadda',
     '◌ّ',
-    'مل',
+    ['م', 'ل'],
     'Who helped whom?',
     'The small shape like a low w doubles a consonant. Look just above the letter, even when another mark sits higher. Find every doubled sound.',
     'taught knew ilm jarra jamal tall khatt bayt shay raff sukkar daqiq',
@@ -178,7 +179,7 @@ export const joins = [
   [
     'Tanwīn',
     '◌ٌ ◌ٍ ◌ً',
-    'ن',
+    ['ن'],
     'A book, or the book?',
     'Look for a doubled ending. Read it in a running phrase and you can hear a final n sound. There is no extra nūn on the page. At a pause it may be silent.',
     'kitab theBook raai wrote tomorrow myBook twoBooks qalam thePen rawi wadi now',
@@ -194,7 +195,7 @@ export const joins = [
   [
     'Tied tāʾ',
     'ة',
-    'ته',
+    ['ت', 'ه'],
     'Names in the courtyard',
     'Sort the names and labels on the gate. Choose the rounded ending with two dots. It can sound like t when joined in speech, softer at a pause.',
     'Amina Wafa Tasnim Nadia Najwa Hamid jarra side boards nafidha bayt zahra',
@@ -210,7 +211,7 @@ export const joins = [
   [
     'Hamza and its seats',
     'ء',
-    'اوي',
+    ['ا', 'و', 'ي'],
     'Room for a question',
     'Find the tiny broken head on alif, wāw, a seat shaped like yāʾ or standing alone. Look under the alif too. A bare alif by itself does not count.',
     'sual maa bab bir human shay heTook daw rih hadi qalam asal',
@@ -226,7 +227,7 @@ export const joins = [
   [
     'Lām and alif',
     'لَا',
-    'لك',
+    ['ل', 'ك'],
     'One shape, two strokes',
     'Find lām followed immediately by alif. The two often make a single shape. Watch separate letters meet as you write. A long upright alone is not enough.',
     'no zalam kitab ghilaf num_3 lawn alama jild qalam islah mulahaza raai',
@@ -241,8 +242,8 @@ export const joins = [
   ],
   [
     'Six letters that let go',
-    'ا د ذ ر ز و',
-    'لب',
+    stoppers.join(' '),
+    ['ل', 'ب'],
     'Air in the line',
     'Alif, dāl, dhāl, rāʾ, zāy and wāw leave a gap before the next letter. Find the words with at least one break inside. A last letter has nobody left to let go.',
     'bab khubz dars milh dhahab asal raml qalam zayt bayt watad kitab',
