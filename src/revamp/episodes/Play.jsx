@@ -260,7 +260,7 @@ function Practice({ p, dispatch, help }) {
             >
               {ar && <Arabic text={ar} instant />}
               {(!ar || help) && <span>{en}</span>}
-              {task.mask && <small>{lit ? 'Lift' : 'Place'}</small>}
+              {task.mask && <small>{lit ? task.markOn || 'Lift' : task.markOff || 'Place'}</small>}
             </Action>
           );
         })}
@@ -313,7 +313,7 @@ export function Scene({ p, dispatch, help, change, review, swap, exchange, probl
   const code = id + '-' + at;
   const chosen = answers[route[at]];
   const arrangement = mix(
-    answers.map((_, i) => i),
+    answers.flatMap((a, i) => (a.hidden ? [] : [i])),
     code
   );
   return (

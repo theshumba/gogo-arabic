@@ -26,6 +26,13 @@ import { herd } from './herd.js';
 import { tray } from './tray.js';
 import { caller } from './caller.js';
 import { shutters } from './shutters.js';
+import { welcome } from './welcome.js';
+import { brands } from './brands.js';
+import { strip } from './strip.js';
+import { fire } from './fire.js';
+import { contours } from './contours.js';
+import { changed } from './changed.js';
+import { house } from './house.js';
 export const stories = [
   basket,
   dates,
@@ -55,5 +62,12 @@ export const stories = [
   tray,
   caller,
   shutters,
+  welcome,
+  brands,
+  strip,
+  fire,
+  contours,
+  changed,
+  house,
 ];
 export const books = Object.fromEntries(stories.map((s) => [s.id, s]));

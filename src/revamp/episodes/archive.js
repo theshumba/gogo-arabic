@@ -31,6 +31,13 @@ export const choices = {
   'STO-FRM-5': '2114112111211',
   'STO-FRM-6': '1211111211121',
   'MAS-FRM': '121121121311211211',
+  'STO-CMP-1': '1111311122111',
+  'STO-CMP-2': '1111121111211',
+  'STO-CMP-3': '1113321111211',
+  'STO-CMP-4': '331411312111221',
+  'STO-CMP-5': '2111312112111',
+  'STO-CMP-6': '2111121131211',
+  'MAS-CMP': '221121221112111211',
 };
 export const ids = Object.keys(choices);
 export const empty = () => ({ v: 1, active: ids[0], records: {} });
@@ -67,6 +74,13 @@ export const limits = {
   'STO-FRM-5': { 5: 3 },
   'STO-FRM-6': { 7: 3, 9: 3 },
   'MAS-FRM': { 8: 4 },
+  'STO-CMP-1': { 6: 3 },
+  'STO-CMP-2': { 4: 4, 6: 63 },
+  'STO-CMP-3': { 8: 3 },
+  'STO-CMP-4': { 4: 3, 9: 4 },
+  'STO-CMP-5': { 3: 3, 8: 3 },
+  'STO-CMP-6': { 4: 6 },
+  'MAS-CMP': { 10: 4, 14: 3 },
 };
 export function isEpisodes(s) {
   if (
@@ -91,6 +105,8 @@ export function isEpisodes(s) {
     )
       return false;
     if (id === 'STO-LIB-6' && r.route.length === 9 && r.route[8] !== '2' && r.stage !== 0)
+      return false;
+    if (id === 'STO-CMP-2' && r.route.length === 6 && r.route[5] === '0' && r.stage > 31)
       return false;
     const max = limits[id]?.[r.route.length] ?? 0;
     if (!Number.isInteger(r.stage) || r.stage < 0 || r.stage > max) return false;

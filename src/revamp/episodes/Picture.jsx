@@ -8,7 +8,8 @@ import { paint as oasis } from './art/oasis.js';
 import { paint as library } from './art/library.js';
 import { paint as market } from './art/market.js';
 import { paint as farm } from './art/farm.js';
-const render = [oasis, library, market, farm];
+import { paint as camp } from './art/camp.js';
+const render = [oasis, library, market, farm, camp];
 function getKit() {
   try {
     const p = readCharacter();
@@ -27,7 +28,7 @@ function image() {
     im.src = CAST_URL;
   }));
 }
-export function Picture({ p, dispatch, swap, enabled, firstRow, delivery, spring }) {
+export function Picture({ p, dispatch, swap, enabled, firstRow, delivery, clayNail, spring }) {
   const [kit] = useState(getKit),
     surface = useRef(null);
   const calm = useSettings().reducedMotion;
@@ -45,6 +46,7 @@ export function Picture({ p, dispatch, swap, enabled, firstRow, delivery, spring
       const s = sceneState(story, route, at, stage, swap);
       if (id === 'STO-FRM-1' && s.sacks === null && delivery !== undefined)
         s.sacks = delivery === '2';
+      if (id === 'STO-CMP-5') s.peg = clayNail;
       if (id === 'MAS-FRM') {
         if (firstRow) {
           s.other = s.row;
@@ -56,7 +58,8 @@ export function Picture({ p, dispatch, swap, enabled, firstRow, delivery, spring
         if (!alive) return;
         const tick = calm ? 0 : Math.floor(performance.now() / 182);
         render[story.chapter](g, people, { ...s, ...kit }, tick);
-        if (!calm && ['STO-OAS-1', 'STO-OAS-3'].includes(id)) frame = setTimeout(draw, 180);
+        if (!calm && ['STO-OAS-1', 'STO-OAS-3', 'STO-CMP-4'].includes(id))
+          frame = setTimeout(draw, 180);
       }
       draw();
     });
@@ -64,7 +67,7 @@ export function Picture({ p, dispatch, swap, enabled, firstRow, delivery, spring
       alive = false;
       clearTimeout(frame);
     };
-  }, [story, route, at, stage, swap, kit, calm, id, firstRow, delivery, spring]);
+  }, [story, route, at, stage, swap, kit, calm, id, firstRow, delivery, clayNail, spring]);
   return (
     <div className="mr-art ep-art">
       <canvas

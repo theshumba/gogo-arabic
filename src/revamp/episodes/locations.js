@@ -78,6 +78,19 @@ const worlds = [
       ['seed-library', 'seeds', 'Through the shutters', 'Guide Nuh along a row'],
     ],
   ],
+  [
+    'CMP',
+    'Camp',
+    [
+      ['camp-arrival', 'welcome post', 'Nobody asks', 'Sit with Rania at the post'],
+      ['herd-gate', 'triangle group', 'Which five?', 'Compare the marks in the mud'],
+      ['weavers-court', 'finished cloth', 'A strip of the wall', 'Tell Haniya about a day'],
+      ['story-circle', 'record board', 'The fire must not go out', 'Take a turn by the fire'],
+      ['watch-ground', 'the chart tent', 'Drawn from your words', 'Trade maps with Siham'],
+      ['departure-circle', 'bags', 'What has changed?', 'Carry Nuha’s sentence to Hafsa'],
+      ['store-tent', 'sacks', 'What is a house?', 'Sketch your house with Sufyan'],
+    ],
+  ],
 ];
 export const locations = worlds.flatMap(([code, world, rows], chapter) =>
   rows.map(([place, object, title, label], i) => ({

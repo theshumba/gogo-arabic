@@ -279,6 +279,10 @@ function Room({ opening: o, entry, onSection, onClose }) {
           <div className="mr-window">
             <Picture
               p={receipt?.before ?? p}
+              clayNail={
+                s.records['STO-MKT-3']?.route?.[3] === '1' ||
+                s.records['STO-MKT-3']?.route?.[10] === '0'
+              }
               delivery={s.records['STO-MKT-6']?.route?.[4]}
               firstRow={second && id === 'MAS-FRM' ? first.current.records[id]?.route : null}
               spring={

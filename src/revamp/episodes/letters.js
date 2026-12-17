@@ -68,6 +68,36 @@ const road = {
     'You followed the old wall.',
     'Akram planted on his own.',
   ],
+  'STO-CMP-1': [
+    'CMP-2',
+    'You let Rania decide when to speak.',
+    'You asked Sahm about the blue cup.',
+    'He found the cup outside her tent.',
+  ],
+  'STO-CMP-3': [
+    'CMP-5',
+    'You gave Haniya a count of hard days.',
+    'You showed Haniya the first hard day and the last.',
+    'The strip at the edge of the tent is still plain.',
+  ],
+  'STO-CMP-4': [
+    'CMP-1',
+    'You kept a line for the next fire.',
+    'You told Yusra the last line in the dark.',
+    'Yusra confused the basket and the loaf.',
+  ],
+  'STO-CMP-5': [
+    'CMP-3',
+    'You marked the direction you were facing.',
+    'You sketched the bend from memory.',
+    'Lamis walked out for you.',
+  ],
+  'STO-CMP-6': [
+    'CMP-4',
+    'You left a spare cord under the stone.',
+    'You left your good spoon.',
+    'Murad decided what to leave.',
+  ],
 };
 export function original(s, j) {
   const info = road[s.active];
@@ -350,6 +380,145 @@ export const letters = [
       [
         'تَذَكَّرِي الْبَصَلَةَ. إِذَا أَرَدْتِ شَيْئًا مِنْ نُوحٍ فَقُولِي لَهُ مَا هُوَ.',
         'Remember the onion. If you want something of Nuh, tell him what it is.',
+      ],
+    ],
+  ],
+  [
+    'STO-CMP-1',
+    8,
+    'MAS-FRM',
+    9,
+    'A note inside a bag of grain',
+    [
+      [
+        'اِنْتَظَرْنَا أَنْ تَمُرَّ الْعَنْزَةُ. وَفِي الْيَوْمِ التَّالِي وَجَدْتُهَا مُنْتَظِرَةً عِنْدَ طَرَفِ الصَّفِّ.',
+        'We waited for the goat to pass. Next day I found her waiting at the end of the row.',
+      ],
+      [
+        'يَسْأَلُنِي الطَّحَّانُ لِمَاذَا تَأْتِي النَّبَاتَاتُ نَحْوَهُ ثُمَّ تَعُودُ.',
+        'The miller asks why the plants come towards him and turn back.',
+      ],
+      [
+        'مِنَ النَّافِذَةِ أَرَى أَنَّ الصَّفَّ يَقْتَرِبُ مِنِّي فِي الْوَسَطِ. كَأَنَّهُ يَنْظُرُ إِلَيَّ.',
+        'From the window I see the middle of the row coming towards me as if it were looking at me.',
+      ],
+    ],
+  ],
+  [
+    'STO-CMP-2',
+    8,
+    'STO-FRM-4',
+    1,
+    'Yahya · how to count',
+    [
+      [
+        'لَمْ تَقُولِي إِلَّا مَا رَأَيْتِهِ عِنْدَ الْحَوْضِ. كَتَبْتُ مِثْلَ ذَلِكَ فِي دَفْتَرِي.',
+        'You only said what you saw at the trough. I wrote it that way too.',
+      ],
+      [
+        'حِينَ قُلْتِ إِنَّهَا مَرِيضَةٌ صَدَّقْتُكِ. وَالْيَوْمَ أَعُدُّ عِجْلًا صَغِيرًا مَعَهَا.',
+        'When you said she was ill I believed you. Now I count a calf beside her.',
+      ],
+    ],
+  ],
+  [
+    'STO-CMP-3',
+    9,
+    'STO-CMP-1',
+    4,
+    'On a twist of blue wool',
+    [
+      [
+        'شَكَرْتُكِ عَلَى السُّكُوتِ فِي اللَّيْلَةِ الْأُولَى. لَا أَدْرِي إِنْ كُنْتِ سَمِعْتِنِي.',
+        'I thanked you for staying quiet the first night. I don’t know if you heard me.',
+      ],
+      [
+        'تَرَكْتُ قِطْعَةَ قُمَاشٍ بِجَانِبِ الدَّلَّةِ إِنْ فَاضَ الْفِنْجَانُ مَرَّةً أُخْرَى.',
+        'I’ve left a cloth by the coffee pot in case the cup overflows again.',
+      ],
+      [
+        'رَأَيْتُ اسْمِي فِي ضَوْءِ الْمِصْبَاحِ قَبْلَ أَنْ يَرَاهُ سَهْمٌ.',
+        'I saw my name in the lamplight before Sahm did.',
+      ],
+    ],
+  ],
+  [
+    'STO-CMP-4',
+    8,
+    'STO-CMP-3',
+    4,
+    'Haniya · beside the rug',
+    [
+      [
+        'رَأَيْتُ الْخَطَّ الْأَحْمَرَ بَيْنَ الْخُطُوطِ. هَلْ تَحْكِينَ عَنْ ذَلِكَ الْيَوْمِ؟',
+        'I saw the red stripe among the others. Will you talk about that day?',
+      ],
+      [
+        'لَيْسَ عَلَيْكِ أَنْ تَذْكُرِي الْيَوْمَ الَّذِي تَرَكْنَاهُ.',
+        'You needn’t mention the day we left out.',
+      ],
+      [
+        'اِطْمَئِنِّي، لَمْ يَسْأَلْنِي أَحَدٌ عَنِ الْعُقْدَةِ.',
+        'Don’t worry. Nobody has asked about the knot.',
+      ],
+    ],
+  ],
+  [
+    'STO-CMP-5',
+    9,
+    'STO-LIB-5',
+    8,
+    'From the roof · a card Lamis kept',
+    [
+      [
+        'كَتَبْتِ مَا رَأَيْتِهِ فَقَطْ. سَأَضَعُ عَلَى الْخَرِيطَةِ كُلَّ تَلٍّ تَصِفِينَهُ.',
+        'You wrote only what you saw. I’ll put in every hill you describe.',
+      ],
+      [
+        'وَقَّعْتِ عَنِ اللَّيْلِ كُلِّهِ. سَأَمْشِي إِلَى كُلِّ تَلٍّ قَبْلَ أَنْ أُوَقِّعَ.',
+        'You signed for the whole night. I’ll walk out to every hill before I sign.',
+      ],
+      [
+        'ذَكَرْتِ السَّاعَةَ الَّتِي فَاتَتْنَا. أَثِقُ بِكَلَامِكِ عَنِ الطَّرِيقِ.',
+        'You mentioned the hour we missed. I trust your account of the path.',
+      ],
+    ],
+  ],
+  [
+    'STO-CMP-6',
+    10,
+    'STO-CMP-4',
+    12,
+    'Husam · last fire',
+    [
+      [
+        'عَرَفْنَا النِّهَايَةَ عِنْدَ الْبِئْرِ. بَقِيَ عَلَيْنَا أَنْ نَجِدَ الرَّجُلَ الَّذِي غَادَرَ قَبْلَنَا.',
+        'We got the ending at the well. We still have to find the man who left before us.',
+      ],
+      [
+        'وَضَعْنَا لَكِ حَطَبًا تَحْتَ الْبِسَاطِ. لَمْ تَحْتَجِ الْحِكَايَةُ إِلَّا إِلَى عُودٍ وَاحِدٍ.',
+        'We left firewood under the rug for you. The story needed just one stick.',
+      ],
+    ],
+  ],
+  [
+    'MAS-CMP',
+    15,
+    'STO-CMP-6',
+    8,
+    'Aziza’s stone',
+    [
+      [
+        'رَأَيْتُ طَرَفَ خَيْطٍ يَخْرُجُ مِنْ تَحْتِ الْحَجَرِ. سَيَجِدُونَهُ بِسُهُولَةٍ.',
+        'I saw a thread coming out from under the stone. They’ll find it easily.',
+      ],
+      [
+        'لَا تَخَافِي عَلَى الْجَرَّةِ. دَفَنْتُهَا فِي الرَّمْلِ وَتَرَكْتُ عُنُقَهَا ظَاهِرًا.',
+        'Don’t worry about the jar. I buried it in the sand and left the neck showing.',
+      ],
+      [
+        'حَفِظْتُ طَرِيقَ الْبِئْرِ مِنْ وَرَقَتِكِ وَأَنَا أَعْرِفُهُ مِنْ قَبْلُ.',
+        'I learned the way to the well from your note and I knew it already.',
       ],
     ],
   ],

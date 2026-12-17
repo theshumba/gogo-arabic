@@ -95,6 +95,25 @@ for (const e of locations.filter((s) => s.chapter === chapter)) {
     save(e.id + '-' + kind, [room, now], 2, zoom, [...offset(before), ...offset(after, 326)]);
   }
   gallery.push({ now, after });
+  const poses = {
+    'STO-CMP-4': [['storm', { rain: true }]],
+    'STO-CMP-6': [['gone', { empty: true, gift: 1, late: true }]],
+    'MAS-CMP': [['stove', { stove: true, room: true }]],
+  };
+  for (const [name, s] of poses[e.id] ?? []) {
+    const v = surface(320, 192);
+    const nowItems = paint(v, art.people, { id: e.id, i: e.i, at: 10, look: 0, ...s }, 5);
+    if (v.clips) throw Error('scene clipping ' + e.id);
+    for (const [kind, zoom] of [
+      ['phone', 1],
+      ['laptop', 2],
+      ['monitor', 4],
+    ])
+      save(e.id + '-' + name + '-' + kind, [room, v], 2, zoom, [
+        ...offset(before),
+        ...offset(nowItems, 326),
+      ]);
+  }
   if (e.id === 'MAS-FRM') {
     const earlier = [
       [62, 0],

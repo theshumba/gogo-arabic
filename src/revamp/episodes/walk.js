@@ -3,6 +3,7 @@ import { comparison } from '../mumsRoad/script.js';
 import { key, blank, empty, ready, done, ids, isEpisodes } from './archive.js';
 import { site } from './locations.js';
 import { taskFor, placeItem, interpret } from './actions.js';
+import { fireside } from './camp.js';
 import { turnFor } from './text.js';
 import { books } from './stories/index.js';
 
@@ -55,7 +56,19 @@ export function page(s, review = null) {
   const turn = turnFor(story, at, route);
   const stage = review == null ? record.stage : 0;
   const action = taskFor(id, at, route, stage);
-  const answers = turn?.answers.map((a, i) => interpret(id, at, route, stage, i, a));
+  const answers = turn?.answers.map((a, i) => {
+    // Only offer visits the traveller has made. A bound record always
+    // retains the subject already chosen, even in a partial restoration.
+    if (
+      id === 'STO-CMP-4' &&
+      at === 3 &&
+      route[3] === undefined &&
+      fireside[i] &&
+      !done(s, fireside[i])
+    )
+      return { ...a, hidden: true, ok: false };
+    return interpret(id, at, route, stage, i, a);
+  });
   return { id, story, at, turn, stage, route, action, answers };
 }
 export function step(s, op, value, o) {

@@ -26,7 +26,9 @@ const quoted = [
 import * as library from './library.js';
 import * as market from './market.js';
 import * as farm from './farm.js';
+import * as camp from './camp.js';
 export function taskFor(id, n, route, stage) {
+  if (id.includes('-CMP')) return camp.taskFor(id, n, route, stage);
   if (id.includes('-FRM')) return farm.taskFor(id, n, route, stage);
   if (id.includes('-MKT')) return market.taskFor(id, n, route, stage);
   if (id.includes('-LIB')) return library.taskFor(id, n, route, stage);
@@ -137,6 +139,7 @@ export function placeItem(task, stage, i) {
 export function sceneState(story, route, at, stage, swapped = false) {
   const { id, i } = story;
   const s = { id, i, at };
+  if (id.includes('-CMP')) return camp.scene(s, route, stage);
   if (id.includes('-FRM')) return farm.scene(s, route, stage);
   if (id.includes('-MKT')) return market.scene(s, route, stage);
   if (id.includes('-LIB')) return library.scene(s, route, stage);
@@ -170,6 +173,7 @@ export function sceneState(story, route, at, stage, swapped = false) {
 const rect = (x, y, w = 52, h = 48) => [x - w / 2, y - h / 2, w, h];
 const trays = (x, dx, y) => [rect(x, y, 70, 49), rect(x + dx, y, 70, 49)];
 export function targets(id, at, s, task) {
+  if (id.includes('-CMP')) return camp.targets(s, task, rect);
   if (id.includes('-FRM')) return farm.targets(s, task, rect);
   if (id.includes('-MKT')) return market.targets(s, task, rect);
   if (id.includes('-LIB')) return library.targets(s, task, rect);
@@ -194,6 +198,7 @@ export function targets(id, at, s, task) {
   return [];
 }
 export function interpret(id, n, route, stage, index, answer) {
+  if (id.includes('-CMP')) return camp.interpret(id, n, route, index, answer);
   if (id.includes('-FRM')) return farm.interpret(id, n, route, index, answer);
   if (id.includes('-MKT')) return market.interpret(id, n, route, index, answer);
   if (id.includes('-LIB')) return library.interpret(id, n, route, index, answer);

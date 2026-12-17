@@ -4646,4 +4646,10 @@ Meet Naim on the farm, work the two canal gates or return wheat from the wrong h
 
 Farmland brings 24 planting layouts, with a separate patch for practice beside the first row. The 25 quiet Firefox routes included every choice at each fork. There are 75 Arabic replies and 43 written turns. The words remain drafts and none of this adds learner hours by itself.
 
-Where the story stands, 28 of the 56 district scenes have their own playable stories. The first writing list has 155 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.
+### 594. A story you can tell by the fire
+
+At Camp, turn a day into a strip of weaving. Sit at the fire and choose a story from the roads you have actually walked. Or ask the last host how to make a house you can carry.
+
+Seven new Camp visits include a missing herd mark, a changing message and a chart drawn from spoken directions in print. Their 77 replies and 43 written turns include four possible stories for the fire. The muted run covered twenty routes. The only material in the new balcony so far is draft writing for Oasis and Library.
+
+Where the story stands, 35 of the 56 district scenes have their own playable stories. The first writing list has 162 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.

@@ -6,7 +6,14 @@ import { join } from 'node:path';
 import { passTrials } from '../trial-fixture.mjs';
 import { WORLDS, OASIS_AND_LIBRARY } from '../worlds.mjs';
 import { firefox } from '../silent-firefox.mjs';
-import { key, ids, empty, isEpisodes, done } from '../../../src/revamp/episodes/archive.js';
+import {
+  key,
+  ids,
+  empty,
+  isEpisodes,
+  done,
+  choices,
+} from '../../../src/revamp/episodes/archive.js';
 import { carried } from '../../../src/revamp/episodes/letters.js';
 import { page } from '../../../src/revamp/episodes/walk.js';
 import { sceneState, targets } from '../../../src/revamp/episodes/actions.js';
@@ -142,8 +149,18 @@ try {
   let first = true;
   for (const id of selected) {
     await p.setViewportSize(desktop);
-    if (first) await enter(id, { ...empty(), active: id });
-    else {
+    if (first) {
+      const r = { ...empty(), active: id };
+      if (second && chapter === 4) {
+        for (const past of ['STO-MKT-1', 'MAS-FRM', 'STO-LIB-3', 'STO-LIB-5', 'STO-MKT-3']) {
+          const route = Array.from(choices[past], (limit, j) =>
+            (past === 'STO-MKT-3' && j === 3) || (past === 'STO-LIB-5' && j === 8) ? '1' : '0'
+          ).join('');
+          r.records[past] = { route, stage: 0 };
+        }
+      }
+      await enter(id, r);
+    } else {
       await tap('list');
       await tap('entry', id);
     }
@@ -169,6 +186,7 @@ try {
       const pending = action && !action.ready;
       const spots = targets(id, at, sceneState(story, route, at, stage), action);
       const intro = first && at === 0;
+      if (id === 'STO-CMP-4' && at === 10) await shot(id + '-work-rain');
       if (pending) {
         const correct = action.mask
           ? action.items.findIndex((_, i) => !(stage & (1 << i)))
@@ -184,6 +202,8 @@ try {
         await tap(spots[correct] && !second ? 'spot' : 'item', correct);
         if (
           (action.mask && (stage === 3 || (stage === 1 && id === 'STO-MKT-4'))) ||
+          (id === 'STO-CMP-4' && at === 9 && stage === 1) ||
+          (id === 'STO-CMP-6' && stage === 4) ||
           (id === 'STO-MKT-1' && stage === 1) ||
           (id === 'MAS-FRM' && stage === 2) ||
           (id === 'STO-FRM-6' && at === 9 && stage === 1) ||
@@ -225,7 +245,10 @@ try {
                     ? valid.length - 1
                     : 0
             ],
-          bad = answers.findIndex((a) => !a.ok);
+          bad = answers.findIndex((a) => !a.ok && !a.hidden);
+        if (id === 'STO-CMP-4' && at === 3) {
+          assert.equal(await p.locator('.ep-panel [data-choice]').count(), second ? 4 : 1);
+        }
         if (turn.from != null) {
           const ar = await p.locator('.ep-panel [data-line]').textContent();
           assert.equal(ar.trim(), turn.text[0]);

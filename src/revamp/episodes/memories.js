@@ -202,6 +202,68 @@ export function memories(s, o) {
           ? 'Nuh remembers how to repeat instructions before he sets out.'
           : '',
       ].filter(Boolean);
+    case 'STO-CMP-1':
+      return [
+        route('STO-MKT-1')[5] === '1' && route('STO-MKT-1')[6] === '0'
+          ? 'There’s a jar in the guest tent. Rida had help carrying it in.'
+          : '',
+        route('MAS-FRM')[9] === '2'
+          ? 'On the road here the miller showed you a row that bends towards the shutters.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-CMP-2':
+      return [
+        route('STO-OAS-3')[0]
+          ? 'You needed a word for where the water was at the Spring. Same word today, no water in sight.'
+          : '',
+        route('STO-FRM-4')[9] === '0'
+          ? 'Yahya’s nine notches in groups of three come back to you.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-CMP-3':
+      return [
+        route('STO-CMP-1')[11]
+          ? 'A blue thread from Rania’s scarf is still wound round your finger.'
+          : '',
+        route('STO-CMP-2')[5] === '1' ? 'Haniya has a scrap to mend a tear in someone’s coat.' : '',
+      ].filter(Boolean);
+    case 'STO-CMP-4':
+      return [
+        route('STO-LIB-6')[0]
+          ? 'The little boy before you is telling a story you heard at the archive gate.'
+          : '',
+        route('STO-CMP-3')[4] === '2'
+          ? 'You can leave that knot in the wall unexplained. Your story can be about something else.'
+          : '',
+        'You can tell the story of your first errand. Other visits give you other things to talk about.',
+      ].filter(Boolean);
+    case 'STO-CMP-5':
+      return [
+        route('STO-LIB-5')[8] === '1'
+          ? 'You signed for the whole night on the Library roof. Lamis walks to each hill to check it.'
+          : route('STO-LIB-5')[8]
+            ? 'On the roof you left room for a missing hour. Lamis will trust you with the directions.'
+            : '',
+        route('STO-MKT-3')[10] === '0' || route('STO-MKT-3')[3] === '1'
+          ? 'Siham uses the little clay nail you brought from the makers’ court to pin the corner.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-CMP-6':
+      return [
+        route('STO-OAS-6')[0] ? 'Hafsa remembers asking you the way in the Oasis.' : '',
+        route('STO-CMP-5')[6] === '1'
+          ? 'You drew the valley in the east. A note tucked into the map will travel on ahead of you.'
+          : '',
+      ].filter(Boolean);
+    case 'MAS-CMP':
+      return [
+        route('STO-CMP-6')[8]
+          ? 'Before packing up the last tent. Sufyan has a square of sand waiting for you.'
+          : '',
+        f.bread
+          ? 'It started with a little errand for bread. See if Sufyan can draw what you left behind.'
+          : '',
+      ].filter(Boolean);
     default:
       return [];
   }

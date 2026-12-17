@@ -75,3 +75,19 @@ RETURN 05 and List 1. The first field belongs to the player’s first telling. A
 | MAS-FRM | Seed library | Take the place of Nuh’s eyes, with a voice or a written note. Count the steps on the sill, work round the goat and open the shutters. No animals drawn. |
 
 Across the seven, at least 2,039 draft Arabic words in captions, 382 on the papers, 75 replies and 43 words to write. Optional messages from earlier decisions, repeated text and alternatives aren’t added to the totals. No new audio or measured hours.
+
+## Camp
+
+The welcome here belongs to this fictional household. The sayings, marks and woven pattern are story details. The fire uses a count of turns. Time spent reading changes nothing.
+
+| Story | Where to find it | What changes |
+| --- | --- | --- |
+| STO-CMP-1 | Welcome post | Introduce yourself, risk spilling the cup or light the lamp. Follow Sahm’s colour instructions with three cups. |
+| STO-CMP-2 | Triangle group | Read the direction of the mark. Turn over five or six wooden signs in any order and explain the extra one. |
+| STO-CMP-3 | Finished cloth | Thread a strip of the day you chose. A hidden knot carries a different answer from a red stripe. |
+| STO-CMP-4 | Record board | Tell the story of the opening errand. The Library letter, the market jar and the planting can each become your subject after their full district story. Follow a child’s interruption, tend the fire and find a voice after the rain. |
+| STO-CMP-5 | Chart tent | Follow the report and compare two versions of a chart. If the wrong copy goes to Mariam you can still send a correction. |
+| STO-CMP-6 | Bags | Remember Nuha’s exact words through interruptions. It may be the place or the hour that changed. What you tell Hafsa determines who is waiting. |
+| MAS-CMP | Store tent | Explain a house to someone travelling with theirs. Set Sufyan’s sketch beside yours, choose which details to leave and return Hafsa’s explanation. |
+
+At least 1,926 draft Arabic words in captions, 351 on paper, 77 replies and 43 words to write across Camp. No new audio or measured hours.
