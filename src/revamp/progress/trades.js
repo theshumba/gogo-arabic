@@ -11,7 +11,7 @@ export function householdMilestones({ market, farm }) {
   );
   return {
     gardening: sum(farm.harvested) + sum(farm.gathered),
-    trading: (farm.sold || 0) + (market.sold || 0),
+    trading: (farm.sold || 0) + (market.sold || 0) + (market.scales?.total || 0),
     crafting: sum(farm.projects) - industry,
     industry,
     cooking: sum(farm.prepared),

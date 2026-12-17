@@ -1,0 +1,297 @@
+.ts .bs {
+  outline: none;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding-bottom: 6px;
+}
+.bs .bs-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.bs-row + .bs-row {
+  margin-top: 12px;
+}
+.ts .bs-head {
+  margin-bottom: 12px;
+  color: var(--ink);
+}
+.ts .bs-link {
+  color: var(--ink);
+  box-shadow: none;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 14px;
+  padding: 5px 8px;
+  border-color: transparent;
+}
+.ts .bs-primary {
+  background: var(--accent-light);
+  color: var(--ink);
+  border-color: var(--accent-dark);
+  font-weight: 700;
+  padding-inline: 18px;
+}
+.ts .bs-primary:not(:disabled):hover {
+  background: var(--surface-panel-light);
+}
+.bs-floor {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1.5fr) minmax(360px, 1fr);
+  grid-template-areas: 'scene tasks' 'side tasks';
+  grid-template-rows: auto 1fr;
+  gap: 14px 22px;
+}
+.bs-floor > * {
+  min-width: 0;
+}
+.bs-scene {
+  grid-area: scene;
+  border: 3px solid var(--surface-frame-deep);
+  background: var(--surface-frame-deep);
+}
+.ts .bs-view {
+  margin: 0;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 320/164;
+}
+.bs-name {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  color: var(--ink-on-dark);
+  padding: 8px 9px;
+  gap: 5px 12px;
+  font-size: 14px;
+}
+.bs-name strong {
+  color: var(--accent-light);
+}
+.bs-task {
+  grid-area: tasks;
+  display: grid;
+  gap: 10px;
+  background: var(--surface-panel-light);
+  border: 2px solid var(--accent-dark);
+  padding: 16px;
+}
+.bs-task > * {
+  min-width: 0;
+}
+.ts .bs-task h3 {
+  font-size: 23px;
+  margin: 0 0 6px;
+}
+.bs-post,
+.bs-stock,
+.bs-side,
+.bs-stock label,
+.bs-post label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+.bs-side {
+  grid-area: side;
+}
+.bs-post select,
+.bs-stock select {
+  width: 100%;
+  text-overflow: ellipsis;
+}
+.bs-project {
+  background: var(--surface-panel-shade);
+  padding: 10px 13px;
+}
+.bs-fund {
+  display: flex;
+  gap: 4px;
+  margin-top: 9px;
+}
+.bs-fund span {
+  flex: 1;
+  height: 9px;
+  border: 1px solid var(--surface-frame);
+  background: var(--surface-panel-light);
+}
+.bs-fund span[data-hit='true'] {
+  background: var(--surface-frame);
+  box-shadow: inset 0 2px 0 var(--accent-light);
+}
+.bs-bill {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  column-gap: 13px;
+  row-gap: 6px;
+  padding: 9px 12px;
+  background: var(--surface-panel-light);
+  border-left: 4px solid var(--accent-dark);
+}
+.bs-bill strong {
+  margin-left: auto;
+}
+.bs .bs-gift {
+  justify-self: start;
+}
+.bs .bs-stock {
+  padding-top: 10px;
+  border-top: 1px dashed var(--accent-dark);
+}
+.ts .bs :is(.bs-stock p, .bs-stock label, .bs-side p, .bs-side details, .bs-project p) {
+  font-size: 14px;
+  margin: 3px 0;
+}
+.bs :is(details, summary) {
+  min-width: 0;
+}
+.bs summary {
+  cursor: pointer;
+  padding: 8px 4px;
+  font-weight: 600;
+}
+.bs .bs-hint {
+  background: var(--accent-light);
+  padding: 9px;
+  color: var(--ink);
+}
+.ts .bs-task p {
+  margin-block: 4px 9px;
+}
+.bs-handles,
+.bs-options {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.bs .bs-handles button {
+  font-size: 20px;
+  line-height: 1.1;
+  min-height: 48px;
+  font-weight: 700;
+}
+.bs .bs-handles button[aria-pressed='true'] {
+  outline: 2px solid var(--accent-dark);
+  outline-offset: 2px;
+}
+.bs-options {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.bs-options > * {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 5px;
+  min-width: 0;
+}
+.ts .bs-options button {
+  padding: 5px;
+  min-width: 0;
+}
+.ts .bs-options small {
+  color: inherit;
+  display: block;
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+.bs .bs-ar,
+.ts .bs bdi {
+  font: 600 clamp(22px, 1.9vw, 28px)/1.85 var(--font-ar);
+  unicode-bidi: isolate;
+}
+.bs .bs-ar {
+  text-align: right;
+}
+.bs .bs-ar span {
+  animation-fill-mode: backwards;
+  animation-duration: 0.12s;
+}
+@keyframes bs-open {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.ts .bs-book h3 {
+  margin: 0;
+}
+.bs-book .bs-row {
+  justify-content: flex-start;
+}
+.bs-archive {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 312px), 1fr));
+  gap: 10px;
+}
+.bs-archive > div {
+  background: var(--surface-panel-light);
+  padding: 12px;
+  border-bottom: 3px solid var(--accent-dark);
+}
+.bs-archive .bs-row {
+  margin: 5px 0;
+}
+.bs-archive button {
+  font-size: 14px;
+}
+@media (max-width: 900px) {
+  .bs-floor {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'scene' 'tasks' 'side';
+    max-width: 618px;
+    margin: auto;
+  }
+  .ts .bs-head {
+    gap: 4px;
+    margin-bottom: 7px;
+  }
+  .ts .bs-head .bs-row {
+    gap: 4px;
+  }
+  .ts .bs-task {
+    padding: 11px;
+    gap: 7px;
+  }
+  .ts .bs-link {
+    padding: 4px 6px;
+    font-size: 13px;
+  }
+  .ts .bs-name {
+    font-size: 13px;
+    padding: 6px;
+  }
+  .bs-options {
+    gap: 5px;
+  }
+  .ts .bs-options small {
+    font-size: 12px;
+  }
+  .bs .bs-ar,
+  .ts .bs bdi {
+    font-size: 22px;
+    line-height: 1.65;
+  }
+  .ts .bs {
+    padding-top: 6px;
+  }
+}
+@media (max-width: 370px) {
+  .bs .bs-ar,
+  .ts .bs bdi {
+    font-size: 20px;
+  }
+  .ts .bs-options button {
+    padding: 4px 1px;
+  }
+  .ts .bs-name {
+    font-size: 12px;
+  }
+}

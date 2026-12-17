@@ -1,3 +1,4 @@
+import { freshBench, readBench } from './scales/archive.js';
 import { bonus } from '../progress/trades.js';
 // Physical stock stays in one place. Loading a tray moves real items out of the kitchen.
 // A share holds exactly its original contribution. Only real work earns goods.
@@ -40,6 +41,7 @@ export const kinds = ['crops', 'dishes'];
 export function defaultMarket() {
   return {
     name: 'The blue bowl',
+    scales: freshBench(),
     colour: 0,
     trays: [],
     records: [],
@@ -82,6 +84,7 @@ export function readMarket(value, day = 1) {
     m[key] = count(value[key]);
   m.served = Math.min(6, m.served);
   m.colour = Math.min(3, m.colour);
+  m.scales = readBench(value.scales, day);
   const validLine = queueFor(day);
   if (
     Array.isArray(value.line) &&
@@ -686,5 +689,6 @@ export function settlement(s, farm, town) {
   market.vendors = {};
   market.served = 0;
   market.kept = kept;
+  if (market.scales) market.scales.work = null;
   return { ...s, day: s.day + 1, market, farm, town };
 }

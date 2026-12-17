@@ -499,7 +499,10 @@ export function Counter({ house, go, onActivity }) {
               ))}
               <Sign {...{ h, commit }} />
               <SalesBook market={m} />
-              <button onClick={() => go('Exchange')}>Visit the co-ops</button>
+              <div className="ts-row">
+                <button onClick={() => go('Exchange')}>Visit the co-ops</button>
+                <button onClick={() => go('Brass scales')}>Brass scales</button>
+              </div>
             </>
           )}
         </>
@@ -520,7 +523,7 @@ function History({ prices }) {
   );
 }
 
-export function Exchange({ house, onActivity }) {
+export function Exchange({ house, onActivity, go }) {
   const { book: h, commit } = house;
   const [selected, set] = useState(companies[0].id);
   const [packing, pack] = useState(false);
@@ -544,7 +547,12 @@ export function Exchange({ house, onActivity }) {
     .reverse();
   return (
     <>
-      <h3>Village share exchange</h3>
+      <div className="ts-row">
+        <h3>Village share exchange</h3>
+        <button onClick={() => go('Brass scales', { item: c.out })}>
+          {h.market.scales.work ? 'Finish weighing' : 'Jobs for ' + c.out}
+        </button>
+      </div>
       {h.market.kept.length > 0 && (
         <div className="ts-quote">
           Delivered to your pantry this morning ·{' '}

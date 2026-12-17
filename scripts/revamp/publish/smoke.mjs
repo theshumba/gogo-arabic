@@ -455,6 +455,14 @@ try {
         await btn(/continue/i);
         await page.getByLabel('Price for Carrot').waitFor();
         await btn(/Take back/);
+        await btn(/^Market$/);
+        await btn(/^Brass scales$/);
+        await btn(/^Take job$/);
+        await btn(/^Show meanings$/);
+        await page.waitForTimeout(1350);
+        await shot('weigh-house');
+        await btn(/^Put the job back$/);
+        await btn(/^Back to market$/);
       }
       if (label === 'Cisterns') {
         await btn('Enter the cistern');

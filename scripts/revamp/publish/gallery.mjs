@@ -64,6 +64,7 @@ const places=[
  ['Town-square','An evening in town','Meet a neighbour, bring a gift or take a photograph.'],
  ['lane','The street where they live','Walk beneath a washing line or cross the canal to a neighbour’s door. Come back after work to catch them at home.'],
  ['rana','Rana’s first loaf','Visit a neighbour in Town square. Choose Sit and talk, ask a question and find another writer for your family book.'],
+ ['weigh-house','Rana needs a packet','Find the brass scales at the market. Read the request, choose the right label, balance the pans and count out the change.'],
  ['shop','A shop of your own','On the Town square screen choose My shop. Set out a tray and help the customer find the right label.'],
  ['Field-guide','By the water','Pick a fishing spot. Change the bait and keep a record of your finds.'],
  ['cast-rod','Before the tide turns','In Field guide choose Shore and Fish with a rod. Move the marker upstream of the drift. Calm mode gives you time to read at each movement.'],

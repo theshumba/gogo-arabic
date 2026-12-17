@@ -4426,4 +4426,10 @@ Tahir accepts “I don’t know” when the evidence is missing. Salma changes t
 
 Take the trader’s road through Mountain Village, the farm and the quay. Rida’s earlier choices follow the bread. Even a trade made without hearing his story has its own version.
 
-Where the story stands, five stops after the manuscript offer 120 replies and 30 tasks. When a chapter opens for the first time, it remembers what you knew about the market then. Rereading does not rewrite the evidence. These are captioned drafts with human review and speech outstanding.
+### 551. The brass scales
+
+Rana arrives in Acacia Lane. What did we sift before we kneaded the dough? Find a label, add weights to the other pan and count out her change. A hand on the counter tips the beam. By evening, an awning casts stripes over the next visitor.
+
+A shift can start with empty pockets. It connects all 42 trades and three specialities each to the same bag, bench, larder, shop, six co-operatives and shared purse. Take up to three different lanes each day. An order adds friendship. Look for what the neighbour remembers and where the coins went.
+
+Where the story stands, 45 of 64 milestones are playable here. The public release is ec646e87. The brass scales, basket line, new chapters and hearings are in the next release. The pacing of the economy with human players, review of the language and confirmed active hours are still open.

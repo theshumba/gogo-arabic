@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { useHousehold } from '../household/useHousehold.js';
+import Balance from '../household/scales/Balance.jsx';
+import { callback as laneMessage } from '../household/scales/returning.js';
 import { Counter, Exchange } from '../household/Counter.jsx';
 import {
   neighbours,
@@ -165,7 +167,8 @@ function Directory({ s, update, go }) {
   );
 }
 
-function Visit({ s, update, go }) {
+function Visit({ s, update, go, house }) {
+  const fromShop = laneMessage(s, house.book.market.scales);
   const p = neighbours[s.id],
     info = s.friends[p.id] || {};
   const today = p.birthday === s.day % 28;
@@ -228,6 +231,14 @@ function Visit({ s, update, go }) {
           Next
         </button>
       </div>
+      {fromShop && (
+        <div className="ts-quote">
+          <p>{fromShop}</p>
+          <button onClick={() => go('Brass scales', { lane: p.lane })}>
+            Work in {lanes[p.lane]} Lane
+          </button>
+        </div>
+      )}
       <p className="ts-quote" role="status">
         {note ||
           (given
@@ -354,12 +365,20 @@ function Visit({ s, update, go }) {
   );
 }
 
-function Market({ s, update, go }) {
+function Market({ s, update, go, house }) {
   const p = neighbours[s.id];
   const [message, say] = useState('');
   const items = [p.like, ...wares.map((_, i) => i).filter((i) => p.like !== i)];
   return (
     <>
+      <div className="ts-row ts-quote">
+        <span>
+          {house.book.market.scales.work
+            ? 'The packet is still here.'
+            : 'Weigh a packet and earn a wage.'}
+        </span>
+        <button onClick={() => go('Brass scales')}>Brass scales</button>
+      </div>
       <p>Buy or sell for the same price. Serve at the fair to earn more.</p>
       <div className="ts-row">
         <button onClick={() => go('Orders')}>Neighbour orders</button>
@@ -500,12 +519,22 @@ const tabs = {
 export default function Town({ onClose, sound, onActivity, entry, onSection }) {
   const house = useHousehold(),
     s = house.book.town;
-  const [tab, change] = useState(() => (Object.hasOwn(tabs, entry) ? entry : 'Visit'));
+  const [tab, change] = useState(() =>
+    Object.hasOwn(tabs, entry) || entry === 'Brass scales' ? entry : 'Visit'
+  );
+  const [bench, initialVisit] = useState(null);
+  const atScale = tab === 'Brass scales';
   const book = useRef(null);
   const speaking = tab === 'Conversation';
   const [tray, seat] = useState(null);
   const inside = speaking || tab === 'Workroom' || tab === 'Trail';
-  const Current = tab === 'Calendar' ? Calendar : tab === 'Orders' ? Orders : tabs[tab];
+  const Current = atScale
+    ? Balance
+    : tab === 'Calendar'
+      ? Calendar
+      : tab === 'Orders'
+        ? Orders
+        : tabs[tab];
   const post = links(s);
   const count =
     post.reply.length +
@@ -530,6 +559,7 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
   }
   function go(next, initial = null) {
     if (next === 'Conversation') seat(initial);
+    if (next === 'Brass scales') initialVisit(initial);
     change(next);
     onSection?.(
       next === 'Calendar'
@@ -552,7 +582,10 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
   }, [onClose]);
   return (
     <section role="dialog" aria-modal="true" aria-label="Town square" className="ts">
-      <div className={'ts-book' + (tab === 'Walk' || inside ? ' ts-wide' : '')} ref={book}>
+      <div
+        className={'ts-book' + (tab === 'Walk' || inside || atScale ? ' ts-wide' : '')}
+        ref={book}
+      >
         {!inside && (
           <header className="ts-row">
             <h2>Town square</h2>
@@ -602,7 +635,7 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
                   aria-label={t}
                   aria-pressed={
                     tab === t ||
-                    (tab === 'Orders' && t === 'Market') ||
+                    ((tab === 'Orders' || atScale) && t === 'Market') ||
                     (tab === 'Calendar' && t === 'Fair')
                   }
                   onClick={() => {
@@ -621,6 +654,7 @@ export default function Town({ onClose, sound, onActivity, entry, onSection }) {
               update={update}
               go={go}
               house={house}
+              bench={bench}
               onActivity={onActivity}
             />
           </>

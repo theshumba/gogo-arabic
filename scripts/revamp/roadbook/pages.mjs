@@ -188,6 +188,11 @@ export async function countDrafts(root) {
       }
     }
   }
+  if (present('household/scales/notices')) {
+    const { notices } = await get('household/scales/notices');
+    const { read } = group('Brass scales');
+    for (const [, , ar] of Object.values(notices).flat()) read(ar);
+  }
   return rows();
 }
 
