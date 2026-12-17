@@ -3,6 +3,134 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'INQ-03': [
+    {
+      title: 'Little tails in the morning',
+      clue: both(
+        'أَمَامَنَا الشَّمَالُ وَعَنْ يَمِينِنَا الشَّمْسُ الطَّالِعَةُ. أَيْنَ تَلْتَقِي الْخُطُوطُ؟',
+        'North is in front of us, the rising sun on our right. Where do the cuts meet?'
+      ),
+      action: 'Turn the red arrow to match all three stones.',
+      moves: ['North', 'West', 'East'],
+      captions: [
+        'The arrow points up the road. The three stone points face right.',
+        'The red arrow points away from the rising sun. All three cuts point towards it.',
+        'The arrow and all three points face the sun on the right.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Follow each straight cut to the tip where it meets two shorter ones.',
+      found: both(
+        'تَتَّجِهُ الْعَلَامَاتُ الثَّلَاثُ شَرْقًا نَحْوَ الرَّمْلِ.',
+        'All three marks point east into the sand.'
+      ),
+    },
+    {
+      title: 'A delivery before breakfast',
+      clue: both(
+        'عَصًا عَلَى كَتِفِي وَجَرَّةٌ عِنْدَ كُلِّ طَرَفٍ.',
+        'A pole on my shoulder and a jar at either end.'
+      ),
+      action: 'Move the jars to the tracks of the person who carried them.',
+      moves: ['Cart ruts', 'Sandals', 'Hooves'],
+      captions: [
+        'Two unbroken lines run side by side between the jars.',
+        'Small heels and broad toes alternate, a little left and a little right.',
+        'The jars sit at either end of two rows of curved hoofprints.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Safiya went on foot from the well to the tent. Put the jars beside the footprints.',
+      found: both(
+        'مَشَتْ صَفِيَّةُ وَحْدَهَا وَتَرَكَتْ خَطًّا وَاحِدًا مِنَ الْآثَارِ.',
+        'Safiya walked alone and left a single trail.'
+      ),
+    },
+    {
+      title: 'The load on the cart',
+      clue: both(
+        'عَلَّقَ رَشِيدٌ الْمِصْبَاحَ عِنْدَ الْبَابِ وَنَحْنُ نَشُدُّ اللَّفَّاتِ.',
+        'Rashid hung the lamp by the door while we tied the rolls down.'
+      ),
+      action: 'Which picture shows the trip Suhayb remembers?',
+      moves: ['Morning', 'Midday', 'Sunset'],
+      captions: [
+        'Sun low on the right. A path of matting reaches a water jar.',
+        'Sun overhead. An empty cart waits beside a jar near the tent.',
+        'Sun low on the left. The lamp shines at the tent. Three rolls sit on the cart.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'At noon the bell rang outside Suhayb’s house. He had yet to pick up the rolls.',
+      found: both(
+        'تَذْكُرُ صَفِيَّةُ أَوَّلَ النَّهَارِ وَيَذْكُرُ صُهَيْبٌ آخِرَهُ.',
+        'Safiya remembers the start of that day. Suhayb remembers its end.'
+      ),
+    },
+    {
+      title: 'Two green stitches',
+      clue: both(
+        'طُولُ الْحَصِيرِ سِتُّ أَذْرُعٍ. بَيْنَ الْعَلَامَتَيْنِ سِتَّ عَشْرَةَ ذِرَاعًا.',
+        'Each mat is six cubits long. The two marks are sixteen cubits apart.'
+      ),
+      action: 'Lay the three lengths over one another to fit between the pegs.',
+      moves: ['Edge to edge', 'Overlap by one', 'Overlap by two'],
+      captions: [
+        'The pieces touch at the ends. The gold line ends two marks beyond the right peg.',
+        'One cubit shared at each join. The gold line reaches exactly from peg to peg.',
+        'Two cubits shared at each join. The line stops two marks short.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'There are two joins. Share the extra length equally between them.',
+      found: both(
+        'نَعُدُّ الْمَسَافَةَ الْمُشْتَرَكَةَ مَرَّةً وَاحِدَةً عِنْدَ كُلِّ طَرَفٍ.',
+        'Count the shared length just once at each join.'
+      ),
+    },
+    {
+      title: 'Across the sand',
+      clue: both(
+        'عَبَرْتُ مِنْ حَجَرٍ إِلَى حَجَرٍ وَشَعَرْتُ بِارْتِفَاعَيْنِ تَحْتَ قَدَمَيَّ.',
+        'I crossed from stone to stone and felt two rises under my feet.'
+      ),
+      action: 'Find the crossing that fits the two sockets and Safiya’s account.',
+      moves: ['Three mats', 'Short runner', 'Cart road'],
+      captions: [
+        'A woven strip runs from one mark to the other. It rises where each pair of mats meets.',
+        'The little runner ends halfway across the sand.',
+        'Two wheel tracks pass on either side of the stones. Neither touches a socket.',
+      ],
+      start: 1,
+      answer: 0,
+      retry: 'Find a strip narrow enough for one walker and long enough to reach the second post.',
+      found: both(
+        'بَلَغَتِ الْحُصُرُ الطَّرَفَ الْآخَرَ وَهِيَ أَضْيَقُ مِنَ الْعَرَبَةِ.',
+        'The mats reached the other side. They were narrower than the cart.'
+      ),
+    },
+    {
+      title: 'The Library copy',
+      clue: both(
+        'يَمْضِي الْمُسَافِرُ الْيَوْمَ شَمَالًا. أَيْنَ كَانَ الْمَمَرُّ الْقَدِيمُ؟',
+        'A traveller today goes north. Where was the old crossing?'
+      ),
+      action: 'Keep the present road clear and add a note about the old path.',
+      moves: ['Old path', 'Second road', 'Water stop'],
+      captions: [
+        'A wide north road, a broken line to the east, a small ring and three pieces of matting.',
+        'Two wide roads with arrows. One runs north. The other turns east.',
+        'A north road and a water jar at a pool to the east.',
+      ],
+      start: 2,
+      answer: 0,
+      retry: 'A traveller may read a wide line as an open road and a jar as a promise of water.',
+      found: both(
+        'هٰذَا خَبَرُ طَرِيقٍ مَضَتْ، وَالطَّرِيقُ الْمَفْتُوحَةُ أَمَامَكَ.',
+        'This is the story of a road that has gone. The open road lies ahead.'
+      ),
+    },
+  ],
   'INQ-02': [
     {
       title: 'A shadow for every strip',

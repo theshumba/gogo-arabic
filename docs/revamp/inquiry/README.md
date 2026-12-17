@@ -221,3 +221,7 @@ The post uses the last choice in each finished file. Keep hearings in any order.
 ## The language on the old jar
 
 The second of the 24 long questions gives Husna six visits. Its 90 pages and 18 replies in the margin have 4,445 draft Arabic reading words. There are 54 written notes with 448 words in the model lines. The six little models work by touch or by reading their captions. Leave clay samples on the counter or a blank line for a name. Each changes what you find back at the jars.
+
+## The road that the stones remember
+
+The third investigation has 4,661 draft Arabic reading words and 461 in 54 sample answers. The six visits have 90 reading questions, six interactive scenes, twelve decisions in pairs and a return to the map. Both possible traces at the desk appeared in fresh Firefox saves. A reader still needs to review the text.

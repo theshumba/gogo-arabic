@@ -5050,4 +5050,10 @@ A pupil first sees Suhayb’s name with a ṣād on the road. The return journey
 
 An honest advertisement, the twentieth reading circle, brings forty visitors to a shop door. The invitation is on one side and the family’s confession on the other. Five readings, one restoration and 55 ways the pages can come apart. Firefox play is still due for this circle.
 
-Where the story stands, the local shelf has 111 books and 20 reading circles across 908 sittings with 418,397 draft Arabic story words. 24 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 675. The road that the stones remember
+
+Look at Nabil’s desk on the Caravan Road. Turn a pencil mark towards the rising sun, retrace the water carrier’s steps and find out how a cart could carry a road.
+
+Sami wants to learn how to carve a letter. Nabil gives him a brush. By the time the boy is given a stone he has a reason to spend an extra minute in front of it. The moving arrow, prints, time of day, three overlapping mats, road test and copy for the Library can all be replayed without recording extra study time.
+
+Where the story stands, the third investigation has 4,661 draft Arabic reading words and 461 in 54 sample answers. The six visits have 90 reading questions, six interactive scenes, twelve decisions in pairs and a return to the map. Both possible traces at the desk appeared in fresh Firefox saves. A reader still needs to review the text.

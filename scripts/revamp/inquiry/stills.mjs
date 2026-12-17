@@ -43,6 +43,7 @@ import { paintSkyTile } from '../../../src/revamp/inquiry/aLittleSky.js';
 import { paintPebbles } from '../../../src/revamp/inquiry/pebbles.js';
 import { paintLastNod } from '../../../src/revamp/inquiry/lastNod.js';
 import { paintRim, paintRimRoom } from '../../../src/revamp/inquiry/fields/rim.js';
+import { paintMarkers, paintMarkersRoom } from '../../../src/revamp/inquiry/fields/markers.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -442,6 +443,18 @@ for (let j = 0; j < 6; j++)
 for (let j = 0; j < 4; j++)
   sheet('rim-room' + j, 'Husna at the counter', ...size, (plot, _paste, actor, take) =>
     paintRimRoom(plot, j, actor, take)
+  );
+for (let j = 0; j < 6; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'markers-' + j + '-' + pos,
+      'On the Caravan Road',
+      ...size,
+      (plot, _paste, _actor, take) => paintMarkers(plot, j, pos, take)
+    );
+for (let j = 0; j < 4; j++)
+  sheet('markers-room' + j, 'By the northern stones', ...size, (plot, _paste, actor, take) =>
+    paintMarkersRoom(plot, j, actor, take)
   );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

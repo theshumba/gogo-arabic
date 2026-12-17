@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    "caravan-road|Nabil's desk",
+    [
+      'INQ-03',
+      'Three tiny mats sit between two pebbles. Sami has given up telling visitors how many cubits they make. A boy is measuring the journey with his little finger.',
+      'Three little rolls with blue ties rest beside a pair of sandals. Safiya’s brother has left the thumbprints of a small boy and a grown man on the paper under them.',
+      "In the Oasis, look at Nabil's desk on the Caravan Road.",
+    ],
+  ],
+  [
     'date-store|storage jars',
     [
       'INQ-02',

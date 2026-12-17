@@ -17,4 +17,12 @@ export const stations = {
     take: 'Take this to the store',
     invite: 'Read the old rim',
   },
+  'INQ-03': {
+    world: 'Oasis',
+    scene: 'markers',
+    title: 'By the northern stones',
+    host: 'Nabil',
+    take: 'Take this to the desk',
+    invite: 'Read the stones',
+  },
 };

@@ -353,6 +353,13 @@ export const docket = [
     "It has been in Husna's store for ever. Nobody can read the rim.",
     () => import('./matters/INQ-02.js'),
   ],
+  [
+    'INQ-03',
+    'Oasis',
+    'The road that the stones remember',
+    "Three of Nabil's markers point to nothing. They agree with each other.",
+    () => import('./matters/INQ-03.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({
