@@ -43,11 +43,17 @@ import {
   VOYAGES,
   WITNESS,
   ISLAND,
+  MURAL,
+  DEPUTY,
+  ARBOUR,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { arbour } from './arbour/index.js';
+import { deputy } from './deputy/index.js';
+import { mural } from './mural/index.js';
 import { island } from './island/index.js';
 import { witness } from './witness/index.js';
 import { voyages } from './voyages/index.js';
@@ -130,4 +136,7 @@ export const serials = Object.freeze({
   [VOYAGES]: voyages,
   [WITNESS]: witness,
   [ISLAND]: island,
+  [MURAL]: mural,
+  [DEPUTY]: deputy,
+  [ARBOUR]: arbour,
 });

@@ -48,6 +48,12 @@ import {
   VOYAGES,
   WITNESS,
   ISLAND,
+  MURAL,
+  DEPUTY,
+  ARBOUR,
+  LEMON_BOOK,
+  LETTERHEAD_BOOK,
+  STAIR_BOOK,
   TIDE_BOOK,
   AMBER_BOOK,
   STORM_BOOK,
@@ -89,6 +95,9 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { arbour } from './tales/arbour/index.js';
+import { deputy } from './tales/deputy/index.js';
+import { mural } from './tales/mural/index.js';
 import { island } from './tales/island/index.js';
 import { witness } from './tales/witness/index.js';
 import { voyages } from './tales/voyages/index.js';
@@ -147,6 +156,18 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/arbour.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'A little bridge of lemons' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/deputy.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The bundle in red tape' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/mural.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'A handle that does not turn' }] }),
   scene: () => null,
 }));
 vi.mock('./art/island.js', () => ({
@@ -859,6 +880,102 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The garden with a plan', () => {
+  it('returns to the invitation between the two pages, with the wrong reading corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: LEMON_BOOK, placeId: 'palace-gate', onSection: section });
+    click('Next line');
+    click('Ask Naima · The garden with a plan');
+    expect(section).toHaveBeenLastCalledWith(ARBOUR);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = arbour[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[ARBOUR].corrections).toBe(1);
+    click('Your nights');
+    click('Too many lemons');
+    expect(section).toHaveBeenLastCalledWith(LEMON_BOOK);
+    expect(loadLog().files[LEMON_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: ARBOUR });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[ARBOUR].step).toBe(2);
+    click('Where were we?');
+    for (const q of arbour[0].questions) click(q.answer);
+    click(arbour[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[ARBOUR]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('Mistaken for somebody important', () => {
+  it('returns to the invitation between the two pages, with the wrong ruling corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: LETTERHEAD_BOOK, placeId: 'palace-gate', onSection: section });
+    click('Next line');
+    click('Ask Wafiq · Mistaken for somebody important');
+    expect(section).toHaveBeenLastCalledWith(DEPUTY);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = deputy[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[DEPUTY].corrections).toBe(1);
+    click('Your nights');
+    click('The longest letter in the building');
+    expect(section).toHaveBeenLastCalledWith(LETTERHEAD_BOOK);
+    expect(loadLog().files[LETTERHEAD_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: DEPUTY });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[DEPUTY].step).toBe(2);
+    click('Where were we?');
+    for (const q of deputy[0].questions) click(q.answer);
+    click(deputy[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[DEPUTY]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The door that was drawn on a wall', () => {
+  it('returns to the invitation between the two pages, with the wrong request corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: STAIR_BOOK, placeId: 'palace-gate', onSection: section });
+    click('Next line');
+    click('Ask Badia · The door that was drawn on a wall');
+    expect(section).toHaveBeenLastCalledWith(MURAL);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = mural[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[MURAL].corrections).toBe(1);
+    click('Your nights');
+    click('The stair that is not needed');
+    expect(section).toHaveBeenLastCalledWith(STAIR_BOOK);
+    expect(loadLog().files[STAIR_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: MURAL });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[MURAL].step).toBe(2);
+    click('Where were we?');
+    for (const q of mural[0].questions) click(q.answer);
+    click(mural[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[MURAL]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The island of lost property', () => {

@@ -1,0 +1,51 @@
+export const strips = `17|Four slips of paper
+«أَدَارَتْ بَدِيعَةُ الْقَارِبَ وَبَسَطَتْهُ عَلَى مِنْضَدَةِ الْكِتَابَةِ. وَحَوْلَ سُؤَالِ الصَّبِيِّ أَرْبَعُ طَيَّاتٍ تُقَسِّمُ الْوَرَقَةَ إِلَى مَسَاحَاتٍ مُخْتَلِفَةٍ. قُلْتُ: هَلْ عِنْدَكِ أَرْبَعُ قِطَعٍ مِنَ الْوَرَقِ طُولُ الْوَاحِدَةِ مِنْهَا ضِعْفُ عَرْضِهَا؟ قَالَتْ: وَمَا تَصْنَعِينَ بِهَا؟»|“Badia opened out the boat on her writing table. Four creases divided the paper unevenly around the child’s question. ‘Have you four pieces of paper, each twice as long as it’s wide?’ ‘What will you do with them?’”
+«قُلْتُ: أَجْعَلُ لِكُلِّ بِطَاقَةٍ قِطْعَةً، وَأَرْسُمُ فِيهَا مَا أَقِيسُهُ فِي الْحَدِيقَةِ. وَأَخَذْتُ الْأُولَى فَكَتَبْتُ عَلَيْهَا بِالْأَحْمَرِ اِسْمَ شُبَّاكِ جَدِّي. وَرَسَمْتُ تَحْتَهُ مَجْرَى الْمَاءِ وَخَطَّ الْفَخَّارِ وَخَطًّا مَعْقُوفًا مِنَ النَّعْنَاعِ يَكْتَنِفُ مَكَانَ الْمَمَرِّ الصَّغِيرِ.»|“‘One sheet for each card. I’ll draw what I measure in the garden.’ I labelled the first in red for Grandfather’s window. Below it I drew the stream, the pottery line and a hooked line of mint curling round the little passage.”
+«قَالَتْ بَدِيعَةُ: رَسَمْتِ السِّيَاجَ فِي وَجْهِ الْمَمَرِّ فَمِنْ أَيْنَ يَمْشِي الصِّبْيَانُ؟ قُلْتُ: يَا لَلْعَجَبِ، رَسَمْتُ مَا رَأَيْتُهُ فِي الْمَسَاءِ وَهُمْ يَجِيئُونَ فِي الصَّبَاحِ. فَمَسَحْتُ الْخَطَّ وَنَقَلْتُهُ إِلَى مَوْضِعِهِ عِنْدَ الْوَتَدِ وَتَرَكْتُ مَكَانًا لِلْمُرُورِ.»|“‘You’ve put the fence across the path,’ said Badia. ‘How do the children get through?’ ‘Goodness, I drew what I saw this evening. They’re coming in the morning.’ I rubbed out the line and moved it to the peg, leaving space to pass.”
+أَيْنَ فُتِحَ الْقَارِبُ؟|Where did they unfold the boat?|عَلَى الْمِنْضَدَةِ|On the table|عَلَى الْأَرْضِ|On the ground|In the writing room.
+مَا نِسْبَةُ الطُّولِ إِلَى الْعَرْضِ؟|Ratio of length to width?|اِثْنَانِ إِلَى وَاحِدٍ|Two to one|وَاحِدٌ إِلَى وَاحِدٍ|One to one|Twice as long.
+كَمْ قِطْعَةً لِكُلِّ بِطَاقَةٍ؟|Sheets for each card?|وَاحِدَةٌ|One|أَرْبَعٌ|Four|One colour per sheet.
+مِمَّ الْخَطُّ الْمَعْقُوفُ؟|What makes the hooked line?|مِنَ النَّعْنَاعِ|Mint|مِنَ الرَّيْحَانِ|Basil|The movable beds.
+مَتَى يَجِيءُ الصِّبْيَانُ؟|When are the children coming?|صَبَاحًا|In the morning|مَسَاءً|In the evening|The other arrangement.
+مَا الَّذِي نَقَلَتْهُ؟|What did she move on the paper?|الْخَطَّ|The line|الشُّبَّاكَ|Window|To the peg.
+أَطْوِي الْقَارِبَ.|I’ll refold the boat.|بَقِيَ سُؤَالُ الصَّبِيِّ ظَاهِرًا.|The boy’s question still showed.
+أَمْسَحُ السِّيَاجَ.|I’ll rub out the fence.|قَالَتْ بَدِيعَةُ: لَا تَنْسَ أَنْ تَرُدَّهُ.|“Remember to put it back,” said Badia.
+
+18|The missing square
+«فِي الْقِطْعَةِ الثَّانِيَةِ رَسَمَ حَازِمٌ حَوْضَ الرَّيْحَانِ وَعَلَيْهِ نُقْطَةٌ خَضْرَاءُ تُشِيرُ إِلَى مَكَانِ الصِّمَامِ. وَقَاسَ مِنْ طَرَفِ الْحَوْضِ إِلَى السِّيَاجِ بِالْخَيْطِ وَجَعَلَ الْمَسَافَةَ الْوَاحِدَةَ عَلَى الْوَرَقَةِ عَرْضَ مُرَبَّعٍ وَاحِدٍ مِنْ مُرَبَّعَاتِ الدَّفْتَرِ.»|“On the second sheet Hazim drew the basil bed. A green dot marked the valve. He measured from the edge of the bed to the fence with the thread. Each interval on the ground became the width of one square in the notebook.”
+«جَمَعْنَا الْقِطْعَتَيْنِ فَقَصُرَ خَطُّ النَّعْنَاعِ عَنْ مَوْضِعِهِ مُرَبَّعًا وَاحِدًا. قُلْتُ: حَسَبْتَ الْعُقَدَ مَكَانَ الْمَسَافَاتِ كَمَا فَعَلْتُ أَنَا. قَالَ: لَا، حَسَبْتُ ثَلَاثَ مَسَافَاتٍ لِأَرْبَعِ عُقَدٍ وَرَسَمْتُ ثَلَاثَةَ مُرَبَّعَاتٍ. قَالَتْ بَدِيعَةُ: وَمِنْ أَيِّ الطَّرَفَيْنِ قِسْتَ؟»|“Put together, the mint fell short by a square. ‘You counted knots instead of gaps, like me.’ ‘No, I counted three intervals for four knots and drew three squares.’ ‘Which edge did you measure from?’ Badia asked.”
+«أَشَارَ حَازِمٌ إِلَى الْحَافَّةِ الْقَرِيبَةِ مِنْهُ وَأَشَرْتُ أَنَا إِلَى الْبَعِيدَةِ عَنْهُ. قَالَتْ: وَكَمْ عَرْضُ الْحَوْضِ نَفْسِهِ؟ فَرَجَعْنَا بِخَيْطِنَا إِلَى الرَّيْحَانِ. كَانَ عَرْضُهُ مَسَافَةً وَاحِدَةً. فَزِدْتُ فِي رَسْمِي مُرَبَّعًا وَاتَّصَلَ الْخَطُّ مِنْ غَيْرِ أَنْ نَنْقُلَ حَوْضًا وَاحِدًا.»|“Hazim pointed to the near side. I pointed to the far side. ‘How wide is that bed?’ We took our thread back to the basil. Exactly one interval. I added one square. The line joined without us moving a single bed.”
+مَاذَا رَسَمَ حَازِمٌ؟|What did Hazim draw?|حَوْضَ الرَّيْحَانِ|Basil bed|شُبَّاكَ الْجَدِّ|Grandfather’s window|On sheet two.
+عَلَامَ دَلَّتِ النُّقْطَةُ؟|What did the dot mark?|الصِّمَامَ|Valve|الْوَتَدَ|Peg|The water control.
+كَمْ مُرَبَّعًا رَسَمَ؟|How many squares did he draw?|ثَلَاثَةً|Three|أَرْبَعَةً|Four|Counting intervals correctly.
+مَنْ سَأَلَ عَنِ الطَّرَفِ؟|Who asked about the edge?|بَدِيعَةُ|Badia|حَازِمٌ|Hazim|The writer helps.
+مَا عَرْضُ الْحَوْضِ؟|How wide is the bed?|مَسَافَةٌ|One interval|مَسَافَتَانِ|Two intervals|Exactly the gap.
+هَلْ حَرَّكَاهُ؟|Did they move it?|لَا|No|نَعَمْ|Yes|A correction on paper.
+أَرْسُمُ الْحَافَّتَيْنِ.|I’ll draw both edges.|سَمَّاهُمَا حَازِمٌ الْقَرِيبَةَ وَالْبَعِيدَةَ.|Hazim named them near and far.
+أَعُدُّ الْمُرَبَّعَاتِ.|I’ll count the squares.|وَضَعَتْ بَدِيعَةُ حَبَّةً فِي كُلِّ مُرَبَّعٍ.|Badia put a bean inside each.
+
+19|No dotted line
+«لَمْ نَجِدْ عَلَى الْبِطَاقَةِ الْبَنَفْسَجِيَّةِ غَيْرَ ثُقُوبِ الْأَزْهَارِ الثَّلَاثَةِ وَلَا عَلَى الْأَرْضِ غَيْرَ صَفٍّ مُسْتَقِيمٍ مِنَ الْآسِ يَفْصِلُ الْحَدِيقَةَ نِصْفَيْنِ. وَفِي آخِرِ الصَّفِّ عُلِّقَتْ عَلَى وَتَدٍ ثِيَابُ الْعُمَّالِ فَكَانَتْ تُخْفِي أَعْلَى الشُّجَيْرَاتِ عَمَّنْ يَنْظُرُ إِلَيْهَا مِنْ بَعِيدٍ.»|“On the violet card only three flower holes. On the ground only a straight line of myrtle dividing the garden in half. At the end workers had hung clothes from a post, hiding the tops of the shrubs from anyone looking from a distance.”
+«نَقَلْتُ الصَّفَّ إِلَى الْقِطْعَةِ الثَّالِثَةِ فَصَارَ عِنْدِي خَطٌّ وَاحِدٌ يَقُومُ مِنْ أَسْفَلِ الْوَرَقَةِ إِلَى أَعْلَاهَا وَلَيْسَ فَوْقَهُ وَلَا تَحْتَهُ نُقْطَةٌ. قَالَتْ بَدِيعَةُ: هَذَا أَسْهَلُ مَا كَتَبْتِ اللَّيْلَةَ. قُلْتُ: وَأَصْعَبُ مَا قَرَأْتُ، فَهُوَ يَقْطَعُ طَرِيقَ الصِّبْيَانِ.»|“I copied the row onto sheet three. A single upright line from bottom to top, with no dot above or below. ‘Easiest thing you’ve written tonight,’ said Badia. ‘And the hardest I’ve read. It blocks the children’s path.’”
+«قَالَ عَامِلٌ سَمِعَ كَلَامَنَا: لَا تَخَافِي عَلَيْهِمْ. وَرَفَعَ ثَوْبَهُ عَنِ الْوَتَدِ فَظَهَرَ مِصْرَاعٌ صَغِيرٌ مِنْ خَشَبٍ غَطَّتْهُ الْأَغْصَانُ. قَالَ: نَفْتَحُ هَذَا كُلَّ صَبَاحٍ لِنُخْرِجَ الْأَحْوَاضَ إِلَى الشَّمْسِ. وَإِنْ شِئْتِ تَرَكْنَاهُ مَفْتُوحًا غَدًا حَتَّى يَمُرُّوا جَمِيعًا.»|“A worker overheard us. ‘Don’t worry.’ He lifted his coat from the post. Beneath the branches was a little wooden gate. ‘We open that every morning to bring the beds into the sun. If you like we’ll leave it open until they’ve all gone through tomorrow.’”
+مِمَّ الصَّفُّ الْمُسْتَقِيمُ؟|What’s in the straight row?|مِنَ الْآسِ|Myrtle|مِنَ النَّعْنَاعِ|Mint|A hedge.
+مَا عَلَى الْوَتَدِ؟|What hangs on the post?|الثِّيَابُ|Clothes|الْبِطَاقَاتُ|Cards|Belonging to the workers.
+كَيْفَ رَسَمَتِ الصَّفَّ؟|How did she draw the row?|خَطًّا قَائِمًا|An upright line|دَائِرَةً|Circle|Bottom to top.
+مَا الَّذِي أَقْلَقَهَا؟|What worried her?|طَرِيقُ الصِّبْيَانِ|Children’s path|طُولُ الْوَرَقَةِ|Length of paper|The hedge cuts across it.
+مَتَى يَفْتَحُونَ الْمِصْرَاعَ؟|When do they open the gate?|كُلَّ صَبَاحٍ|Every morning|لَيْلًا|At night|For the sun.
+مَا الَّذِي غَطَّاهُ؟|What covered it?|الْأَغْصَانُ|Branches|التُّرَابُ|Soil|Part of the hedge.
+أُبَيِّنُ مَوْضِعَ الْمِصْرَاعِ.|I’ll mark the little gate.|رَسَمَتْ نَعِيمَةُ قَوْسًا صَغِيرًا.|Naima drew a little arc.
+أَرْفَعُ الثَّوْبَ.|I’ll lift the coat.|أَخَذَهُ الْعَامِلُ وَشَكَرَكَ.|The worker thanked you for it.
+
+20|A strip at the end
+«بَقِيَتِ الزَّرْقَاءُ وَفِي وَسَطِهَا أَثَرُ قَطْرَةٍ مِنْ مَاءِ السَّاقِيَةِ. وَقَلَبْتُهَا فَقَرَأْتُ: اِبْدَئِي مِنْ نُقْطَةِ الْمَاءِ وَانْتَهِي عِنْدَ الْآسِ. فَقُلْتُ: كَأَنَّ جَدِّي كَتَبَ هَذَا لِي. قَالَتْ خَالَتِي: بَلْ كَتَبَهُ لِي أَنَا وَكُنْتُ مِثْلَكِ أَجْهَلُ مَا يُرِيدُ.»|“Blue was left, a watermark from the channel in the middle. I turned it over and read ‘Begin at the water dot and end at the myrtle.’ ‘It’s as if Grandfather wrote this for me.’ ‘He wrote it for me,’ said Auntie. ‘And like you I had no idea what he meant.’”
+«وَضَعْنَا عِنْدَ حَوْضِ الْمَاءِ حَبْلَ حَازِمٍ وَمَدَدْنَاهُ بِمُحَاذَاةِ السَّاقِيَةِ. فَإِذَا هِيَ تَنْعَطِفُ قَبْلَ الْآسِ بِمَسَافَةٍ وَاحِدَةٍ وَتَلْتَقِي بِهِ عِنْدَ أَسْفَلِ الْمِصْرَاعِ. فَرَسَمْتُهَا وَرَسَمْتُ الْحَوْضَ تَحْتَهَا مُرَبَّعًا صَغِيرًا وَلَوَّنْتُهُ بِلَوْنِ الْمَاءِ فِي الضُّحَى.»|“We stretched Hazim’s rope from the pool alongside the channel. It bent one interval short of the myrtle, joining it at the bottom of the gate. I traced the line. Underneath I drew a small square for the pool and coloured it the blue of water in midmorning.”
+«قَصَصْنَا الْحَوَافَّ الْبَيْضَاءَ وَتَرَكْنَا شَرِيطًا ضَيِّقًا عِنْدَ طَرَفِ كُلِّ قِطْعَةٍ لِلْخِيَاطَةِ. قَالَتْ خَالَتِي: لَمْ أَبْلُغْ هَذَا الْمَوْضِعَ قَطُّ. كُنْتُ أَضَعُ الصُّوَرَ بَعْضَهَا فَوْقَ بَعْضٍ فَلَا أَقْرَأُ شَيْئًا. قُلْتُ: فَلْنَضَعْهَا هَذِهِ الْمَرَّةَ جَنْبًا إِلَى جَنْبٍ.»|“We trimmed the white margins, leaving a narrow strip on each sheet for sewing. ‘I never got this far,’ said Auntie. ‘I always stacked the pictures. I could never read a thing.’ ‘Let’s set them side by side for a change.’”
+مَا لَوْنُ الْبِطَاقَةِ الْبَاقِيَةِ؟|Last card colour?|أَزْرَقُ|Blue|بَنَفْسَجِيٌّ|Violet|Water’s colour.
+لِمَنْ كَتَبَ الْجَدُّ؟|Who was Grandfather writing to?|لِلْخَالَةِ|Auntie|لِنَعِيمَةَ|Naima|An older reader.
+أَيْنَ الْمُرَبَّعُ مِنَ السَّاقِيَةِ؟|Square relative to the channel?|تَحْتَهَا|Below|فَوْقَهَا|Above|On the drawing.
+مَا لَوْنُ الْحَوْضِ؟|Pool colour?|أَزْرَقُ|Blue|أَحْمَرُ|Red|In midmorning.
+لِمَ تَرَكْنَ شَرِيطًا؟|Why leave a strip?|لِلْخِيَاطَةِ|To sew|لِلْعَدِّ|To count|Joining the papers.
+كَيْفَ ضَمَّتِ الْخَالَةُ الصُّوَرَ قَدِيمًا؟|How did Auntie combine the pictures before?|بَعْضُهَا فَوْقَ بَعْضٍ|Stacked|جَنْبًا إِلَى جَنْبٍ|Side by side|Her earlier method.
+أُحْضِرُ إِبْرَةً.|I’ll bring a needle.|خَرَجَتْ مِنَ الْبِطَاقَةِ الْخَضْرَاءِ.|It came from the green card.
+أُحَاذِي الطَّرَفَيْنِ.|I’ll align the ends.|أَشَارَتْ بَدِيعَةُ إِلَى خَطٍّ مُتَّصِلٍ.|Badia pointed out a continuous line.`;

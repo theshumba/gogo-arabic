@@ -1,0 +1,51 @@
+export const opening = `21|The sound to the right
+«قَرَأْتُ مَا عَلَى الرُّقْعَةِ فَأَجَابَ الْكَاتِبُ: أَجْلِسُ عِنْدَ مَكَانِي الْقَدِيمِ الْآنَ. أَرْشِدُونِي إِلَى الطَّرِيقِ الَّذِي يُوصِلُنِي إِلَيْكُمْ مِنْ هُنَا. قَالَتْ سَلْمَى: أَبْقِ يَدَكَ عَلَى الْحَائِطِ وَامْشِ نَحْوَ صَوْتِي وَأَنَا أَمْشِي مِنْ هَذَا الْجَانِبِ.»|“I read the question on the cloth. ‘I’m at my old spot right now,’ the clerk replied. ‘Guide me from here to where you are.’ ‘Keep a hand on the wall,’ Salma said. ‘Walk towards my voice. I’ll walk along this side.’”
+«مَشَتْ عَنْ يَمِينِ الْبَابِ الْأَخْضَرِ وَمَشَى هُوَ عَنْ يَمِينِ الْبَابِ الْأَزْرَقِ فَضَعُفَ الصَّوْتُ حَتَّى كَادَ يَغِيبُ. وَقَفَتْ فَسَمِعْنَا صَوْتَ عَصَا الْجَدَّةِ تَطْرُقُ الْأَرْضَ عِنْدَ طَرَفِ الْجِدَارِ ثُمَّ تَقْتَرِبُ مِنَّا حَتَّى رَأَيْنَاهَا.»|“She went right from the green door and he went right from the blue. His voice faded almost to nothing. She stopped. We heard Grandmother’s stick tapping the ground at the end of the wall and coming closer until we saw her.”
+«قَالَتِ الْجَدَّةُ: طَلَبَ مِنِّي الْكَاتِبُ أَنْ أُرِيَهُ الطَّرِيقَ فَسَبَقَنِي وَهُوَ الْآنَ وَاقِفٌ خَلْفَ سِتَارَةِ الْخَيَّاطِ. وَعُدْنَا مَعَهَا إِلَى طَرَفِ الْجِدَارِ فَرَأَيْنَا أَقْدَامَهُ مِنْ تَحْتِهَا يَدُورُ فِي مَكَانِهِ وَيَقُولُ: يَا هِنْدُ أَيْنَ أَنْتِ؟»|“‘He asked me to show him the way,’ Grandmother said. ‘Then he got ahead of me. He’s behind the tailor’s curtain now.’ At the end of the wall we saw his feet beneath it turning round and round. ‘Hind, where are you?’”
+أَيْنَ كَانَ الْكَاتِبُ؟|Where was the clerk?|عِنْدَ مَكَانِهِ الْقَدِيمِ|At his old spot|فِي بَيْتِهِ|At home|His answer to the note.
+أَيْنَ يُبْقِي يَدَهُ؟|Where should he keep a hand?|عَلَى الْحَائِطِ|On the wall|فِي جَيْبِهِ|In a pocket|Salma’s directions.
+إِلَى أَيِّ جَانِبٍ مَشَتْ سَلْمَى؟|Which way did Salma walk?|إِلَى يَمِينِهَا|To her right|إِلَى يَسَارِهَا|To her left|From the green door.
+مَا الَّذِي أَخَذَ يَقْتَرِبُ؟|What came closer?|صَوْتُ الْعَصَا|Tapping of a stick|صَوْتُ الْعَجَلَةِ|Noise of the cart|Someone else arrives.
+مَنْ هِنْدٌ؟|Who is Hind?|الْجَدَّةُ|Grandmother|الْخَيَّاطَةُ|The seamstress|His guide.
+أَيْنَ يَدُورُ الْكَاتِبُ؟|Where does he turn round?|خَلْفَ سِتَارَةٍ|Behind a curtain|خَلْفَ شَجَرَةٍ|Behind a tree|Only his feet show.
+أَطْرُقُ عَلَى الْحَائِطِ.|I’ll knock on the wall.|أَجَابَتْ هِنْدٌ بِعَصَاهَا.|Hind answered with her stick.
+أُنَادِي الْكَاتِبَ.|I’ll call the clerk.|تَوَقَّفَتْ قَدَمَاهُ.|His feet stopped turning.
+
+22|A fifth dot
+«تَنَاوَلَتْ هِنْدٌ طَرَفَ السِّتَارَةِ وَقَالَتْ: أَعِينُونِي عَلَى رَفْعِهَا فَهِيَ أَثْقَلُ مِمَّا أَعْرِفُ. رَفَعْنَاهَا مَعًا فَإِذَا هِيَ سِتَارَتَانِ خَاطَ الْخَيَّاطُ إِحْدَاهُمَا بِالْأُخْرَى عِنْدَ الْأَطْرَافِ وَفِي الْوَسَطِ قِطْعَةٌ مِنْ خَشَبٍ عَلَيْهَا أَرْبَعُ نُقَطٍ.»|“Hind caught the bottom of the curtain. ‘Help me lift it. It’s heavier than I remember.’ Together we raised two curtains sewn together at the edges. In the middle was a wooden slip with four dots.”
+«قَالَ الْكَاتِبُ: أَمَرْنَا الْخَيَّاطَ أَنْ يَسُدَّ الْمَمَرَّ حَتَّى يُصْلِحَ النَّجَّارُ الْبَابَ الْمُقَابِلَ. وَفِي كُلِّ مَرَّةٍ أَسْأَلُهُ أَفَرَغْتَ مِنَ السِّتَارَةِ يَقُولُ نَعَمْ. قُلْتُ: وَهَلْ سَأَلْتَهُ قَطُّ عَنِ الْبَابِ؟ فَقَالَ: لَا، إِنَّمَا يَصْنَعُ الْأَبْوَابَ النَّجَّارُ.»|“‘We told the tailor to close this passage until the carpenter fixed the opposite door,’ the clerk said. ‘Every time I ask if he’s finished the curtain he says yes.’ ‘Ever ask him about the door?’ ‘No. Doors are the carpenter’s business.’”
+«جَاءَ الْخَيَّاطُ بِالْخَشَبَةِ ذَاتِ النُّقَطِ الْخَمْسِ. قَالَ: هَذِهِ الَّتِي فَرَغْتُ مِنْهَا الْيَوْمَ. وَأَمَّا هَاتَانِ فَفِي جَيْبِهِمَا مَا تَنْتَظِرُونَ مُنْذُ سَبْعِ سِنِينَ. وَفَكَّ غُرْزَةً وَاحِدَةً فَخَرَجَتْ وَرَقَةٌ قَدِيمَةٌ فِيهَا حِسَابُ النَّجَّارِ وَخَتْمُ الْكَاتِبِ.»|“The tailor brought the slip with five dots. ‘That’s the curtain I finished today. In the pocket of these two is what you’ve waited seven years for.’ He undid one stitch. Out fell the carpenter’s old bill bearing the clerk’s seal.”
+مَنْ طَلَبَ الْعَوْنَ؟|Who asked for help?|هِنْدٌ|Hind|الْكَاتِبُ|The clerk|Known to use a stick.
+كَمْ نُقْطَةً عَلَى الْخَشَبَةِ الْوُسْطَى؟|Dots on the middle slip?|أَرْبَعٌ|Four|خَمْسٌ|Five|Count before the tailor returns.
+مَنْ يُصْلِحُ الْبَابَ؟|Who repairs the door?|النَّجَّارُ|The carpenter|الْخَيَّاطُ|The tailor|The job needs timber.
+عَمَّ كَانَ الْكَاتِبُ يَسْأَلُ؟|What did the clerk ask about?|عَنِ السِّتَارَةِ|The curtain|عَنِ الْحِسَابِ|The bill|The same question every time.
+كَمْ غُرْزَةً فَكَّ؟|Stitches undone?|وَاحِدَةً|One|خَمْسًا|Five|Just enough.
+لِمَنِ الْخَتْمُ؟|Whose seal?|لِلْكَاتِبِ|The clerk’s|لِهِنْدٍ|Hind’s|On the carpenter’s bill.
+أُسْنِدُ السِّتَارَةَ.|I’ll support the curtain.|أَرَاحَتْ هِنْدٌ ذِرَاعَهَا.|Hind rested her arm.
+أَجْمَعُ الْخَشَبَتَيْنِ.|I’ll pair the slips.|عَدَّ الْخَيَّاطُ تِسْعَ نُقَطٍ.|The tailor counted nine dots.
+
+23|The missing instruction
+«قَرَأَ الْكَاتِبُ حِسَابَ النَّجَّارِ: نَزْعُ الْبَابِ وَإِصْلَاحُ الْعَتَبَةِ وَتَرْكُ الْمَمَرِّ مَفْتُوحًا لِلْعَجَلَاتِ. وَعَلَى ظَهْرِهِ كَلِمَاتٌ بِخَطِّهِ: يَا هِنْدُ، أَبْلِغِي الْخَيَّاطَ أَنَّ الْعَمَلَ قَدْ تَمَّ. فَقَالَتْ: مَا وَصَلَ إِلَيَّ مِنْ هَذَا الْكَلَامِ حَرْفٌ وَاحِدٌ.»|“The clerk read the bill. ‘Removal of door, repair of threshold, passage to be left open for carts.’ On the back in his own writing, ‘Hind, tell the tailor work is complete.’ ‘Not a word of this ever reached me,’ she said.”
+«وَجَدَ الْخَيَّاطُ دَاخِلَ الْجَيْبِ ظَرْفًا آخَرَ كُتِبَ عَلَيْهِ: عُودُوا. قَالَ: جَاءَنِي النَّجَّارُ بِالْحِسَابِ دَاخِلَ هَذَا الظَّرْفِ فَفَهِمْتُ أَنَّ طَلَبَهُ مَرْدُودٌ. قُلْتُ: وَمَنْ قَرَأَ لَكَ الْكَلِمَةَ؟ قَالَ: الْكَاتِبُ نَفْسُهُ مِنْ غَيْرِ أَنْ يَفْتَحَ الظَّرْفَ.»|“The tailor found another envelope in the pocket marked ‘Come back.’ ‘The carpenter gave me the bill inside this. I thought his petition had been returned.’ ‘Who read the word to you?’ ‘The clerk himself. He never opened the envelope.’”
+«سَكَتَ الْكَاتِبُ ثُمَّ قَالَ: أُرِيدُ أَنْ أَرْجِعَ سَبْعَ سِنِينَ فَأَفْتَحَهُ. قَالَتْ هِنْدٌ: يَكْفِينَا أَنْ تَرْجِعَ خُطْوَةً فَأُبَلِّغَهُ الْآنَ. وَتَقَدَّمَتْ وَقَالَتْ: يَا خَيَّاطُ، تَمَّ الْعَمَلُ. فَنَزَعَ السِّتَارَتَيْنِ وَسَأَلَهَا: هَلْ أَتْرُكُ الْمَمَرَّ مَفْتُوحًا؟»|“After a silence the clerk said, ‘I want to go back seven years and open it.’ ‘One step back will do. I can deliver it now.’ Hind stepped forward. ‘Tailor, work is complete.’ He took down both curtains. ‘Shall I leave the passage open?’”
+لِمَاذَا يُتْرَكُ الْمَمَرُّ مَفْتُوحًا؟|Why leave the passage open?|لِلْعَجَلَاتِ|For carts|لِلْمَاءِ|For water|The old man’s problem.
+مَنْ لَمْ يَصِلْهُ الْخَبَرُ؟|Who missed the message?|هِنْدٌ|Hind|النَّجَّارُ|The carpenter|She heard nothing.
+مَنْ جَاءَ بِالظَّرْفِ؟|Who brought the envelope?|النَّجَّارُ|The carpenter|مَازِنٌ|Mazin|The man with the bill.
+مَنْ قَرَأَ لِلْخَيَّاطِ؟|Who read to the tailor?|الْكَاتِبُ|The clerk|بَدِيعَةُ|Badia|A familiar word on the outside.
+كَمْ خُطْوَةً طَلَبَتْ هِنْدٌ؟|Steps Hind asks for?|وَاحِدَةً|One|سَبْعًا|Seven|Steps rather than years.
+مَنْ نَزَعَ السِّتَارَتَيْنِ؟|Who took the curtains down?|الْخَيَّاطُ|The tailor|الْكَاتِبُ|The clerk|The message finally reached him.
+أَقْلِبُ الظَّرْفَ.|I’ll turn the envelope over.|لَمْ يَكُنْ عَلَيْهِ اسْمٌ.|It bore no name.
+أَضَعُ الْوَرَقَةَ مَعَ الْحِسَابَاتِ.|I’ll file the paper with the bills.|نَقَلَ الْكَاتِبُ الرِّسَالَةَ أَوَّلًا.|The clerk copied the message first.
+
+24|The name of the door
+«قَالَتْ هِنْدٌ: نَعَمْ. وَأَقْبَلَ الشَّيْخُ بِعَجَلَتِهِ وَرَأْسِ الْعَمُودِ فَنَظَرَ إِلَى الْمَمَرِّ الْمَفْتُوحِ وَسَأَلَ مِنْ جَدِيدٍ: أَتَأْذَنُونَ لِي بِالْمُرُورِ؟ فَقَالَتْ سَلْمَى: تَفَضَّلْ. وَنَادَتْهُ بَعْدَ أَنْ مَرَّ: يَا عَمُّ، إِذَا عُدْتَ فَأَحْضِرْ لِي مِنْضَدَةً.»|“‘Yes,’ said Hind. The old man came up with his cart and wooden capital. He looked at the open passage. ‘May I go through?’ ‘Please do,’ said Salma. Then she called after him, ‘Uncle, bring me a table on your way back.’”
+«أَقَمْنَا لَهَا الْمِنْضَدَةَ عَلَى الْحُفَرِ الْأَرْبَعِ وَمَدَدْنَا عَلَيْهَا الْمِلَاءَةَ. وَجَلَسَ الْكَاتِبُ مِنَ الْجَانِبِ الْآخَرِ فِي مَكَانِهِ الْقَدِيمِ. وَكَتَبْتُ عَلَى الْبَيَاضِ بَيْنَ الْغُرَزِ الْحُمْرِ السُّؤَالَ الَّذِي فِي أَوَّلِ السِّجِلِّ. وَرَفَعَتْ هِنْدٌ عَصَاهَا وَوَقَّعَتْ تَحْتَ الرَّسْمِ.»|“We set the table over the four hollows and spread the sheet. The clerk sat opposite at his old place. Between the red stitches in the blank I wrote the very first question in the register. Hind lifted her stick and signed below the drawing.”
+«وَمَا كَتَبْتِ تَحْتَ الْبَابِ الْأَزْرَقِ يَا بَدِيعَةُ؟ قَالَتْ: كَتَبْتُ بَابَ السُّؤَالِ. وَمَا زَالَ النَّاسُ يَطْرُقُونَهُ حَتَّى الْيَوْمِ. وَالْفَرْقُ أَنَّنِي كُلَّمَا سَمِعْتُ الطَّرْقَ رَفَعْتُ رَأْسِي عَنْ وَرَقَتِي وَقُلْتُ لِمَنْ يَطْرُقُ: مَاذَا تُرِيدُ؟ وَالْآنَ، مَاذَا تُرِيدُ أَنْتَ؟»|“And what did you write below the blue door, Badia?” “The Door of Questions. People still knock on it. The difference is that now whenever I hear a knock I look up from my paper and ask whoever’s there, ‘What do you want?’ And now, what do you want?”
+مَنْ عَبَرَ بِالْعَجَلَةِ؟|Who took the cart through?|الشَّيْخُ|The old man|الْخَيَّاطُ|The tailor|He made a long detour before.
+مَاذَا طَلَبَتْ سَلْمَى؟|What did Salma ask for?|مِنْضَدَةً|A table|مِفْتَاحًا|A key|On his return.
+مَاذَا مَدُّوا عَلَيْهَا؟|What did they spread over it?|الْمِلَاءَةَ|The sheet|السِّتَارَةَ|The curtain|Two trees on cloth.
+مَنْ وَقَّعَ تَحْتَ الرَّسْمِ؟|Who signed below the picture?|هِنْدٌ|Hind|سَلْمَى|Salma|The artist’s promise.
+مَا الِاسْمُ الْجَدِيدُ؟|New name?|بَابُ السُّؤَالِ|Door of Questions|بَابُ الْأُجُورِ|Door of Wages|Badia’s choice.
+مَاذَا تَفْعَلُ بَدِيعَةُ عِنْدَ الطَّرْقِ؟|What does Badia do at a knock?|تَرْفَعُ رَأْسَهَا|She looks up|تَخْفِي وَرَقَتَهَا|She hides her paper|Ready to listen.
+أُرِيدُ أَنْ أَحْكِيَ.|I want to tell a story.|دَفَعَتْ بَدِيعَةُ الْقَلَمَ نَحْوَكَ وَأَصْغَتْ.|Badia pushed the pen towards you and listened.
+أُرِيدُ أَنْ أَسْأَلَ عَنْكِ.|I want to ask about you.|قَالَتْ: أَنَا أَوَّلُ مَنْ دَخَلَ مِنْ بَابِ السُّؤَالِ.|“I was the first through the Door of Questions.”`;

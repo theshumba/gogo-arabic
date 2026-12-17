@@ -1,0 +1,51 @@
+export const seeds = `5|Beneath the water
+«سِرْتُ مَعَ الْمَاءِ حَتَّى بَلَغْتُ شُبَّاكَ غُرْفَةِ الْبُذُورِ. فِي قَاعِ السَّاقِيَةِ خَيْطٌ أَحْمَرُ يَظْهَرُ مَرَّةً وَيَخْتَفِي مَرَّةً. وَكُلَّمَا اخْتَفَى بَدَا لِي خَطٌّ أَسْوَدُ فِي مَكَانِهِ كَأَنَّ أَحَدًا يَمْحُو اللَّوْنَ وَيُعِيدُهُ حِينَ أُغْمِضُ عَيْنِي.»|“I followed the water to the seed room window. In the bed of the channel was a red thread. Now I saw it, now I didn’t. Every time it vanished a black line took its place, as though someone erased the colour and put it back each time I blinked.”
+«نَادَيْتُ حَازِمًا فَأَغْلَقَ الْمَجْرَى قَلِيلًا. فَإِذَا الْخَيْطُ قِطَارٌ مِنْ قِطَعِ الْفَخَّارِ الْأَحْمَرِ فِي حَجَرِ الْقَاعِ وَعَلَيْهِ وَرَقَةٌ طَوِيلَةٌ مِنَ الْقَصَبِ تَتَحَرَّكُ مَعَ الْمَاءِ فَيَقَعُ ظِلُّهَا عَلَيْهِ تَارَةً وَعَلَى الْحَجَرِ الَّذِي بِجَانِبِهِ تَارَةً أُخْرَى.»|“I called Hazim. He briefly closed off the flow. The thread was a row of red pottery pieces inlaid in the stone below. A long reed leaf swayed in the water and its shadow fell now across the line, now on the stone beside it.”
+«قُلْتُ: هَذَا هُوَ الْخَطُّ الزَّائِدُ. قَالَ حَازِمٌ: إِنْ كَانَ زَائِدًا فَلِمَ يَنْتَهِي عِنْدَ شُبَّاكِ جَدِّكِ؟ وَفُتِحَ الشُّبَّاكُ وَظَهَرَتْ يَدُ خَالَتِي وَفِيهَا بِطَاقَةٌ حَمْرَاءُ عَلَيْهَا ثَلَاثُ زَهَرَاتٍ. قَالَتْ: وَجَدْتُ النِّصْفَ الْآخَرَ مِمَّا تَبْحَثِينَ عَنْهُ.»|“‘There’s the extra line.’ Hazim asked, ‘If it’s extra, why does it end at your grandfather’s window?’ The window opened. Auntie held out a red card with three flowers. ‘I found the other half of what you’re looking for.’”
+أَيْنَ رَأَتِ الْخَيْطَ؟|Where did she see the thread?|فِي الْقَاعِ|On the bottom|فَوْقَ الْبَابِ|Over the door|Under the flow.
+أَيُّ لَوْنٍ حَلَّ مَحَلَّ الْأَحْمَرِ؟|Which colour replaced red?|أَسْوَدُ|Black|أَزْرَقُ|Blue|A dark line.
+مَنْ أَوْقَفَ الْمَاءَ؟|Who stopped the water?|حَازِمٌ|Hazim|خَالَتُهَا|Auntie|He minds the channel.
+مَا الَّذِي يُلْقِي الظِّلَّ؟|What casts that shadow?|وَرَقَةُ قَصَبٍ|Reed leaf|غُصْنُ لَيْمُونٍ|Lemon branch|It moves in water.
+عِنْدَ مَاذَا يَنْتَهِي الْخَطُّ؟|Where does the line end?|عِنْدَ الشُّبَّاكِ|Window|عِنْدَ الشَّجَرَةِ|Tree|A hand appears.
+كَمْ زَهْرَةً عَلَى الْبِطَاقَةِ؟|Flowers on the card?|ثَلَاثٌ|Three|خَمْسٌ|Five|A red border.
+أَرْسُمُ وَرَقَةَ الْقَصَبِ.|I’ll draw the reed leaf.|مَدَّ حَازِمٌ وَرَقَةً مِثْلَهَا أَمَامَكَ.|Hazim held up another just like it.
+أُعِيدُ الْمَاءَ.|I’ll let the water back.|عَادَ الظِّلُّ يَتَمَايَلُ مَعَ الْمَاءِ.|The shadow swayed with the water again.
+
+6|What the green card covers
+«دَخَلْتُ الْغُرْفَةَ فَرَأَيْتُ ثَلَاثَ بِطَاقَاتٍ أُخْرَى مِنْ مِثْلِ تِلْكَ الْحَمْرَاءِ. جَمَعَتْهَا خَالَتِي وَوَضَعَتِ الْخَضْرَاءَ فَوْقَ الْحَمْرَاءِ بِحَيْثُ لَا تَبْدُو لِي مِنَ الْحَمْرَاءِ زَهْرَةٌ وَاحِدَةٌ. وَسَأَلَتْنِي: هَلْ تَعْرِفِينَ مَكَانَ الْبُذُورِ الَّتِي أَخَذْنَاهَا مِنْ هَذِهِ الزَّهَرَاتِ الثَّلَاثِ؟»|“Inside were three more cards just like the red one. Auntie gathered them and put green over red so I couldn’t see a single red flower. ‘Do you know where we put the seeds from those three flowers?’”
+«نَظَرْتُ فِي الْأَوْعِيَةِ عَلَى الْمِنْضَدَةِ وَلَمْ أَجِدْ وَاحِدًا مِنْهَا يَحْمِلُ عَلَامَةً خَضْرَاءَ. وَرَأَيْتُ فِي ظَهْرِ الْبِطَاقَةِ إِبْرَةً تَخْتَرِقُهَا عِنْدَ مُلْتَقَى السِّيقَانِ الثَّلَاثِ وَتَمُرُّ بِالْحَمْرَاءِ أَيْضًا. فَلَمَّا نَزَعْتُ الْإِبْرَةَ سَقَطَتْ حَبَّةٌ سَوْدَاءُ.»|“No jar on the table had a green mark. On the back of the card I saw a needle passing through the junction of the three stems and through the red card as well. When I removed the needle, a black seed dropped out.”
+«قَالَتْ: هَذِهِ الْحَبَّةُ كَانَتْ بَيْنَ الْبِطَاقَتَيْنِ. وَفِي فَصْلِ الْغَرْسِ نَسْتَخْرِجُ مِنَ الصُّنْدُوقِ كِيسًا مِنْ مِثْلِهَا. فَهَلْ رَأَيْتِ ثُقْبَ الْإِبْرَةِ؟ وَقَرَّبَتِ الْبِطَاقَةَ مِنَ الْفَانُوسِ فَنَفَذَ مِنْهَا ضَوْءٌ فِي ثَلَاثَةِ مَوَاضِعَ أُخْرَى لَمْ تَمُرَّ بِهَا الْإِبْرَةُ.»|“‘That seed was between the cards. In planting season we’ll get a bag of its fellows out of the chest. Did you see the needle hole?’ She held the card to the lamp. Light passed through three more places the needle hadn’t touched.”
+مَا لَوْنُ الْبِطَاقَةِ الْعُلْيَا؟|Top card colour?|أَخْضَرُ|Green|أَحْمَرُ|Red|The covering card.
+كَمْ زَهْرَةً حَمْرَاءَ تَرَى الْآنَ؟|Red flowers visible now?|لَا تَرَى وَاحِدَةً.|None|تَرَى وَاحِدَةً.|One|The card is hidden.
+عِنْدَ مَاذَا مَرَّتِ الْإِبْرَةُ؟|Where did the needle go through?|مُلْتَقَى السِّيقَانِ|Junction of stems|رَأْسِ الزَّهْرَةِ|Top of the flower|Three come together.
+مَا لَوْنُ الْحَبَّةِ؟|Seed colour?|أَسْوَدُ|Black|أَخْضَرُ|Green|It fell.
+أَيْنَ الْكِيسُ؟|Where’s the bag?|فِي الصُّنْدُوقِ|In the chest|فِي جَيْبِهَا|In her pocket|For planting time.
+كَمْ ثُقْبًا آخَرَ ظَهَرَ؟|How many other holes?|ثَلَاثَةٌ|Three|وَاحِدٌ|One|Exclude the needle hole.
+أَحْفَظُ الْحَبَّةَ.|I’ll keep the seed.|أَعْطَتْكَ نَعِيمَةُ كِيسًا صَغِيرًا.|Naima gave you a tiny bag.
+أَمُرُّ بِالضَّوْءِ عَلَى الْبِطَاقَةِ.|I’ll move the light across it.|تَنَقَّلَ الضَّوْءُ بَيْنَ أَصَابِعِكَ.|Light ran between your fingers.
+
+7|A violet frame
+«وَضَعْنَا الْبِطَاقَةَ الْبَنَفْسَجِيَّةَ بَيْنَ الْخَضْرَاءِ وَالزَّرْقَاءِ عَلَى غِطَاءِ الصُّنْدُوقِ. ثُمَّ أَحْضَرَ حَازِمٌ الْحَمْرَاءَ وَوَضَعَهَا إِلَى يَمِينِ الزَّرْقَاءِ. قَالَتْ خَالَتِي: وَيْحَكَ، هَكَذَا تَزْرَعُ اللَّيْمُونَ فِي الْمَاءِ! فَقَالَ: أَرُونِي خَطَئِي إِذَنْ. وَجَلَسَ يَنْتَظِرُ الْبُرْهَانَ.»|“We laid the violet card between green and blue on the lid. Hazim brought the red one and put it to the right of blue. ‘Goodness,’ Auntie said, ‘you’ll plant the lemons in the water!’ ‘Show me where I went wrong.’ He sat to wait for proof.”
+«مَرَّرْتُ قَلَمًا دَقِيقًا فِي الثُّقُوبِ الثَّلَاثَةِ فَبَقِيَتْ عَلَى الْخَشَبِ ثَلَاثُ نُقَطٍ. كَانَتْ وَاحِدَةٌ مِنْهَا عَلَى شَطْرِ اللَّيْمُونَةِ الْمَرْسُومَةِ وَاثْنَتَانِ عِنْدَ طَرَفَيِ الْمُسْتَطِيلِ. فَإِذَا نَقَلْتُ الْحَمْرَاءَ إِلَى الطَّرَفِ الْأَيْسَرِ وَقَعَتِ النُّقَطُ الثَّلَاثُ كُلُّهَا فِي مَوَاضِعِهَا الْقَدِيمَةِ.»|“I put a fine pen through the three holes, leaving three dots on the wood. One on a painted half lemon, two at the edges of the rectangle. When I moved the red card to the far left, all three dots fitted marks that were already there.”
+«أَرَيْتُ حَازِمًا مَا وَجَدْتُ فَقَالَ: هَذَا يُثْبِتُ أَنِّي أَخْطَأْتُ فِي مَكَانِ الْبِطَاقَةِ فَمَا الَّذِي يُثْبِتُ أَنَّنِي غَرَسْتُ فِي الْمَاءِ؟ فَقَالَتْ خَالَتِي: أَلَمْ تَنْظُرْ مِنَ الشُّبَّاكِ؟ فَإِذَا الْحَبْلُ قَدِ ارْتَخَى وَلَيْمُونَتِي تَطْفُو فِي السَّاقِيَةِ.»|“Hazim said, ‘You’ve proved I put the card in the wrong place. What proves I planted in water?’ ‘Haven’t you looked out of the window?’ The rope had slackened. My lemon was floating in the channel.”
+مَا الَّذِي تَوَسَّطَ الْبِطَاقَتَيْنِ؟|What was in the middle?|الْبَنَفْسَجِيَّةُ|Violet|الْحَمْرَاءُ|Red|Before Hazim joined in.
+مَنْ طَلَبَ الْبُرْهَانَ؟|Who wanted proof?|حَازِمٌ|Hazim|الْخَالَةُ|Auntie|He sat down to wait.
+بِمَ رَسَمَتِ النُّقَطَ؟|How did she mark the dots?|بِقَلَمٍ دَقِيقٍ|With a fine pen|بِخَيْطٍ|With thread|Through holes.
+أَيْنَ وَضَعَتِ الْحَمْرَاءَ أَخِيرًا؟|Where did red finish?|عِنْدَ الطَّرَفِ الْأَيْسَرِ|Far left|فِي الْوَسَطِ|Middle|Where old marks matched.
+مَاذَا أَقَرَّ بِهِ حَازِمٌ؟|What did Hazim admit?|خَطَأَهُ فِي الْمَكَانِ|Wrong position|خَطَأَهُ فِي الْعَدَدِ|Wrong count|Just the card.
+مَا الَّذِي طَفَا؟|What floated?|لَيْمُونَتُهَا|Her lemon|الْغِطَاءُ|The lid|Through the window.
+أَشُدُّ الْحَبْلَ.|I’ll pull the rope taut.|عَلَتِ اللَّيْمُونَةُ عَنِ الْمَاءِ.|The lemon rose clear of the water.
+أُعِيدُ تَرْتِيبَ الْأَلْوَانِ.|I’ll arrange the colours again.|تَرَكَ حَازِمٌ الْحَمْرَاءَ لَكَ.|Hazim left red to you.
+
+8|Blue at the edge
+«اِسْتَقَرَّتِ الْبِطَاقَةُ الزَّرْقَاءُ عِنْدَ الْحَافَّةِ الْيُمْنَى لِلْغِطَاءِ. وَمِنْ وَرَاءِ الْغِطَاءِ جَاءَنَا صَوْتُ شَيْءٍ يَتَدَحْرَجُ دَاخِلَ الصُّنْدُوقِ. وَرَفَعَ حَازِمٌ الْمِزْلَاجَ فَرَأَيْنَا بَكَرَةً صَغِيرَةً تَخْرُجُ مِنْ بَيْنِ أَكْيَاسِ الْبُذُورِ وَتَنْزِلُ عَلَى الْأَرْضِ وَتَسْتَقِرُّ تَحْتَ الْمِنْضَدَةِ.»|“The blue card settled at the right edge of the lid. Behind the lid came a rolling sound. Hazim lifted the latch. A little spool came rolling from among the bags of seed. It dropped to the floor and came to rest under the table.”
+«وَجَدْتُ خَيْطَيْنِ مَلْفُوفَيْنِ عَلَى الْبَكَرَةِ، أَحَدُهُمَا أَبْيَضُ وَالْآخَرُ أَحْمَرُ. وَفِي آخِرِ الْأَبْيَضِ وَرَقَةٌ صَغِيرَةٌ كَتَبَ فِيهَا جَدِّي: لِمَنْ يَسِيرُ مَعَ الْمَاءِ. وَفِي آخِرِ الْأَحْمَرِ مِثْلُهَا لِمَنْ يَسِيرُ فِي عَكْسِ مَجْرَى الْمَاءِ. فَأَعْطَيْتُ حَازِمًا الْأَحْمَرَ.»|“Two threads wound round the spool, white and red. On a note at the end of the white Grandfather wrote, ‘For whoever walks with the water.’ A similar tag on the red was for whoever went upstream. I gave Hazim the red.”
+«أَمَرَتْنَا خَالَتِي أَنْ نَسِيرَ حَتَّى يَنْفَدَ الْخَيْطُ مِنْ يَدِ كُلِّ وَاحِدٍ مِنَّا. قَالَ حَازِمٌ: وَأَيْنَ نَلْتَقِي بَعْدَ ذَلِكَ؟ قَالَتْ: إِنْ صَحَّ حِسَابُ أَبِي فَسَتَلْتَقِيَانِ عِنْدَ الْبَابِ. فَقُلْتُ: وَلَكِنَّ لِلْحَدِيقَةِ ثَلَاثَةَ أَبْوَابٍ! قَالَتْ: لَا أَعْنِي وَاحِدًا مِنْهَا.»|“‘Walk until each of you runs out of thread,’ said Auntie. ‘And where do we meet?’ Hazim asked. ‘If Father’s calculations hold, at the door.’ ‘But the garden has three doors!’ ‘I don’t mean any of those.’”
+عِنْدَ أَيِّ حَافَّةٍ اسْتَقَرَّتِ الزَّرْقَاءُ؟|Which edge did blue reach?|الْيُمْنَى|Right|الْيُسْرَى|Left|Across from red.
+مَنْ رَفَعَ الْمِزْلَاجَ؟|Who lifted the latch?|حَازِمٌ|Hazim|نَعِيمَةُ|Naima|The rolling sound was inside.
+مَا لَوْنُ خَيْطِ حَازِمٍ؟|Hazim’s thread?|أَحْمَرُ|Red|أَبْيَضُ|White|She hands it to him.
+مَنْ كَتَبَ التَّعْلِيمَاتِ؟|Who wrote the instructions?|الْجَدُّ|Grandfather|الْخَالَةُ|Auntie|His calculations.
+مَتَى يَتَوَقَّفَانِ؟|When do they stop?|عِنْدَ نَفَادِ الْخَيْطِ|When the thread runs out|عِنْدَ الْغُرُوبِ|At sunset|Their aunt says.
+كَمْ بَابًا تَعْرِفُ نَعِيمَةُ؟|How many doors does Naima know?|ثَلَاثَةً|Three|أَرْبَعَةً|Four|Garden entrances.
+أَلُفُّ الْخَيْطَ الْأَبْيَضَ.|I’ll wind the white thread.|وَضَعَتْهُ نَعِيمَةُ فِي جَيْبِهَا.|Naima put it in her pocket.
+أَحْفَظُ الْبَكَرَةَ.|I’ll keep the spool.|تَبَيَّنَ أَنَّهَا مَصْنُوعَةٌ مِنْ خَشَبِ اللَّيْمُونِ.|It turned out to be lemon wood.`;

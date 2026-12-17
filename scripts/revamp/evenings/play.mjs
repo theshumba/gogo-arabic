@@ -24,6 +24,9 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { arbour, nextPlot } from '../../../src/revamp/evenings/tales/arbour/index.js';
+import { deputy, nextRuling } from '../../../src/revamp/evenings/tales/deputy/index.js';
+import { mural, nextVisitor } from '../../../src/revamp/evenings/tales/mural/index.js';
 import { island, nextTicket } from '../../../src/revamp/evenings/tales/island/index.js';
 import { witness, nextDeposition } from '../../../src/revamp/evenings/tales/witness/index.js';
 import { voyages, nextContradiction } from '../../../src/revamp/evenings/tales/voyages/index.js';
@@ -98,6 +101,12 @@ import {
   VOYAGES,
   WITNESS,
   ISLAND,
+  MURAL,
+  DEPUTY,
+  ARBOUR,
+  LEMON_BOOK,
+  LETTERHEAD_BOOK,
+  STAIR_BOOK,
   TIDE_BOOK,
   AMBER_BOOK,
   STORM_BOOK,
@@ -151,6 +160,9 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inArbour = mode.includes('arbour') || mode.includes('all');
+const inDeputy = mode.includes('deputy') || mode.includes('all');
+const inMural = mode.includes('mural') || mode.includes('all');
 const inIsland = mode.includes('island') || mode.includes('all');
 const inWitness = mode.includes('witness') || mode.includes('all');
 const inVoyages = mode.includes('voyages') || mode.includes('all');
@@ -197,6 +209,7 @@ const inFarm = mode.includes('farm') || mode.includes('all');
 const inHome = mode.includes('home') || mode.includes('all');
 const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
+const needsPalace = inPalace || inDeputy || inArbour || inMural;
 const needsCoast = inCoast || inShore || inDiver || inVoyages || inWitness || inIsland || inHelm;
 const inMountain = mode.includes('mountain') || mode.includes('all');
 const needsMountain =
@@ -241,16 +254,16 @@ try {
         inNames ||
         inCrossing ||
         needsCoast ||
-        inPalace ||
+        needsPalace ||
         inHome
         ? [
             ...OASIS_AND_LIBRARY,
             ...WORLDS.market.trials,
             ...WORLDS.farm.trials,
             ...WORLDS.camp.trials,
-            ...(needsMountain || needsCoast || inPalace || inHome ? WORLDS.mountain.trials : []),
-            ...(needsCoast || inPalace || inHome ? WORLDS.coast.trials : []),
-            ...(inPalace || inHome ? WORLDS.palace.trials : []),
+            ...(needsMountain || needsCoast || needsPalace || inHome ? WORLDS.mountain.trials : []),
+            ...(needsCoast || needsPalace || inHome ? WORLDS.coast.trials : []),
+            ...(needsPalace || inHome ? WORLDS.palace.trials : []),
           ]
         : inFarm || inRiver || inFence || inFlowers || inMill || inHarvest || inStable
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
@@ -2404,6 +2417,219 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inArbour)
+    await playSerial({
+      id: ARBOUR,
+      bookId: LEMON_BOOK,
+      title: 'The garden with a plan',
+      teller: 'Naima',
+      first: 'arbour',
+      returnTo: 'Too many lemons',
+      journey: arbour,
+      world: 'Palace',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('arbour-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Naima');
+          await button('Read with Naima').scrollIntoViewIfNeeded();
+          await snap('arbour-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextPlot(await state())) return;
+        await tap(/^Trace the paths/);
+        for (let w = nextPlot(await state()); w; w = nextPlot(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('arbour-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Trace the paths/);
+            assert.equal((await state()).plots, 1);
+            await tap('Meaning');
+            await tap('Ask Naima');
+            await snap('arbour-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Trace the paths/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('arbour-plots-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).plots, w.cursor + 1);
+        }
+        await tap('Back to Naima');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).plots, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read your survey/);
+        await tap('Meaning');
+        await snap('arbour-list');
+        await tap('Back to Naima');
+        await tap('Meaning');
+      },
+    });
+  if (inDeputy)
+    await playSerial({
+      id: DEPUTY,
+      bookId: LETTERHEAD_BOOK,
+      title: 'Mistaken for somebody important',
+      teller: 'Wafiq',
+      first: 'deputy',
+      returnTo: 'The longest letter in the building',
+      journey: deputy,
+      world: 'Palace',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('deputy-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Wafiq');
+          await button('Read with Wafiq').scrollIntoViewIfNeeded();
+          await snap('deputy-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextRuling(await state())) return;
+        await tap(/^Read the minutes/);
+        for (let w = nextRuling(await state()); w; w = nextRuling(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('deputy-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Read the minutes/);
+            assert.equal((await state()).rulings, 1);
+            await tap('Meaning');
+            await tap('Ask Wafiq');
+            await snap('deputy-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Read the minutes/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('deputy-rulings-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).rulings, w.cursor + 1);
+        }
+        await tap('Back to Wafiq');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).rulings, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the decisions/);
+        await tap('Meaning');
+        await snap('deputy-list');
+        await tap('Back to Wafiq');
+        await tap('Meaning');
+      },
+    });
+  if (inMural)
+    await playSerial({
+      id: MURAL,
+      bookId: STAIR_BOOK,
+      title: 'The door that was drawn on a wall',
+      teller: 'Badia',
+      first: 'mural',
+      returnTo: 'The stair that is not needed',
+      journey: mural,
+      world: 'Palace',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('mural-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Badia');
+          await button('Read with Badia').scrollIntoViewIfNeeded();
+          await snap('mural-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextVisitor(await state())) return;
+        await tap(/^Follow the visitors/);
+        for (let w = nextVisitor(await state()); w; w = nextVisitor(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('mural-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Follow the visitors/);
+            assert.equal((await state()).requests, 1);
+            await tap('Meaning');
+            await tap('Ask Badia');
+            await snap('mural-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Follow the visitors/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('mural-requests-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).requests, w.cursor + 1);
+        }
+        await tap('Back to Badia');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).requests, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the queue/);
+        await tap('Meaning');
+        await snap('mural-list');
+        await tap('Back to Badia');
+        await tap('Meaning');
       },
     });
   if (inIsland)

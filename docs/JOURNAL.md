@@ -4946,4 +4946,10 @@ At the pottery Rabab wants the story of a crack. She is about to put the first s
 
 Walid has all twelve cups and everyone has left the room. The light goes out. Someone still has two steps left. Stand at the keeper’s window, then take Razan’s lantern down to the square.
 
-Where the story stands, the forty-third Palace hearing adds 1,401 draft Arabic reading words and 237 in 24 written notes. Either answer leaves something at the lantern in the Evening Market. The keeper’s three views and the three places for a light have written descriptions. All six visits to the first long inquiry, through two returns in the grove, still work with the equally long choices.
+### 652. A painted door and a garden you can read
+
+Badia keeps finding messages at a door she painted on a wall. Wafiq sits in the wrong chair. Naima needs all the gardeners to see a word between the beds.
+
+The three shorter Palace editions add 72 nights, 648 replies and twelve recaps. The record keeps Badia’s messages, Wafiq’s decisions and Naima’s garden plots on saves which use them. Their scenes are in the game on phones and larger screens.
+
+Where the story stands, the local shelf has 216 evenings and 45 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

@@ -1,5 +1,44 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const ARBOUR = 'SER-PAL-3';
+export const LEMON_BOOK = 'EVE-PAL-07';
+export const arbourLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskNaima(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[ARBOUR] ||
+    log.files?.[LEMON_BOOK] ||
+    f?.palaceGardensPassed ||
+    f?.royalMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const DEPUTY = 'SER-PAL-2';
+export const LETTERHEAD_BOOK = 'EVE-PAL-08';
+export const deputyLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskWafiq(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[DEPUTY] ||
+    log.files?.[LETTERHEAD_BOOK] ||
+    f?.palaceChanceryPassed ||
+    f?.royalMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const MURAL = 'SER-PAL-1';
+export const STAIR_BOOK = 'EVE-PAL-15';
+export const muralLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskBadia(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[MURAL] ||
+    log.files?.[STAIR_BOOK] ||
+    f?.palaceGalleryPassed ||
+    f?.royalMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const ISLAND = 'SER-CST-6';
 export const TIDE_BOOK = 'EVE-CST-24';
 export const islandLimit = (file) => 4 * Math.floor(file.marks.length / 4);
@@ -499,6 +538,9 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === ARBOUR && k === 'plots') &&
+        !(id === DEPUTY && k === 'rulings') &&
+        !(id === MURAL && k === 'requests') &&
         !(id === ISLAND && k === 'claims') &&
         !(id === WITNESS && k === 'statements') &&
         !(id === VOYAGES && k === 'crossings') &&
@@ -555,6 +597,15 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === ARBOUR) {
+    if (Object.hasOwn(file, 'plots') && !indexed(file.plots, arbourLimit(file))) return false;
+  }
+  if (id === DEPUTY) {
+    if (Object.hasOwn(file, 'rulings') && !indexed(file.rulings, deputyLimit(file))) return false;
+  }
+  if (id === MURAL) {
+    if (Object.hasOwn(file, 'requests') && !indexed(file.requests, muralLimit(file))) return false;
+  }
   if (id === ISLAND) {
     if (Object.hasOwn(file, 'claims') && !indexed(file.claims, islandLimit(file))) return false;
   }
@@ -794,6 +845,9 @@ export function validSeries(series) {
         VOYAGES,
         WITNESS,
         ISLAND,
+        MURAL,
+        DEPUTY,
+        ARBOUR,
       ].includes(id) && validEpisodeState(file, id)
   );
 }
