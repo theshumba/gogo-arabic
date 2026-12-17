@@ -21,3 +21,9 @@ Library · 5,359 Arabic words · 56 glossary entries
 Maysun buys a patched awning for the nursery at the edge of town. Seven stalls discover what the old shade had been doing for them. Nadir has to explain how a cloth his family spent years paying for could cost its new owner more to give back than to keep.
 
 Marketplace · 5,313 Arabic words · 56 glossary entries
+
+## Four generations of scales · SHE-7-04
+
+Four generations tell the story of the public scales at a river crossing. A ferryman’s daughter finds seedlings in a boat. Decades later, when the crossing has shifted twice and the market wants its floor space back, Dunya has to defend an empty seat.
+
+Marketplace · 5,161 Arabic words · 56 glossary entries

@@ -5064,4 +5064,8 @@ The last choice in each Oasis investigation now changes the scene you reopen. Sa
 
 In What a thing is worth Nadir has three different offers to consider and six people in the village who can read the same sum differently. The third shorter Grade Seven novel adds 5,313 words and 56 entries in the glossary.
 
-Where the story stands, the local shelf has 112 books and 20 reading circles across 936 sittings with 423,710 draft Arabic story words. 25 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 678. Why keep an empty seat?
+
+Yunus, Ruqayya, Majid and Dunya take turns remembering the river crossing. A split bag of sesame matters again after the river has changed course twice. The fourth short Grade Seven book adds 5,161 Arabic words and 56 word guides.
+
+Where the story stands, the local shelf has 113 books and 20 reading circles across 964 sittings with 428,871 draft Arabic story words. 26 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

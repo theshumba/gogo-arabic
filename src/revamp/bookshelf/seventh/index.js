@@ -18,6 +18,12 @@ export const editions = [
     true,
     () => import('./worth.js'),
   ],
+  [
+    'SHE-7-04|Marketplace|Four generations of scales|أَرْبَعَةُ أَجْيَالٍ مَعَ الْمِيزَانِ|Dunya|Bean|My great-grandfather left a brass pan, a sack incapable of holding sesame and a perfectly empty bench. I need to know which of the three I can part with.',
+    5161,
+    true,
+    () => import('./scales.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -25,4 +31,6 @@ export const opening = {
   'SHE-7-02': 'Keep a note of the span everyone uses and the words the cabinet prints backwards.',
   'SHE-7-03':
     'Keep the three offers apart. Which expenses would a refund of eight dirhams leave unpaid?',
+  'SHE-7-04':
+    'Watch who sits at the little bench when each generation brings its own goods. Why is the bench facing away from the river?',
 };
