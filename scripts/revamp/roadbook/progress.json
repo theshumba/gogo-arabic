@@ -1,32 +1,32 @@
 {
-  "stamp": "2026-12-17T06:41:37Z",
-  "release": "ec646e87",
-  "next": ["2026-12-17T06:45:00Z", "2026-12-17T08:00:00Z"],
-  "note": "There is still a missing loaf to investigate. Once you bind the manuscript the bread also offers a place behind the counter. At the other three shared stops you can choose either story too.",
-  "recent": "Choose My story or keep your journey and visit Origins in the Wardrobe. Try 36 handwriting sheets, 24 witness files and 16 Palace hearings. Look for the night round and Ranger station in Field guide.",
-  "headline": "Two reasons to visit the bakery",
+  "stamp": "2026-12-17T06:47:36Z",
+  "release": "a3e2cab1",
+  "next": ["2026-12-17T08:30:00Z", "2026-12-17T10:00:00Z"],
+  "note": "Rana needs a packet for the oven. Put the right word on it, balance the pans and give her the change. At the other end of town, a basket carries two parcels over the valley.",
+  "recent": "Try Brass scales in Town square’s market and Basket line in Expeditions. Once the manuscript is bound, take Three roads from the menu or look at the bread in the bakery. There are 18 Palace hearings and 18 shorter serials.",
+  "headline": "Two new ways to earn a living",
   "writing": [
-    ["Story scenes", 110, 117, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons and 7 chapters of Three roads."],
+    ["Story scenes", 117, 117, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons and 7 chapters of Three roads."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 230, 234, 264, "216 single evenings and 18 shorter serials of 24 nights. Each complete serial counts once."],
+    ["Evenings", 234, 234, 264, "216 single evenings and 18 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 88, 92, 176, "84 books, including 9 shorter editions. 8 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 92, 92, 176, "84 books, including 9 shorter editions. 8 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
-    ["Inquiries", 137, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
+    ["Inquiries", 139, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T06:41:37Z", "ec646e87", "Two reasons to visit the bakery", "There is still a missing loaf to investigate. Once you bind the manuscript the bread also offers a place behind the counter. At the other three shared stops you can choose either story too.", 45, 1618, 1601],
     ["2026-12-17T06:34:11Z", "ec646e87", "Two tickets for one place", "Nura and Zayd have both bought seat twelve on the island ship. Each wants the other to take it. The ship sets off with a leather case in the seat. Fit the paper together at Sadiqa’s table and open the ticket chest.", 45, 1618, 1601],
     ["2026-12-17T06:28:10Z", "ec646e87", "A cushion beside the door", "The final bread hearing takes you into the Palace. Open the teaching road and put a cushion at the door for a child who is still deciding whether to come inside. Look at the book again. Who has turned it upside down?", 45, 1617, 1601],
     ["2026-12-17T06:27:16Z", "ec646e87", "A girl who has never seen the sea", "Rasha has written a beautiful account of the sea. Her little sister Layla knows she has never seen it. At the Palace, two retired doctors have a piece of the explanation each.", 45, 1615, 1601],
     ["2026-12-17T06:19:18Z", "ec646e87", "An hour to spare", "Razan has an hour to spare. Pass it round the night market, then go the other way and find out what happened to six circles of favours.", 45, 1613, 1601],
     ["2026-12-17T06:11:16Z", "ec646e87", "The brass scales", "Rana brings a packet and asks what you sift before kneading. Match the Arabic label, balance the pans and count out her change. Return at dusk to see what your lane did with the money.", 45, 1612, 1601],
-    ["2026-12-17T05:59:49Z", "ec646e87", "The mark on the bread", "Take the trader’s road through Mountain Village, the farm and the quay. Rida’s earlier choices follow the bread. Even a trade made without hearing his story has its own version.", 44, 1612, 1601],
-    ["2026-12-17T05:46:47Z", "ec646e87", "The empty chair", "An inn at a crossroads. Twenty-four guests, a letter and a chair nobody is quite ready to fill. In the next two books take a potter’s instructions to her three daughters and find a difference between two accounts of a promise.", 44, 1609, 1601]
+    ["2026-12-17T05:59:49Z", "ec646e87", "The mark on the bread", "Take the trader’s road through Mountain Village, the farm and the quay. Rida’s earlier choices follow the bread. Even a trade made without hearing his story has its own version.", 44, 1612, 1601]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
-  "inventory": ["ec646e87",["Mum’s road",38216,3142],["Handwriting",348,0],["Cases",13024,6219],["Evenings",54345,0],["Long letters",6045,2578],["Long shelf",143437,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6827],["Patterns",15292,5177],["Inquiries",24164,3981]],
+  "inventory": ["a3e2cab1",["Mum’s road",38216,3142],["Three roads",10527,487],["Handwriting",348,0],["Cases",13024,6219],["Evenings",63267,0],["Long letters",6045,2577],["Long shelf",172296,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6823],["Patterns",15292,5177],["Inquiries",26552,4457],["Basket line",169,182],["Brass scales",876,0]],
   "steps": [
     ["The eight worlds", [
       "P Begin at home, skip the film or continue a save",
@@ -66,7 +66,7 @@
       "P Run a stall and trade in a local co-operative",
       "P Finish irrigation, pollination and pest care across the farms",
       "P Cook at least 1,000 distinct dishes from start to finish",
-      "B Connect every local market and profession to a balanced economy"
+      "P Connect every local market and profession to a balanced economy"
     ]],
     ["The living world", [
       "P Cast for 360 fish records and keep an aquarium",
@@ -85,7 +85,7 @@
       "P Pick a human background and equip wearable aids",
       "P Choose 42 trades with three specialities and 40 skills each",
       "P Finish custom appearance, poses, gestures and personal histories",
-      "B Make equipment, heat, mastery and career choices change every region",
+      "P Make equipment, heat, mastery and career choices change every region",
       "W Expand handmade towns, local discoveries and seasonal changes"
     ]],
     ["Solo trials", [

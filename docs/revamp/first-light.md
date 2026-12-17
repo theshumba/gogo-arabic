@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=ec646e87). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=ec646e87&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=a3e2cab1). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=a3e2cab1&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -68,6 +68,12 @@ After the manuscript, choose **Sit with Mum** at the downstairs table. Return to
 
 Mum now has six evenings for each of the eight worlds. Choose **What the others remember** to compare four accounts of each of 24 occasions. At the Coast, give her room to decline a question about the sea. Choose your own wording or put a question together from the phrases. In **The library that moved house** in Evening stories, follow the new reading room through Dima’s 24 nights, four summaries and forty carts.
 
+## Two parcels and a packet
+
+Choose **Expeditions**, then **Basket line**. Salma wants apples before honey. Find each parcel and aim for the high window. Try the hand crank first. The lost letter is worth a detour. [Cross the valley](expedition/basket-line.md).
+
+In **Town square**, find **Brass scales** in the market. Read the clue, choose the word for the packet and place weights on the other pan. Work out the change. If the pantry is bare, use the customer’s own stock. Return to that lane in the evening. [Work in the market](household/brass-scales.md).
+
 ## A morning on the water
 
 From Pause, open **Field guide**, **Shore**, then **Fish with a rod**. Try Calm mode. Use the wind arrow and the Arabic cue before you cast. Pause a cast and keep it for later or stay with the same fish while you choose a tide. [Tackle and controls](fishing.md).
@@ -117,6 +123,10 @@ In Careers, open Arabic at work to carry a request through several stops. In a h
 ## After the last page
 
 See Sakina in the manuscript hall. You can take the book back to Mum. Work opens in the menu. Choose a trade, then speak to the person there. Each trade has three different written requests. Check each detail and price. Continue returns to the place, and the person remembers an order in progress. These are comprehension activities. They do not establish job skills or spoken proficiency.
+
+Choose **Three roads** in Pause after binding the manuscript. Look at the bread in the Oasis bakery to begin the trader’s story. For the first classroom open **Roads** and choose the Palace on the teaching road. Yahya and Layla remember what happened in the Oasis. [All seven stops](threeRoads/Progress.md).
+
+At Sadiqa’s table in the small council, open **Two tickets for one place**. Slide the papers until you can see a red seal and a boat. After the last decision visit the gangway on the departure quay.
 
 ## Time still to account for
 
