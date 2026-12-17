@@ -27,6 +27,8 @@ import { paintAppleGate } from './appleGate.js';
 import { paintHasanString } from './hasanString.js';
 import { paintPaperFleet } from './paperFleet.js';
 import { paintCampCloth } from './campCloth.js';
+import { paintBlueCups } from './blueCups.js';
+import { paintTwoSigns } from './twoSigns.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -320,6 +322,8 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'HRG-30') return paintHasanString(plot, part, position, take);
   if (id === 'HRG-31') return paintPaperFleet(plot, part, position, take);
   if (id === 'HRG-32') return paintCampCloth(plot, part, position, take);
+  if (id === 'HRG-33') return paintBlueCups(plot, part, position, take);
+  if (id === 'HRG-34') return paintTwoSigns(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

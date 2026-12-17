@@ -31,6 +31,24 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'pottery|jars',
+    [
+      'HRG-34',
+      'A little plate rests by the largest jar. A name is written in the white centre. It belongs to a girl and to the fig tree her mother planted.',
+      'Inside a box lid you recognise Bahij’s careful writing. On its other side someone has drawn a shoe. You turn the lid over in case the other one is there.',
+      'In the Marketplace, look at the jars in the pottery.',
+    ],
+  ],
+  [
+    'account-room|ledgers',
+    [
+      'HRG-33',
+      'There is a tiny blue cup beside each signature. A young clerk has tried to copy one. You can tell by the extra dot.',
+      'A green pencil lies open across the ledger. Two little bundles in the cook’s picture have a birthday each, a quarter of an hour apart.',
+      'In the Marketplace, look at the ledgers in the account room.',
+    ],
+  ],
+  [
     'weavers-court|red cloth',
     [
       'HRG-32',

@@ -163,3 +163,7 @@ A promise to a child adds 1,288 Arabic reading words and 262 model words. Both e
 ## Three pieces, five benches
 
 A debt that nobody wrote down adds 1,333 draft Arabic reading words and 257 model words. The first picture uses the little darn on the thinner middle piece. The blue lines at the beginning and end of each piece meet the yellow seams in the second picture. Return to the red cloth in the weavers’ court at Camp for the result.
+
+## The potter’s mark and the boy under the balcony
+
+Two Palace hearings bring the total to 34. Across four sittings there are 2,540 Arabic reading words, 60 passages with evidence questions and 48 notes containing 492 words before repeated material is removed. Twelve painted arrangements can also be read as descriptions. After either ending, come back to the ledgers in the Marketplace or the jars at the pottery. These are original drafts for language review.

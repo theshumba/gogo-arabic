@@ -234,6 +234,20 @@ export const docket = [
     'Both agree that there is one. They each think that the other is being generous.',
     () => import('./matters/HRG-32.js'),
   ],
+  [
+    'HRG-33',
+    'Palace',
+    'A debt that was written down twice',
+    'In two books and in two amounts.',
+    () => import('./matters/HRG-33.js'),
+  ],
+  [
+    'HRG-34',
+    'Palace',
+    'A shop with nearly the same name',
+    'One letter. It is the same street.',
+    () => import('./matters/HRG-34.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

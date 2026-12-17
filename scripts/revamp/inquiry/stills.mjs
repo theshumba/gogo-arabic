@@ -26,6 +26,8 @@ import { paintAppleGate } from '../../../src/revamp/inquiry/appleGate.js';
 import { paintHasanString } from '../../../src/revamp/inquiry/hasanString.js';
 import { paintPaperFleet } from '../../../src/revamp/inquiry/paperFleet.js';
 import { paintCampCloth } from '../../../src/revamp/inquiry/campCloth.js';
+import { paintBlueCups } from '../../../src/revamp/inquiry/blueCups.js';
+import { paintTwoSigns } from '../../../src/revamp/inquiry/twoSigns.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -311,6 +313,19 @@ for (let j = 0; j < 2; j++)
   for (let pos = 0; pos < 3; pos++)
     sheet('cloth-' + j + '-' + pos, 'Between the seams', ...size, (plot, _paste, _actor, take) =>
       paintCampCloth(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'cups-' + j + '-' + pos,
+      'The potter and his grandson',
+      ...size,
+      (plot, _paste, _actor, take) => paintBlueCups(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('signs-' + j + '-' + pos, 'Clay and figs', ...size, (plot, _paste, _actor, take) =>
+      paintTwoSigns(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

@@ -3,6 +3,97 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-34': [
+    {
+      title: 'The name under the cord',
+      clue: both(
+        'نُقْطَتَانِ فَوْقَ التَّاءِ. اِحْمِلِ الصُّنْدُوقَ إِلَى بَيْتِ التِّينِ وَدَعْهُ تَحْتَ الْكَرْمَةِ.',
+        'Two dots over the tāʾ. Take the box to the House of Figs and leave it under the vine.'
+      ),
+      action: 'Where does the outside label send Bahij?',
+      moves: ['بَيْتُ التِّينِ', 'دُكَّانُ الْوَرَقِ', 'بَيْتُ الطِّينِ'],
+      captions: [
+        'The box is under the vine in front of the figs on the left.',
+        'The box is by the stacks of paper in the middle.',
+        'The box is by the pottery jars on the right.',
+      ],
+      start: 2,
+      answer: 0,
+      retry:
+        'Look above the first letter of the fruit after ال. Two dots, with no tall upright. The vine shades the green awning.',
+      found: both(
+        'مَا حَسِبْنَاهُ عَصَا الطَّاءِ أَثَرُ الْخَيْطِ الْأَحْمَرِ.',
+        'What looked like the upright of a ṭāʾ was a mark left by the red cord.'
+      ),
+    },
+    {
+      title: 'What goes back?',
+      clue: both(
+        'الصُّنْدُوقُ يُرَدُّ إِلَى بَيْتِ الطِّينِ. ضَعْ فِي كُلِّ دَائِرَةٍ طَبَقًا وَهَيِّئِ الصُّنْدُوقَ لِلْعَوْدَةِ.',
+        'The box goes back to the House of Clay. Set a plate in each circle and get the box ready for the return journey.'
+      ),
+      action: 'How many dishes stay on the mat?',
+      moves: ['Three', 'All six', 'None'],
+      captions: [
+        'Three dishes in one row. The other three are in the box.',
+        'Both rows have green rims and white centres. The box stands empty.',
+        'Six faded circles. The dishes are stacked in the box.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'The slip inside the box is about the box itself. Look for two rows of three green rims on the mat.',
+      found: both(
+        'بَقِيَتِ الْأَطْبَاقُ السِّتَّةُ وَعَادَ الصُّنْدُوقُ فَارِغًا.',
+        'All six dishes stayed and the box went back empty.'
+      ),
+    },
+  ],
+  'HRG-33': [
+    {
+      title: 'Three in white',
+      clue: both(
+        'ضَعِ الْعُرْوَةَ عَنْ يَمِينِكَ وَابْحَثْ عَنْ نُقْطَتَيْنِ مُتَقَارِبَتَيْنِ مِنَ الْيَسَارِ وَثَالِثَةٍ أَبْعَدَ مِنْهُمَا.',
+        'Hold the handle to your right. Look for two dots close together on the left and a third further away.'
+      ),
+      action: 'Which rims did the potter’s grandson paint?',
+      moves: ['Pair on the right', 'Equal spaces', 'Pair on the left'],
+      captions: [
+        'The two nearest the handle are close together.',
+        'All three dots have the same space between them.',
+        'The two on the left almost touch. The third is a little way off.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Begin at the end furthest from the handle. The first two are almost touching.',
+      found: both(
+        'نَعْرِفُ أَقْدَاحَ الدَّارِ مِنْ أَثَرِ عُودٍ فِي يَدِ صَبِيٍّ.',
+        'We know the house cups by the mark of a stick in a boy’s hand.'
+      ),
+    },
+    {
+      title: 'Beside the green book',
+      clue: both(
+        'خُذْ مِنَ الثَّمَنِ مَا دُفِعَ إِلَى لَيْلَى مَرَّةً وَاحِدَةً وَضَعِ الْبَاقِيَ فِي الطَّبَقِ.',
+        'Take what Layla received off the price just once and put the balance on the tray.'
+      ),
+      action: 'How many dirhams can Masud count now?',
+      moves: ['Nine', 'Six', 'Twelve'],
+      captions: [
+        'The tray holds nine dirhams beside the book.',
+        'Six dirhams lie on the tray.',
+        'A full dozen lie on the tray.',
+      ],
+      start: 1,
+      answer: 0,
+      retry:
+        'There were twelve cups at a dirham each. Three went to Layla. Her aunt put the other three back in the purse.',
+      found: both(
+        'تُبَيِّنُ لَنَا السِّهَامُ كَيْفَ عَادَ إِلَى الْكِيسِ مَا خَرَجَ مِنْهُ.',
+        'The arrows show how the money that went out of the purse was replaced.'
+      ),
+    },
+  ],
   'HRG-32': [
     {
       title: 'The small darn',

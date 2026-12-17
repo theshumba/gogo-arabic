@@ -4854,4 +4854,10 @@ The twelfth Grade Five book brings Isam to the quay with a complaint on a single
 
 The lentil merchant and A town without a clock join the upper shelf in shorter editions. Across forty sittings there are 9,734 Arabic story words. Each sitting has one passage to restore and one question to answer from the text.
 
-Where the story stands, the local shelf has 96 books and 15 reading circles across 599 sittings with 302,776 draft Arabic story words. 13 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 633. The potter’s mark and the boy under the balcony
+
+Compare the white dots on three blue cups and work out who has already been paid. Then carry Bahij’s box between the House of Figs and the House of Clay. One letter changes where it goes.
+
+Naima’s green pencil shows the difference between paying a potter and replacing money borrowed from a purse. For Bahij, agreement in a verb tells him what must go back down the street.
+
+Where the story stands, two Palace hearings bring the total to 34. Across four sittings there are 2,540 Arabic reading words, 60 passages with evidence questions and 48 notes containing 492 words before repeated material is removed. Twelve painted arrangements can also be read as descriptions. After either ending, come back to the ledgers in the Marketplace or the jars at the pottery. These are original drafts for language review.
