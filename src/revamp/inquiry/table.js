@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'archive-gate|box of documents',
+    [
+      'HRG-39',
+      'The documents are still sealed. Beside them are two books held open by a long thread. A finger has been laid under the name Dunya found on the extra page.',
+      'The documents are still sealed. A piece of wood has been cut to fit the lid. Three hollows for three boxes. One more, empty, for the next interruption.',
+      'At the Library, look at the box of documents outside the archive.',
+    ],
+  ],
+  [
     'travellers-inn|low table',
     [
       'HRG-38',

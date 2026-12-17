@@ -3,6 +3,50 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-39': [
+    {
+      title: 'The ribbon left behind',
+      clue: both(
+        'ضَعْ شَرِيطَ الْحَرِيرِ أَمَامَ الْعُلْبَةِ الَّتِي فِي جَانِبِهَا رُقْعَةٌ مِنْ جِلْدٍ بُنِّيٍّ.',
+        'Lay the silk ribbon in front of the box with brown leather stitched onto its side.'
+      ),
+      action: 'Which box went to the binder’s with the paper?',
+      moves: ['Left', 'Middle', 'Right'],
+      captions: [
+        'The ribbon lies by the red box with an unbroken side.',
+        'The ribbon points to the blue box. A piece of leather is sewn onto the side.',
+        'The ribbon lies at the yellow box with its brass ring and plain side.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Each lid has a metal ring. Only one box needed Farid’s repair.',
+      found: both(
+        'رَدَّ جَلَالٌ عُلْبَةَ الشَّمْعِ وَمَا فِيهَا كُلَّهُ.',
+        'Jalal returned the box of wax with everything in it.'
+      ),
+    },
+    {
+      title: 'A place in the book',
+      clue: both(
+        'اِخْتَرْ مَا رَسَمَهُ جَلَالٌ فِي الْبُسْتَانِ لِيَكُونَ أَوَّلَ عَلَامَةٍ فِي كِتَابِ الْمَرَاكِبِ.',
+        'Pick the design Jalal drew in the orchard for the very first marker in the book of boats.'
+      ),
+      action: 'Which seal keeps both promises?',
+      moves: ['Palm', 'Sail and waves', 'Jar'],
+      captions: [
+        'A date palm rises from a line of earth.',
+        'A little sail and two waves, one light and one dark.',
+        'The round jar with a narrow neck.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'Jalal sketched the two colours of water. Dunya wants a marker for her father’s book.',
+      found: both(
+        'اِخْتَارَ جَلَالٌ الْخَاتَمَ وَأَخَذَتْ دُنْيَا الْعَلَامَةَ الْأُولَى.',
+        'Jalal chose the seal. Dunya received the first marker.'
+      ),
+    },
+  ],
   'HRG-38': [
     {
       title: 'At the door',

@@ -276,6 +276,13 @@ export const docket = [
     'The host has worn it all winter. She did write.',
     () => import('./matters/HRG-38.js'),
   ],
+  [
+    'HRG-39',
+    'Palace',
+    'The finder’s reward',
+    'He found it. He had also lost it.',
+    () => import('./matters/HRG-39.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

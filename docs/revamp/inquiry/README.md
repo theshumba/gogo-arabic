@@ -179,3 +179,7 @@ There are now 36 hearings and one longer investigation. This hearing has 1,323 A
 ## Two pieces of paper and the fourth button
 
 There are 38 Palace hearings. The newest pair has four sittings with 2,767 draft Arabic reading words and 455 words in 48 written lines. There are twelve painted arrangements and descriptions. The bridge at the delivery quay and the low table in the travellers’ inn each keep a different trace for both endings.
+
+## First on the steps
+
+The 39th Palace hearing has 1,425 draft Arabic reading words and 229 words in 24 notes. Six arrangements have descriptions. Look at the box of documents outside the Library archive afterwards to see what Dunya and Farid did. Both choices at each sitting lead back to that box.

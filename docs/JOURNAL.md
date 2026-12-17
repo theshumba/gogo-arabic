@@ -4910,4 +4910,8 @@ Follow an answer back to the question it belongs to. The journey takes a little 
 
 Hani carries the very same note both ways. A clipped corner makes it possible to tell what the owner of a boat actually agreed to. A fourth button sewn from brass sends a traveller in search of a letter of her name carved into olive wood.
 
-Where the story stands, there are 38 Palace hearings. The newest pair has four sittings with 2,767 draft Arabic reading words and 455 words in 48 written lines. There are twelve painted arrangements and descriptions. The bridge at the delivery quay and the low table in the travellers’ inn each keep a different trace for both endings.
+### 644. First on the steps
+
+Jalal found the wax box. He lost it too. Two children have been promised first place. See who gets to choose the seal and who takes the first bookmark home.
+
+Where the story stands, the 39th Palace hearing has 1,425 draft Arabic reading words and 229 words in 24 notes. Six arrangements have descriptions. Look at the box of documents outside the Library archive afterwards to see what Dunya and Farid did. Both choices at each sitting lead back to that box.
