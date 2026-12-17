@@ -1,0 +1,57 @@
+// Validate commitments without importing the Arabic episodes into the
+// keepsake. Each string records a choice index, never typed text.
+export const key = 'gogo-revamp:three-roads-v1';
+const alternatives = { 'ROA-TRD-2': [2, 7, 15, 22], 'ROA-TRD-1': [3, 11, 15, 17, 23] };
+const endings = { 'ROA-TRD-2': [2, 0, 1, 0], 'ROA-TRD-1': [1, 0, 1, 2] };
+export const ids = Object.keys(endings).reverse();
+const obj = (o) => !!o && typeof o === 'object' && !Array.isArray(o);
+const index = (n, max) => Number.isInteger(n) && n >= 0 && n <= max;
+export const ready = (o) => !!o?.facts?.boundManuscript;
+export const lastStep = 48;
+export const prefix = (id) => id.slice(0, -1);
+export function previous(id) {
+  return id.endsWith('1') ? null : prefix(id) + (Number(id.at(-1)) - 1);
+}
+export function after(id) {
+  const next = prefix(id) + (Number(id.at(-1)) + 1);
+  return ids.includes(next) ? next : null;
+}
+export function done(s, id) {
+  return ids.includes(id) && s.records[id]?.trail.length === endings[id].length;
+}
+export function canOpen(s, id) {
+  if (!ids.includes(id)) return false;
+  const prior = previous(id);
+  return !prior || done(s, prior);
+}
+export function expected(at) {
+  return Math.floor(at / 8) * 4 + Math.max(0, Math.min(4, (at % 8) - 3));
+}
+export function isRoads(s) {
+  if (
+    !obj(s) ||
+    s.v !== 1 ||
+    Object.keys(s).length !== 3 ||
+    !ids.includes(s.active) ||
+    !obj(s.records)
+  )
+    return false;
+  for (const [id, r] of Object.entries(s.records)) {
+    if (!ids.includes(id) || !obj(r) || Object.keys(r).length !== 3 || !index(r.at, lastStep))
+      return false;
+    if (typeof r.picks !== 'string' || r.picks.length !== expected(r.at) || /[^01]/u.test(r.picks))
+      return false;
+    if ([...r.picks].some((c, i) => c === '1' && !alternatives[id]?.includes(i))) return false;
+    if (
+      !Array.isArray(r.trail) ||
+      r.trail.length > endings[id].length ||
+      (r.trail.length && r.at !== lastStep)
+    )
+      return false;
+    if (![...r.trail].every((k, i) => k === endings[id][i])) return false;
+  }
+  return canOpen(s, s.active) && Object.keys(s.records).every((id) => canOpen(s, id));
+}
+export const roadsCount = (s) => (isRoads(s) ? ids.filter((id) => done(s, id)).length : 0);
+export const empty = () => ({ v: 1, active: ids[0], records: {} });
+export const blank = () => ({ at: 0, picks: '', trail: [] });

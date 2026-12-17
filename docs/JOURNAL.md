@@ -4400,4 +4400,8 @@ Source a96498b3 passed 1,075 checks. The Pages build ec646e87 opened 20 activiti
 
 Badriya keeps the cup while the market changes around her in The measure. For the seventh reading circle, Naim has promised to wait on a bridge. Isa passes unseen in the boat below. Can a promise hold if the other person never heard it?
 
-Where the story stands, the local shelf has 83 books and 7 reading circles across 371 sittings with 158,011 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still ec646e87. Language review and measured study time are open.
+### 546. Bread for two
+
+Three roads opens after the manuscript is bound. Return to Fatima’s bakery and choose a price that you can say aloud. Let Hassan answer you. At the order desk, sort two names and the knot tied for Sanaa. The small tasks sit inside the story. A chapter keeps your choices through a journey copy, leaving the text you typed behind.
+
+Where the story stands, two of eighteen chapters on these roads are here. The first pair has 48 replies and twelve table tasks. The harbour now counts the common reading in both chapters and one model note per scene in new releases. Neither duration nor recording coverage follows from this count. The public game is still ec646e87.

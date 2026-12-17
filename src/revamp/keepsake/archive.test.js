@@ -293,6 +293,31 @@ it('resumes the bound page in the writing room without retaining any personal pr
   }
 });
 
+it('takes the saved decisions along each road but leaves personal writing behind', async () => {
+  const { o, storage, f } = fixture();
+  const k = key('three-roads-v1');
+  const before = snapshot(o, storage);
+  const id = 'ROA-TRD-1';
+  const valid = { v: 1, active: id, records: { [id]: { at: 8, picks: '0001', trail: [] } } };
+  storage.setItem(k, JSON.stringify(valid));
+  const saved = await decode(await encode(snapshot(o, storage)));
+  restore(before, saved, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(saved, before, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(valid);
+  wipeSave(vi.fn(), storage);
+  expect(f.has(k)).toBe(false);
+  for (const data of [
+    { ...valid, active: 'ROA-TRD-7' },
+    { ...valid, records: { [id]: { ...valid.records[id], picks: '1001' } } },
+    { ...valid, records: { [id]: { ...valid.records[id], trail: [1] } } },
+    { ...valid, records: { [id]: { ...valid.records[id], draft: 'private' } } },
+  ]) {
+    storage.setItem(k, JSON.stringify(data));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+});
+
 it('carries only the pupils’ desk and stamps on the exercise sheets', async () => {
   const { o, storage, f } = fixture();
   const k = key('hands-v1');

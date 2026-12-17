@@ -1,7 +1,12 @@
+import { ids as roadIds } from '../threeRoads/archive.js';
+import { episodes as roadStops } from '../threeRoads/sites.js';
 import { eveningInvitations } from './rooftops.js';
 // Optional side trips. Story actions always have first refusal on the same object.
 export const stops = [
   ...eveningInvitations,
+  ...roadStops
+    .filter((e) => roadIds.includes(e.id))
+    .map((e) => [e.place, e.object, 'threeRoads', e.action, e.id]),
   ['downstairs', 'shelf', 'reading', 'Open the reading room'],
   ['date-store', 'storage jars', 'reading', 'Ask about the ladder'],
   ['courier-desk', 'paper', 'reading', 'Read the messages'],

@@ -54,6 +54,16 @@ export async function countDrafts(root) {
       }
     }
   }
+  if (present('threeRoads/stories/index')) {
+    const { stories } = await get('threeRoads/stories/index');
+    const { read, model } = group('Three roads');
+    for (const story of stories)
+      for (const part of story.parts) {
+        for (const [ar] of part.document) read(ar);
+        for (const turn of part.talk) read(turn.ar);
+        model(part.line[0]);
+      }
+  }
   if (present('hands/questions')) {
     const { questions } = await get('hands/questions');
     const { lessons } = await get('hands/lessons');

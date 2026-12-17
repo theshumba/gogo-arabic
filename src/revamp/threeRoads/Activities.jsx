@@ -1,0 +1,270 @@
+import { useState, useLayoutEffect, useRef } from 'react';
+import { mix } from '../study/text.js';
+import { tiles, plainWords, comparison } from '../mumsRoad/script.js';
+import { Action, Pair, Arabic } from '../mumsRoad/Line.jsx';
+import { match } from './route.js';
+
+export function Compose({ part, save }) {
+  const [type, switchInput] = useState(false),
+    [draft, edit] = useState(''),
+    [picks, put] = useState([]);
+  const [tip, say] = useState(''),
+    [model, show] = useState(true);
+  const [ar, en] = part.line;
+  const cards = tiles(ar),
+    word = plainWords(ar),
+    text = type ? draft : picks.map((i) => word[i]).join(' ');
+  function check(e) {
+    e.preventDefault();
+    const at = comparison(text, ar);
+    if (at === -1) save(text);
+    else
+      say(
+        at >= word.length
+          ? 'There’s an extra word at the end.'
+          : 'Compare word ' + (at + 1) + ' with the slip. Short marks can be left out.'
+      );
+  }
+  return (
+    <form className="mr-stack" onSubmit={check}>
+      <p>{en}</p>
+      {model && (
+        <div className="mr-strip" data-model>
+          <Arabic text={ar} instant />
+        </div>
+      )}
+      <div className="mr-row">
+        <Action onClick={() => show(!model)}>{model ? 'Cover the line' : 'See the line'}</Action>
+        <Action
+          data-type
+          onClick={() => {
+            switchInput(!type);
+            say('');
+          }}
+        >
+          {type ? 'Use tiles' : 'Type in Arabic'}
+        </Action>
+      </div>
+      {type ? (
+        <label>
+          Copy the slip. Vowel marks are optional.
+          <textarea
+            aria-label="Your Arabic line"
+            rows={3}
+            lang="ar"
+            dir="rtl"
+            maxLength={450}
+            spellCheck={false}
+            autoComplete="off"
+            value={draft}
+            onChange={(e) => {
+              say('');
+              edit(e.target.value);
+            }}
+          />
+        </label>
+      ) : (
+        <>
+          <div className="mr-inset">
+            <small>
+              {picks.length} of {word.length} · Pick the words in the same order as the slip.
+            </small>
+            {text && <Arabic text={text} instant />}
+          </div>
+          <div className="mr-row" dir="rtl">
+            {cards.map(({ word: w, i }, j) => (
+              <Action
+                key={i}
+                first={!j}
+                data-tile={i}
+                disabled={picks.includes(i)}
+                onClick={() => {
+                  say('');
+                  put([...picks, i]);
+                }}
+              >
+                <bdi lang="ar" dir="rtl">
+                  {w}
+                </bdi>
+              </Action>
+            ))}
+          </div>
+        </>
+      )}
+      <div role="status">{tip}</div>
+      <div className="mr-row">
+        {!type && (
+          <Action
+            disabled={!picks.length}
+            onClick={() => {
+              say('');
+              put(picks.slice(0, -1));
+            }}
+          >
+            Lift last word
+          </Action>
+        )}
+        <Action primary type="submit" data-send>
+          Keep the line
+        </Action>
+      </div>
+    </form>
+  );
+}
+function Quantity({ count, total, icon }) {
+  return (
+    <div aria-hidden="true" className={'tr-count tr-' + icon}>
+      {Array.from({ length: total }, (_, i) => (
+        <i key={i} className={count > i ? 'tr-selected' : ''} />
+      ))}
+    </div>
+  );
+}
+export function HandsOn({ job, finish, help, toggle }) {
+  const counter = job.kind === 'count',
+    order = job.kind === 'order';
+  const [picked, mark] = useState(counter ? 0 : []),
+    [feedback, miss] = useState('');
+  const n = counter ? picked : picked.length;
+  function change(v) {
+    miss('');
+    if (counter) {
+      mark(v);
+      return;
+    }
+    if (picked.includes(v)) {
+      mark(picked.filter((p) => p !== v));
+      return;
+    }
+    mark([...picked, v]);
+  }
+  const options = job.options
+    ? mix(
+        job.options.map((_, i) => i),
+        job.title
+      )
+    : [];
+  const tray = useRef(null);
+  useLayoutEffect(() => {
+    const first = tray.current.querySelector('[data-nav-first]');
+    first?.focus({ preventScroll: true });
+    tray.current.scrollIntoView({ block: 'nearest' });
+  }, []);
+  function check() {
+    if (!match(job, picked)) {
+      miss(job.miss);
+      return;
+    }
+    finish(picked);
+  }
+  return (
+    <div ref={tray} className="mr-inset">
+      <strong>{job.title}</strong>
+      <p>{job.ask}</p>
+      <Action aria-pressed={help} onClick={toggle}>
+        {help ? 'Fold meaning' : 'Show meaning'}
+      </Action>
+      {counter ? (
+        <div className="tr-pair">
+          {[job.left, job.right].map((label, k) => (
+            <div key={label[0]}>
+              <Pair row={label} help={help} />
+              <Quantity count={k ? job.total - n : n} total={job.total} icon={job.symbol} />
+              <b>{k ? job.total - n : n}</b>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <>
+          {order && (
+            <div className="tr-notice" data-picked dir="rtl">
+              {n > 0 ? (
+                <Arabic text={picked.map((i) => job.options[i][0]).join(' ')} instant />
+              ) : (
+                '…'
+              )}
+            </div>
+          )}
+          <div className="tr-pair">
+            {options.map((i, j) => (
+              <Action
+                key={i}
+                data-tool={i}
+                first={j === 0}
+                aria-pressed={picked.includes(i)}
+                onClick={() => change(i)}
+              >
+                <Pair row={job.options[i]} help={help} />
+              </Action>
+            ))}
+          </div>
+          {job.symbol === 'coin' && (
+            <div>Counted · {picked.reduce((sum, i) => sum + job.options[i][2], 0)} dirhams</div>
+          )}
+        </>
+      )}
+      {feedback && <p role="status">{feedback}</p>}
+      <div className="mr-row">
+        {counter && (
+          <>
+            <Action disabled={!n} data-less onClick={() => change(n - 1)}>
+              Return one
+            </Action>
+            <Action disabled={n === job.total} first data-more onClick={() => change(n + 1)}>
+              Move one left
+            </Action>
+          </>
+        )}
+        <Action primary data-proof onClick={check}>
+          Check
+        </Action>
+        <Action
+          onClick={() => {
+            miss('');
+            mark(counter ? 0 : []);
+          }}
+        >
+          Start again
+        </Action>
+      </div>
+    </div>
+  );
+}
+export function Choices({ question, help, answer, final }) {
+  const [mistake, tell] = useState('');
+  const options = final
+    ? question.choices.map(([text, say, effect], i) => ({
+        text,
+        say,
+        effect,
+        good: i === question.right,
+      }))
+    : question.options;
+  return (
+    <>
+      <div className="mr-stack">
+        {mix(
+          options.map((_, i) => i),
+          question.ar
+        ).map((i, n) => {
+          const o = options[i];
+          return (
+            <Action
+              key={i}
+              data-option={i}
+              first={!n}
+              onClick={() => (o.good ? answer(i) : tell(o.effect))}
+            >
+              <Pair row={[o.text, o.say]} help={help} />
+            </Action>
+          );
+        })}
+      </div>
+      {mistake && (
+        <div className="mr-strip" role="status">
+          {mistake}
+        </div>
+      )}
+    </>
+  );
+}
