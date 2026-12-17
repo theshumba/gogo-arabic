@@ -5,7 +5,8 @@ import { useSettings } from '../shell/settings.js';
 import { sceneState, targets } from './actions.js';
 import { paint as oasis } from './art/oasis.js';
 
-const render = [oasis];
+import { paint as library } from './art/library.js';
+const render = [oasis, library];
 function getKit() {
   try {
     const p = readCharacter();

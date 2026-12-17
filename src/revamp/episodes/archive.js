@@ -10,6 +10,13 @@ export const choices = {
   'STO-OAS-5': '2111311111121',
   'STO-OAS-6': '2111223111211',
   'MAS-OAS': '211111112111111211',
+  'STO-LIB-1': '1211131111311',
+  'STO-LIB-2': '2111111123211',
+  'STO-LIB-3': '2112112132111',
+  'STO-LIB-4': '2113111121211',
+  'STO-LIB-5': '1112211131211',
+  'STO-LIB-6': '2111121131111',
+  'MAS-LIB': '211111111112112111',
 };
 export const ids = Object.keys(choices);
 export const empty = () => ({ v: 1, active: ids[0], records: {} });
@@ -25,6 +32,13 @@ export const limits = {
   'STO-OAS-5': { 6: 3 },
   'STO-OAS-6': { 5: 2 },
   'MAS-OAS': { 6: 1 },
+  'STO-LIB-1': { 4: 5 },
+  'STO-LIB-2': { 4: 4 },
+  'STO-LIB-3': { 6: 1 },
+  'STO-LIB-4': { 4: 1 },
+  'STO-LIB-5': { 6: 4 },
+  'STO-LIB-6': { 6: 3, 9: 3 },
+  'MAS-LIB': { 8: 3 },
 };
 export function isEpisodes(s) {
   if (
@@ -47,6 +61,8 @@ export function isEpisodes(s) {
       r.route[6] !== '2' &&
       r.route[6] !== r.route[5]
     )
+      return false;
+    if (id === 'STO-LIB-6' && r.route.length === 9 && r.route[8] !== '2' && r.stage !== 0)
       return false;
     const max = limits[id]?.[r.route.length] ?? 0;
     if (!Number.isInteger(r.stage) || r.stage < 0 || r.stage > max) return false;

@@ -76,3 +76,12 @@
     margin-block: 3px 0;
   }
 }
+.ep-panel [data-work] button {
+  min-width: min(100%, 48px);
+}
+.ep-panel [data-marks] button {
+  min-width: min(100%, 78px);
+}
+.ep-panel [data-marks] button [lang='ar'] {
+  font-size: calc(34px * var(--text-scale));
+}

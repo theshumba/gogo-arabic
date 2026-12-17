@@ -170,14 +170,14 @@ try {
           : action.choose && second
             ? 1
             : action.next;
-        if (!stage && action.miss) {
+        if ((!stage || action.echo) && action.miss) {
           await tap('item', (correct + 1) % action.items.length);
           await pick('miss').waitFor();
         }
         if (!stage && action.cover) await tap('hide');
         if (!stage || (action.mask && stage === 15)) await shot(id + '-work-' + at + '-' + stage);
         await tap(spots[correct] && !second ? 'spot' : 'item', correct);
-        if (action.mask && stage === 3) {
+        if ((action.mask && stage === 3) || (id === 'STO-LIB-5' && stage === 1)) {
           const before = await save();
           await enter(id);
           assert.deepEqual(await save(), before);
@@ -205,6 +205,10 @@ try {
         const valid = answers.flatMap((a, i) => (a.ok ? [i] : []));
         const i = valid[middle ? Math.floor(valid.length / 2) : second ? valid.length - 1 : 0],
           bad = answers.findIndex((a) => !a.ok);
+        if (turn.from != null) {
+          const ar = await p.locator('.ep-panel [data-line]').textContent();
+          assert.equal(ar.trim(), turn.text[0]);
+        }
         if ((await pick('flip').count()) && !second) {
           await tap('flip');
           await tap('flip');

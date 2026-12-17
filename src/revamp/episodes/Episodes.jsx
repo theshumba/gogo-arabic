@@ -174,7 +174,11 @@ function Room({ opening: o, entry, onSection, onClose }) {
     if (list || view || receipt || s !== head.current) return;
     const data = step(s, action, value, o);
     if (data === s) {
-      tell(action === 'talk' ? p.answers[value].effect : p.action?.miss || 'Try a different one.');
+      tell(
+        action === 'talk'
+          ? p.answers[value].effect
+          : p.action?.echo?.[value] || p.action?.miss || 'Try a different one.'
+      );
       return;
     }
     change(data);
@@ -182,7 +186,7 @@ function Room({ opening: o, entry, onSection, onClose }) {
     if (action !== 'item' && action !== 'talk') flip(false);
     if (action === 'talk') hold({ before: p, i: value });
   }
-  const focusKey = [id, at, p.stage, list, review, !!receipt, second].join('-');
+  const focusKey = [id, at, list, review, !!receipt, second].join('-');
   useNavKeys(shell, {
     onBack: back,
     onKey: (e) => {
@@ -210,6 +214,9 @@ function Room({ opening: o, entry, onSection, onClose }) {
       paper.current.querySelector('[data-nav]:enabled');
     b?.focus({ preventScroll: true });
   }, [focusKey, p.stage]);
+  useLayoutEffect(() => {
+    if (problem) paper.current?.querySelector('[data-miss]')?.scrollIntoView({ block: 'nearest' });
+  }, [problem]);
   return (
     <div
       role="dialog"

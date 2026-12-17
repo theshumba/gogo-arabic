@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { stories } from '../../../src/revamp/episodes/stories/index.js';
-import { ids, choices } from '../../../src/revamp/episodes/archive.js';
+import { turnFor } from '../../../src/revamp/episodes/text.js';
+import { taskFor } from '../../../src/revamp/episodes/actions.js';
+import { ids, choices, limits } from '../../../src/revamp/episodes/archive.js';
 import { checkHarakat, checkMechanical, checkVerses, readQuran } from '../check-arabic.mjs';
 const source = readFileSync(process.argv[2], 'utf8')
   .trim()
@@ -59,6 +61,59 @@ for (const s of stories) {
       else assert(!miss);
     }
   }
+  const switches = new Set();
+  for (const [i, base] of s.turns.entries()) {
+    const keys = new Set();
+    for (const alt of base.variations ?? []) {
+      assert.equal(base.kind, alt.kind);
+      assert.equal(base.answers.filter((a) => a.ok).length, alt.answers.filter((a) => a.ok).length);
+      assert(!keys.has(alt.which));
+      assert.equal(alt.from, base.variations[0].from);
+      keys.add(alt.which);
+      switches.add(alt.from);
+      count(...alt.text);
+      let miss = false;
+      for (const a of alt.answers) {
+        assert(a.effect);
+        count(...a.text);
+        if (!a.ok) miss = true;
+        else assert(!miss);
+      }
+    }
+    const max = limits[id]?.[i];
+    if (!max) continue;
+    for (const option of ['0', '1', '2', '3']) {
+      const route = choices[id]
+        .slice(0, i)
+        .split('')
+        .map((c) => Math.min(Number(c) - 1, Number(option)))
+        .join('');
+      for (let stage = 0; stage <= max; stage++) {
+        const t = taskFor(id, i, route, stage);
+        if (!t) continue;
+        for (const pair of [t.prompt, ...t.items, ...(t.echo ?? [])])
+          if (pair?.[0]) count(pair[0], pair[1] || 'mark');
+      }
+    }
+  }
+  if (switches.size) {
+    let routes = ['0'.repeat(s.turns.length)];
+    for (const i of switches)
+      routes = routes.flatMap((r) =>
+        Array.from({ length: Number(choices[id][i]) }, (_, k) => r.slice(0, i) + k + r.slice(i + 1))
+      );
+    for (const route of routes.slice(1)) {
+      seen.clear();
+      const totals = { talk: 0, paper: 0, line: 0 };
+      for (const i of s.turns.keys()) {
+        const t = turnFor(s, i, route);
+        totals[t.kind] += count(...t.text);
+      }
+      talk = Math.min(talk, totals.talk);
+      read = Math.min(read, totals.paper);
+      wrote = Math.min(wrote, totals.line);
+    }
+  }
   for (const [ar, tr, en] of s.words) {
     assert(tr);
     count(ar, en);
@@ -76,7 +131,8 @@ for (const s of stories) {
   write += wrote;
   replies += turns;
 }
-assert.deepEqual(checkMechanical(texts), []);
-for (const [field, list] of Object.entries(checkHarakat(texts))) assert.deepEqual(list, [], field);
-const soft = checkVerses(texts, readQuran()).unreferenced;
+const all = [...new Map(texts.map((e) => [e.text, e])).values()];
+assert.deepEqual(checkMechanical(all), []);
+for (const [field, list] of Object.entries(checkHarakat(all))) assert.deepEqual(list, [], field);
+const soft = checkVerses(all, readQuran()).unreferenced;
 console.log({ caption, page, write, replies, soft });

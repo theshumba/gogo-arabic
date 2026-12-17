@@ -23,3 +23,21 @@ The source is RETURN List 1, the first delivery and the Oasis notes. All added A
 Seven stories include 1,873 words of Arabic dialogue in captions, 365 more on reading slips, 75 replies and 43 words across the seven written notes. Counts exclude answers and repeated sentences within a story. The English glosses and word help are separate.
 
 For a local count, pass the path to RETURN’s `11-List-1-story.tsv` to `scripts/revamp/episodes/audit.mjs`. The script checks story identity, authored words and language flags. `stills.mjs` takes a gallery directory via `GOGO_ESTATE_PROOF` and a zero-based world in `GOGO_STORY`. `play.mjs` uses only a quiet disposable Firefox page on the local game server.
+
+## Library
+
+The six districts and final study draw on RETURN 03 and List 1. This is a second way to tell the lost book episode. It recognises Nadim’s earlier arrangement and Huda’s filing without disturbing either. STO-LIB-3 counts once across the two places.
+
+| Story | Where to find it | What changes |
+| --- | --- | --- |
+| STO-LIB-1 | Tea table | Carry five words over a step. What Adil says depends on who heard Mazin’s letter. Choose what he seals. |
+| STO-LIB-2 | Rafiq’s table | Sew the four loose leaves onto five numbered pages. Investigate a tenth sheet that will not fit. |
+| STO-LIB-3 | Catalogue cabinet | Read with Dima or follow Basil. Choose a mark, point to the reason and tell Huda whose house it is. |
+| STO-LIB-4 | Practice board | Restore Hamid’s dots. Ink and news draw separate replies from the hungry watch. |
+| STO-LIB-5 | Star chart | Rebuild the night with a gap for sleep. The blank moves according to who nodded off. Decide what to sign. |
+| STO-LIB-6 | Box of documents | Sort three reports. Claim to have seen the flood and Latif asks you to mark its depth on the wall. |
+| MAS-LIB | Scholar’s study | Reconstruct the letter with three objects on Ilyas’s step. Try moving the dots to see six other readings. |
+
+The Library adds at least 1,943 Arabic words in captions, 368 on reading slips, 75 replies and 47 words of writing. The count takes the shortest route for each measure. No extra words are counted for puzzles, alternate replies or corrections. These are original drafts in text. No new recording or measured hours.
+
+A line such as `^3:1` in a script gives a different version of the last conversation turn for someone who took reply 1 at turn 3. Both numbers start at zero. The number of accepted answers stays fixed across variations. The same route recovers both the next conversation and its rereading.

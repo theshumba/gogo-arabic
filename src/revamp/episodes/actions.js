@@ -23,7 +23,9 @@ const quoted = [
   ['ثَمَنُ الْعَسَلِ خَمْسَةُ دَرَاهِمَ.', 'Honey is five dirhams.'],
   ['ثَمَنُ الْقُمَاشِ أَرْبَعَةُ دَرَاهِمَ.', 'Cloth is four dirhams.'],
 ];
+import * as library from './library.js';
 export function taskFor(id, n, route, stage) {
+  if (id.includes('-LIB')) return library.taskFor(id, n, route, stage);
   if (id === dates && n === 3) {
     const total = num(stage);
     return {
@@ -131,6 +133,7 @@ export function placeItem(task, stage, i) {
 export function sceneState(story, route, at, stage, swapped = false) {
   const { id, i } = story;
   const s = { id, i, at };
+  if (id.includes('-LIB')) return library.scene(s, route, stage);
   if (id === bread) {
     s.flip = at >= 2 !== swapped;
     if (at >= 8) s.x = [160, 83, 232][route[7]];
@@ -161,6 +164,7 @@ export function sceneState(story, route, at, stage, swapped = false) {
 const rect = (x, y, w = 52, h = 48) => [x - w / 2, y - h / 2, w, h];
 const trays = (x, dx, y) => [rect(x, y, 70, 49), rect(x + dx, y, 70, 49)];
 export function targets(id, at, s, task) {
+  if (id.includes('-LIB')) return library.targets(s, task, rect);
   if (task && !task.ready) {
     if (task.mask)
       return Array.from({ length: 8 }, (_, i) => [17 + (i >> 2) * 167 + (i % 4) * 29, 91, 29, 54]);
@@ -182,6 +186,7 @@ export function targets(id, at, s, task) {
   return [];
 }
 export function interpret(id, n, route, stage, index, answer) {
+  if (id.includes('-LIB')) return library.interpret(id, n, route, index, answer);
   if (id === bread && n === 9 && index === 0)
     return {
       ...answer,

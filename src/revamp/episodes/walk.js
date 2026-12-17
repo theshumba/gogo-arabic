@@ -3,6 +3,7 @@ import { comparison } from '../mumsRoad/script.js';
 import { key, blank, empty, ready, done, ids, isEpisodes } from './archive.js';
 import { site } from './locations.js';
 import { taskFor, placeItem, interpret } from './actions.js';
+import { turnFor } from './text.js';
 import { books } from './stories/index.js';
 
 export function available(o, s, id) {
@@ -51,7 +52,7 @@ export function page(s, review = null) {
     record = s.records[id] ?? blank(),
     route = record.route;
   const at = review ?? route.length;
-  const turn = story.turns[at];
+  const turn = turnFor(story, at, route);
   const stage = review == null ? record.stage : 0;
   const action = taskFor(id, at, route, stage);
   const answers = turn?.answers.map((a, i) => interpret(id, at, route, stage, i, a));

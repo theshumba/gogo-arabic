@@ -53,6 +53,45 @@ export function memories(s, o) {
           ? 'At Fatima’s counter in your story, you took water first. Watch the stranger.'
           : '',
       ].filter(Boolean);
+    case 'STO-LIB-1':
+      return [
+        route('MAS-OAS')[0] ? 'Nabil tucked a note for Huda into your empty basket.' : '',
+      ].filter(Boolean);
+    case 'STO-LIB-2':
+      return [
+        f.camelFiled
+          ? 'You already know what became of the book at home. Look for the other half of its slip.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-LIB-3':
+      return [
+        f.camelFiled
+          ? 'Huda has already changed the entry on your road. This story leaves the first meeting with Nadim open for another telling.'
+          : '',
+        f.camelPartners ? 'Nadim promised to read what you bring him.' : '',
+      ].filter(Boolean);
+    case 'STO-LIB-4':
+      return [
+        route('STO-LIB-3')[8] === '0' ? 'Nadim has turned his stand a little closer to Basil.' : '',
+      ].filter(Boolean);
+    case 'STO-LIB-5':
+      return [
+        route('STO-LIB-4')[0]
+          ? 'Hamid sent a basket up to the hungry watch. You found a place here carrying supper.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-LIB-6':
+      return [
+        route('STO-LIB-5')[0]
+          ? 'There is a fresh watch record on the desk. Latif has his finger on one hour.'
+          : '',
+      ].filter(Boolean);
+    case 'MAS-LIB':
+      return [
+        route('STO-LIB-4')[0]
+          ? 'A pupil’s missing dots sent you up to the roof. Here the same three shapes belong to a much older letter.'
+          : '',
+      ].filter(Boolean);
     default:
       return [];
   }

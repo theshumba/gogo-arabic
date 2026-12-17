@@ -14,6 +14,39 @@ const worlds = [
       ['caravan-road', "Nabil's desk", 'The stranger at the stones', 'Bring a stranger breakfast'],
     ],
   ],
+  [
+    'LIB',
+    'Library',
+    [
+      ['tea-room', 'tea table', 'Two rooms', 'Read Mazin’s note aloud'],
+      [
+        'binders-yard',
+        "Rafiq's table",
+        'The leaf that does not belong',
+        'Sew up Rafiq’s practice book',
+      ],
+      [
+        'catalogue-hall',
+        'card cabinet',
+        'The lost book called Sentences',
+        'Read the back of a card',
+      ],
+      ['script-court', 'practice board', 'Bread, ink or news', 'Prepare the night watch’s supper'],
+      ['observatory-roof', 'star chart', 'The hour I slept', 'Share the watch with Lamis'],
+      [
+        'archive-gate',
+        'box of documents',
+        'Three camels and a flood',
+        'Weigh the source of the flood story',
+      ],
+      [
+        'archive-gate',
+        "the scholar's study",
+        'One shape, three times',
+        'Help Ilyas restore an old letter',
+      ],
+    ],
+  ],
 ];
 export const locations = worlds.flatMap(([code, world, rows], chapter) =>
   rows.map(([place, object, title, label], i) => ({
