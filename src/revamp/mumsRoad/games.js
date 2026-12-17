@@ -1,6 +1,8 @@
 // Optional, replayable kitchen activities. No timers, microphone, score or new save.
 // The feedback is part of each scene, including recoverable outcomes.
+import { libraryGames } from './games/library.js';
 export const games = {
+  ...libraryGames,
   'MUM-OAS-1': {
     title: 'Set the step for Khadija',
     intro:

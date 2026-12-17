@@ -1,6 +1,7 @@
 // Only runs in fresh muted Firefox contexts against a local server. The
 // trial journey, end-of-story facts and writing room's final commission
 // are fixtures. Mum's kitchen starts with no record.
+import { rehearsal } from './rounds.mjs';
 import assert from 'node:assert/strict';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -138,7 +139,13 @@ try {
     const game = games[w.id];
     if (game) {
       await choose('stage');
-      if (game.kind === 'echo') {
+      const sequence = rehearsal(game);
+      if (sequence) {
+        await p.setViewportSize(game.kind === 'tally' ? small : phone);
+        await shot(w.id + '-table');
+        for (const [k, v] of sequence) await choose(k, v);
+        await p.setViewportSize(desktop);
+      } else if (game.kind === 'echo') {
         for (const [, row] of game.rounds) {
           for (const i of row) await choose('echo', i);
           await choose('echo-test');

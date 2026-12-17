@@ -1,4 +1,5 @@
 import { useState, useRef, useLayoutEffect } from 'react';
+import { roundCount, Workshop } from './Exercises.jsx';
 import { Action, Pair, Arabic } from './Line.jsx';
 import { games, checkLayout, listen } from './games.js';
 
@@ -122,7 +123,8 @@ export function TableGame({ story, help, explain, home, Form, draw }) {
     el.querySelector('strong')?.scrollIntoView?.({ block: 'nearest' });
   }, [at]);
   const go = () => set(at + 1);
-  const done = at === (game.rounds?.length ?? game.positions?.length ?? 1);
+  const [marks, put] = useState(game.initial);
+  const done = at === roundCount(game);
   return (
     <section className="mr-stack" ref={section}>
       <strong>{game.title}</strong>
@@ -135,14 +137,23 @@ export function TableGame({ story, help, explain, home, Form, draw }) {
             </Action>
           )}
           {game.kind === 'letter' && <Pair row={story.board.at(-1).slice(2)} help={help} />}
-          <Action data-replay first={!game.draw} onClick={() => set(0)}>
+          <Action
+            data-replay
+            first={!game.draw}
+            onClick={() => {
+              put(game.initial);
+              set(0);
+            }}
+          >
             Play again
           </Action>
         </div>
       ) : (
         <>
           <p>{game.intro}</p>
-          {game.kind === 'arrange' ? (
+          {['repair', 'relay', 'tally'].includes(game.kind) ? (
+            <Workshop key={at} {...{ game, help, go, at, marks, put }} />
+          ) : game.kind === 'arrange' ? (
             <Arrange game={game} help={help} finish={go} />
           ) : game.kind === 'echo' ? (
             <Echo key={at} {...{ help, game, at, go }} />

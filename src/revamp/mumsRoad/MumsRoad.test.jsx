@@ -1,3 +1,4 @@
+import { rehearsal } from '../../../scripts/revamp/mumsRoad/rounds.mjs';
 import { it, expect, vi, afterEach, beforeEach } from 'vitest';
 import { render, screen, fireEvent, cleanup } from '@testing-library/react';
 import { writeSettings, reloadSettings } from '../shell/settings.js';
@@ -139,7 +140,18 @@ it.each(Object.keys(games))(
     localStorage.setItem(key, JSON.stringify(state));
     open({ entry: id });
     tap(game.title);
-    if (game.kind === 'echo') {
+    const sequence = rehearsal(game);
+    if (sequence) {
+      if (game.kind === 'relay') {
+        at('hand', (game.rounds[0][1] + 1) % game.hands.length);
+        at('route', 0);
+      }
+      at('send', 0);
+      expect(screen.getByRole('status')).toBeTruthy();
+      for (const [k, v] of sequence) at(k, v);
+      tap('Play again');
+      for (const [k, v] of sequence) at(k, v);
+    } else if (game.kind === 'echo') {
       for (const [, row] of game.rounds) {
         for (const i of row) at('echo', (i + 1) % game.pieces.length);
         tap('Give my turn');

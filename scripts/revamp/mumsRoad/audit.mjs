@@ -62,13 +62,36 @@ for (const s of stories) {
   const game = games[id];
   if (game) {
     add(id, ...game.ending);
-    for (const p of game.pieces ?? []) {
-      if (game.kind === 'arrange') for (const r of p) add(id, ...r);
-      else add(id, ...p);
-    }
-    for (const [cue, sequence] of game.rounds ?? []) {
-      add(id, ...cue);
-      for (const index of sequence) assert(game.pieces[index]);
+    if (game.kind === 'repair') {
+      for (const r of [...game.switches, ...game.options.filter(Boolean), ...(game.proof || [])])
+        add(id, ...r);
+      for (const [cue, target, hint, proof] of game.puzzles) {
+        add(id, ...cue);
+        assert(game.options[target] && hint);
+        if (game.proof) assert(game.proof[proof]);
+      }
+    } else if (game.kind === 'relay') {
+      for (const r of [...game.hands, ...game.routes]) add(id, ...r);
+      for (const [cue, h, r, a, b, ar, en] of game.rounds) {
+        add(id, ...cue);
+        add(id, ar, en);
+        assert(game.hands[h] && game.routes[r] && a && b);
+      }
+    } else if (game.kind === 'tally') {
+      for (const r of [...game.heads, ...game.less, ...game.more]) add(id, ...r);
+      for (const [cue, from, to] of game.pieces) {
+        add(id, ...cue);
+        assert([...from, ...to].every((n) => Number.isInteger(n) && n >= 0 && n <= 12));
+      }
+    } else {
+      for (const p of game.pieces ?? []) {
+        if (game.kind === 'arrange') for (const r of p) add(id, ...r);
+        else add(id, ...p);
+      }
+      for (const [cue, sequence] of game.rounds ?? []) {
+        add(id, ...cue);
+        for (const index of sequence) assert(game.pieces[index]);
+      }
     }
   }
   assert.equal(s.body.length, 12, id);

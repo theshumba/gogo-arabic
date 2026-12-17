@@ -1,5 +1,36 @@
 // One line per region story. Moment numbers match the numbers at Mum's table.
 export const trail = {
+  'MUM-LIB-1': [
+    [2, 'رِيمَا', 'Rīmā', 'Rima', 'She knows where the bread basket goes.'],
+    [10, 'الرِّوَاقِ', 'ar-riwāq', 'the covered walk', 'Where did they share the loaf?'],
+    [5, 'بِفَرَحٍ', 'bi-faraḥ', 'with joy', 'One familiar word was enough.'],
+  ],
+  'MUM-LIB-2': [
+    [4, 'هُدَى', 'Hudā', 'Huda', 'The one who is counting.'],
+    [2, 'السَّاحَةِ', 'as-sāḥah', 'the courtyard', 'They could call to one another here.'],
+    [7, 'بِالْحَرَجِ', 'bi-l-ḥaraj', 'embarrassed', 'Rima heard her through a closed door.'],
+  ],
+  'MUM-LIB-3': [
+    [1, 'أَمَلُ', 'Amal', 'Amal', 'Mum asks you to bring her the book.'],
+    [4, 'الْقَاعَةِ', 'al-qāʿah', 'the hall', 'The rules hang on its door.'],
+    [3, 'قَلَقٍ', 'qalaq', 'worry', 'Someone joked about washing a book.'],
+  ],
+  'MUM-LIB-4': [
+    [2, 'لَطِيفٌ', 'Laṭīf', 'Latif', 'The one above the landing.'],
+    [6, 'الْمَخْزَنِ', 'al-makhzan', 'the store', 'The porter took the sacks there.'],
+    [5, 'الْفُضُولُ', 'al-fuḍūl', 'curiosity', 'What kept Mum from going straight back down?'],
+  ],
+  'MUM-LIB-5': [
+    [2, 'سَكِينَةُ', 'Sakīnah', 'Sakina', 'The one holding the cups.'],
+    [4, 'الْمَطْبَخِ', 'al-maṭbakh', 'the kitchen', 'Mum took the cups here.'],
+    [3, 'تَرَدَّدْتُ', 'taraddadtu', 'I hesitated', 'What happened when she took the slip?'],
+  ],
+  'MUM-LIB-6': [
+    [4, 'سَكِينَةُ', 'Sakīnah', 'Sakina', 'She points out a little cluster of stars.'],
+    [2, 'السَّطْحِ', 'as-saṭḥ', 'the roof', 'Where did the supper order come from?'],
+    [6, 'نَضْحَكُ', 'naḍḥaku', 'we laugh', 'An unusual guest brought them joy.'],
+  ],
+
   'MUM-OAS-1': [
     [2, 'خَدِيجَةَ', 'Khadījah', 'Khadija', 'She has one of the four dates.'],
     [5, 'الْبِئْرِ', 'al-biʾr', 'the well', 'Move the second date away from this place.'],

@@ -4120,4 +4120,10 @@ Husna sets a pair of little slippers beside the others. She sorts the family’s
 
 The book needed to move its revision on each entry. It now remembers early choices and can reopen the last room. The whole story ran through the small screens and the longer notes with 216 replies and four summaries. Branches are for revisiting. They do not double the time.
 
-Where the story stands, all 216 short evenings and four of the longer serials are in the game.
+### 493. Three crumbs
+
+Mum’s account has reached the Library. Help the porter carry lunch, decide which of two readings belongs with a camel, draw the pinholes that made a sky for two friends. In the first story three crumbs of bread stand in for the marks on the letters. The kitchen words for ink, bread and news lie a fingertip apart.
+
+The first twelve stories have 8,060 words in the uninterrupted Arabic and 583 words in the notebook. They keep the same six lines per evening. Open Mum’s road when the manuscript is bound. The grove also played all 150 steps again from the nearer tree. Its six models opened for a second time without changing the record.
+
+Where the story stands, twelve evenings with Mum are ready locally. The six from the Library will travel after the current release.
