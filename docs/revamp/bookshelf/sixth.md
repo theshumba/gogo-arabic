@@ -27,3 +27,9 @@ Marketplace · 4,828 Arabic story words in 140 captioned passages · 20 sittings
 Four witnesses disagree about when the town’s first clock arrived. The ferrier’s daughter sees a brass paddle. The clockmaker sees the house he left as a boy. A dyer and a coachman know how a parcel the size of two fingers can lose a summer’s work. Compare what each could see from their own side of the river before the morning post leaves.
 
 Marketplace · 4,906 Arabic story words in 143 captioned passages · 20 sittings of 240 to 286 words · 30 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The long canal · SHE-6-05
+
+Crews from three villages are digging towards one another. The carter Rana has two prices for moving earth and a very good reason for bringing some of it back. Work out who has left a mark on a stone, trace a loaf across a mat and decide how many homes a map has missed.
+
+Farmland · 4,869 Arabic story words in 140 captioned passages · 20 sittings of 240 to 274 words · 33 glossary entries · 20 restorations · 20 evidence questions · two recommendations.

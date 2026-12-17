@@ -4886,4 +4886,8 @@ Luay has 24 accounts of who moved an amber lamp. Mays follows two baskets and a 
 
 The last two Coast serials have 48 nights, 432 replies, eight recaps and 48 matches. The officers’ conclusion stays covered until Luay hears your answer. The original district work at the rail is preserved. These shorter readings still need language review.
 
-Where the story stands, the local shelf has 216 evenings and 42 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 639. Where did all that earth go?
+
+The long canal is the fifth Grade Six book, a shorter edition. It gives Rana twenty sittings and 4,869 story words in 140 captioned passages. The first four Grade Six books were already packed when this one was ready.
+
+Where the story stands, the local shelf has 97 books and 16 reading circles across 624 sittings with 311,204 draft Arabic story words. 14 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

@@ -24,6 +24,12 @@ export const editions = [
     true,
     () => import('./westFace.js'),
   ],
+  [
+    'SHE-6-05|Farmland|The long canal|الْقَنَاةُ الطَّوِيلَةُ|Rana|Palm|Look at the canal on that map. One river, two branches. I was paid to carry away the land that used to be there. Where would you put it?',
+    4869,
+    true,
+    () => import('./earthCarts.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -34,4 +40,6 @@ export const opening = {
     'Keep track of where each man stands at noon. Who would notice if one of them moved a pace?',
   'SHE-6-04':
     'Find a name for each shore’s morning. What event can a boatman see from the river that the driver cannot see from the road?',
+  'SHE-6-05':
+    'Count the journeys of the empty cart. Pin the first place where an old path disappears and the first place it turns up again.',
 };
