@@ -40,6 +40,8 @@ import { paintLastLight } from '../../../src/revamp/inquiry/lastLight.js';
 import { paintBend } from '../../../src/revamp/inquiry/pearBend.js';
 import { paintSailLine } from '../../../src/revamp/inquiry/sailLine.js';
 import { paintSkyTile } from '../../../src/revamp/inquiry/aLittleSky.js';
+import { paintPebbles } from '../../../src/revamp/inquiry/pebbles.js';
+import { paintLastNod } from '../../../src/revamp/inquiry/lastNod.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -123,6 +125,16 @@ for (const [current, id, label] of [
     );
   }
 }
+for (const [i, room, phase] of [
+  [0, 'court', 0],
+  [1, 'chairs', 0],
+  [2, 'chairs', 3],
+  [3, 'shade', 0],
+  [4, 'shade', 1],
+])
+  sheet('chairs-' + i, 'The last sitting', ...size, (plot, _paste, actor, take) =>
+    drawRoom(plot, room, phase, actor, take)
+  );
 sheet('bread', 'Shares for three households', 180, 48, (plot, _paste, _actor, take) => {
   for (let i = 0; i < 3; i++) drawChoice(plot, 'PAT-047', i, take, i * 60);
 });
@@ -410,6 +422,16 @@ for (let j = 0; j < 2; j++)
       'Yusra and the blue tile',
       ...size,
       (plot, _paste, _actor, take) => paintSkyTile(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('pebbles-' + j + '-' + pos, 'Seven pebbles', ...size, (plot, _paste, _actor, take) =>
+      paintPebbles(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('lastNod-' + j + '-' + pos, 'The last hearing', ...size, (plot, _paste, _actor, take) =>
+      paintLastNod(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

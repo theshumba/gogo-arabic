@@ -31,6 +31,24 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'consultation-court|the small council room',
+    [
+      'HRG-48',
+      'Three discs of olive wood are stacked at the entrance. Somebody has left a fourth beside them, just the size of the handle of your pen.',
+      'A little green thread leads from yesterday’s page to today’s. Through the open window you hear a voice begin a sentence again. Everybody waits.',
+      'At the Palace, look at the small council room from the Consultation court.',
+    ],
+  ],
+  [
+    'traveller-tent|water jars',
+    [
+      'HRG-47',
+      'A long ladle hangs beside the drinking jars, waiting to go outside. The gardener has sewn a loop in the white apron to carry it back.',
+      'Ten black pebbles are lined up beside the drinking jars. Ayub turns to a fresh page of the little book and leaves the bottom line empty.',
+      'In the Oasis, look at the water jars in Safiya’s tent.',
+    ],
+  ],
+  [
     'story-room|cushions',
     [
       'HRG-46',

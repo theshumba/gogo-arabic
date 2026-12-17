@@ -13,7 +13,7 @@ import { Model } from './Model.jsx';
 import { exhibit } from './models.js';
 import { trailFor } from './table.js';
 
-const roomFor = (court) => (court ? 'court' : 'grove');
+const roomFor = (court, id) => (id === 'HRG-48' ? 'chairs' : court ? 'court' : 'grove');
 const recordName = (court) => (court ? 'Both sittings' : 'All six steps');
 
 function Focus({ node, children, rev }) {
@@ -291,7 +291,11 @@ function KeptFile({ book, file, practise, open }) {
   }
   return (
     <>
-      <Scene phase={3} room={roomFor(book.court)} />
+      {book.id === 'HRG-48' ? (
+        <Scene phase={Number(file.choices[1])} room="shade" />
+      ) : (
+        <Scene phase={3} room={roomFor(book.court, book.id)} />
+      )}
       <Quotation row={last} translate />
       <p>{last.after}</p>
       {trailFor(book.id) && (
@@ -379,7 +383,7 @@ function HearingTurn({ book, turn, file, at, send, review, style, swap }) {
             {title} {n + 1} / {book.parts.length}
           </span>
           <h3>{part.name}</h3>
-          <Scene room={roomFor(book.court)} phase={slot} />
+          <Scene room={roomFor(book.court, book.id)} phase={slot} />
           {carry && slot === 0 && i === 0 && (
             <div className="rr-quote">
               <span className="rr-by">From your last visit</span>
@@ -425,7 +429,9 @@ function HearingTurn({ book, turn, file, at, send, review, style, swap }) {
                   ? book.court
                     ? 'Which fair arrangement will you send back?'
                     : 'What will you tell the person who asked?'
-                  : 'What will you take forward?'}
+                  : book.id === 'HRG-48'
+                    ? 'Sadiqa waits. How will you raise your objection?'
+                    : 'What will you take forward?'}
               </p>
               {item && (
                 <Button flat onClick={() => leaveTable(false)}>

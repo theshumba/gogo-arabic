@@ -208,3 +208,7 @@ The 44th and 45th Palace hearings add 2,794 draft Arabic reading words and 483 i
 ## The coffee cup that never sighed
 
 The 46th Palace hearing adds 1,229 draft Arabic reading words and 243 in 24 notes. The three positions of the blue tile and three ways of giving a reader time are on the mat. Visit the cushions in the story room at the Evening Market for either conclusion.
+
+## The last two hearings
+
+The final pair of Palace hearings add 2,538 draft Arabic words in the accounts and 489 words in 48 written notes. A transparent vase shows how the water dropped just out of reach. Three marks on paper lead to three voices under the awning. In the last sitting the player takes the chair behind the desk and each nod lights a circle. The view outside and the note at the small council room door remember whether people will use wooden discs or speak in their own time. All 48 hearings now have two sittings and two places to try out an idea. The 23 remaining six-visit investigations are still to come.

@@ -12,7 +12,7 @@ export const limits = Object.fromEntries(
 );
 // Three accounts per part. Each has five extracts and a short written
 // summary, followed by a single decision at the end of the part.
-export const hearings = 46,
+export const hearings = 48,
   questions = 1;
 export const isHearing = (id) => id.startsWith('HRG-');
 export const turns = (id) => (isHearing(id) ? 28 : 25);

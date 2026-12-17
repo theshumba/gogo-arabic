@@ -4982,4 +4982,10 @@ The short editions of all 48 serials now cover 1,152 distinct nights alongside 2
 
 The three Palace stories add 648 replies, twelve separate recaps and 72 more matching tasks. Each of the 24 nights in each of the last three serials has a reading of 91 to 113 Arabic words. The whole run has 109,321 draft Arabic words in its short night readings, apart from the 192 recaps, the one extended reading and the standalone evenings. The entrance to the final story is at the manuscript room after the twentieth evening at the Palace.
 
-Where the story stands, the local shelf has 216 evenings and 48 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 660. The last two hearings
+
+At Safiya’s tent the tenth cup of water costs Ayub two mornings at school. In the Palace, Sadiqa gives up her seat and asks you to hear a case against the council itself.
+
+The same rule has followed the traveller all the way through the court. Each speaker has to recognise their account before anybody makes a proposal. The last person to be asked to wait is the one who wrote that rule.
+
+Where the story stands, the final pair of Palace hearings add 2,538 draft Arabic words in the accounts and 489 words in 48 written notes. A transparent vase shows how the water dropped just out of reach. Three marks on paper lead to three voices under the awning. In the last sitting the player takes the chair behind the desk and each nod lights a circle. The view outside and the note at the small council room door remember whether people will use wooden discs or speak in their own time. All 48 hearings now have two sittings and two places to try out an idea. The 23 remaining six-visit investigations are still to come.

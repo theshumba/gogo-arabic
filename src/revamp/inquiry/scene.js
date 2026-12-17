@@ -2,6 +2,7 @@
 // Props and the cast are painted in the same depth order in the game and stills.
 import { studio, size } from '../art/folio/paper.js';
 import { chisels } from '../art/folio/tools.js';
+import { shadedCourt } from './lastNod.js';
 export { size };
 function joinery(g, x, y, w, h, c, light = 'peach') {
   const { r, row, dot } = g;
@@ -235,7 +236,7 @@ function attendant(g, actor, name, x, y, n, face) {
   g.record(name, x, y, 16, 24);
   actor(n, face, x, y);
 }
-function hearing(g, visit, actor, player) {
+function hearing(g, visit, actor, player, reverse = false) {
   const { r, row, dot, oval } = g;
   floor(g, true);
   arches(g, true);
@@ -245,7 +246,7 @@ function hearing(g, visit, actor, player) {
     star(g, x, 65, 10, 'burnt', 'chalk');
     star(g, x, 65, 6, 'gold', 'berry');
   }
-  attendant(g, actor, 'Sadiqa', 112, 27, 285, 0);
+  attendant(g, actor, reverse ? 'You' : 'Sadiqa', 112, 27, reverse ? player : 285, 0);
   for (const [x, n] of [
     [59, 45],
     [167, 44],
@@ -264,7 +265,51 @@ function hearing(g, visit, actor, player) {
     dot(103, 50, 'peach');
     row(134, 51, 5, 'pine');
   }
-  attendant(g, actor, 'You', 112, 62, player, 3);
+  if (reverse) {
+    // Three separate places and three acknowledgements, counted from the right.
+    for (let j = 0; j < 3; j++) {
+      const x = 134 - j * 14;
+      oval(x, 60, 4, 2, 'ink');
+      oval(x, 59, 3, 2, j < visit ? 'gold' : 'earth');
+      if (j < visit) row(x - 1, 58, 3, 'paper');
+    }
+    g.line(115, 54, 124, 55, 'cedar');
+    g.line(117, 55, 112, 63, 'leaf');
+    g.line(127, 52, 129, 44, 'gold');
+    g.record('Nods heard', 102, 57, 37, 5);
+  }
+  attendant(g, actor, reverse ? 'Sadiqa' : 'You', 112, 62, reverse ? 285 : player, 3);
+}
+function onTheBench(g, ending, actor, player) {
+  const { r, row, oval, dot } = g;
+  shadedCourt(g, 2);
+  rug(g, 72, 71, 87, 17, 'forest', 'gold', 'pine');
+  for (const x of [142, 148, 154]) {
+    if (ending === 0) {
+      oval(x, 81, 3, 2, 'earth');
+      oval(x, 80, 2, 2, 'gold');
+      dot(x - 1, 79, 'chalk');
+    } else {
+      r(x - 2, 76, 5, 7, 'burnt');
+      r(x - 2, 75, 4, 6, 'paper');
+      row(x - 1, 77, 2, 'clay');
+    }
+  }
+  // All four places carry the same shade. The player is always in the middle.
+  attendant(g, actor, 'Sadiqa', 86, 44, 285, 2);
+  attendant(g, actor, 'Carpenter', 129, 44, 44, 1);
+  attendant(g, actor, 'You', 108, 42, player, 0);
+  oval(114, 66, 8, 2, 'pine');
+  row(109, 65, 10, 'blue');
+  r(103, 61, 25, 5, 'deep');
+  book(g, 105, 58, 20);
+  r(110, 64, 9, 1, 'pine');
+  g.line(117, 64, 124, 69, 'cedar');
+  oval(116, 82, 15, 4, 'berry');
+  oval(116, 81, 14, 3, 'red');
+  row(103, 81, 26, 'pink');
+  attendant(g, actor, 'Umm Marwan', 108, 60, 45, 3);
+  g.record('The new letter', 105, 58, 20, 8);
 }
 function classRoom(g, progress, actor, player) {
   const { r, row, dot, oval } = g;
@@ -390,9 +435,10 @@ function grove(g, progress, actor, player) {
   }
 }
 export function drawRoom(plot, kind, progress, actor, take, player = 0) {
-  const g = chisels(
-    studio(plot, kind === 'court' ? 'palace' : kind === 'grove' ? 'oasis' : 'library', take)
-  );
+  const palace = ['court', 'chairs', 'shade'].includes(kind);
+  const g = chisels(studio(plot, palace ? 'palace' : kind === 'grove' ? 'oasis' : 'library', take));
+  if (kind === 'chairs') return hearing(g, progress, actor, player, true);
+  if (kind === 'shade') return onTheBench(g, progress, actor, player);
   const draw = kind === 'court' ? hearing : kind === 'grove' ? grove : classRoom;
   draw(g, progress, actor, player);
 }

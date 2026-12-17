@@ -332,6 +332,20 @@ export const docket = [
     'It was true, and it was about his sister.',
     () => import('./matters/HRG-46.js'),
   ],
+  [
+    'HRG-47',
+    'Palace',
+    'The question that nobody asked',
+    'Everybody answered truthfully. The harm was done all the same.',
+    () => import('./matters/HRG-47.js'),
+  ],
+  [
+    'HRG-48',
+    'Palace',
+    'The council against itself',
+    'It has broken its own rule. Somebody has to say so, and it is you.',
+    () => import('./matters/HRG-48.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

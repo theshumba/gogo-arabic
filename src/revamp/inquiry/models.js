@@ -3,6 +3,95 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-48': [
+    {
+      title: 'Two squares',
+      clue: both(
+        'اِبْدَأْ مِنَ الْيَمِينِ. لِخَاتَمِ نَوْفَلٍ أَرْبَعُ زَوَايَا.',
+        'Start at the right. Nawfal’s stamp has four corners.'
+      ),
+      action: 'Which mark differs from the other two?',
+      moves: ['First', 'Second', 'Third'],
+      captions: [
+        'On the right the mark is square.',
+        'In the middle the mark has four corners.',
+        'At the left is a round blot with two little specks beside it.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'Move the lens to find a mark without square corners.',
+      found: both(
+        'وَلَوْ كَانَتْ مُرَبَّعَةً لَمْ تَكُنْ إِشَارَةً مِنْ أُمِّ مَرْوَانَ.',
+        'Even a square would be no substitute for a nod from Umm Marwan.'
+      ),
+    },
+    {
+      title: 'A fourth place',
+      clue: both(
+        'قَرِّبُوا الْمَقْعَدَ مِنَ الْقَاعَةِ وَانْقُلُوا الظِّلَّ مَعَهُ وَدَعُوا مَمَرَّ السِّلَالِ خَالِيًا.',
+        'Bring the bench nearer the hall. Move the shade with it. Keep the basket path clear.'
+      ),
+      action: 'Where can the girls follow their letters and hear the caller?',
+      moves: ['Fountain', 'Hall door', 'Garden wall'],
+      captions: [
+        'The shade is by the noisy fountain, a long way from the door.',
+        'The shade is over the hall steps. The bench blocks the red path.',
+        'The bench is halfway along by the brass rings. Its awning leaves the way clear.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Find the two brass rings where the bookseller tied his tent.',
+      found: both(
+        'وَصَلَتِ الْأَسْمَاءُ الْخَمْسَةُ وَبَقِيَ فِي الظِّلِّ مَكَانٌ.',
+        'All five names carried. There is another place in the shade.'
+      ),
+    },
+  ],
+  'HRG-47': [
+    {
+      title: 'Ten black pebbles',
+      clue: both(
+        'وَضَعَ أَيُّوبُ حَصَاةً عِنْدَ كُلِّ غَرْسَةٍ سَقَاهَا وَبَقِيَ فِي كُمِّهِ سَبْعٌ.',
+        'Ayub put a pebble by each tree he watered. Seven were left in his sleeve.'
+      ),
+      action: 'How many pots should have a stone?',
+      moves: ['Seven', 'Two', 'Three'],
+      captions: [
+        'Seven pots have a stone. Three pebbles are left on the cloth.',
+        'Two pots have a stone. Eight are left on the cloth.',
+        'Three pots have a stone. Seven are left on the cloth.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Look at the lower row for the stones still in his sleeve.',
+      found: both(
+        'عَرَفْنَا أَيْنَ تَوَقَّفَ وَلَمْ نَعْرِفْ بَعْدُ لِمَاذَا.',
+        'We know where he stopped. We still don’t know why.'
+      ),
+    },
+    {
+      title: 'The white thread',
+      clue: both(
+        'عِنْدَ الْخَيْطِ يَتَوَقَّفُ قَاعُ الْقَدَحِ وَالْمَاءُ الْآنَ تَحْتَهُ.',
+        'The bottom of the cup stops at the thread. The water is below it now.'
+      ),
+      action: 'What could reach the water from the same place?',
+      moves: ['Cup by hand', 'Long ladle', 'Short ladle'],
+      captions: [
+        'The bottom of the cup reaches the white thread but stays clear of the blue water.',
+        'The long handle takes the bowl of the ladle well under the water.',
+        'The bowl of the short ladle only touches the thread.',
+      ],
+      start: 0,
+      answer: 1,
+      retry:
+        'The thread stays where it is. Find a bowl that goes below both the white and the blue lines.',
+      found: both(
+        'لَمْ يَسْأَلْهُ أَحَدٌ عَنِ الْقَدَحِ الْعَاشِرِ.',
+        'Nobody asked him about the tenth cup.'
+      ),
+    },
+  ],
   'HRG-46': [
     {
       title: 'A bit of sky',
