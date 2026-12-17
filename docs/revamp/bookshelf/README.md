@@ -57,3 +57,9 @@ Six letters about a lamp is a shorter Coast edition in eight sittings, 1,170 Ara
 The junior clerk fills eight full Palace sittings with 4,855 Arabic words. Nobody can tell Ibrahim what his job is. A woman with five apricots shows him a gap in a letter. Follow the route to the little gate and back, then ask what the figures in his first report can prove.
 
 Our village, by somebody who left it hides in the Oasis. This shorter edition follows Hanan from How to pick a date through eight sittings, 1,047 Arabic words. Its forty captioned passages echo the forty leaves she carries around the village. The clue to a writer’s voice is in the ending of the word for sitting.
+
+Excuses, third drawer returns to Dima’s desk at the Library with eight full sittings and 4,848 Arabic words. The girl who wrote the first drawer’s one-word excuse comes back for her slip. Two teams of young readers give each other’s stories a second side.
+
+A life of the miller’s cat has eight full Farmland sittings and 4,989 Arabic words. Nuh’s biography takes up the cat from the evening tales, revisiting a butterfly, the porters’ search for a warm seat and Samah’s straw basket. The youngest witness counts loaves to keep time. Whose miller is Marwan?
+
+Cooking for a council completes Grade 4 at the Palace. Sanaa’s recipe letters take eight full sittings, 4,835 Arabic words. Readers follow a council preparing a menu for travellers. One council member is quietly counting the dishes left to wash. Grade 4 now has 20 books with 160 sittings and 66,179 Arabic words. Eleven books reach 600 words per sitting and nine are labelled shorter editions. Four books have their own drawer clues.

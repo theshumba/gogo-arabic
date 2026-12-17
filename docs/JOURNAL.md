@@ -4272,4 +4272,8 @@ Brush a square of sand, take a second measure and fit the pieces of a rubbing ov
 
 Label all five cases and two classes can come to each window. One reads from the opposite end of the line. A guest can be halfway through a visit when the player closes the game. The room still goes back to the owner’s arrangement afterwards. See [Six windows](revamp/museum.md).
 
-Where the story stands, forty of the 64 milestones are playable here. The window kitchen and six museums are waiting for the next release. Public play is still daf5cec4.
+### 522. The miller’s cat
+
+The fourth shelf now has its twenty books. The cat’s biography, the Library’s excuses and the Palace menu close the last three gaps at this level. Each is an eight-part original. The miller and the drawer have been read in the game. Sanaa’s meal still needs a full reading in Firefox.
+
+Where the story stands, the local shelf has 81 books and 2 reading circles across 322 sittings with 118,264 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still daf5cec4. Language review and measured study time are open.

@@ -113,6 +113,14 @@ it('offers a local book, a return ribbon and only the right evenings', () => {
   expect(arrange(books, empty, 0)[0]).toBe(first);
   expect(arrange(books, { marks: { [right]: [1, 0, 0, 0] }, last: right }, 0)[0]).toBe(council);
 });
+it('keeps all twenty fourth-grade books and the forty passages from Hanan’s village', () => {
+  const fourth = books.filter((t) => t.grade === 4);
+  expect(fourth.map((t) => t.id).sort()).toEqual(
+    Array.from({ length: 20 }, (_, i) => 'SHE-4-' + String(i + 1).padStart(2, '0'))
+  );
+  expect(fourth.filter((t) => !!t.find)).toHaveLength(4);
+  expect(byId.get('SHE-4-17').chapters.flatMap((h) => h.lines)).toHaveLength(40);
+});
 it('checks the complete text, attached glossary, answers and evidence on every page', () => {
   expect(books.length).toBe(byId.size);
   const good = (s, id) => {
@@ -136,6 +144,9 @@ it('checks the complete text, attached glossary, answers and evidence on every p
         'SHE-4-12',
         'SHE-4-14',
         'SHE-4-16',
+        'SHE-4-18',
+        'SHE-4-19',
+        'SHE-4-20',
       ].includes(t.id)
     ) {
       expect(t.shortEdition, t.id).toBe(false);

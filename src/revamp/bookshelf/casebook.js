@@ -1,6 +1,12 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'SHE-4-20':
+    'Which changes actually matter to the people eating here? Compare the two names, the two serving times and the number of dishes left to wash.',
+  'SHE-4-19':
+    'How much of the story did each witness actually see? Keep the two baskets apart, watch the butterfly and count the loaves.',
+  'SHE-4-18':
+    'When does an excuse belong to its reader? Compare the girl’s first word, the seventh stone and the new rule carved into the wood.',
   'SHE-4-17':
     'Hanan notices three things missing. Where did they go? Keep the lines about the crossing, the table and the window by the door.',
   'SHE-4-16':

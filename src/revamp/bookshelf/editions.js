@@ -116,4 +116,22 @@ export const editions = [
     true,
     () => import('./stories/left.js'),
   ],
+  [
+    'SHE-4-18|Library|Excuses, third drawer|أَعْذَارٌ مِنَ الدُّرْجِ الثَّالِثِ|Dima|Book|You’ve heard about the goat and the short pencil. I’ve never told you who made the third drawer or what the owner of the goat came back for.',
+    4848,
+    false,
+    () => import('./stories/third.js'),
+  ],
+  [
+    "SHE-4-19|Farmland|A life of the miller's cat|سِيرَةُ قِطِّ الطَّحَّانِ|Nuh|Hay|Does the cat belong to the miller? Or does the miller belong to the cat? Six witnesses, a basket and an almost complete record of the places where he slept.",
+    4989,
+    false,
+    () => import('./stories/cat.js'),
+  ],
+  [
+    'SHE-4-20|Palace|Cooking for a council|مَاذَا نَطْبُخُ لِلْمَجْلِسِ؟|Sanaa|Plate|A week in the Palace kitchen. Six councillors, seven places and two names for every dish. What can you change about a meal without touching a single ingredient?',
+    4835,
+    false,
+    () => import('./stories/council.js'),
+  ],
 ];
