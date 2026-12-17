@@ -16,7 +16,10 @@ import {
 } from '../../../src/revamp/evenings/tales/slate/desk.js';
 import { doors, household } from '../../../src/revamp/evenings/tales/doors/index.js';
 import { entry as houseEntry } from '../../../src/revamp/evenings/tales/doors/ledger.js';
-import { CARAVAN, WELL, SLATE, DOORS } from '../../../src/revamp/evenings/serialLog.js';
+import { hours } from '../../../src/revamp/evenings/tales/hours/index.js';
+import { times } from '../../../src/revamp/evenings/tales/hours/clock.js';
+import { nextDuty } from '../../../src/revamp/evenings/tales/hours/timetable.js';
+import { CARAVAN, WELL, SLATE, DOORS, HOURS } from '../../../src/revamp/evenings/serialLog.js';
 import { canonical } from '../../../src/revamp/study/text.js';
 import { mkdir } from 'node:fs/promises';
 import assert from 'node:assert/strict';
@@ -25,6 +28,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
 const out = '/tmp/gogo-evenings/';
 await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
+const inHours = mode.includes('hours') || mode.includes('all');
 const inDoors = mode.includes('doors') || mode.includes('all');
 const inSlate = mode.includes('slate') || mode.includes('all');
 const inCaravan = mode.includes('caravan') || mode.includes('all');
@@ -1291,6 +1295,176 @@ try {
     if (inSlate) assert.equal((await log()).series[SLATE].written, 72);
     console.log(
       'Completed 24 nights, 216 replies, 24 chosen leads, four summaries and 28 entries in the house book.'
+    );
+  }
+  if (inHours) {
+    await page.setViewportSize(wide);
+    const state = async () => (await log()).series[HOURS];
+    const title = /^The man who was always on time/;
+    const cards = room.locator('.ev-cards button');
+    const mill = async () => {
+      await open();
+      if (await button('Stories').count()) await tap('Stories');
+      if (!(await button(title).count())) {
+        await tap('Choose a story');
+        if (await button(/^Oasis ·/).count()) await tap(/^Oasis ·/);
+        if (!(await button(title).count())) {
+          await room
+            .locator('.ev-grid button')
+            .filter({ hasText: 'The summer the spring stopped' })
+            .tap();
+          await tap('Stories');
+        }
+      }
+      await tap(title);
+    };
+    await mill();
+    await tap('Read a paper clock');
+    await snap('hours-hands');
+    await tap('Put the clock away');
+    await tap('Start night 1');
+    for (const b of hours) {
+      const n = b.number;
+      if (n === 2) await page.setViewportSize(small);
+      if (n === 3) await page.setViewportSize(wide);
+      if (n === 11) await page.setViewportSize({ width: 960, height: 540 });
+      if (n === 12) await page.setViewportSize(wide);
+      await room.getByText('Village time ' + times[n - 1].digits + ' am').waitFor();
+      if ([1, 5, 9, 13, 17, 24].includes(n)) await snap('hours-night-' + n);
+      await tap('Next page');
+      const { start, target } = b.appointment;
+      let tick = start;
+      if (n === 1) {
+        await tap('Meaning');
+        await tap('Previous');
+        await tap('Next page');
+        await tap('Word by word');
+        await tap('Next word');
+        await tap('Check the time');
+        assert.equal((await state()).corrections, 1);
+        await tap('See the answer');
+        await snap('hours-answer');
+        await tap('Back 5 min');
+        tick--;
+        await tap('Close');
+        await mill();
+        assert.equal((await state()).hand, tick);
+        await tap(/^Continue night 1 /);
+        await room
+          .getByText('Your paper clock · ' + times[tick].digits + ' am', { exact: true })
+          .waitFor();
+      }
+      if (n === 2) {
+        await button('Check the time').scrollIntoViewIfNeeded();
+        await snap('hours-clock-small');
+      }
+      if (n === 6) {
+        await button('Check the time').scrollIntoViewIfNeeded();
+        await snap('hours-clock');
+      }
+      while (tick !== target) {
+        const delta = target - tick,
+          span = [12, 3, 1].find((amount) => amount <= Math.abs(delta));
+        const key = (delta < 0 ? 'Back ' : 'Add ') + (span === 12 ? '1 hour' : span * 5 + ' min');
+        await tap(key);
+        tick += Math.sign(delta) * span;
+        assert.equal((await state()).hand, tick);
+      }
+      await tap('Check the time');
+      assert.equal((await state()).hand, undefined);
+      await room
+        .getByText('Your appointment · ' + times[target].digits + ' am', { exact: true })
+        .waitFor();
+      if (n === 1) {
+        await tap('Previous');
+        assert.equal(await room.getByRole('group', { name: 'Set the clock' }).count(), 0);
+        await tap('Next page');
+        await tap('Meaning');
+        await snap('hours-outcome');
+      }
+      if (n === 7) {
+        await tap('Close');
+        await mill();
+        await tap(/^Paper clock/);
+        await tap('Previous appointment');
+        await tap('Meaning');
+        await snap('hours-book');
+        await tap('Next appointment');
+        await tap('Put the clock away');
+        await tap(/^Continue night 7 /);
+      }
+      await tap('Where were we?');
+      for (const [i, q] of b.questions.entries()) {
+        const pick = q.choices.findIndex((c) => c.ar === q.answer);
+        if (n === 2 && i === 5) {
+          await tap('Khadija’s words');
+          await tap('Two readings');
+          await snap('hours-interval');
+        }
+        if (n === 4 && i === 2) {
+          await cards.nth((pick + 1) % 3).tap();
+          await tap('Khadija’s words');
+          await tap('Start of this part');
+          await snap('hours-clue');
+          await tap('Type instead');
+          await room.getByRole('textbox').fill(canonical(q.answer, false));
+          await press('Enter');
+          continue;
+        }
+        if (n === 4 && i === 3) await tap('Choose instead');
+        await cards.nth(pick).tap();
+      }
+      if (b.recap) {
+        assert.equal((await state()).step, 12);
+        for (const row of b.recap) await cards.filter({ hasText: row.ar }).tap();
+      }
+      await cards.nth(n % 2).tap();
+      assert.equal((await state()).marks.length, n);
+      if (n === 24) await tap('All 24 nights');
+      if (n % 4 === 0) {
+        await tap(/^Arrange tomorrow/);
+        for (let j = 0; j < 4; j++) {
+          const next = nextDuty(await state());
+          const choices = room.getByRole('group', { name: 'Tomorrow’s jobs' }).locator('button');
+          if (n === 4 && j === 1) {
+            await choices.nth(next.choices.findIndex((c) => c !== next.active)).tap();
+            await tap('See the next entry');
+            await snap('hours-hint');
+            await tap('Close');
+            await mill();
+            await tap(/^Arrange tomorrow/);
+            assert.equal((await state()).jobs, 1);
+          }
+          if (n === 12 && j === 2) {
+            await page.setViewportSize(phone);
+            await tap('Meaning');
+            await snap('hours-rota-phone');
+            await page.setViewportSize(wide);
+          }
+          if (n === 24 && j === 1) await snap('hours-rota');
+          await choices.nth(next.choices.indexOf(next.active)).tap();
+        }
+        await room.getByRole('heading', { name: 'Tomorrow’s timetable', exact: true }).waitFor();
+        if (n === 24) await snap('hours-complete');
+        await tap('Back to Khadija');
+        console.log('Set ' + n + ' appointments and arranged ' + (await state()).jobs + ' jobs.');
+      }
+      if (n < 24) await tap('Start night ' + (n + 1));
+    }
+    assert.equal((await state()).jobs, 24);
+    assert.equal((await state()).corrections, 2);
+    await tap('See tomorrow’s timetable');
+    await tap('Back to Khadija');
+    await snap('hours-end');
+    await tap('Return to the last night');
+    await tap('Summary');
+    await tap('Close');
+    if (inWell) assert.equal((await log()).series[WELL].marks.length, 24);
+    if (inCaravan) assert.equal((await log()).series[CARAVAN].packed, 48);
+    if (inSlate) assert.equal((await log()).series[SLATE].written, 72);
+    if (inDoors) assert.equal((await log()).series[DOORS].mapped, 28);
+    console.log(
+      'Completed 24 nights, 216 replies, 24 analogue time challenges and four summaries, then timed all 24 jobs in six places.'
     );
   }
   assert(isEvenings(await log()));

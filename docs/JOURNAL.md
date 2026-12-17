@@ -4152,4 +4152,10 @@ The reed beds look towards a working mill. A passenger boat carries the light of
 
 The new route shares the survey, records and aquarium with the net. All 360 species can take a steady cast on the same record. Keep one gold line per species. Pause and close the room mid-cast to bring that same fish back after a reload. Played in quiet Firefox with keys, touch, a simulated controller, a live clock and one pull at a time, including the narrower phone and the sideways view. The original net and contests remain.
 
-Where the story stands, 37 of 64 milestones are playable here. The new fishing views, the rod and the Palace circle are waiting for the next public build. The clock makes no claims for the new Arabic.
+### 499. Breakfast at eight
+
+The clock on the wall in The man who was always on time tells you when the story is happening. The little paper clock belongs to Mazin. Set the hands to the hour named in Arabic, or in five-minute steps with the meaning uncovered. Khadija knows the village from six to eight.
+
+All twenty-four short nights, 216 replies, four recaps and twenty-four appointments went through the game. Put the jobs into order and come back for the next message. The scene clock and practice clock have text readings. The new writing is for language review.
+
+Where the story stands, there are 216 short evenings and five longer serials. The latest one and the new rod are local.

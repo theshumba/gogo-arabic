@@ -91,7 +91,7 @@ function Evening({ tale, book, file, meaning, label, send, open }) {
         )}
         {i > 0 && <Key onClick={() => move(i - 1)}>Previous</Key>}
       </ReadingAid>
-      {predict && <tale.Forecast book={book} send={send} meaning={meaning} />}
+      {predict && <tale.Forecast file={file} book={book} send={send} meaning={meaning} />}
       {tale.Receipt && i === 2 && <tale.Receipt file={file} book={book} meaning={meaning} />}
       {tale.pilot && book.number === 1 && (
         <Key onClick={() => open('long')}>Read the extended first night</Key>
@@ -539,7 +539,7 @@ export default function Serial({ tale, title, log, commit, onClose, leave, Paint
     (view === 'overview' && n === 24);
   const step =
     view === 'matching'
-      ? (file.packed ?? file.written ?? file.mapped ?? 0)
+      ? (file.packed ?? file.written ?? file.mapped ?? file.jobs ?? 0)
       : view === 'long'
         ? file.long
         : view === 'play'
@@ -600,7 +600,7 @@ export default function Serial({ tale, title, log, commit, onClose, leave, Paint
         )}
         <Painting book={book} morning={current} artwork={tale.artwork} />
         <section className="ev-paper">
-          {tale.Address && view !== 'matching' && <tale.Address book={book} />}
+          {tale.Address && view !== 'matching' && <tale.Address book={book} current={current} />}
           {view === 'overview' ? (
             <Overview {...props} review={review} />
           ) : view === 'matching' ? (

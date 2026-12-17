@@ -2,10 +2,11 @@ import { afterEach, describe, it, expect, vi } from 'vitest';
 import { act, render, screen, fireEvent, cleanup } from '@testing-library/react';
 import Evenings from './Evenings.jsx';
 import { blank, loadLog, logKey } from './log.js';
-import { firstEpisode, WELL, CARAVAN, SLATE, DOORS } from './serialLog.js';
+import { firstEpisode, WELL, CARAVAN, SLATE, DOORS, HOURS } from './serialLog.js';
 import { well, pilot } from './tales/well/index.js';
 import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
+import { hours } from './tales/hours/index.js';
 import { doors, household } from './tales/doors/index.js';
 import { slate } from './tales/slate/index.js';
 import { nextLine, pages } from './tales/slate/desk.js';
@@ -19,6 +20,11 @@ vi.mock('./art/twilight.js', async (importOriginal) => ({
   castArt: async () => null,
 }));
 vi.mock('./art/caravan.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
+vi.mock('./art/hours.js', () => ({
+  composition: () => ({ seats: [] }),
+  scene: () => null,
+  paper: () => null,
+}));
 vi.mock('./art/doors.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/slate.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/well.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
@@ -302,6 +308,38 @@ describe('the folded notebook', () => {
     for (const q of doors[0].questions) click(q.answer);
     click(doors[0].keepsakes[1].ar);
     expect(loadLog().series[DOORS]).toMatchObject({ traces: '1', marks: '1', step: 0 });
+    expect(status().long).toBe(20);
+  });
+
+  it('restores the spare clock without moving the village clock or disclosing the next appointment', async () => {
+    fixture({ long: 20 });
+    const first = show({ opening: { facts: { errand: true, gaveWater: true } } });
+    click(/^The man who was always on time/);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    expect(screen.getByText(/Village time 6:00/)).toBeTruthy();
+    click('Next page');
+    click('Check the time');
+    expect(screen.getByRole('status').textContent).toMatch(/Too late/);
+    click('Back 5 min');
+    expect(screen.getByText(/Your paper clock · 6:10/)).toBeTruthy();
+    expect(loadLog().series[HOURS]).toMatchObject({ hand: 2, corrections: 1 });
+    first.unmount();
+    show({ entry: HOURS });
+    click(/^Continue night 1/);
+    expect(screen.getByText(/Your paper clock · 6:10/)).toBeTruthy();
+    expect(screen.getByText(/Village time 6:00/)).toBeTruthy();
+    click('Back 5 min');
+    click('Back 5 min');
+    click('Check the time');
+    expect(screen.getByText(/Your appointment · 6:00/)).toBeTruthy();
+    click('Where were we?');
+    expect(screen.getByText(/Village time 6:05/)).toBeTruthy();
+    for (const q of hours[0].questions) click(q.answer);
+    click(hours[0].keepsakes[1].ar);
+    click('Your nights');
+    click(/^Paper clock/);
+    expect(screen.queryByText(hours[1].appointment.ar)).toBeNull();
     expect(status().long).toBe(20);
   });
 });

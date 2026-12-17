@@ -1,5 +1,7 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const HOURS = 'SER-OAS-5';
+export const jobLimit = (file) => Math.floor(file.marks.length / 4) * 4;
 export const DOORS = 'SER-OAS-4';
 export const roomLimit = (file) =>
   file.marks.length === 24 ? 28 : Math.floor(file.marks.length / 3) * 3;
@@ -16,6 +18,7 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === HOURS && ['hand', 'jobs'].includes(k)) &&
         !(id === DOORS && ['traces', 'mapped'].includes(k)) &&
         !(id === SLATE && ['quotes', 'written'].includes(k)) &&
         !(id === CARAVAN && k === 'packed')
@@ -34,6 +37,10 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === HOURS) {
+    if (Object.hasOwn(file, 'hand') && (step !== 1 || !indexed(file.hand, 24))) return false;
+    if (Object.hasOwn(file, 'jobs') && !indexed(file.jobs, jobLimit(file))) return false;
+  }
   if (id === DOORS) {
     const expected = marks.length + Number(step >= 2);
     if (
@@ -66,8 +73,7 @@ function validEpisodeState(file, id) {
 export function validSeries(series) {
   if (!series || typeof series !== 'object' || Array.isArray(series)) return false;
   return Object.entries(series).every(
-    ([id, file]) =>
-      (id === WELL || id === CARAVAN || id === SLATE || id === DOORS) && validEpisodeState(file, id)
+    ([id, file]) => [WELL, CARAVAN, SLATE, DOORS, HOURS].includes(id) && validEpisodeState(file, id)
   );
 }
 export function canAskJaddah(opening, log) {
@@ -112,5 +118,17 @@ export function canAskHusna(opening, log) {
     f?.grovesPassed ||
     f?.boundManuscript ||
     [17, 22, 23].some((n) => log.files?.['EVE-OAS-' + n])
+  );
+}
+
+export function canAskKhadija(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[HOURS] ||
+    f?.gaveWater ||
+    f?.springPassed ||
+    f?.boundManuscript ||
+    log.files?.['EVE-OAS-03'] ||
+    log.files?.['EVE-OAS-13']
   );
 }

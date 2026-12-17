@@ -1,5 +1,6 @@
 import { mix, compareWritten, canonical } from '../study/text.js';
-import { firstEpisode, recapDue, WELL, longPages, SLATE, DOORS } from './serialLog.js';
+import { adjust } from './tales/hours/clock.js';
+import { firstEpisode, recapDue, WELL, longPages, SLATE, DOORS, HOURS } from './serialLog.js';
 // A stable order across restores. Give both sides four or five right answers
 // and avoid long runs of a single position among the nine questions.
 const orders = mix(
@@ -69,9 +70,9 @@ export function longReading(source) {
 export function seriesEvent(log, event, series, id = WELL) {
   const file = log.series?.[id] ?? firstEpisode(),
     { type, value } = event;
-  const amend = (fields) => ({
+  const amend = (fields, source = file) => ({
     ...log,
-    series: { ...log.series, [id]: { ...file, ...fields } },
+    series: { ...log.series, [id]: { ...source, ...fields } },
     rev: log.rev + 1,
   });
   const right = () => amend({ step: file.step + 1 });
@@ -101,6 +102,19 @@ export function seriesEvent(log, event, series, id = WELL) {
   if (id === DOORS && file.step === 1) {
     if (type !== 'trace' || (value !== 0 && value !== 1)) return log;
     return amend({ step: 2, traces: (file.traces ?? '') + value });
+  }
+  if (id === HOURS && file.step === 1) {
+    const { hand: tick = episode.appointment.start, ...position } = file;
+    if (type === 'turn') {
+      const moved = adjust(tick, value);
+      return moved === tick ? log : amend({ hand: moved });
+    }
+    if (type !== 'check') return log;
+    if (tick !== episode.appointment.target) return retry();
+
+    // The spare clock is only present on its own page. The episode defines
+    // the final position, so older lessons keep no transient hand values.
+    return amend({ step: 2 }, position);
   }
   if (file.step < 3) return type === 'read' ? right() : log;
   if (file.step < 12) {

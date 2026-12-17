@@ -66,6 +66,8 @@ import {
   canAskRashid,
   canAskTariq,
   canAskHusna,
+  canAskKhadija,
+  HOURS,
   DOORS,
   WELL,
   CARAVAN,
@@ -100,6 +102,13 @@ const longTales = [
     ready: canAskHusna,
     hint: 'Look among the crates in Husna’s date store or finish the groves to hear her story.',
     load: () => import('./Doors.jsx'),
+  },
+  {
+    id: HOURS,
+    title: 'The man who was always on time',
+    ready: canAskKhadija,
+    hint: 'Visit Khadija at the spring or sit down for The summer the spring stopped.',
+    load: () => import('./Hours.jsx'),
   },
 ].map((t) => ({ ...t, Screen: whenOpened(t.title, t.load) }));
 function Painting({ book, morning, artwork }) {
