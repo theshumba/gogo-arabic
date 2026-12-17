@@ -457,4 +457,212 @@ export const orders = {
       'At the turn in the road the cart stopped. Kamal stood up with a small slate in his hand.',
     ],
   },
+  'ROA-TRD-6': {
+    name: 'Both pages, in their order',
+    goal: 'Start with the merchant, then answer in your own name. One witness can confirm the order of events. Finish with terms the two of you can live with.',
+    rounds: [
+      {
+        who: 'First merchant',
+        ar: 'قُولِي مَا فِي صَفْحَتِي كَأَنَّكِ أَنَا، قَبْلَ أَنْ تَقُولِي مَا فِي صَفْحَتِكِ.',
+        en: 'Tell my page in my own voice before you tell yours.',
+        task: 'Say what she paid and what she lost.',
+        choices: [
+          [
+            'تَوَقَّفْتُ عِنْدَ الْمُنْعَطَفِ لِأَجْمَعَ رَسَائِلَ سَالِمٍ.',
+            'I stopped to gather Salim’s letters.',
+            'That belongs on the second page.',
+          ],
+          [
+            'دَفَعْتُ لِلنَّقْلِ، فَلَمَّا تَأَخَّرَ الْخُبْزُ حَمَلْتُهُ بِنَفْسِي.',
+            'I paid for transport. When the bread was late I carried it myself.',
+            'She nods. You have her part of the story.',
+          ],
+          [
+            'خَسِرْتُ ثَمَانِيَةَ أَرْغِفَةٍ أَصَابَهَا مَاءُ الْبَحْرِ.',
+            'I lost eight loaves to seawater.',
+            'The bread reached her dry. Name the extra work she did.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'Sadiqa',
+        ar: 'وَالْآنَ قُولِي مَا فِي صَفْحَتِكِ. مَا الَّذِي فَعَلْتِهِ وَمَا نَتِيجَتُهُ؟',
+        en: 'Now your page. What did you do and what was the result?',
+        task: 'Take responsibility for the decision as well as the result.',
+        choices: [
+          [
+            'أَمَرَ سَالِمٌ بِالتَّوَقُّفِ فَخَالَفْتُهُ.',
+            'Salim ordered a stop. I refused.',
+            'Salim was on the ground. Who spoke to the driver?',
+          ],
+          [
+            'تَوَقَّفَ السَّائِقُ وَلَا أَعْرِفُ السَّبَبَ.',
+            'The driver stopped. I don’t know why.',
+            'Your page holds the reason.',
+          ],
+          [
+            'طَلَبْتُ التَّوَقُّفَ لِأُعِينَ سَالِمًا فَأَخْلَفْتُ الْمَوْعِدَ.',
+            'I asked to stop to help Salim and missed the deadline.',
+            'The two pages can now be read together.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Kamal',
+        ar: 'أَرْبَعَةُ دَرَاهِمَ فِي يَدِي، وَعَلَمٌ وَعَرَبَةٌ. مَا الَّذِي أَشْهَدُ بِهِ؟',
+        en: 'Four coins in my hand, a flag and a cart. What can I testify to?',
+        task: 'Separate a good intention from something he saw.',
+        choices: [
+          [
+            'اِرْتَفَعَ الْعَلَمُ قَبْلَ أَنْ تَصِلَ الْعَرَبَةُ.',
+            'The flag rose before the cart arrived.',
+            'The order is clear even without a clock.',
+          ],
+          [
+            'مَضَتْ أَرْبَعُ دَقَائِقَ بَيْنَهُمَا.',
+            'It was four minutes between them.',
+            'Counting four coins cannot measure four minutes.',
+          ],
+          [
+            'رَأَيْتُ أَمَلَ تَجْمَعُ الرَّسَائِلَ.',
+            'I saw Amal gather up letters.',
+            'The bend was behind the wall.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Sadiqa',
+        ar: 'تَرَاضَيْتُمَا عَلَى أُجْرَةِ الْمَشْيِ إِلَى السُّفُنِ. مَنْ يَدْفَعُهَا وَكَمْ يَبْقَى مِنْ ثَمَنِ الْخُبْزِ الْبَالِغِ أَرْبَعَةً وَخَمْسِينَ دِرْهَمًا؟',
+        en: 'You’ve agreed a fee for the walk. Who pays it and how much of your fifty-four dirhams in bread sales is left?',
+        task: 'Honour both the carrier’s work and the merchant’s time.',
+        choices: [
+          [
+            'يُعِيدُ السَّائِقُ دِرْهَمَيْنِ وَيَبْقَى لِي أَرْبَعَةٌ وَخَمْسُونَ.',
+            'The driver returns two. I keep fifty-four.',
+            'The driver only stopped because you asked.',
+          ],
+          [
+            'أَدْفَعُ دِرْهَمَيْنِ وَيَبْقَى لِي اِثْنَانِ وَخَمْسُونَ.',
+            'I pay two and keep fifty-two.',
+            'The merchant accepts the two dirhams. Sadiqa closes the book.',
+          ],
+          [
+            'أَدْفَعُ أَرْبَعَةً وَيَبْقَى لِي خَمْسُونَ.',
+            'I pay four and keep fifty.',
+            'The four on the table were the witness’s own coins.',
+          ],
+        ],
+        right: 1,
+      },
+    ],
+    ending: [
+      'وَفِي يَوْمِ السُّوقِ التَّالِي جَاءَتْنِي مِنْ صَاحِبَةِ النَّعْلِ وَرَقَةٌ صَغِيرَةٌ. الْمُعْتَادُ.',
+      'Next market day a slip came from the woman with the sandal. The usual.',
+    ],
+  },
+  'ROA-TEA-1': {
+    name: 'Other people’s places',
+    goal: 'Meet the people who stayed outside. Follow their wishes as carefully as the words on the page.',
+    rounds: [
+      {
+        who: 'The boy',
+        ar: 'نَسِيتُ كَيْفَ أُدِيرُ الْكِتَابَ لِأَقْرَأَ مَا فِيهِ. هَلْ تَعْرِفِينَ عَلَامَةً مِنْ كَلِمَةِ بَابٍ؟',
+        en: 'I forget which way to turn the book. Can you tell from the word for door?',
+        task: 'Use the two dots in that word.',
+        choices: [
+          [
+            'اِجْعَلِ النُّقْطَتَيْنِ فَوْقَ الْحَرْفَيْنِ.',
+            'Put both dots above.',
+            'Then the page would be upside down.',
+          ],
+          [
+            'اِجْعَلِ النُّقْطَتَيْنِ تَحْتَ الْحَرْفَيْنِ.',
+            'Put both dots below.',
+            'The page turns. Both dots line up with the grain.',
+          ],
+          ['ضَعْ نُقْطَةً فَوْقَ الْأَلِفِ.', 'Put a dot above the alif.', 'Alif has no dot here.'],
+        ],
+        right: 1,
+      },
+      {
+        who: 'The boy',
+        ar: 'أُرِيدُ أَنْ أَقْرَأَ مَعَ صَاحِبِي وَحْدَهُ. أَيْنَ نَجْلِسُ؟',
+        en: 'I want to read alone with my friend. Where can we sit?',
+        task: 'Keep two readers together, privately.',
+        choices: [
+          [
+            'هُنَا مَكَانٌ لَكُمَا عَلَى انْفِرَادٍ.',
+            'Here’s a place for the two of you in private.',
+            'Two cushions move close together.',
+          ],
+          [
+            'هُنَا مَكَانٌ لَكَ وَحْدَكَ.',
+            'There’s room for you alone.',
+            'The friend needs a seat.',
+          ],
+          [
+            'نَقْرَأُ جَمِيعًا حَوْلَكُمَا.',
+            'We’ll all read around you.',
+            'Two people want quiet.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'The girl',
+        ar: 'لَا أُرِيدُ أَنْ أَقْرَأَ الْآنَ. أُحِبُّ أَنْ أَرْوِيَ لَكُمْ قِصَّةً.',
+        en: 'I don’t want to read yet. I’d love to tell you a story.',
+        task: 'Invite one storyteller to take the window place.',
+        choices: [
+          [
+            'اِقْرَئِي مِنَ الْكِتَابِ هُنَا.',
+            'Read from the book here.',
+            'She wants a turn without the book.',
+          ],
+          [
+            'تَعَالَوْا نَقْرَأْ عِنْدَ الْبَابِ.',
+            'Come and let’s all read at the door.',
+            'There’s just one storyteller.',
+          ],
+          [
+            'تَفَضَّلِي عِنْدَ النَّافِذَةِ وَاحْكِي لَنَا.',
+            'Come tell us by the window.',
+            'A storyteller settles by the window.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Abeer',
+        ar: 'وَمَنْ يُرِيدُ أَنْ يَسْمَعَ الْحِكَايَةَ وَلَا يَدْخُلَ؟',
+        en: 'What about people who want to listen without coming inside?',
+        task: 'Keep the way clear.',
+        choices: [
+          [
+            'تَبْقَى الْعَتَبَةُ كُلُّهَا لَهُمْ.',
+            'The whole threshold is theirs.',
+            'The way through must stay clear.',
+          ],
+          [
+            'لَهُمْ مَكَانٌ فِي الْمَمَرِّ بِجَانِبِ الْبَابِ.',
+            'They have a place in the passage beside the door.',
+            'A breeze comes in from the passage.',
+          ],
+          [
+            'يَجْلِسُونَ فِي وَسَطِ الْغُرْفَةِ.',
+            'They’ll sit in the middle of the room.',
+            'They asked to listen outside.',
+          ],
+        ],
+        right: 1,
+      },
+    ],
+    ending: [
+      'فِي الصَّبَاحِ جَلَسَ الْأَخَوَانِ عِنْدَ الْبَابِ. هٰذِهِ الْمَرَّةَ كَانَتْ أُخْتُهُ هِيَ الَّتِي تَضْحَكُ.',
+      'In the morning brother and sister sat by the door. This time it was his sister laughing.',
+    ],
+  },
 };

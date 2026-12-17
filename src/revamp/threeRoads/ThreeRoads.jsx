@@ -8,7 +8,7 @@ import { labels } from './sites.js';
 import { stories } from './stories/index.js';
 import { read, write, step, page } from './route.js';
 import { ids, canOpen, done, after, roadsCount, ready } from './archive.js';
-import { afterword, echoes } from './ledger.js';
+import { afterword, echoes, evidenceIndex } from './ledger.js';
 import '../mumsRoad/lamp.css';
 import './roads.css';
 
@@ -117,7 +117,7 @@ function Route({ opening, entry, onSection, onClose }) {
   const key = [id, p.at, r.trail.length, shelf, !!receipt, review].join('-');
   function enter(op, value) {
     const before = head.current,
-      next = step(before, op, value, history[0]?.index);
+      next = step(before, op, value, evidenceIndex(before.active, history));
     if (op !== 'go' && before === next) return;
     if (!load.locked) warn(!write(next));
     head.current = next;

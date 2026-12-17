@@ -4442,4 +4442,8 @@ The eighteenth serial has 24 nights, 216 replies and a second side to each pract
 
 The eighth reading circle follows Layla and her sister to the book room. In Spindle Lane, listen to twelve people talk about two women and a missing ladder. Try to settle a quarrel without hearing either woman’s side.
 
-Where the story stands, the local shelf has 84 books and 8 reading circles across 388 sittings with 172,416 draft Arabic story words. 9 books and one circle are shorter editions. The public game is ec646e87. These new readings are captioned drafts. Language review and measured study time remain open.
+### 554. A cushion beside the door
+
+The final bread hearing takes you into the Palace. Open the teaching road and put a cushion at the door for a child who is still deciding whether to come inside. Look at the book again. Who has turned it upside down?
+
+Where the story stands, the trader’s six stops and the first teaching stop have 168 replies and 42 tasks. Yahya and Layla remember separate decisions you made in the Oasis. The next five classrooms and the third road are still being written. The speech and captions need review.

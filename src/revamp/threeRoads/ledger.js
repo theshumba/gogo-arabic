@@ -1,6 +1,14 @@
 import { loadJournal } from '../thread/journal.js';
 import { done } from './archive.js';
 const memories = {
+  'PAL-1': [
+    'You offered beginners the next session. Abeer put your name on the notice.',
+    'You paired a reader with a listener. Afaf went first.',
+  ],
+  'LIB-1': [
+    'Mum sent back the camel book with both lending slips.',
+    'You explained why you kept reading the camel book. Huda changed the entry.',
+  ],
   'MKT-1': [
     'Mazhar carried the jar and counted out the flour for every morning.',
     'You let Rida offer the leaven to hungry neighbours. You even found him a smaller spoon.',
@@ -33,17 +41,29 @@ const carried = {
   'ROA-TRD-4': ['MKT-2'],
   'ROA-TRD-5': ['MKT-3'],
   'ROA-TRD-6': ['MKT-3'],
-  'ROA-TEA-1': ['OAS-4', 'OAS-5'],
+  'ROA-TEA-1': ['OAS-4', 'OAS-5', 'LIB-1', 'PAL-1'],
   'ROA-TEA-3': ['OAS-5'],
   'ROA-TEA-6': ['OAS-4'],
   'ROA-TRV-1': ['OAS-7'],
   'ROA-TRV-3': ['OAS-7'],
   'ROA-TRV-5': ['OAS-7'],
 };
+// Each earlier yes/no encounter may also be absent. The two in
+// Upside down are kept independently as two base-three digits.
+export function evidenceIndex(id, history) {
+  const pick = (key) => history.find((e) => e.id === key)?.index ?? -1;
+  return id === 'ROA-TEA-1' ? (pick('OAS-4') + 1) * 3 + pick('OAS-5') : (history[0]?.index ?? -1);
+}
 export function echoes(id, storage, record) {
   const { records } = loadJournal(storage);
   return (carried[id] || []).flatMap((k) => {
-    const index = record?.witness ?? records[k]?.pick;
+    const v = record?.witness;
+    let index = records[k]?.pick;
+    if (v != null) {
+      if (id !== 'ROA-TEA-1') index = v;
+      else if (k === 'OAS-4') index = Math.floor((v + 1) / 3) - 1;
+      else if (k === 'OAS-5') index = ((v + 1) % 3) - 1;
+    }
     return index != null && memories[k][index] ? [{ id: k, index, text: memories[k][index] }] : [];
   });
 }
@@ -137,6 +157,42 @@ export function afterword(s, id) {
       picks[23] === '1'
         ? 'Kamal writes your words on his slate before the white flag goes up.'
         : 'The copy of the terms reaches Kamal dry inside Safiya’s folded sailcloth.',
+    ];
+  if (id === 'ROA-TRD-6')
+    return [
+      picks[3] === '1'
+        ? 'The slate stayed propped against the cup until the hearing was over.'
+        : 'Kamal left the cushion at the window for the next person waiting to be heard.',
+      picks[15] === '1'
+        ? 'The slip sits at the back, with a matching number by your account.'
+        : 'One stitch beside your words holds the receipt from Salim.',
+      picks[18] === '1'
+        ? 'Nobody who reads the margin can mistake before for after.'
+        : 'The little numbers survive long after most of the slate is rubbed clean.',
+      picks[22] === '1'
+        ? 'At the next market a yellow pennant waits on the wall at the bend.'
+        : 'The merchant’s son waits at the turn to carry news in either direction.',
+      s.records['ROA-TRD-5'].picks[23] === '1'
+        ? 'Kamal turns his slate over. There, in his own writing, are the terms he heard from you.'
+        : 'Safiya’s little parcel comes back. Kamal has folded the copy the same way and put it in dry sailcloth.',
+    ];
+  if (id === 'ROA-TEA-1')
+    return [
+      picks[3] === '1'
+        ? 'A passer-by who hates lists decides to come in.'
+        : 'The baker’s apprentice runs all the way to the second beginning.',
+      picks[7] === '1'
+        ? 'A small hand draws the green handle from your description.'
+        : 'The children make a row of six tiny books.',
+      picks[11] === '1'
+        ? 'A chipped bowl takes its place at the doorstep in the story.'
+        : 'His sister keeps the charcoal drawing of the bowl.',
+      picks[19] === '1'
+        ? 'Huda recognises the boy’s first hamza, with a dot of red ink at the end.'
+        : 'A little wrinkle shows where the boy held on tight to the precious scrap.',
+      picks[23] === '1'
+        ? 'A letter in a shaky new hand has appeared on the sheet.'
+        : 'In the morning you will need to straighten the fringe again.',
     ];
   return [];
 }

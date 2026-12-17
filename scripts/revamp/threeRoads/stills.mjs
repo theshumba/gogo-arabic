@@ -16,7 +16,7 @@ const { PNG } = createRequire(import.meta.url)(
 );
 const path = join(out, 'scene.mjs');
 const road = Number(process.env.GOGO_ROAD || 0);
-const source = ['bread'][road];
+const source = ['bread', 'circle', 'mailbag'][road];
 const built = await build({
   entryPoints: ['src/revamp/threeRoads/' + source + '.js'],
   bundle: true,
@@ -26,7 +26,7 @@ const built = await build({
   define: { 'import.meta.env.BASE_URL': '"/"' },
 });
 writeFileSync(path, built.outputFiles[0].contents);
-const { longLoaf: paint } = await import(pathToFileURL(path));
+const paint = (await import(pathToFileURL(path)))[['longLoaf', 'secondCircle', 'mailbag'][road]];
 function old({ place: room, object }) {
   const dir = 'public/revamp/places/' + room + '/';
   const read = (id) => PNG.sync.read(readFileSync(dir + id + '.png'));

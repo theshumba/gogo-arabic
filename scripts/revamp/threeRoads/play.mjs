@@ -76,11 +76,14 @@ try {
     await settle();
     await p.screenshot({ path: join(out, name + '.png') });
   }
-  if (process.env.GOGO_THREE_MARKET) {
+  if (process.env.GOGO_THREE_MARKET || process.env.GOGO_THREE_OASIS) {
     const records = {};
-    for (const [i, code] of [...process.env.GOGO_THREE_MARKET].entries()) {
+    for (const [i, code] of [...(process.env.GOGO_THREE_MARKET || '')].entries()) {
       if (!/[012]/u.test(code)) continue;
       records['MKT-' + (i + 1)] = { step: 1, pick: Number(code) };
+    }
+    for (const [i, code] of [...(process.env.GOGO_THREE_OASIS || '')].entries()) {
+      if (/[01]/u.test(code)) records['OAS-' + (4 + i)] = { step: 1, pick: Number(code) };
     }
     await p.addInitScript((records) => {
       localStorage.setItem('gogo-revamp:journal-v1', JSON.stringify({ version: 1, records }));
@@ -250,6 +253,10 @@ try {
     const prior = { 'ROA-TRD-3': 0, 'ROA-TRD-4': 1, 'ROA-TRD-5': 2, 'ROA-TRD-6': 2 }[id];
     if (prior != null && process.env.GOGO_THREE_MARKET?.[prior] != null) {
       assert.equal(saved.records[id].witness, Number(process.env.GOGO_THREE_MARKET[prior]));
+    }
+    if (id === 'ROA-TEA-1' && /^[01]{2}$/u.test(process.env.GOGO_THREE_OASIS || '')) {
+      const [a, b] = [...process.env.GOGO_THREE_OASIS].map(Number);
+      assert.equal(saved.records[id].witness, (a + 1) * 3 + b);
     }
     await shot(id + '-consequences');
     await tap('again');

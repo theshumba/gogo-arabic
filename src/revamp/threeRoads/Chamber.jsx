@@ -3,6 +3,7 @@ import { readLook, CAST_URL } from '../shell/looks.js';
 import { readCharacter } from '../character/profile.js';
 import { useSettings } from '../shell/settings.js';
 import { longLoaf, spots } from './bread.js';
+import { secondCircle } from './circle.js';
 import { cross } from './route.js';
 
 function clothes() {
@@ -28,7 +29,9 @@ export function Chamber({ p, visit }) {
     point = useRef({ x: 160, y: 148, dir: 'up' });
   const calm = useSettings().reducedMotion;
   const { story, k, r } = p,
-    finished = Math.floor(r.at / 8);
+    finished = Math.floor(r.at / 8),
+    witnesses = r.witness,
+    finale = p.at === 48 ? r.trail.length : 0;
   useEffect(() => {
     const g = ref.current?.getContext('2d');
     if (!g) return;
@@ -46,10 +49,19 @@ export function Chamber({ p, visit }) {
         if (elapsed - last > (actor.moving ? 30 : 200) || last < 0) {
           last = elapsed;
           point.current = actor;
-          longLoaf(
+          const paint = story.road === 1 ? secondCircle : longLoaf;
+          paint(
             g,
             cast,
-            { ...wardrobe, actor, index: story.index, current: k, done: finished },
+            {
+              ...wardrobe,
+              actor,
+              index: story.index,
+              current: k,
+              done: finished,
+              witnesses,
+              finale,
+            },
             calm ? 0 : Math.floor(ts / 180)
           );
         }
@@ -61,7 +73,7 @@ export function Chamber({ p, visit }) {
       alive = false;
       if (frame) cancelAnimationFrame(frame);
     };
-  }, [story, k, finished, calm, wardrobe]);
+  }, [story, k, finished, calm, wardrobe, witnesses, finale]);
   return (
     <div className="mr-art tr-place">
       <canvas
