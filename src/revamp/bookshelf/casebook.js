@@ -1,6 +1,8 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'SHE-5-10':
+    'Keep a slip for each question Dawud sends his sister. Can you find what she told him in the letter he writes next?',
   'CIR-13':
     'Pin Monday’s six words and Tuesday’s six. Which words could you keep if the whole street has to learn who drew the map?',
   'SHE-5-09':

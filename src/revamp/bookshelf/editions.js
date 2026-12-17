@@ -248,4 +248,10 @@ export const editions = [
     false,
     () => import('./stories/six.js'),
   ],
+  [
+    'SHE-5-10|Mountain|Letters to a healer|رَسَائِلُ إِلَى طَبِيبَةٍ|Nabil|House|My sister has packed her bags and retired to the coast. Left one job for the baker. How do you send a window through the post?',
+    10847,
+    false,
+    () => import('./stories/shutter.js'),
+  ],
 ];

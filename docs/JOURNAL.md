@@ -4714,4 +4714,8 @@ Two Palace hearings are ready here. Recover the part of a warning that Nabil mis
 
 The lighthouse has two baskets with identical embroidery. One carries salt and the other the night book. The regular sailor can tell the two apart with a thumb under the handle. The replacement is reading the list he was given. A muted playthrough took each of the two hearings to turn 56, then used both choices at their real objects.
 
-Where the story stands, The twentieth and twenty-first hearings add 2,314 draft Arabic reading words, 496 words in constructed answers and 60 questions across twelve accounts. Try the shutter, shift the stone between the school boards, set the clock on the quay and uncover the basket handles. Read the captions to solve the same problems quietly. After the hearings, visit the light inside the Library instrument workshop and look at the lighthouse from the Coast harbour. Each of the two places has two endings.
+### 606. The window for the sea
+
+The ninetieth book adds 10,847 draft words, twelve letters and four repairs. In the quiet game the last page turned, the constructed reply passed and the book kept all 216 steps. The shelf now holds 6,278 passages and 197 repairs.
+
+Where the story stands, the local shelf has 90 books and 13 reading circles across 485 sittings with 255,295 draft Arabic story words. 9 books and one circle are shorter editions. The public game is 766ce7fc. Teacher review and timing are still open.
