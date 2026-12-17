@@ -4238,4 +4238,10 @@ From empty cupboards and a shopping budget all 2,569 recipes reached the table. 
 
 Nobody has been able to say what Ibrahim should be doing at his new desk. A gap in a letter gives him something to do and an awkward number to explain in his first report. His Palace book runs for eight sittings. Two shorter titles follow a brass plaque on the Coast and a woman carrying forty leaves through her old village.
 
-Where the story stands, the local shelf has 78 books and 2 reading circles across 298 sittings with 103,592 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still daf5cec4. Language review and measured study time are open.
+### 516. A gap in a word
+
+Mum has carried the miller’s board to the shelter. She can rub out the charcoal and try a different first letter. The same two letters at the end stay still as work turns into hope. There is a path to follow for anyone who has never traced the word before, and a way through with buttons.
+
+Six Mountain evenings follow the knock in the snow and a joke with two endings. They leave Mum’s first independent reading for the letter waiting on the Coast.
+
+Where the story stands, Mum has 36 evenings and 23,782 common draft Arabic words to read on this Mac. The public release is daf5cec4. The teacher review and three separate 2,200-hour journeys remain open.

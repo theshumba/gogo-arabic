@@ -28,6 +28,12 @@ import cmp3 from './stories/cmp-3.js';
 import cmp4 from './stories/cmp-4.js';
 import cmp5 from './stories/cmp-5.js';
 import cmp6 from './stories/cmp-6.js';
+import mtn1 from './stories/mtn-1.js';
+import mtn2 from './stories/mtn-2.js';
+import mtn3 from './stories/mtn-3.js';
+import mtn4 from './stories/mtn-4.js';
+import mtn5 from './stories/mtn-5.js';
+import mtn6 from './stories/mtn-6.js';
 export const stories = [
   oas1,
   oas2,
@@ -59,5 +65,11 @@ export const stories = [
   cmp4,
   cmp5,
   cmp6,
+  mtn1,
+  mtn2,
+  mtn3,
+  mtn4,
+  mtn5,
+  mtn6,
 ];
 export const catalogue = new Map(stories.map((w) => [w.id, w]));

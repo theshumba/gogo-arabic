@@ -1,5 +1,36 @@
 // One line per region story. Moment numbers match the numbers at Mum's table.
 export const trail = {
+  'MUM-MTN-1': [
+    [5, 'خَدِيجَةَ', 'Khadījata', 'Khadija', 'A neighbour in a dream has a big request.'],
+    [1, 'الْجَبَلِ', 'al-jabal', 'the mountain', 'Mum turns out the lamp.'],
+    [9, 'وَأَنْتَظِرُ', 'wa-antaẓiru', 'and I wait', 'She has asked for quiet and regrets it.'],
+  ],
+  'MUM-MTN-2': [
+    [12, 'أَمَلُ', 'Amalu', 'Amal', 'Mum turns to you by the lamp.'],
+    [1, 'الْجَبَلِ', 'al-jabal', 'the mountain', 'The place they went to school.'],
+    [8, 'أَخَافُهُ', 'akhāfuhu', 'I fear it', 'Just before saying the word she wants time.'],
+  ],
+  'MUM-MTN-3': [
+    [1, 'لِسَكِينَةَ', 'li-Sakīnata', 'for Sakina', 'The wall that is going to be hers.'],
+    [3, 'الطَّرِيقِ', 'aṭ-ṭarīq', 'the road', 'A boy lives by it.'],
+    [2, 'ضَحِكًا', 'ḍaḥikan', 'laughter', 'It escapes like air from dough.'],
+  ],
+  'MUM-MTN-4': [
+    [2, 'سَكِينَةُ', 'Sakīnatu', 'Sakina', 'She eats up the cheese.'],
+    [1, 'الْجَبَلِ', 'al-jabal', 'the mountain', 'Where they had a pot like this.'],
+    [6, 'الْجُوعُ', 'al-jūʿ', 'hunger', 'A reason to exchange jobs.'],
+  ],
+  'MUM-MTN-5': [
+    [8, 'رُبَى', 'Rubā', 'Ruba', 'She sent the men from the village.'],
+    [7, 'الْقَرْيَةِ', 'al-qaryah', 'the village', 'Where the man will go back with news.'],
+    [10, 'عَجَبًا', 'ʿajaban', 'amazement', 'Are there really nine people in the shelter?'],
+  ],
+  'MUM-MTN-6': [
+    [4, 'رُبَى', 'Rubā', 'Ruba', 'Look for the letter at the end of her name.'],
+    [5, 'الْمَأْوَى', 'al-maʾwā', 'the shelter', 'She tells the boy what the first board says.'],
+    [12, 'ضَحِكَةً', 'ḍaḥikatan', 'a laugh', 'A sound she knows behind her.'],
+  ],
+
   'MUM-CMP-1': [
     [2, 'لِبُرْهَانَ', 'li-Burhāna', 'Burhan has', 'Open both the books.'],
     [4, 'الْوَادِي', 'al-wādī', 'the valley', 'Look for a single tree at the entrance.'],

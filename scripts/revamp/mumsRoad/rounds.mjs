@@ -2,7 +2,43 @@
 export function rehearsal(game) {
   const list = [];
   const send = () => list.push(['send', 0]);
-  if (game.kind === 'loom') {
+  if (game.kind === 'shelter') {
+    for (const [, start, goal, , , where] of game.rounds) {
+      if (where != null) list.push(['search-place', where]);
+      for (let i = 0; i < 3; i++) {
+        const n = goal[i] - start[i] - (where != null && i === 0 ? 1 : 0);
+        for (let j = 0; j < Math.abs(n); j++) list.push(['adjust', i + (n > 0 ? '-up' : '-down')]);
+      }
+      send();
+      list.push(['pass', 0]);
+    }
+  } else if (game.kind === 'timing') {
+    for (const [, , goal] of game.rounds) {
+      list.push(['act', goal]);
+      send();
+      list.push(['pass', 0]);
+    }
+  } else if (game.kind === 'soup') {
+    for (const [, goal, n] of game.rounds) {
+      list.push(['sense', goal]);
+      for (let k = 0; k < n; k++) list.push(['measure', 0]);
+      send();
+      list.push(['pass', 0]);
+    }
+  } else if (game.kind === 'signs') {
+    for (const [i, [, goal]] of game.rounds.entries()) {
+      list.push(['spin', i % 2], ['point', goal]);
+      if (i === 3) list.push(['nail', 1]);
+      send();
+      list.push(['pass', 0]);
+    }
+  } else if (game.kind === 'trace') {
+    game.rounds.forEach(([, word, , target], i) => {
+      for (let j = 0; j < (i === 0 ? 7 : word === 0 ? 3 : 2); j++) list.push(['trace', 0]);
+      list.push(['reading', target]);
+      send();
+    });
+  } else if (game.kind === 'loom') {
     for (const [at, [, [y, m]]] of game.rounds.entries()) {
       if (at === 4) list.push(['unweave', 0]);
       list.push(['weave', '0-' + y], ['weave', '1-' + m]);

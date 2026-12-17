@@ -140,7 +140,7 @@ it.each(Object.keys(games))(
     };
     localStorage.setItem(key, JSON.stringify(state));
     open({ entry: id });
-    if (['thread', 'count', 'calls', 'loom'].includes(game.kind))
+    if (['thread', 'count', 'calls', 'loom', 'trace'].includes(game.kind))
       vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockImplementation(() => null);
     tap(game.title);
     const sequence = rehearsal(game);

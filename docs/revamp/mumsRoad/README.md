@@ -77,6 +77,21 @@ At Haniya’s loom the six stripes are woven from the bottom up. Touch a spindle
 
 The two ledgers, tent wall, three nights of hospitality, marked stone and echoing rocks follow the proposals in 06-Camp. The customs in this telling belong to these families. They need cultural review. The spoon the farmer kept and the one under the stone are different. Mum remembers a question in the letter, without keeping a copy. Her account leaves room for a witness who heard the first quiet word from the tents. She still knows nothing of the delayed letter.
 
+## Mountain
+
+| Source | Moment | Second activity | Reading | Copy |
+| --- | --- | --- | ---: | ---: |
+| MUM-MTN-1 | Nine days | Count the dates, marks and nights separately and look for a missing stone | 678 | 51 |
+| MUM-MTN-2 | One letter and then another | Follow the charcoal, keeping two letters and changing the start of Mum’s word | 670 | 54 |
+| MUM-MTN-3 | It is a little bit funny | Play the traveller and let the boy get a word in | 664 | 50 |
+| MUM-MTN-4 | Soup, described | Use sounds and gestures to describe a meal with the girls | 643 | 50 |
+| MUM-MTN-5 | Who is it? | Change the answer according to what carries through the door | 639 | 54 |
+| MUM-MTN-6 | The signpost | Put the right words at the bend and get the last nail into the right board | 653 | 51 |
+
+The snowbound shelter, the two friends’ walls and the register draw on 07-Mountain. The miller’s board is read with help. The letter at the Coast is still the first letter Mum reads independently. Her account of the knocking, the two endings of the joke and the overnight count leave room for the three WIT accounts. The soup is entirely make-believe.
+
+On the plank, follow the blue dot or take each shape in turn using its button. Find the shape that joins the next letter. Mum’s first word can be read back beside the other one. These are two original drawings to trace. The board provides a model and a comparison, with no handwriting recognition or penalty for using the buttons.
+
 The writing brief comes from the local RETURN files, particularly 01-Continuity, 02-Oasis, 10-After-the-manuscript, 11-List-1-story and the MUM section in 11-Time-evidence. This is original prose. The well girl is understood here to be Sakina. The two girls first speak at the Library. Mum draws her flour sack and retraces the embroidered wheat, which outlasts the faint outline. The gate account stands alongside a future recollection from Jaddah. The camel’s kneeling, Sakina’s report and Rashid’s denial remain separate.
 
 The counts above are Arabic words. The read count uses only the uninterrupted common narrative. It excludes questions, replies, alternate routes, duplicate sentences, exercises, English and interface text. The six notebook lines give the copy count. The activities are optional. There is no timing, proficiency or completion credit for rereading. No voice recordings were created.

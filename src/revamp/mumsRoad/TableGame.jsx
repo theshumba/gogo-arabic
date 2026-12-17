@@ -1,4 +1,5 @@
 import { useState, useRef, useLayoutEffect } from 'react';
+import { TwoWords } from './Plank.jsx';
 import { Studio } from './Loom.jsx';
 import { roundCount, Workshop } from './Exercises.jsx';
 import { Action, Pair, Arabic } from './Line.jsx';
@@ -132,6 +133,7 @@ export function TableGame({ story, help, explain, home, Form, draw }) {
       {done ? (
         <div className="mr-inset">
           <Pair row={game.ending} help={help} />
+          {game.kind === 'trace' && <TwoWords {...{ game, help }} />}
           {game.kind === 'loom' && <Studio {...{ game, help }} />}
           {game.draw && (
             <Action first primary onClick={draw}>
@@ -165,6 +167,11 @@ export function TableGame({ story, help, explain, home, Form, draw }) {
             'dates',
             'rocks',
             'loom',
+            'trace',
+            'shelter',
+            'timing',
+            'soup',
+            'signs',
           ].includes(game.kind) ? (
             <Workshop key={at} {...{ game, help, go, at, marks, put }} />
           ) : game.kind === 'arrange' ? (

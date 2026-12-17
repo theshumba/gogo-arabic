@@ -151,6 +151,25 @@ try {
       if (sequence) {
         await p.setViewportSize(game.kind === 'tally' ? small : phone);
         await shot(w.id + '-table');
+        if (game.kind === 'trace') {
+          await millTap(235, 75);
+          await millTap(237, 102);
+          await millTap(237, 130);
+          await p.locator('canvas[data-row="1"]').waitFor();
+          await choose('wipe', 0);
+          await p.locator('canvas[data-row="0"]').waitFor();
+          for (const [k, v] of sequence.splice(0, 3)) await choose(k, v);
+          await shot('plank-letters');
+          await p.setViewportSize(small);
+          await shot('plank-narrow');
+          await p.setViewportSize(phone);
+          for (const [k, v] of sequence.splice(0, 4)) await choose(k, v);
+          await choose('reading', 0);
+          await choose('send', 0);
+          await p.getByRole('status').filter({ hasText: 'stands apart' }).waitFor();
+          for (const [k, v] of sequence.splice(0, 4)) await choose(k, v);
+          await shot('plank-work');
+        }
         if (game.kind === 'loom') {
           await millTap(276, 137);
           await choose('weave', '1-1');
@@ -225,6 +244,13 @@ try {
           sequence.splice(0, 5);
         }
         for (const [k, v] of sequence) await choose(k, v);
+        if (game.kind === 'trace') {
+          await choose('plank-word', 1);
+          await p.locator('canvas[data-plank="1"]').waitFor();
+          await choose('plank-word', 0);
+          await p.locator('canvas[data-plank="0"]').waitFor();
+          await shot('plank-hope');
+        }
         if (game.kind === 'loom') {
           await d('replay').waitFor();
           await shot('loom-guided');
@@ -481,6 +507,23 @@ try {
     await p.mouse.up();
     await p.locator('.mr-cloth[aria-label*="The well"]').waitFor();
     await shot('well-desktop');
+  }
+  if (rest.some((w) => w.id === 'MUM-MTN-2')) {
+    await d('spot', 2).click();
+    await button('Mountain').click();
+    await d('memory', 'MUM-MTN-2').click();
+    await d('stage').click();
+    const board = p.locator('.mr-mill');
+    await board.scrollIntoViewIfNeeded();
+    await tick();
+    const b = await board.boundingBox();
+    const at = (x, y) => [b.x + (x * b.width) / 320, b.y + (y * b.height) / 224];
+    await p.mouse.move(...at(235, 75));
+    await p.mouse.down();
+    await p.mouse.move(...at(235, 138), { steps: 8 });
+    await p.mouse.up();
+    await p.locator('canvas[data-row="1"]').waitFor();
+    await shot('plank-desktop');
   }
   assert.deepEqual(errors, []);
   console.log('Kitchen complete');

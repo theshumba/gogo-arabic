@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { Nights, Timing, Soup, Signs } from './Mountain.jsx';
+import { Trace } from './Plank.jsx';
 import { Weave } from './Loom.jsx';
 import { Bearing, Dates, Rocks } from './Camp.jsx';
 import { Thread } from './Thread.jsx';
@@ -222,6 +224,11 @@ export function Workshop(props) {
     dates: Dates,
     rocks: Rocks,
     loom: Weave,
+    trace: Trace,
+    shelter: Nights,
+    timing: Timing,
+    soup: Soup,
+    signs: Signs,
   }[game.kind];
   return (
     <>

@@ -62,7 +62,64 @@ for (const s of stories) {
   const game = games[id];
   if (game) {
     add(id, ...game.ending);
-    if (game.kind === 'loom') {
+    if (game.kind === 'shelter') {
+      for (const row of [...game.marks, ...game.search]) add(id, ...row);
+      for (const [cue, start, goal, hint, reply, where] of game.rounds) {
+        add(id, ...cue);
+        add(id, ...reply);
+        assert(
+          start.length === 3 &&
+            goal.length === 3 &&
+            hint &&
+            [...start, ...goal].every((n) => Number.isInteger(n) && n >= 0 && n < 12),
+          id
+        );
+        if (where != null) assert(game.search[where] && goal[0] === start[0] + 1, id);
+      }
+    } else if (game.kind === 'timing') {
+      for (const row of game.moves) add(id, ...row);
+      for (const [cue, lines, target, hints, reply] of game.rounds) {
+        add(id, ...cue);
+        add(id, ...reply);
+        for (const row of lines) add(id, ...row);
+        assert(
+          lines.length === game.moves.length &&
+            lines[target] &&
+            hints.every((s, i) => i === target || s),
+          id
+        );
+      }
+    } else if (game.kind === 'soup') {
+      for (const row of [...game.ingredients, ...game.sizes]) add(id, ...row);
+      for (const [cue, goal, amount, wrong, how, reply] of game.rounds) {
+        add(id, ...cue);
+        add(id, ...reply);
+        assert(
+          game.ingredients[goal] &&
+            game.sizes[goal] &&
+            Number.isInteger(amount) &&
+            amount > 0 &&
+            amount <= 6 &&
+            wrong &&
+            how,
+          id
+        );
+      }
+    } else if (game.kind === 'signs') {
+      for (const row of [...game.options.flat(), ...game.nails, ...game.arrows]) add(id, ...row);
+      for (const [cue, target, clue, aim, reply] of game.rounds) {
+        add(id, ...cue);
+        add(id, ...reply);
+        assert(game.options[target].length === 3 && game.arrows[target] && clue && aim, id);
+      }
+    } else if (game.kind === 'trace') {
+      for (const row of game.models) add(id, ...row);
+      for (const [cue, word, choices, answer, hint] of game.rounds) {
+        add(id, ...cue);
+        for (const row of choices) add(id, ...row);
+        assert(game.models[word] && choices[answer] && hint);
+      }
+    } else if (game.kind === 'loom') {
       for (const row of [...game.yarns, ...game.motifs]) add(id, ...row);
       assert.equal(game.rounds.length, 6);
       for (const [cue, [y, m], hints] of game.rounds) {
