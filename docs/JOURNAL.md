@@ -4798,4 +4798,8 @@ Two spots of sky along the left edge were missing in the first picture of the fa
 
 The traveller on the pier had taken fifty-four of her sixty-four steps. That was an honest count and a poor clock. A little hearing moves two afternoons forward. A teacher’s reading might change a line in each of eight worlds. Melusi wanted to be able to see how long the work would take. The harbour now keeps four lists behind What’s left. Each gets a gold line and a striped stretch for uncertainty. A reader can turn the estimates over and see the time allowed for a single book, hearing or serial.
 
-Where the story stands, the original drafts still needed 114 subjects at this checkpoint. Allowing four desks to work together gave roughly fourteen to twenty-eight working hours at the planned lengths. A new checkpoint moves the estimate. The twelve classical selections, recordings, review and long journeys remain separate. Both copies of the harbour open the same list on the phone and laptop.
+### 622. The best seat in the courtyard
+
+The fifteenth circle takes five sittings. The readers have to bring an unfinished poem home together. One passage needs a repair, and sixty-four sets of loose pages let a reader pick up the story by its own clues. The new circle adds 3,515 Arabic story words in 74 passages.
+
+Where the story stands, the local shelf has 92 books and 15 reading circles across 527 sittings with 277,259 draft Arabic story words. 10 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

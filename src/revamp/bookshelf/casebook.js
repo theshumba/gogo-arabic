@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'CIR-15':
+    'Who lost a turn, and who never had one to lose? Keep a slip for each of Bashir’s reasons for sitting by the jar.',
   'SHE-5-11':
     'Which pictures show the port as a visitor sees it? Save a clue for the missing loaf and a different one for the pilot’s long stay at home.',
   'CIR-14': 'Find three places Hanan could have stopped. Who is best placed to choose one?',

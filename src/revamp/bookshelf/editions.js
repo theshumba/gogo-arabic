@@ -266,4 +266,10 @@ export const editions = [
     false,
     () => import('./stories/pilot.js'),
   ],
+  [
+    'CIR-15|Palace|The best seat|خَيْرُ مَقْعَدٍ|Maryam|Jar|Eleven readers get a different seat every week. One man has sat in the same place for eight years. Tonight I mean to beat him to it.',
+    3515,
+    false,
+    () => import('./stories/seat.js'),
+  ],
 ];
