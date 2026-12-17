@@ -4570,4 +4570,8 @@ At Camp, a travelling cushion brings a stranger to the fire each night. Everyone
 
 The long way to the sea opens from Departure or Camp evening eight. The guest with no name opens from Camp welcome or evening four. There are 48 nights of 90 to 104 draft words, 432 replies and eight recaps. The guest book records the order of the visitors. A second notebook keeps the letters across each four-night gap. All 167 focused checks passed. Both stories, the guest book, the initials and a return after a correction reached their last pages in silent Firefox.
 
-Where the story stands, the local shelf has 216 evenings and 26 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 581. Where did the seventh cake go?
+
+At Camp, two strangers hold opposite ends of a bed and wait for directions to the reading tent. Tomorrow every house will have moved. In the Palace, Abeer starts to wonder whether anyone liked the cakes. She had wrapped seven in blue cloth and the last one has come back. The road without stones and A present that was passed on have 10,874 and 3,525 draft story words. The two journeys reached their last bookmarks in quiet Firefox.
+
+Where the story stands, the local shelf has 87 books and 11 reading circles across 439 sittings with 215,723 draft Arabic story words. 9 books and one circle are shorter editions. They are waiting for publication and human language review.

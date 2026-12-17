@@ -212,4 +212,16 @@ export const editions = [
     false,
     () => import('./stories/onion.js'),
   ],
+  [
+    'SHE-5-07|Camp|The road without stones|طَرِيقٌ بِلَا حِجَارَةٍ|Rima|Thread|Two strangers carry opposite ends of a bed from the mill to the reading tent. Give them your best directions and stand back. Tomorrow all the houses move.',
+    10874,
+    false,
+    () => import('./stories/passage.js'),
+  ],
+  [
+    'CIR-11|Palace|A present that was passed on|هَدِيَّةٌ تَدَاوَلَتْهَا الْأَيْدِي|Abeer|Plate|I tied the corners of a blue cloth over seven cakes. By night the last one was in my hand again. Who will have the decency to admit they didn’t like them?',
+    3525,
+    false,
+    () => import('./stories/share.js'),
+  ],
 ];

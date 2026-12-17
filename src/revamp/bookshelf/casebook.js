@@ -1,6 +1,10 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-11':
+    'Keep a count of the cakes as the blue cloth travels. Where does the eighth ear of wheat belong?',
+  'SHE-5-07':
+    'Watch where each bearer stands. Which instructions depend on what a person can see? Pin one new use for each end of the bed.',
   'CIR-10':
     'Who laughed at the onion? Keep separate slips for what happened before the name, during the reading and after it. Find a laugh only one person could hear.',
   'SHE-5-06':
