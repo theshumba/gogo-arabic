@@ -4996,4 +4996,8 @@ The fifteenth Grade Five book adds 10,857 draft Arabic reading words across twel
 
 In one letter a boy has a loop on his apron for the ladle. In the other he sets a pebble on an empty line to wait for a question. It matters which way the traveller helped him at Safiya’s tent. Neither traveller gets the other letter.
 
-Where the story stands, a green thread holds 48 small letters together under the new shade after the last hearing. The bench opens on Sadiqa’s own account. You can match the rest to any earlier case you have kept, even one finished later. The studio tried both complete bundles in quiet play on two screen sizes. Neither pass changed the decisions in the file. Only the first option in each of 48 pairs counts in the release inventory. Like the hearings themselves, all 96 letters still need a fluent reader.
+### 663. Huda and the ninth essay
+
+On borrowing takes you from the book cupboard to the tool cupboard and on to a borrowed name and an hour of somebody’s time. The first shorter Grade Seven edition has 28 sittings, 5,137 Arabic reading words and 56 glossary entries. It follows the Palace stories onto the next ferry.
+
+Where the story stands, the local shelf has 106 books and 18 reading circles across 798 sittings with 380,583 draft Arabic story words. 20 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
