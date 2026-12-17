@@ -165,8 +165,117 @@ try {
     await p.evaluate(() => document.fonts.ready);
   }
 
+  if (process.env.GOGO_LAMP) {
+    const { mail } = await import('../../../src/revamp/episodes/lamp.js');
+    const completed = {
+      ...empty(),
+      records: Object.fromEntries(
+        ids.map((id) => [id, { route: '0'.repeat(choices[id].length), stage: 0 }])
+      ),
+    };
+    const partial = { ...empty(), records: { [ids[0]]: completed.records[ids[0]] } };
+    facts.heardMumRoad = true;
+    await enter(ids[0], partial);
+    await tap('list');
+    await tap('by-lamp');
+    await tap('knob', 0);
+    await tap('knob', 1);
+    await pick('episode', ids[1]).waitFor();
+    assert(!done(await save(), ids[1]));
+    await tap('list');
+    await tap('by-lamp');
+    await tap('unread');
+    await pick('open', ids[0]).waitFor();
+    await tap('stitch', 0);
+    assert.equal((await save()).lamp[ids[0]], 0);
+    await tap('source');
+    await tap('again');
+    await pick('original').waitFor();
+    assert.equal((await save()).lamp[ids[0]], 0);
+    await tap('original');
+    await tap('postscript');
+    await pick('result', mail.get(ids[0]).options[0].badge).waitFor();
+    assert.equal(await pick('stitch').count(), 0);
+    await tap('source');
+    await enter(ids[0]);
+    await tap('postscript');
+    await pick('result').waitFor();
+    await tap('close');
+    await p.locator('.menu-btn:visible').first().waitFor();
+    await enter(ids[0], completed);
+    await tap('list');
+    await tap('by-lamp');
+    await shot('lamps-work-rack');
+    await tap('knob', 0);
+    await tap('knob', 0);
+    for (let i = 0; i < 56; i++) {
+      const id = ids[i];
+      if (i === 1) await p.setViewportSize(small);
+      if (i === 4) await p.setViewportSize(phone);
+      if (i === 7) await p.setViewportSize(desktop);
+      if (i === 50) await p.setViewportSize(small);
+      if (i === 53) {
+        const before = await save();
+        await p.reload({ waitUntil: 'domcontentloaded', timeout: 90000 });
+        await pick('open', id).waitFor({ timeout: 40000 });
+        assert.deepEqual(await save(), before);
+      }
+      await pick('open', id).waitFor();
+      if ([0, 1, 4, 50].includes(i)) await shot('lamps-work-before-' + i);
+      if ([1, 10, 28, 43, 49, 55].includes(i)) {
+        const before = await save();
+        await tap('remember');
+        await tap('before', 1);
+        await pick('another').waitFor();
+        if (i === 28) await tap('reveal');
+        else await tap('before', 0);
+        await pick('remembered').waitFor();
+        assert.deepEqual(await save(), before);
+        await tap('remember');
+      }
+      const which = i % 2;
+      if (!i) {
+        await pick('stitch', which).focus();
+        await settle();
+        await pad(0);
+      } else await tap('stitch', which);
+      await pick('result', mail.get(id).options[which].badge).waitFor();
+      assert.equal((await save()).lamp[id], which);
+      if ([1, 4, 6, 27, 55].includes(i)) await shot('lamps-work-after-' + i);
+      if (i === 6) {
+        await tap('drawer-back');
+        await shot('lamps-work-cloth');
+        await tap('drawers');
+        await tap('drawer', 1);
+        await tap('envelope', ids[7]);
+      } else if (i < 55) await tap('unread');
+    }
+    assert.equal(await pick('unread').count(), 0);
+    assert.equal(Object.keys((await save()).lamp).length, 56);
+    await tap('tea');
+    await p.setViewportSize(desktop);
+    await shot('lamps-work-home');
+    await tap('drawer', 7);
+    await tap('envelope', ids.at(-1));
+    await pick('result').waitFor();
+    await tap('source');
+    await enter(ids.at(-1));
+    assert.equal(Object.keys((await save()).lamp).length, 56);
+    await tap('postscript');
+    await tap('family');
+    await p.getByRole('dialog', { name: 'Mum’s road' }).waitFor({ timeout: 25000 });
+    const visit = p.getByRole('dialog', { name: 'Mum’s road' });
+    await visit.getByRole('button', { name: 'Close', exact: true }).tap();
+    await pick('open', ids.at(-1)).waitFor();
+    await pick('result').waitFor();
+    assert.deepEqual(errors, []);
+    console.log(
+      'Lamp • all 56 stitched, drawer, source, rehearsal, old save, reload and the family table'
+    );
+  }
+
   let first = true;
-  for (const id of selected) {
+  for (const id of process.env.GOGO_LAMP ? [] : selected) {
     await p.setViewportSize(desktop);
     if (first) {
       const r = { ...empty(), active: id };

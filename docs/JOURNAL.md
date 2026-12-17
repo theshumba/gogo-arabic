@@ -4762,4 +4762,10 @@ The watchman and the keeper of the cloth chest have each come to the Palace. Was
 
 The label for the new picture of the cord overlapped with a hay rope. The new drawing has its own name now. Both hearings passed all 56 turns each on a silent journey through the game. Each ending left its own sign in the right room.
 
-Where the story stands, Twenty-four hearings and the grove investigation now span 54 sittings. Rafi’s story has 1,201 Arabic reading words and 252 in the written replies. The key has 1,220 reading words and 252 in the replies. Choices carry through to the Pass gate in Mountain and the keys in the smith’s workshop in Oasis Village. The Arabic remains a draft.
+### 615. Tea by the lamp
+
+When Amal brings back her last page, there can be a letter downstairs from every one of the 56 districts and master stories. The 169 memories include little changes in the earlier conversation, such as who spoke first. Each letter has two possible answers. Mum makes one small picture of each reply. The last stitch brings tea to the table. If she has told her story she will open the evenings again. The same drawer waits when you get up.
+
+The reader can try remembering the words in the earlier exchange. The game does not award a mark for remembering. The first decision stays put after a rehearsal. Old stories can receive their letter. Only a choice number is saved.
+
+Where the story stands, 54 of 64 milestones are here. All 112 replies have a painted ending. The first practice controller was left on the meaning switch and timed out at [data-result=Bread]. With the right focus, all 56 replies were played on the silent journey through the drawers. The letters use 449 distinct draft lines across the collection. The 145 focused checks passed. These are continuations of existing story subjects, with no claim of new hours or recordings.

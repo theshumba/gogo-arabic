@@ -13,7 +13,7 @@ import { paint as mountain } from './art/mountain.js';
 import { paint as coast } from './art/coast.js';
 import { paint as palace } from './art/palace.js';
 const render = [oasis, library, market, farm, camp, mountain, coast, palace];
-function getKit() {
+export function getKit() {
   try {
     const p = readCharacter();
     return p.enabled ? { fit: p.fit } : { look: readLook().row };
@@ -23,7 +23,7 @@ function getKit() {
 }
 import { planting } from './farm.js';
 let cast;
-function image() {
+export function image() {
   return (cast ??= new Promise((resolve) => {
     const im = new Image();
     im.onload = () => resolve(im);

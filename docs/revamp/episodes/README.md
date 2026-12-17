@@ -139,3 +139,13 @@ At least 1,937 draft Arabic words in captions, 358 on paper, 76 replies and 43 w
 The first delivery in the opening game takes precedence over a later telling at the Oasis. On an older save with no record of that delivery, Faris can follow the earlier District story or accept a new answer. Practice keeps the first telling intact. This story page and its seal leave the real Palace trial, knot and binding to the main journey.
 
 At least 2,053 draft Arabic words in captions, 358 on paper, 76 replies and 51 words to write. All new language is for review. These are written scenes with no added recordings or time claims.
+
+## Letters by the lamp
+
+After binding the manuscript, return to the lamp downstairs or open District stories and choose By the lamp. Old completed pages already have mail. The eight drawers each hold a different world. Open an empty patch for its story, a white envelope for a new letter or a coloured patch to see a reply again. At the final stitch there’s tea for two by the table. If you’ve heard Mum speak about her own trip, you can sit down and open her stories. Closing Mum’s room returns to that letter.
+
+The 56 short postscripts follow the first journey. Each sender remembers one specific decision, with 169 possible recollections altogether, including 15 from scenes that changed earlier in the conversation. Choose Which words were yours to revisit the exact exchange and try to remember your line. The little recall game stays off the record. Every letter asks its own question. Pick one of two replies and see what happened afterwards. Mum sews a little picture of your choice into each space, using 33 original drawings across the 112 replies. The captions support the same meaning fold, word help and pace controls as the stories. These extra drafts do not add any new List 1 subjects, readings, trial points or recordings.
+
+Existing `episodes-v1` records stay valid. The optional `lamp` map keeps a single 0 or 1 per completed story. Trying a different path cannot change the letter, and a bookmark in a drawer cannot reveal an unfinished page. The keepsake can carry the full collection. No private writing travels with it.
+
+Run the disposable story player with `GOGO_STORY=7 GOGO_LAMP=1` for the desk, including a round trip to Mum. The existing chapter 7 pose check also visits the drawer and cloth for each reply.

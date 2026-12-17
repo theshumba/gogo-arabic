@@ -144,6 +144,25 @@ for (const [id, n, options, fallback] of accounts) {
   assert.equal(options.length, Number(choices[id][n]));
   for (const pair of [...options, fallback]) texts.push({ id, text: pair[0] });
 }
+const { mail } = await import('../../../src/revamp/episodes/lamp.js');
+assert.deepEqual([...mail.keys()], ids);
+const stitches = new Set();
+for (const [id, note] of mail) {
+  assert.equal(note.echoes.length, Number(choices[id][note.n]));
+  assert.equal(note.options.length, 2);
+  for (const [text, meaning] of [
+    ...note.echoes,
+    ...Object.values(note.variants).flat(),
+    note.question,
+    ...note.options.flatMap((a) => [a.offer, a.after]),
+  ]) {
+    assert(text && meaning);
+    assert(!stitches.has(text), text);
+    stitches.add(text);
+    texts.push({ id, text });
+  }
+}
+console.log({ lamp: stitches.size });
 const all = [...new Map(texts.map((e) => [e.text, e])).values()];
 assert.deepEqual(checkMechanical(all), []);
 for (const [field, list] of Object.entries(checkHarakat(all))) assert.deepEqual(list, [], field);

@@ -127,7 +127,8 @@ export const limits = {
 export function isEpisodes(s) {
   if (
     !object(s) ||
-    Object.keys(s).length !== 3 ||
+    (Object.keys(s).length !== 3 &&
+      !(Object.keys(s).length === 4 && Object.hasOwn(s, 'lamp') && object(s.lamp))) ||
     s.v !== 1 ||
     !ids.includes(s.active) ||
     !object(s.records)
@@ -152,6 +153,13 @@ export function isEpisodes(s) {
       return false;
     const max = limits[id]?.[r.route.length] ?? 0;
     if (!Number.isInteger(r.stage) || r.stage < 0 || r.stage > max) return false;
+  }
+  // Each optional stitch records only a choice in a finished story.
+  if (Object.hasOwn(s, 'lamp')) {
+    if (!object(s.lamp)) return false;
+    for (const [id, pick] of Object.entries(s.lamp)) {
+      if (!done(s, id) || !(pick === 0 || pick === 1)) return false;
+    }
   }
   return true;
 }

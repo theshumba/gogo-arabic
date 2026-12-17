@@ -15,7 +15,7 @@ export function Bilingual({ row, help }) {
     </>
   );
 }
-function Caption({ story, pair, help, change }) {
+export function Caption({ story, pair, help, change }) {
   const settings = useSettings(),
     { wordMs } = textTiming(settings);
   const [open, fold] = useState(false),

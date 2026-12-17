@@ -4,6 +4,8 @@ import { useNavKeys } from '../shell/keys.js';
 import { useMenuPad } from '../vault/deckInput.js';
 import { Action } from '../mumsRoad/Line.jsx';
 import { Picture } from './Picture.jsx';
+import { Lamp } from './LampDesk.jsx';
+import { atHome, message, bookmark, resume } from './lamp.js';
 import { Scene, Bilingual } from './Play.jsx';
 import { done, ids, ready, blank } from './archive.js';
 import { loadJournal } from '../thread/journal.js';
@@ -15,7 +17,7 @@ import { available, read, page, step, write, follow } from './walk.js';
 import '../mumsRoad/lamp.css';
 import './episodes.css';
 
-function Index({ o, s, go }) {
+function Index({ o, s, go, open }) {
   return (
     <>
       <h3>District stories</h3>
@@ -23,6 +25,11 @@ function Index({ o, s, go }) {
         Meet people again as you travel. Each story remembers where you stopped. Your first journey
         stays as it happened.
       </p>
+      {atHome(o) && (
+        <Action data-by-lamp primary onClick={() => open({})}>
+          By the lamp · Letters from the road
+        </Action>
+      )}
       {WORLDS.map((world, chapter) => {
         const list = ids.map((id) => site[id]).filter((e) => e.chapter === chapter);
         if (!list.length) return null;
@@ -67,7 +74,7 @@ function Index({ o, s, go }) {
     </>
   );
 }
-function End({ s, o, p, help, go, visit, browse, again }) {
+function End({ s, o, p, help, go, visit, browse, again, open }) {
   const next = go && follow(o, s),
     { story, route } = p;
   const notes = story.turns.flatMap((t, i) =>
@@ -89,6 +96,13 @@ function End({ s, o, p, help, go, visit, browse, again }) {
           {go ? 'Other stories' : 'Return to my path'}
         </Action>
       </div>
+      {go && atHome(o) && (
+        <Action data-postscript onClick={() => open({ world: story.chapter, index: story.i })}>
+          {message(s, story.id)?.response
+            ? 'See your reply by the lamp'
+            : 'Read a letter from ' + message(s, story.id)?.from}
+        </Action>
+      )}
       {story.id === 'MAS-FRM' && (
         <p>
           {go
@@ -132,8 +146,10 @@ function Message({ s, n, help }) {
     </div>
   ) : null;
 }
-function Room({ opening: o, entry, onSection, onClose }) {
+function Room({ opening: o, entry, onSection, onClose, onActivity }) {
   const [load] = useState(() => read(o, entry));
+  const [desk, showDesk] = useState(() => resume(load.s, o, entry));
+  const fromHome = useRef(!!desk);
   const [s, set] = useState(load.s),
     head = useRef(s);
   const [warning, warn] = useState(load.locked);
@@ -156,11 +172,20 @@ function Room({ opening: o, entry, onSection, onClose }) {
   const end = done(s, id),
     view = review != null;
   function reset() {
+    showDesk(null);
     visit(null);
     index(false);
     hold(null);
     tell('');
     flip(false);
+  }
+  function open(place) {
+    reset();
+    showDesk(place);
+  }
+  function stories() {
+    reset();
+    index(true);
   }
   function change(data) {
     if (!second && !load.locked) warn(!write(data));
@@ -177,6 +202,7 @@ function Room({ opening: o, entry, onSection, onClose }) {
     if (!second) first.current = s;
     replay(true);
     const data = { ...s, records: { ...s.records, [id]: blank() } };
+    if (s.lamp) data.lamp = Object.fromEntries(Object.entries(s.lamp).filter(([k]) => k !== id));
     head.current = data;
     set(data);
   }
@@ -188,12 +214,17 @@ function Room({ opening: o, entry, onSection, onClose }) {
     set(data);
   }
   function back() {
-    if (list || view || receipt) reset();
+    if (desk) {
+      if (desk.index != null) open({ world: desk.world });
+      else if (desk.world != null) open({});
+      else if (fromHome.current) onClose();
+      else stories();
+    } else if (list || view || receipt) reset();
     else if (second) original();
     else onClose();
   }
   function dispatch(action, value) {
-    if (list || view || receipt || s !== head.current) return;
+    if (desk || list || view || receipt || s !== head.current) return;
     const data = step(s, action, value, o, journey, second);
     if (data === s) {
       tell(
@@ -208,7 +239,19 @@ function Room({ opening: o, entry, onSection, onClose }) {
     if (action !== 'item' && action !== 'talk') flip(false);
     if (action === 'talk') hold({ before: p, i: value });
   }
-  const focusKey = [id, at, list, review, !!receipt, second].join('-');
+  const focusKey = [
+    id,
+    at,
+    list,
+    review,
+    !!receipt,
+    second,
+    !!desk,
+    desk?.world,
+    desk?.index,
+    Object.keys(s.lamp ?? {}).length,
+  ].join('-');
+  const section = desk ? bookmark(desk) : id;
   useNavKeys(shell, {
     onBack: back,
     onKey: (e) => {
@@ -223,11 +266,11 @@ function Room({ opening: o, entry, onSection, onClose }) {
   });
   useMenuPad(shell, true, back);
   useEffect(() => {
-    onSection?.(id);
-  }, [onSection, id]);
+    onSection?.(section);
+  }, [onSection, section]);
   useLayoutEffect(() => {
     if (!paper.current) return;
-    if (!p.stage) {
+    if (!p.stage || desk) {
       shell.current.scrollTop = 0;
       paper.current.scrollTop = 0;
     }
@@ -235,7 +278,7 @@ function Room({ opening: o, entry, onSection, onClose }) {
       paper.current.querySelector('[data-nav-first]:enabled') ||
       paper.current.querySelector('[data-nav]:enabled');
     b?.focus({ preventScroll: true });
-  }, [focusKey, p.stage]);
+  }, [focusKey, p.stage, desk]);
   useLayoutEffect(() => {
     if (problem) paper.current?.querySelector('[data-miss]')?.scrollIntoView({ block: 'nearest' });
   }, [problem]);
@@ -249,13 +292,23 @@ function Room({ opening: o, entry, onSection, onClose }) {
       <section className={'ppanel mr-panel ep-panel' + (wide ? ' mr-wide' : '')} ref={shell}>
         <header>
           <strong>
-            {story.world} · {story.master ? 'Master story' : story.title}
+            {desk ? (
+              'By the lamp'
+            ) : (
+              <>
+                {story.world} · {story.master ? 'Master story' : story.title}
+              </>
+            )}
           </strong>
           <div className="mr-row">
             <Action className="mr-expand" onClick={() => size(!wide)}>
               {wide ? 'Fold room' : 'Room'}
             </Action>
-            {second ? (
+            {desk ? (
+              <Action data-back-lamp onClick={back}>
+                {desk.index != null ? 'Letters' : desk.world != null ? 'Drawers' : 'Back'}
+              </Action>
+            ) : second ? (
               <Action data-original onClick={original}>
                 Return to my path
               </Action>
@@ -276,118 +329,138 @@ function Room({ opening: o, entry, onSection, onClose }) {
             District stories cannot be saved here. You can continue for this visit.
           </p>
         )}
-        <div className="mr-room">
-          <div className="mr-window">
-            <Picture
-              p={receipt?.before ?? p}
-              sour={s.records['STO-FRM-3']?.route?.[6] === '2'}
-              long={s.records['STO-FRM-5']?.route?.[6] !== '0'}
-              clayNail={
-                s.records['STO-MKT-3']?.route?.[3] === '1' ||
-                s.records['STO-MKT-3']?.route?.[10] === '0'
-              }
-              delivery={s.records['STO-MKT-6']?.route?.[4]}
-              firstRow={second && id === 'MAS-FRM' ? first.current.records[id]?.route : null}
-              spring={
-                id === 'MAS-FRM' &&
-                !!(
-                  o.facts?.boundManuscript ||
-                  o.facts?.[WORLDS[4].districts[0].fact] ||
-                  s.records['STO-CMP-1']?.route
-                )
-              }
-              dispatch={dispatch}
-              swap={swap}
-              enabled={!list && !receipt && !view && !end}
-            />
-            <div className="ep-track" aria-label="Story progress">
-              {story.turns.map((t, i) => (
-                <span
-                  key={i}
-                  className={i < route.length ? 'ep-ink' : i === route.length ? 'ep-point' : ''}
-                />
-              ))}
-            </div>
-            <small>
-              {second ? 'Another path · not saved' : 'Draft Arabic · Quiet captions'} ·{' '}
-              {story.title}
-            </small>
-          </div>
-          <main className="mr-stack" ref={paper} key={focusKey} data-episode={id} data-at={at}>
-            {list ? (
-              <Index s={s} o={o} go={go} />
-            ) : receipt ? (
-              <div className="mr-stack" data-receipt>
-                <strong>Your reply to {receipt.before.turn.speaker}</strong>
-                <div className="mr-inset">
-                  <Bilingual row={receipt.before.answers[receipt.i].text} help={help} />
-                </div>
-                <p>{receipt.before.answers[receipt.i].effect}</p>
-                <Message s={s} n={receipt.before.at} help={help} />
-                <Action data-continue first primary onClick={reset}>
-                  Continue
-                </Action>
-              </div>
-            ) : end && !view ? (
-              <End
-                s={s}
-                o={o}
-                p={p}
-                help={help}
-                go={second ? null : go}
-                visit={visit}
-                browse={second ? original : () => index(true)}
-                again={another}
+        {desk ? (
+          <Lamp
+            s={s}
+            o={o}
+            desk={desk}
+            open={open}
+            save={change}
+            go={go}
+            help={help}
+            explain={() => assist(!help)}
+            paper={paper}
+            onActivity={onActivity}
+            onClose={onClose}
+            stories={stories}
+          />
+        ) : (
+          <div className="mr-room">
+            <div className="mr-window">
+              <Picture
+                p={receipt?.before ?? p}
+                sour={s.records['STO-FRM-3']?.route?.[6] === '2'}
+                long={s.records['STO-FRM-5']?.route?.[6] !== '0'}
+                clayNail={
+                  s.records['STO-MKT-3']?.route?.[3] === '1' ||
+                  s.records['STO-MKT-3']?.route?.[10] === '0'
+                }
+                delivery={s.records['STO-MKT-6']?.route?.[4]}
+                firstRow={second && id === 'MAS-FRM' ? first.current.records[id]?.route : null}
+                spring={
+                  id === 'MAS-FRM' &&
+                  !!(
+                    o.facts?.boundManuscript ||
+                    o.facts?.[WORLDS[4].districts[0].fact] ||
+                    s.records['STO-CMP-1']?.route
+                  )
+                }
+                dispatch={dispatch}
+                swap={swap}
+                enabled={!list && !receipt && !view && !end}
               />
-            ) : (
-              <>
-                {!at && !view && history.length > 0 && (
-                  <aside className="mr-inset">
-                    <strong>What happened before</strong>
-                    {history.map((text) => (
-                      <p key={text}>{text}</p>
-                    ))}
-                    <small>Tell this story your way. The first journey stays as it happened.</small>
-                  </aside>
-                )}
-                {view && (
-                  <div className="mr-row">
-                    <Action data-return first primary onClick={reset}>
-                      Back to my place
-                    </Action>
-                    <Action disabled={!at} onClick={() => visit(at - 1)}>
-                      Previous
-                    </Action>
-                    <Action disabled={at + 1 >= route.length} onClick={() => visit(at + 1)}>
-                      Next
-                    </Action>
+              <div className="ep-track" aria-label="Story progress">
+                {story.turns.map((t, i) => (
+                  <span
+                    key={i}
+                    className={i < route.length ? 'ep-ink' : i === route.length ? 'ep-point' : ''}
+                  />
+                ))}
+              </div>
+              <small>
+                {second ? 'Another path · not saved' : 'Draft Arabic · Quiet captions'} ·{' '}
+                {story.title}
+              </small>
+            </div>
+            <main className="mr-stack" ref={paper} key={focusKey} data-episode={id} data-at={at}>
+              {list ? (
+                <Index s={s} o={o} go={go} open={open} />
+              ) : receipt ? (
+                <div className="mr-stack" data-receipt>
+                  <strong>Your reply to {receipt.before.turn.speaker}</strong>
+                  <div className="mr-inset">
+                    <Bilingual row={receipt.before.answers[receipt.i].text} help={help} />
                   </div>
-                )}
-                {p.hint && !view && (
-                  <small className="mr-inset" data-hint>
-                    {p.hint}
-                  </small>
-                )}
-                <Scene
-                  p={p}
-                  dispatch={dispatch}
-                  help={help}
-                  change={() => assist(!help)}
-                  review={view}
-                  swap={swap}
-                  exchange={() => flip(!swap)}
-                  problem={problem}
-                />
-                {view && <Message s={s} n={at} help={help} />}
-                {!!at && !view && (
-                  <Action data-review onClick={() => visit(at - 1)}>
-                    Look back
+                  <p>{receipt.before.answers[receipt.i].effect}</p>
+                  <Message s={s} n={receipt.before.at} help={help} />
+                  <Action data-continue first primary onClick={reset}>
+                    Continue
                   </Action>
-                )}
-              </>
-            )}
-          </main>
-        </div>
+                </div>
+              ) : end && !view ? (
+                <End
+                  s={s}
+                  o={o}
+                  p={p}
+                  help={help}
+                  go={second ? null : go}
+                  visit={visit}
+                  browse={second ? original : () => index(true)}
+                  again={another}
+                  open={open}
+                />
+              ) : (
+                <>
+                  {!at && !view && history.length > 0 && (
+                    <aside className="mr-inset">
+                      <strong>What happened before</strong>
+                      {history.map((text) => (
+                        <p key={text}>{text}</p>
+                      ))}
+                      <small>
+                        Tell this story your way. The first journey stays as it happened.
+                      </small>
+                    </aside>
+                  )}
+                  {view && (
+                    <div className="mr-row">
+                      <Action data-return first primary onClick={reset}>
+                        Back to my place
+                      </Action>
+                      <Action disabled={!at} onClick={() => visit(at - 1)}>
+                        Previous
+                      </Action>
+                      <Action disabled={at + 1 >= route.length} onClick={() => visit(at + 1)}>
+                        Next
+                      </Action>
+                    </div>
+                  )}
+                  {p.hint && !view && (
+                    <small className="mr-inset" data-hint>
+                      {p.hint}
+                    </small>
+                  )}
+                  <Scene
+                    p={p}
+                    dispatch={dispatch}
+                    help={help}
+                    change={() => assist(!help)}
+                    review={view}
+                    swap={swap}
+                    exchange={() => flip(!swap)}
+                    problem={problem}
+                  />
+                  {view && <Message s={s} n={at} help={help} />}
+                  {!!at && !view && (
+                    <Action data-review onClick={() => visit(at - 1)}>
+                      Look back
+                    </Action>
+                  )}
+                </>
+              )}
+            </main>
+          </div>
+        )}
       </section>
     </div>
   );
