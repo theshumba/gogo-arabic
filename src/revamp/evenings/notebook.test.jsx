@@ -28,6 +28,10 @@ import {
   STABLE,
   HARVEST,
   MILL,
+  FLOWERS,
+  FENCE,
+  FIELDS_BOOK,
+  ANT_BOOK,
   SACK_BOOK,
   HEN_BOOK,
   MEADOW_BOOK,
@@ -49,6 +53,8 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { fence } from './tales/fence/index.js';
+import { flowers } from './tales/flowers/index.js';
 import { mill } from './tales/mill/index.js';
 import { harvest } from './tales/harvest/index.js';
 import { stable } from './tales/stable/index.js';
@@ -87,6 +93,14 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/fence.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Salih’s fence' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/flowers.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Rafa’s orchard' }] }),
   scene: () => null,
 }));
 vi.mock('./art/mill.js', () => ({
@@ -719,6 +733,70 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The fence', () => {
+  it('returns to the unploughed field between the two pages, with the wrong exchange corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: FIELDS_BOOK, placeId: 'farm-square', onSection: section });
+    click('Next line');
+    click('Ask Salih · The fence');
+    expect(section).toHaveBeenLastCalledWith(FENCE);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = fence[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[FENCE].corrections).toBe(1);
+    click('Your nights');
+    click('The field that nobody ploughs');
+    expect(section).toHaveBeenLastCalledWith(FIELDS_BOOK);
+    expect(loadLog().files[FIELDS_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: FENCE });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[FENCE].step).toBe(2);
+    click('Where were we?');
+    for (const q of fence[0].questions) click(q.answer);
+    click(fence[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[FENCE]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The girl who talked to bees', () => {
+  it('returns to the ant story between the two pages, with the wrong pronoun corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: ANT_BOOK, placeId: 'farm-square', onSection: section });
+    click('Next line');
+    click('Ask Rafa · The girl who talked to bees');
+    expect(section).toHaveBeenLastCalledWith(FLOWERS);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = flowers[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[FLOWERS].corrections).toBe(1);
+    click('Your nights');
+    click('The weather, according to ants');
+    expect(section).toHaveBeenLastCalledWith(ANT_BOOK);
+    expect(loadLog().files[ANT_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: FLOWERS });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[FLOWERS].step).toBe(2);
+    click('Where were we?');
+    for (const q of flowers[0].questions) click(q.answer);
+    click(flowers[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[FLOWERS]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe("The miller's silence", () => {

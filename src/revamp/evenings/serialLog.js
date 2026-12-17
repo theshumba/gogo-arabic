@@ -1,5 +1,24 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const FENCE = 'SER-FRM-6';
+export const FIELDS_BOOK = 'EVE-FRM-17';
+export const fenceLimit = (file) => 3 * Math.floor(file.marks.length / 4);
+export function canAskSalih(opening, log) {
+  return Boolean(log.series?.[FENCE] || log.files?.[FIELDS_BOOK]);
+}
+export const FLOWERS = 'SER-FRM-5';
+export const ANT_BOOK = 'EVE-FRM-01';
+export const flowersLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskRafa(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[FLOWERS] ||
+    log.files?.[ANT_BOOK] ||
+    f?.harvestPassed ||
+    f?.farmlandMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const MILL = 'SER-FRM-4';
 export const SACK_BOOK = 'EVE-FRM-19';
 export const millLimit = (file) =>
@@ -267,6 +286,8 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === FENCE && k === 'bench') &&
+        !(id === FLOWERS && k === 'labelled') &&
         !(id === MILL && k === 'heard') &&
         !(id === HARVEST && k === 'hung') &&
         !(id === STABLE && ['asked', 'assigned'].includes(k)) &&
@@ -303,6 +324,13 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === FENCE) {
+    if (Object.hasOwn(file, 'bench') && !indexed(file.bench, fenceLimit(file))) return false;
+  }
+  if (id === FLOWERS) {
+    if (Object.hasOwn(file, 'labelled') && !indexed(file.labelled, flowersLimit(file)))
+      return false;
+  }
   if (id === MILL) {
     if (Object.hasOwn(file, 'heard') && !indexed(file.heard, millLimit(file))) return false;
   }
@@ -455,6 +483,8 @@ export function validSeries(series) {
         STABLE,
         HARVEST,
         MILL,
+        FLOWERS,
+        FENCE,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

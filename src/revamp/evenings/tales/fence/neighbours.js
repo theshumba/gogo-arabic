@@ -1,0 +1,51 @@
+export const neighbours = `1|Year 1 · The cost of half a board
+قَالَ صَالِحٌ: «جَاءَنِي أَمْسِ شَيْخَانِ كُلٌّ مِنْهُمَا يُمْسِكُ طَرَفَ حَبْلٍ. قَالَ أَحَدُهُمَا: نُرِيدُ أَنْ تَقْسِمَ بَيْنَنَا سِيَاجًا إِلَى نِصْفَيْنِ مُتَسَاوِيَيْنِ. فَقُلْتُ: لِمَاذَا أَنَا؟ قَالَ الْآخَرُ: لِأَنَّ جَدَّكَ هُوَ الَّذِي أَقَامَهُ قَبْلَ سِتِّينَ سَنَةً.»|Salih said, “Yesterday two old men came to me, each holding one end of a rope. ‘We want you to divide a fence between us in two equal shares.’ ‘Why me?’ ‘Because your grandfather put it up sixty years ago.’”
+«وَحَكَيَا لِي مَا كَانَ فِي السَّنَةِ الْأُولَى. مِنَ الْغَرْبِ بُسْتَانُ خَلِيلٍ وَمِنَ الشَّرْقِ وَرْشَةُ مُنِيرٍ. وَكَانَا يَوْمَئِذٍ شَابَّيْنِ. يَنْشُرُ مُنِيرٌ الْخَشَبَ فَيَهْبِطُ غُبَارُهُ عَلَى ثِمَارِ خَلِيلٍ. فَلَجَآ إِلَى جَدِّي النَّجَّارِ.»|“Here’s what they told me of the first year. Khalil’s orchard in the west and Munir’s workshop in the east. Both young men then. Munir sawed wood and down came the dust on Khalil’s fruit. They went to Grandfather, the carpenter.”
+«صَنَعَ لَهُمَا سِيَاجًا وَاسِعَ الْأَلْوَاحِ. دَفَعَ خَلِيلٌ ثَمَنَ خَمْسَةِ أَلْوَاحٍ وَمُنِيرٌ ثَمَنَ خَمْسَةٍ. وَبَقِيَ لَوْحٌ فِي الْوَسَطِ. قَالَ جَدِّي: مَنْ يَدْفَعُ ثَمَنَ هَذَا؟ فَقَالَ كُلٌّ مِنْهُمَا: أَنَا. وَلَمْ يَكُنْ فِي جَيْبِ أَيٍّ مِنْهُمَا ثَمَنُ نِصْفِهِ!»|“He made them a fence of broad boards. Khalil paid for five and Munir for five. One in the middle left over. ‘Who’s paying for this one?’ ‘I am!’ said each. Neither had the price of half a board in his pocket!”
+مَتَى جَاءَ الشَّيْخَانِ؟|When did the old men come?|أَمْسِ|Yesterday|قَبْلَ أُسْبُوعٍ|A week ago|The opening arrival.
+مَاذَا طَلَبَا؟|What did they ask for?|قِسْمَةَ السِّيَاجِ|A division of the fence|شِرَاءَ حَبْلٍ|To buy a rope|Equal shares.
+أَيْنَ بُسْتَانُ خَلِيلٍ؟|Where is Khalil’s orchard?|فِي الْغَرْبِ|In the west|فِي الشَّرْقِ|In the east|The sun sets there.
+مَاذَا بَلَغَ الثِّمَارَ؟|What reached the fruit?|غُبَارُ الْخَشَبِ|Wood dust|مَاءُ الْبِئْرِ|Well water|Sawing.
+كَمْ لَوْحًا دَفَعَ مُنِيرٌ ثَمَنَهُ؟|How many boards did Munir pay for?|خَمْسَةً|Five|سِتَّةً|Six|As many as Khalil.
+أَيْنَ اللَّوْحُ الْبَاقِي؟|Where is the remaining board?|فِي الْوَسَطِ|In the middle|تَحْتَ الشَّجَرَةِ|Under a tree|Between equal shares.
+أَقِيسُ طُولَ الْحَبْلِ.|I’ll measure the rope.|قَالَ خَلِيلٌ: لَا تُفْلِتْ طَرَفِي!|“Don’t let go of my end!” said Khalil.
+أَعُدُّ الْأَلْوَاحَ.|I’ll count the boards.|بَلَغْتَ أَحَدَ عَشَرَ فَسَأَلَاكَ عَنِ النِّصْفِ.|At eleven they asked you for half.
+
+2|Year 3 · A borrowed foot
+«قَالَ جَدِّي: اللَّوْحُ لِي حَتَّى تَدْفَعَا ثَمَنَهُ. وَكَتَبَ عَلَى طَرَفٍ حَرْفَ الْغَيْنِ لِلْغَرْبِ وَعَلَى الطَّرَفِ الْآخَرِ حَرْفَ الشِّينِ لِلشَّرْقِ. وَذَاتَ صَبَاحٍ فِي السَّنَةِ الثَّالِثَةِ بَلَغَهُ أَنَّ اللَّوْحَ تَحَرَّكَ قَدَمًا نَحْوَ الْبُسْتَانِ.»|“‘The board’s mine till you pay for it.’ Grandfather wrote the letter ghayn at one end for west, shin at the other for east. One morning in the third year word reached him that the board had moved a foot towards the orchard.”
+«قَالَ خَلِيلٌ: أَضَعُ قَدَمِي كُلَّ صَبَاحٍ بَيْنَ السِّيَاجِ وَظِلِّ الشَّجَرَةِ. كَانَتِ الْمَسَافَةُ ثَلَاثَ أَقْدَامٍ وَأَصْبَحَتْ قَدَمَيْنِ. قَالَ مُنِيرٌ: تَفَضَّلْ قَدَمِي، فَهِيَ أَصْغَرُ. وَمَدَّ رِجْلَهُ مِنْ فَتْحَةٍ أَسْفَلَ السِّيَاجِ.»|“‘Every morning I put my foot between the fence and the tree’s shadow,’ said Khalil. ‘It used to be three feet across. Now it’s two.’ ‘Have my foot. It’s smaller.’ Munir put his leg through an opening at the bottom.”
+«جَلَسَ جَدِّي يَأْكُلُ تِينَةً. وَقَالَ بَعْدَ قَلِيلٍ: قِسْ ثَانِيَةً. فَقَاسَ خَلِيلٌ فَإِذَا بِهَا ثَلَاثٌ. فَمَسَحَ جَبِينَهُ وَقَالَ مُتَعَجِّبًا: رَجَعَ اللَّوْحُ إِلَى مَكَانِهِ! قَالَ جَدِّي: فِي الْوَقْتِ الَّذِي أَكَلْتُ فِيهِ تِينَةً؟ مَا أَسْرَعَ هَذَا الْخَشَبَ!»|“Grandfather sat eating a fig. After a bit he said, ‘Measure again.’ Three. He wiped his brow in amazement. ‘The board’s gone back where it was!’ ‘While I was eating one fig? What speedy wood!’”
+لِمَنْ بَقِيَ اللَّوْحُ؟|Whose was the board still?|لِلنَّجَّارِ|The carpenter’s|لِخَلِيلٍ|Khalil’s|Until payment.
+إِلَى أَيْنَ تَحَرَّكَ فِي الْخَبَرِ؟|Which way did it reportedly move?|نَحْوَ الْبُسْتَانِ|Towards the orchard|نَحْوَ الْوَرْشَةِ|Towards the workshop|The report came one morning.
+بِمَ قَاسَ خَلِيلٌ؟|What did Khalil measure with?|بِقَدَمِهِ|His foot|بِعَصًا|A stick|His neighbour offered another.
+مِنْ أَيْنَ مَدَّ مُنِيرٌ رِجْلَهُ؟|Where did Munir put his leg through?|مِنْ أَسْفَلِ السِّيَاجِ|The bottom of the fence|مِنْ نَافِذَةٍ|A window|Near the ground.
+مَاذَا أَكَلَ الْجَدُّ؟|What did Grandfather eat?|تِينَةً|A fig|تَمْرَةً|A date|A single fruit.
+كَمْ قَدَمًا وَجَدَ خَلِيلٌ أَخِيرًا؟|How many feet did Khalil get at the end?|ثَلَاثًا|Three|قَدَمًا وَاحِدَةً|One|The original distance.
+أَسْتَعِيرُ قَدَمَ مُنِيرٍ.|I’ll borrow Munir’s foot.|ضَحِكَ وَقَالَ: عَلَى أَنْ تَرُدَّهَا قَبْلَ الْمَشْيِ!|He laughed. “Only if I get it back before I go walking!”
+أُرَاقِبُ طَرَفَ الظِّلِّ.|I’ll watch the edge of the shadow.|بَعْدَ قَلِيلٍ كَانَ فِي مَكَانٍ آخَرَ.|After a while it was somewhere else.
+
+3|Year 7 · The fig inspector
+«فِي السَّنَةِ السَّابِعَةِ جَاءَتْ رِيحٌ شَدِيدَةٌ مِنَ الْغَرْبِ. وَأَصْبَحَ مُنِيرٌ فَوَجَدَ أَمَامَ وَرْشَتِهِ تِينًا كَثِيرًا تَسَاقَطَ مِنَ الْأَغْصَانِ الَّتِي تَمُدُّهَا شَجَرَةُ خَلِيلٍ فَوْقَ السِّيَاجِ. فَجَمَعَهُ فِي سَلَّةٍ وَطَرَقَ اللَّوْحَ الْأَوْسَطَ.»|“In the seventh year a strong wind came from the west. In the morning Munir found a lot of figs outside his workshop. They’d fallen from the branches Khalil’s tree held out over the fence. He collected them in a basket and knocked on the middle board.”
+«أَجَابَهُ صَبِيٌّ. أَنَا رَامِزٌ، اِبْنُ خَلِيلٍ. مَاذَا عِنْدَكَ؟ تِينٌ لِأَبِيكَ. أَدْخِلِ السَّلَّةَ مِنْ تَحْتُ وَانْتَظِرْ قَلِيلًا يَا عَمُّ. وَبَعْدَ لَحْظَةٍ رَجَعَتِ السَّلَّةُ بِمَا فِيهَا إِلَّا تِينَةً وَاحِدَةً. هَذَا تِينُكَ يَا عَمُّ. ذُقْتُهُ فَعَرَفْتُهُ.»|“A boy answered. ‘I’m Ramiz, Khalil’s son. What have you got?’ ‘Figs for your father.’ ‘Put the basket through below and wait a bit, Uncle.’ Back it came a moment later with all but one fig. ‘These are yours, Uncle. I tasted one, that’s how I know.’”
+«قَالَ مُنِيرٌ: وَلَيْسَ لِي شَجَرَةٌ وَاحِدَةٌ! قَالَ رَامِزٌ: أَبِي يَقُولُ إِنَّ لَكَ فِي كُلِّ سَنَةٍ سَلَّةً مِنْ أَحْلَى التِّينِ. وَهَذَا أَحْلَاهُ. فَأَعْطَاهُ مُنِيرٌ تِينَةً أُخْرَى وَقَالَ: تَأَكَّدْ مِنْ هَذِهِ أَيْضًا.»|“‘But I haven’t got a single tree!’ ‘Father says you get a basket of the sweetest figs every year. These are the sweetest.’ Munir gave Ramiz another fig. ‘Better check this one too.’”
+مِنْ أَيْنَ هَبَّتِ الرِّيحُ؟|Where did the wind come from?|مِنَ الْغَرْبِ|The west|مِنَ الشِّمَالِ|The north|From the orchard.
+عَلَى أَيِّ لَوْحٍ طَرَقَ مُنِيرٌ؟|Which board did Munir knock on?|عَلَى الْأَوْسَطِ|The middle one|عَلَى الْأَوَّلِ|The first|Grandfather’s.
+مَنْ رَدَّ عَلَيْهِ؟|Who replied?|رَامِزٌ|Ramiz|خَلِيلٌ|Khalil|A boy.
+مَاذَا نَقَصَ مِنَ السَّلَّةِ؟|What was missing from the basket?|تِينَةٌ وَاحِدَةٌ|A single fig|نِصْفُ التِّينِ|Half the figs|A taste.
+مَا نَصِيبُ مُنِيرٍ كُلَّ سَنَةٍ؟|What was Munir’s annual share?|سَلَّةٌ|One basket|سَلَّتَانِ|Two baskets|The sweetest figs.
+لِمَاذَا أَعْطَى الصَّبِيَّ تِينَةً؟|Why give the boy a fig?|لِيَتَأَكَّدَ|To double-check|لِيَرْمِيَهَا|To throw it away|A second opinion.
+أَعْرِضُ خِدْمَتِي عَلَى رَامِزٍ.|I’ll offer Ramiz my services.|قَالَ: تَعَالَ فِي مَوْسِمِ الْعِنَبِ!|“Come back at grape time!”
+أَرُدُّ السَّلَّةَ فَارِغَةً.|I’ll pass the empty basket back.|مَدَّ رَامِزٌ يَدَهُ إِلَى قَعْرِهَا لِيَتَأَكَّدَ.|Ramiz reached right to the bottom to make sure.
+
+4|Year 10 · Two ends and a middle
+«مَضَتْ عَشْرُ سَنَوَاتٍ. حَمَلَ خَلِيلٌ إِلَى جَدِّي نِصْفَ ثَمَنِ اللَّوْحِ، وَحَمَلَ مُنِيرٌ النِّصْفَ الْآخَرَ. فَقَالَ جَدِّي: قَبْلَ أَنْ أَقْبِضَ الثَّمَنَ أُرِيدُ أَنْ أَسْتَعْمِلَ لَوْحِي مَرَّةً وَاحِدَةً. هَاتِيَا لِي صُنْدُوقَيْنِ مُتَسَاوِيَيْنِ.»|“Ten years passed. Khalil brought Grandfather half the price of the board and Munir the other half. ‘Before I take the money I’d like to use my board just once. Bring me two boxes of the same size.’”
+«نَزَعَ اللَّوْحَ مِنْ مَكَانِهِ وَجَعَلَهُ فَوْقَ الصُّنْدُوقَيْنِ مَائِدَةً. طَرَفٌ فِي الْبُسْتَانِ وَطَرَفٌ فِي الْوَرْشَةِ. وَوَضَعَ عِنْدَ كُلِّ طَرَفٍ كُوبًا مِنَ الْمَاءِ. وَجَلَسَ فِي الْفَتْحَةِ بَيْنَ الْجَارَيْنِ وَأَخْرَجَ خُبْزًا وَجُبْنًا وَدَعَاهُمَا إِلَى الْغَدَاءِ.»|“He took the board down and laid it over the boxes as a table. One end in the orchard and the other in the workshop. He set a cup of water at each end. He sat in the opening between the neighbours, got out bread and cheese and invited them to lunch.”
+«لَمَّا شَبِعُوا صَنَعَ جَدِّي حَزًّا فِي حَافَةِ اللَّوْحِ. وَقَالَ: هَذَا لِعَشْرِ سَنَوَاتٍ. أَعِيدَاهُ الْآنَ إِلَى مَكَانِهِ. فَقَالَ خَلِيلٌ: وَمَتَى نُخْرِجُهُ ثَانِيَةً؟ فَقَالَ مُنِيرٌ: بَعْدَ عَشْرٍ. أَوَتَكْفِيكَ هَذِهِ الْمُدَّةُ لِتُعِدَّ الْغَدَاءَ؟»|“Once they’d eaten their fill Grandfather made a notch in the edge. ‘For ten years. You can put it back now.’ ‘When do we get it out again?’ asked Khalil. ‘In ten years,’ said Munir. ‘Will that give you time to get lunch ready?’”
+كَمْ سَنَةً مَضَتْ؟|How many years had passed?|عَشْرٌ|Ten|خَمْسٌ|Five|One decade.
+مَاذَا طَلَبَ النَّجَّارُ؟|What did the carpenter ask them for?|صُنْدُوقَيْنِ|Two boxes|كُرْسِيَّيْنِ|Two chairs|The same size.
+مَاذَا صَارَ اللَّوْحُ؟|What did the board become?|مَائِدَةً|A table|مَقْعَدًا|A seat|Bread and cheese.
+أَيْنَ جَلَسَ النَّجَّارُ؟|Where did the carpenter sit?|فِي الْفَتْحَةِ|In the opening|فِي آخِرِ الْبُسْتَانِ|At the far end of the orchard|Between the men.
+أَيْنَ صَنَعَ الْحَزَّ؟|Where did he make the notch?|فِي الْحَافَةِ|In the edge|فِي الْقَاعِ|In the bottom|Part of the board.
+مَنْ سَيُعِدُّ الْغَدَاءَ فِي الْمَرَّةِ الْقَادِمَةِ؟|Whose turn is it to make lunch next time?|خَلِيلٌ|Khalil|رَامِزٌ|Ramiz|Munir asked whether he’d have time.
+أَحْمِلُ الْخُبْزَ.|I’ll bring the bread.|أَخَذَهُ الْجَدُّ وَقَسَمَهُ ثَلَاثَ قِطَعٍ.|Grandfather took it and broke it in three.
+أَقِفُ فِي الْفَتْحَةِ.|I’ll stand in the gap.|قَالَ مُنِيرٌ: اِنْتَبِهْ، سَنُعِيدُ اللَّوْحَ!|“Mind out, we’re putting the board back!” said Munir.`;

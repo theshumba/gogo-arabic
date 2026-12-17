@@ -4536,4 +4536,10 @@ The copy that went out this morning brings together 160 mechanical repairs, four
 
 The public copy was built from a394797b. All 1,194 checks passed in 198 files. The fresh build reached 21 activities, a delayed return and the last world offline. The first glasshouse and a repair in the book worked on the published game too. The static branch is b673b17d. No source, personal save, tracker, rough recording or secret is in that branch.
 
-Where the story stands, the 1,832-file offline game and the public copy have 47 of 64 milestones. There are 1,637 playable drafts for 1,850 proposed subjects. After repeated sentences are removed, seventeen selected collections hold 426,095 words to read and 33,412 in possible answers. These counts do not establish 2,200 hours on any route. At the quay the first drawings of eight club pennants put the weaver’s original sash back into play.
+### 575. Sixty years on either side of a fence
+
+At Farm Square, Salih asks you to sort out six family lunches, a decade apart. In the seed room Rafa has an old school map. You can put her story in order without giving Iman’s answer away.
+
+Each story has 24 nights, a choice after each reading and four retellings. Correcting a mistaken find marker in the list kept the invitations distinct. Both local routes reached the last night and resumed after missing a choice. All 158 focused checks passed. Six new Camp picture studies pair 36 places with the first light of morning. The Camp serials themselves are still to come.
+
+Where the story stands, the local shelf has 216 evenings and 24 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

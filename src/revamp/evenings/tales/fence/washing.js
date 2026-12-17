@@ -1,0 +1,51 @@
+export const washing = `9|Year 21 · The west wind
+«فِي السَّنَةِ التَّالِيَةِ اِمْتَدَّ حَبْلٌ فَوْقَ السِّيَاجِ مِنْ أَوَّلِهِ إِلَى آخِرِهِ. فَأَرَادَتْ سُعَادُ أُخْتُ خَلِيلٍ أَنْ تَنْشُرَ عَلَيْهِ مَلَابِسَ أَهْلِ الْبَيْتِ. وَمَا إِنْ رَفَعَتِ الْقَمِيصَ الْأَوَّلَ حَتَّى سَمِعَتْ مِنَ النَّاحِيَةِ الْأُخْرَى صَوْتَ جَارَتِهَا زَيْنَبَ تَقُولُ: مَهْلًا!»|“The next year a line stretched above the fence from end to end. Khalil’s sister Suad wanted to hang out the family’s washing. She’d barely lifted the first shirt when she heard her neighbour Zaynab on the other side calling, ‘Hold on!’”
+«قَالَتْ زَيْنَبُ: كَيْفَ تَنْشُرِينَ الْغَسِيلَ عَلَى حَبْلِي؟ قَالَتْ سُعَادُ: حَبْلُكِ؟ شَدَدْتُهُ بِيَدَيَّ بَيْنَ هَذَيْنِ الْعَمُودَيْنِ. قَالَتْ زَيْنَبُ: وَهَذَا بِعَيْنِهِ مَا فَعَلْتُهُ أَنَا بَعْدَ أَنْ فَرَغْتُ مِنْ غَسْلِ ثِيَابِ أَخِي مُنِيرٍ.»|“‘Why hang your washing on my line?’ ‘Your line? I put it up with my own hands between these posts.’ ‘Exactly what I did after I finished washing my brother Munir’s clothes.’”
+«خَرَجَتَا إِلَى الطَّرِيقِ وَنَظَرَتَا مِنْ طَرَفِ السِّيَاجِ. حَبْلَانِ! دَفَعَتِ الرِّيحُ الْغَرْبِيَّةُ قَمِيصَ خَلِيلٍ حَتَّى لَامَسَ حَبْلَ زَيْنَبَ. قَالَتْ سُعَادُ: قَمِيصُ أَخِي يُرِيدُ أَنْ يَزُورَكُمْ. قَالَتْ زَيْنَبُ: أَبْشِرِي، قَمِيصُ أَخِي سَيَرُدُّ الزِّيَارَةَ غَدًا.»|“They went out into the road and looked along the fence. Two lines! The west wind had blown Khalil’s shirt against Zaynab’s line. ‘My brother’s shirt wants to visit you.’ ‘Good news. My brother’s shirt will return the visit tomorrow.’”
+مَا صِلَةُ سُعَادَ بِخَلِيلٍ؟|How is Suad related to Khalil?|أُخْتُهُ|His sister|بِنْتُهُ|His daughter|From the same generation.
+مَاذَا رَفَعَتْ أَوَّلًا؟|What did she lift first?|قَمِيصًا|A shirt|بِسَاطًا|A rug|A sleeve caught the wind.
+مَنْ شَدَّ حَبْلَ سُعَادَ؟|Who put up Suad’s line?|سُعَادُ|Suad|خَلِيلٌ|Khalil|Her own hands.
+مَنْ أَخُو زَيْنَبَ؟|Who was Zaynab’s brother?|مُنِيرٌ|Munir|هِشَامٌ|Hisham|The workshop owner.
+مِنْ أَيْنَ نَظَرَتَا مَعًا؟|Where did they look from together?|مِنَ الطَّرِيقِ|From the road|مِنَ السَّطْحِ|From the roof|The end of the fence.
+كَمْ حَبْلًا وَجَدَتَا؟|How many lines did they see?|حَبْلَيْنِ|Two|حَبْلًا وَاحِدًا|One|Each was right.
+أَطْلُبُ مِنْهُمَا مَوْعِدًا.|I’ll ask them for a date to visit.|قَالَتَا: مِنْ أَيِّ جِهَةٍ تَهُبُّ رِيحُكَ؟|They asked, “Which way does your wind blow?”
+أَرْفَعُ كُمَّ قَمِيصِي.|I’ll lift my shirtsleeve.|تَحَرَّكَ نَحْوَ الشَّرْقِ كَأَنَّهُ يُحَيِّي زَيْنَبَ.|It moved east as though greeting Zaynab.
+
+10|Year 23 · Three knots
+«وَصَدَقَتْ زَيْنَبُ. كُلَّمَا جَاءَتِ الرِّيحُ مِنَ الشَّرْقِ دَخَلَتْ أَكْمَامُ قُمْصَانِ أَهْلِهَا بَيْنَ قُمْصَانِ أَهْلِ سُعَادَ. وَفِي السَّنَةِ الثَّالِثَةِ وَالْعِشْرِينَ عَادَ خَلِيلٌ مِنَ السُّوقِ وَقَالَ لِأُخْتِهِ: مَتَى تَعَلَّمْتُ النِّجَارَةَ وَأَنَا لَا أَدْرِي؟»|“Zaynab was right. Whenever the wind came from the east, her family’s sleeves got in among Suad’s shirts. In year twenty-three Khalil came home from market asking his sister, ‘When did I learn carpentry without knowing it?’”
+«قَالَتْ: وَمَنْ قَالَ لَكَ ذَلِكَ؟ قَالَ: أَدْخَلْتُ يَدِي فِي جَيْبِي لِأَدْفَعَ ثَمَنَ الْبَصَلِ فَأَخْرَجْتُ قَلَمَ نَجَّارٍ وَثَلَاثَ قِطَعٍ مِنَ الْخَشَبِ. وَجَاءَنِي مُنِيرٌ بَعْدَ قَلِيلٍ يَسْأَلُنِي عَنْ ثَمَنِ الْخَوْخِ الَّذِي بَاعَهُ هَذَا الصَّبَاحَ!»|“‘Who told you that?’ ‘I put my hand in my pocket to pay for onions and pulled out a carpenter’s pencil and three bits of wood. Then Munir came asking me about the money for the peaches he’d sold this morning!’”
+«فِي ذَلِكَ الْمَسَاءِ أَخَذَتْ زَيْنَبُ خَيْطًا أَبْيَضَ وَرَبَطَتْهُ إِلَى زِرِّ قَمِيصِ مُنِيرٍ بِثَلَاثِ عُقَدٍ. وَرَبَطَتْ سُعَادُ خَيْطًا مِثْلَهُ بِعُقْدَتَيْنِ فِي قَمِيصِ خَلِيلٍ. قَالَ خَلِيلٌ: وَمَنْ يُعَلِّمُنِي كَيْفَ أَعُدُّهَا وَأَنَا نَائِمٌ قَبْلَ الْفَجْرِ؟»|“That evening Zaynab tied white thread to a button of Munir’s shirt with three knots. Suad put two knots in a thread just like it on Khalil’s. ‘Who’ll teach me to count knots in my sleep before dawn?’ asked Khalil.”
+مَتَى تَخْتَلِطُ الْأَكْمَامُ عِنْدَ سُعَادَ؟|When do sleeves get mixed on Suad’s side?|عِنْدَ الرِّيحِ الشَّرْقِيَّةِ|In an east wind|عِنْدَ الْمَطَرِ|In rain|From the workshop.
+مِنْ أَيْنَ عَادَ خَلِيلٌ؟|Where did Khalil come back from?|مِنَ السُّوقِ|Market|مِنَ الْمَدْرَسَةِ|School|Buying food.
+مَاذَا أَرَادَ أَنْ يَشْتَرِيَ؟|What did he want to buy?|بَصَلًا|Onions|خَوْخًا|Peaches|He sold fruit.
+كَمْ قِطْعَةً أَخْرَجَ؟|How many bits of wood did he pull out?|ثَلَاثًا|Three|سَبْعًا|Seven|Plus a pencil.
+مَا لَوْنُ الْخَيْطِ؟|What colour was the thread?|أَبْيَضُ|White|أَحْمَرُ|Red|The same for both men.
+كَمْ عُقْدَةً فِي قَمِيصِ خَلِيلٍ؟|How many knots on Khalil’s shirt?|عُقْدَتَانِ|Two|ثَلَاثٌ|Three|Fewer.
+أَعُدُّ عُقَدَ خَيْطِ مُنِيرٍ.|I’ll count the knots on Munir’s thread.|عِنْدَ الثَّالِثَةِ مَدَّ خَلِيلٌ يَدَهُ إِلَى الْقَمِيصِ الْآخَرِ.|At three Khalil reached for the other shirt.
+أَبْحَثُ عَنْ بَائِعِ الْبَصَلِ.|I’ll look for the onion seller.|قَالَ: هَلْ رَأَيْتَ نَجَّارًا يَحْمِلُ بَصَلًا؟|“Seen a carpenter carrying onions?” he asked.
+
+11|Year 27 · A short rug
+«مَرَّتْ أَرْبَعُ سَنَوَاتٍ وَمَا عَادَ خَلِيلٌ مِنَ السُّوقِ بِقَلَمٍ مُنْذُ ذَلِكَ الْيَوْمِ. وَفِي صَيْفٍ حَارٍّ نَشَرَتْ سُعَادُ عَلَى الْحَبْلِ أَرْبَعَةَ بُسُطٍ صَغِيرَةٍ لِتَجِفَّ. وَخَرَجَتْ زَيْنَبُ مِنْ بَيْتِهَا فَسَأَلَتْهَا: مَا لِلْبِسَاطِ الْأَحْمَرِ قَصِيرًا هَكَذَا؟»|“Four years passed. Khalil hadn’t brought back a pencil from market since. One hot summer Suad hung four little rugs on the line to dry. Zaynab came out of her house. ‘Why’s the red one so short?’”
+«قَالَتْ سُعَادُ: طَوَيْتُهُ مَرَّتَيْنِ. تَعَالَيْ إِلَى هُنَا. وَأَجْلَسَتْهَا عَلَى صُنْدُوقٍ عِنْدَ السِّيَاجِ. فَرَأَتْ زَيْنَبُ مِنْ تَحْتِ الْبِسَاطِ الْأَحْمَرِ بَيْتَ جَدِّي عِنْدَ النَّهْرِ. وَكَانَ الْجَدُّ وَاقِفًا بِبَابِهِ يَرْفَعُ مَنْدِيلًا أَبْيَضَ فَوْقَ رَأْسِهِ.»|“‘I folded it twice. Come over here.’ Suad sat her on a box by the fence. Underneath the red rug Zaynab could see Grandfather’s house by the river. Grandfather stood in his doorway waving a white handkerchief over his head.”
+«قَالَتْ سُعَادُ: أَعَدَّ لَنَا شَايًا. كُلَّمَا طَوَيْتُ بِسَاطًا رَفَعَ مَنْدِيلَهُ. أَتَجِيئِينَ مَعِي؟ قَالَتْ زَيْنَبُ: اِنْتَظِرِي حَتَّى أَطْوِيَ بِسَاطًا آخَرَ لِيَعْرِفَ أَنَّهُ سَيَحْتَاجُ إِلَى كُوبَيْنِ. وَطَوَتِ الْبِسَاطَ الْأَخْضَرَ. فَرَفَعَ جَدِّي طَرَفَيْ مَنْدِيلِهِ مَعًا.»|“‘He’s made us tea. Whenever I fold up a rug he waves his handkerchief. Will you come?’ ‘Wait till I fold up another so he knows he’ll need two cups.’ Zaynab folded the green rug. Grandfather held up both ends of his handkerchief.”
+كَمْ بِسَاطًا نَشَرَتْ سُعَادُ؟|How many rugs did Suad hang out?|أَرْبَعَةً|Four|بِسَاطَيْنِ|Two|A summer wash.
+أَيُّ بِسَاطٍ كَانَ قَصِيرًا؟|Which was short?|الْأَحْمَرُ|The red one|الْأَخْضَرُ|The green one|The first fold.
+عَلَى مَاذَا جَلَسَتْ زَيْنَبُ؟|What did Zaynab sit on?|عَلَى صُنْدُوقٍ|A box|عَلَى حَجَرٍ|A stone|Think of the first lunch.
+مَاذَا رَفَعَ الْجَدُّ؟|What did Grandfather hold up?|مَنْدِيلًا|A handkerchief|كُوبًا|A cup|White cloth.
+مَاذَا أَعَدَّ الْجَدُّ؟|What had Grandfather made?|شَايًا|Tea|خُبْزًا|Bread|Two cups.
+مَا لَوْنُ الْبِسَاطِ الثَّانِي؟|The second rug’s colour?|أَخْضَرُ|Green|أَزْرَقُ|Blue|Zaynab’s signal.
+أَطْوِي بِسَاطًا ثَالِثًا.|I’ll fold a third rug.|رَفَعَ الْجَدُّ الْمَنْدِيلَ بِيَدَيْهِ وَوَضَعَ كُوبًا عَلَى رَأْسِهِ.|He lifted the cloth with both hands and put a cup on his head.
+أَحْمِلُ مَعِي تَمْرًا.|I’ll bring dates with me.|تَرَكَ لَكَ الْجَدُّ مَكَانًا فِي الظِّلِّ.|Grandfather kept you a place in the shade.
+
+12|Year 30 · Room for the saucer
+«عِنْدَ تَمَامِ الثَّلَاثِينَ تَوَلَّى مُنِيرٌ أَمْرَ الْغَدَاءِ. وَأَخْرَجَ مِنَ الْوَرْشَةِ مَقَاعِدَ جَدِيدَةً رَتَّبَهَا حَوْلَ الْمَائِدَةِ. وَعَدَّ الرُّؤُوسَ فَوَجَدَ أَنَّ عِنْدَهُ مَقْعَدًا زَائِدًا. قَالَتْ زَيْنَبُ: هَلْ نَسِيتَ مَنْ دَعَاكَ إِلَى أَوَّلِ غَدَاءٍ فِي هَذَا الْمَكَانِ؟»|“When the thirty years were up Munir took charge of lunch. He brought new seats from the workshop and set them round the table. Counting heads he found he had a seat to spare. ‘Forgotten who invited you to the very first lunch here?’ said Zaynab.”
+«وَطَوَتْ سُعَادُ الْبُسُطَ الْأَرْبَعَةَ. وَلَمْ يَرْتَفِعْ مَنْدِيلٌ عِنْدَ النَّهْرِ. وَبَعْدَ قَلِيلٍ سَمِعُوا صَوْتًا مِنْ وَرَاءِ الْبَابِ: اِفْتَحُوا لِي فِيَدَايَ مَشْغُولَتَانِ! وَظَهَرَ جَدِّي يَحْمِلُ صِينِيَّةً عَلَيْهَا أَكْوَابُ الشَّايِ وَفِي وَسَطِهَا صَحْنٌ صَغِيرٌ مَقْلُوبٌ.»|“Suad folded all four rugs. No handkerchief at the river. Soon a voice called from behind the gate. ‘Open up, both my hands are full!’ Grandfather appeared carrying a tray of tea glasses with an upturned saucer in the middle.”
+«أَفْسَحُوا لِلصَّحْنِ مَكَانًا. رَفَعَهُ جَدِّي فَإِذَا تَحْتَهُ عَشَرَةُ دَرَاهِمَ. قَالَ: هَذَا ثَمَنُ اللَّوْحِ الَّذِي دَفَعْتُمَاهُ لِي. أُرِيدُ أَنْ أَشْتَرِيَهُ مِنْكُمَا. قَالَا جَمِيعًا: لَا نَبِيعُهُ! فَضَحِكَ وَصَنَعَ الْحَزَّ الثَّالِثَ وَقَالَ: زَادَ ثَمَنُهُ إِذَنْ.»|“They made space for the saucer. Grandfather lifted it. Ten dirhams underneath. ‘That’s the price you paid me for the board. I’d like to buy it back.’ ‘We won’t sell!’ they said together. He laughed and made the third notch. ‘So it’s gone up in price.’”
+مَنْ أَعَدَّ الْغَدَاءَ هَذِهِ الْمَرَّةَ؟|Whose turn was it to make lunch?|مُنِيرٌ|Munir|خَلِيلٌ|Khalil|New seats.
+كَمْ مَقْعَدًا زَادَ؟|How many seats to spare?|وَاحِدٌ|One|ثَلَاثَةٌ|Three|One guest missing.
+مَاذَا طَوَتْ سُعَادُ؟|What did Suad fold?|الْبُسُطَ كُلَّهَا|All the rugs|بِسَاطًا وَاحِدًا|One rug|A special signal.
+كَيْفَ كَانَ الصَّحْنُ؟|Which way was the saucer?|مَقْلُوبًا|Upside down|قَائِمًا عَلَى حَافَتِهِ|On its edge|Hiding something.
+مَا الَّذِي تَحْتَ الصَّحْنِ؟|What was under it?|عَشَرَةُ دَرَاهِمَ|Ten dirhams|عَشْرُ تَمَرَاتٍ|Ten dates|The original price.
+مَا جَوَابُ الْجَارَيْنِ؟|What did the neighbours reply?|لَا نَبِيعُهُ|We won’t sell|خُذْهُ|Take it|One voice.
+أَفْتَحُ الْبَابَ لِلْجَدِّ.|I’ll open the gate.|قَالَ لَكَ: أَمْسِكِ الصِّينِيَّةَ وَدَعْ لِيَ الصَّحْنَ.|“You take the tray. Leave me the saucer.”
+أَعُدُّ الدَّرَاهِمَ.|I’ll count the dirhams.|قَسَمْتَهَا صَفَّيْنِ فِي كُلِّ صَفٍّ خَمْسَةٌ.|You set them in two rows of five.`;

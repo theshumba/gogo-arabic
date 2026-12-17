@@ -24,6 +24,8 @@ import {
   STABLE,
   HARVEST,
   MILL,
+  FLOWERS,
+  FENCE,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -86,6 +88,8 @@ const titles = {
   [STABLE]: 'The donkey who inherited a farm',
   [HARVEST]: 'Seven bad harvests',
   [MILL]: "The miller's silence",
+  [FLOWERS]: 'The girl who talked to bees',
+  [FENCE]: 'The fence',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',
@@ -102,7 +106,7 @@ for (const [id, nights] of Object.entries(serials)) {
   const source = list.get(id);
   assert.equal(source.title, titles[id]);
   assert.equal(source.region, regions[id.split('-')[1]].name);
-  assert.equal(source.kind, [DOORSTEP, GATE, BARTER].includes(id) ? 'find' : 'comes');
+  assert.equal(source.kind, [DOORSTEP, GATE, BARTER, FENCE].includes(id) ? 'find' : 'comes');
   assert.equal(source.units, nights.length);
   const lengths = nights.map((b) => length(b.pages));
   assert.deepEqual(

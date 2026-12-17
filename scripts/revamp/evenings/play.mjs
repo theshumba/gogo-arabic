@@ -24,6 +24,8 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { fence, nextNotch } from '../../../src/revamp/evenings/tales/fence/index.js';
+import { flowers, nextBed } from '../../../src/revamp/evenings/tales/flowers/index.js';
 import { mill, nextReport } from '../../../src/revamp/evenings/tales/mill/index.js';
 import { harvest, nextTag } from '../../../src/revamp/evenings/tales/harvest/index.js';
 import { stable, nextShift } from '../../../src/revamp/evenings/tales/stable/index.js';
@@ -58,6 +60,10 @@ import {
   STABLE,
   HARVEST,
   MILL,
+  FLOWERS,
+  FENCE,
+  FIELDS_BOOK,
+  ANT_BOOK,
   SACK_BOOK,
   HEN_BOOK,
   MEADOW_BOOK,
@@ -91,6 +97,8 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inFence = mode.includes('fence') || mode.includes('all');
+const inFlowers = mode.includes('flowers') || mode.includes('all');
 const inMill = mode.includes('mill') || mode.includes('all');
 const inHarvest = mode.includes('harvest') || mode.includes('all');
 const inStable = mode.includes('stable') || mode.includes('all');
@@ -159,7 +167,7 @@ try {
             ...(inCoast || inPalace || inHome ? WORLDS.coast.trials : []),
             ...(inPalace || inHome ? WORLDS.palace.trials : []),
           ]
-        : inFarm || inRiver || inMill || inHarvest || inStable
+        : inFarm || inRiver || inFence || inFlowers || inMill || inHarvest || inStable
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
           : inMarket || inReceipts || inCounter || inPledge || inKiln || inInn || inBarter
             ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
@@ -2311,6 +2319,148 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inFence)
+    await playSerial({
+      id: FENCE,
+      bookId: FIELDS_BOOK,
+      title: 'The fence',
+      teller: 'Salih',
+      first: 'fence',
+      returnTo: 'The field that nobody ploughs',
+      journey: fence,
+      world: 'Farmland',
+      streetEntry: true,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('fence-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Swap sides with Salih');
+          await button('Swap sides with Salih').scrollIntoViewIfNeeded();
+          await snap('fence-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextNotch(await state())) return;
+        await tap(/^Sort the years/);
+        for (let w = nextNotch(await state()); w; w = nextNotch(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('fence-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Sort the years/);
+            assert.equal((await state()).bench, 1);
+            await tap('Meaning');
+            await tap('Ask Salih');
+            await snap('fence-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 15) {
+            await tap('Close');
+            await visit();
+            await tap(/^Sort the years/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('fence-sort-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).bench, w.cursor + 1);
+        }
+        await tap('Back to Salih');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).bench, 18);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the years/);
+        await tap('Meaning');
+        await snap('fence-list');
+        await tap('Back to Salih');
+        await tap('Meaning');
+      },
+    });
+  if (inFlowers)
+    await playSerial({
+      id: FLOWERS,
+      bookId: ANT_BOOK,
+      title: 'The girl who talked to bees',
+      teller: 'Rafa',
+      first: 'flowers',
+      returnTo: 'The weather, according to ants',
+      journey: flowers,
+      world: 'Farmland',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('flowers-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Rafa');
+          await button('Read with Rafa').scrollIntoViewIfNeeded();
+          await snap('flowers-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextBed(await state())) return;
+        await tap(/^Place the labels/);
+        for (let w = nextBed(await state()); w; w = nextBed(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('flowers-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Place the labels/);
+            assert.equal((await state()).labelled, 1);
+            await tap('Meaning');
+            await tap('Ask Rafa');
+            await snap('flowers-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Place the labels/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('flowers-labels-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).labelled, w.cursor + 1);
+        }
+        await tap('Back to Rafa');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).labelled, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read your map/);
+        await tap('Meaning');
+        await snap('flowers-list');
+        await tap('Back to Rafa');
+        await tap('Meaning');
       },
     });
   if (inMill)

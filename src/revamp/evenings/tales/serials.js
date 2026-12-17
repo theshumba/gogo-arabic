@@ -23,11 +23,15 @@ import {
   STABLE,
   HARVEST,
   MILL,
+  FLOWERS,
+  FENCE,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { fence } from './fence/index.js';
+import { flowers } from './flowers/index.js';
 import { mill } from './mill/index.js';
 import { harvest } from './harvest/index.js';
 import { stable } from './stable/index.js';
@@ -70,4 +74,6 @@ export const serials = Object.freeze({
   [STABLE]: stable,
   [HARVEST]: harvest,
   [MILL]: mill,
+  [FLOWERS]: flowers,
+  [FENCE]: fence,
 });

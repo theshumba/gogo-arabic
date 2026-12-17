@@ -1,0 +1,51 @@
+export const cart = `17|Year 41 · A journey round the corner
+«فِي السَّنَةِ الْحَادِيَةِ وَالْأَرْبَعِينَ تَعَلَّمْتُ دَفْعَ عَرَبَةٍ صَغِيرَةٍ لَهَا عَجَلَتَانِ. وَتَوَلَّيْتُ نَقْلَ الصَّنَادِيقِ الْفَارِغَةِ مِنْ وَرْشَةِ مُنِيرٍ إِلَى بُسْتَانِ خَلِيلٍ. وَكُنْتُ أَسِيرُ مَعَ السِّيَاجِ حَتَّى يَنْتَهِيَ، ثُمَّ أَدُورُ حَوْلَهُ وَأَعُودُ فِي الْجِهَةِ الْأُخْرَى.»|“In year forty-one I learnt to push a little two-wheeled cart. My job was getting empty crates from Munir’s workshop to Khalil’s orchard. I’d follow the fence all the way to the end, turn the corner and come back on the other side.”
+«وَكَانَ زَمِيلِي فِي الْعَمَلِ بَدْرًا، ذَلِكَ الْوَلَدَ الَّذِي لَقِيتُهُ عِنْدَ طَرَفِ الْمَائِدَةِ. أُحَدِّثُهُ عِنْدَ الْخُرُوجِ مِنَ الْوَرْشَةِ وَهُوَ فِي الْبُسْتَانِ. فَإِذَا وَصَلْتُ إِلَيْهِ نَسِيتُ آخِرَ مَا قُلْتُ لَهُ فَأَبْدَأُ الْحَدِيثَ مِنْ جَدِيدٍ.»|“I worked with Badr, the boy I’d met at the end of the table. We’d talk as I set off from the workshop, him in the orchard. By the time I got round to him I’d forgotten where I’d got to and had to start all over again.”
+«فَقَالَ لِي يَوْمًا: لَوْ كَانَ فِي هَذَا السِّيَاجِ بَابٌ مَا سَمِعْتُ حِكَايَتَكَ مَرَّتَيْنِ. قُلْتُ: سَأَسْأَلُ الْجَارَيْنِ. قَالَ: بَلْ دَعْنِي أَسْأَلْهُمَا أَنَا. أَمَّا أَنْتَ فَأَخْبِرْنِي أَوَّلًا كَيْفَ اِنْتَهَتْ حِكَايَةُ التُّفَّاحَةِ!»|“‘If there was a gate in this fence I wouldn’t hear your story twice.’ ‘I’ll ask the neighbours.’ ‘Leave that to me. Just tell me first how the apple story ends!’”
+كَمْ عَجَلَةً لِلْعَرَبَةِ؟|How many wheels on the cart?|عَجَلَتَانِ|Two|أَرْبَعٌ|Four|A little cart.
+إِلَى أَيْنَ يَدْفَعُهَا؟|Where did he push it?|إِلَى الْبُسْتَانِ|To the orchard|إِلَى النَّهْرِ|To the river|Crates for fruit.
+أَيْنَ تَعَارَفَ الْوَلَدَانِ؟|Where did the boys meet?|عِنْدَ الْمَائِدَةِ|At the table|فِي السُّوقِ|At market|Last year.
+مَاذَا نَسِيَ صَالِحٌ؟|What did Salih forget?|آخِرَ كَلَامِهِ|His last words|اِسْمَ زَمِيلِهِ|His workmate’s name|Where he was in his story.
+مَاذَا اِقْتَرَحَ بَدْرٌ؟|Badr’s suggestion?|بَابًا|A gate|عَرَبَةً ثَانِيَةً|A second cart|A shorter way.
+أَيَّ حِكَايَةٍ يُرِيدُ أَنْ يَسْمَعَ إِلَى آخِرِهَا؟|Which story does he want to hear to the end?|حِكَايَةَ التُّفَّاحَةِ|The apple|حِكَايَةَ الْقَمِيصِ|The shirt|One fruit.
+أُذَكِّرُ صَالِحًا بِآخِرِ كَلَامِهِ.|I’ll remind Salih where he got to.|قَالَ بَدْرٌ: أَخِيرًا سَأَسْمَعُ الْبَقِيَّةَ!|“At last I’ll hear the rest!”
+أَمْشِي مَعَ الْعَرَبَةِ.|I’ll walk with the cart.|لَحِقْتَ بِهَا عِنْدَ الْمُنْعَطَفِ.|You caught up with it on the bend.
+
+18|Year 45 · The widest thing
+«اِسْتَغْرَقَ الْجَوَابُ أَرْبَعَ سَنَوَاتٍ. سَأَلَ بَدْرٌ خَلِيلًا فَقَالَ: إِنْ وَافَقَ مُنِيرٌ. وَسَأَلْتُ مُنِيرًا فَقَالَ: هَلْ سَأَلْتَ خَلِيلًا؟ قُلْتُ: لَا. وَكَانَ هَذَا صَحِيحًا. وَلَمْ يَعْرِفْ كُلٌّ مِنَّا مَا سَمِعَهُ صَاحِبُهُ حَتَّى جَمَعَنَا هِشَامٌ ذَاتَ عَصْرٍ فِي الْوَرْشَةِ.»|“It took four years to get an answer. Badr asked Khalil. ‘If Munir agrees.’ I asked Munir. ‘Have you asked Khalil?’ ‘No.’ Quite true. Neither of us knew what the other had heard till Hisham got us together one afternoon in the workshop.”
+«قَالَ هِشَامٌ: مَا أَعْرَضُ شَيْءٍ سَيَمُرُّ مِنَ الْبَابِ؟ قَالَ بَدْرٌ: الْعَرَبَةُ. قُلْتُ: بَلْ أَكْبَرُ صُنْدُوقٍ فَوْقَهَا. قَالَ خَلِيلٌ: قِيسُوا عَرْضَ الصُّنْدُوقِ. فَجِئْنَا بِخَيْطٍ وَمَدَدْنَاهُ بَيْنَ الْعَمُودَيْنِ. وَكَانَ بَيْنَ طَرَفِهِ وَالْعَمُودِ الثَّانِي مِقْدَارُ شِبْرٍ.»|“Hisham asked, ‘What’s the widest thing going through?’ ‘The cart,’ said Badr. ‘No, the biggest crate on it.’ ‘Measure the crate,’ said Khalil. We stretched the string between two posts. A handspan to spare.”
+«قَالَ مُنِيرٌ: وَأَنَا أَعْرِفُ شَيْئًا أَعْرَضَ مِنَ الصُّنْدُوقِ. فَأَخَذَ بِمِقْبَضَيِ الْعَرَبَةِ وَبَسَطَ مِرْفَقَيْهِ. قِيسُوا عَرْضَ مَنْ يَدْفَعُهَا قَبْلَ أَنْ تَصْنَعُوا لَهُ بَابًا يَبْقَى خَلْفَهُ إِذَا مَرَّتْ عَرَبَتُهُ!»|“‘I know something wider than that crate.’ Munir took the handles and stuck out his elbows. ‘Measure the man pushing it before you make him a gate that leaves him behind when his cart goes through!’”
+كَمْ سَنَةً اِنْتَظَرُوا؟|How many years did they wait?|أَرْبَعًا|Four|عَشْرًا|Ten|From year forty-one.
+مَنْ جَمَعَهُمْ؟|Who got them together?|هِشَامٌ|Hisham|خَلِيلٌ|Khalil|In the workshop.
+مَاذَا اِنْتَخَبَ بَدْرٌ لِلْقِيَاسِ؟|What did Badr suggest measuring?|الْعَرَبَةَ|The cart|الصُّنْدُوقَ|The crate|On wheels.
+مَا مِقْدَارُ الزِّيَادَةِ؟|How much room was left?|شِبْرٌ|A handspan|خُطْوَةٌ|A pace|A hand.
+بِمَ أَمْسَكَ مُنِيرٌ؟|What did Munir hold?|بِالْمِقْبَضَيْنِ|The handles|بِالْخَيْطِ|The string|To push.
+مَاذَا بَسَطَ؟|What did he stick out?|مِرْفَقَيْهِ|His elbows|سَاقَيْهِ|His legs|At his sides.
+أَقِيسُ عَرْضَ مُنِيرٍ.|I’ll measure Munir.|سَأَلَكَ: قَبْلَ الْغَدَاءِ أَمْ بَعْدَهُ؟|“Before lunch or after?” he asked.
+أَضُمُّ مِرْفَقَيَّ.|I’ll tuck my elbows in.|مَرَرْتَ وَبَقِيَ شِبْرٌ آخَرُ.|You passed with another handspan to spare.
+
+19|Year 48 · Hisham’s missing hinge
+«بَنَى هِشَامٌ الْبَابَ فِي طَرَفِ السِّيَاجِ وَتَرَكَ لَوْحَ الْغَدَاءِ فِي وَسَطِهِ. وَبَعْدَ ثَلَاثِ سَنَوَاتٍ أَخَذَ الْبَابُ يَحُكُّ الْأَرْضَ كُلَّمَا فَتَحْنَاهُ. قَالَ بَدْرٌ: أَتَرَى تِلْكَ الْفَتَحَاتِ الثَّلَاثَ فِي الْخَشَبِ؟ أَيْنَ الْمِفْصَلَةُ الثَّالِثَةُ؟»|“Hisham built the gate at one end of the fence, leaving the lunch board in the middle. Three years later the gate started scraping the ground when we opened it. ‘See those three holes in the wood?’ said Badr. ‘Where’s the third hinge?’”
+«عَلَى الْبَابِ مِفْصَلَتَانِ مِنَ الْحَدِيدِ وَبَيْنَهُمَا ثَلَاثُ فَتَحَاتٍ صَغِيرَةٍ. بَحَثْنَا فِي التُّرَابِ عَنِ الْمَسَامِيرِ فَلَمْ نَجِدْ شَيْئًا. وَذَهَبْنَا إِلَى هِشَامٍ فَسَأَلَنَا: إِلَى أَيْنَ تَصِلُ الشَّمْسُ مِنَ الْبَابِ بَعْدَ الْعَصْرِ؟»|“Two iron hinges with three little holes between them. We looked in the dust for nails. Nothing. Hisham asked us, ‘Where does the late afternoon sun reach on the gate?’”
+«فِي ذَلِكَ الْوَقْتِ ظَهَرَتْ فِي ظِلِّ الْبَابِ ثَلَاثُ نُقَطٍ مِنَ الضَّوْءِ. قَالَ: هَذِهِ لِأَخِي الصَّغِيرِ، كَانَ يُحِبُّ أَنْ يَجْمَعَهَا فِي كَفِّهِ. وَأَمَّا بَابُكُمْ فَارْفَعُوا عَنْ طَرِيقِهِ هَذَا التُّرَابَ الَّذِي جَمَعْتُمُوهُ يَوْمَ نَظَّفْتُمُ السَّاقِيَةَ.»|“At that hour three dots of light appeared in the shadow of the gate. ‘Those are for my little brother. He liked catching them in his palm. As for your gate, clear away all this earth you piled up when you cleaned the watercourse.’”
+أَيْنَ نَصَبَ هِشَامٌ الْبَابَ؟|Where did Hisham put the gate?|فِي طَرَفِ السِّيَاجِ|At one end of the fence|فِي الْوَسَطِ|In the middle|Away from the table.
+مَاذَا كَانَ يَحُكُّ؟|What was it scraping?|الْأَرْضَ|The ground|الْحَائِطَ|The wall|Below.
+مِمَّ صُنِعَتِ الْمِفْصَلَتَانِ؟|What were the hinges made of?|مِنَ الْحَدِيدِ|Iron|مِنَ الْخَشَبِ|Wood|Metal.
+عَنْ أَيِّ وَقْتٍ سَأَلَ هِشَامٌ؟|What time was Hisham asking about?|مَا بَعْدَ الْعَصْرِ|Late afternoon|الصَّبَاحِ|Morning|Before sunset.
+مَنْ كَانَ يَجْمَعُ نُقَطَ الضَّوْءِ؟|Who caught the dots of light?|أَخُو هِشَامٍ|Hisham’s brother|أَبُو بَدْرٍ|Badr’s father|For a little boy.
+مِنْ أَيْنَ جَاءَ التُّرَابُ؟|Where did the soil come from?|مِنَ السَّاقِيَةِ|The watercourse|مِنَ الْجَبَلِ|The mountain|Cleaning.
+أَفْتَحُ كَفِّي لِلضَّوْءِ.|I’ll open my palm to the light.|وَقَعَتْ نُقْطَتَانِ فِي كَفِّكَ وَالثَّالِثَةُ عَلَى إِصْبَعِكَ.|Two dots in your palm and one on a finger.
+أُرَاقِبُ حَرَكَةَ الْبَابِ.|I’ll watch how the gate moves.|مَرَّ فَوْقَ الْأَرْضِ مِنْ غَيْرِ صَوْتٍ.|It passed silently above the ground.
+
+20|Year 50 · Two old friends
+«فِي الْعَامِ الْخَمْسِينَ أَصْبَحْتُ شَابًّا فِي الثَّامِنَةَ عَشْرَةَ. سَأَلَنِي جَدِّي: أَمَا زَالَتْ عِنْدَكَ عَرَبَةُ الصَّنَادِيقِ؟ قُلْتُ: نَعَمْ. قَالَ: هَلْ تَقْوَى عَلَى حَمْلِ صَدِيقَيْنِ قَدِيمَيْنِ مِنْ هُنَا إِلَى الْبُسْتَانِ؟ فَقُلْتُ: وَمَنْ مَعَكَ يَا جَدِّي؟ قَالَ: أَصْغَرُهُمَا فِي سِنِّ صَاحِبِهِ.»|“In the fiftieth year I was a young man of eighteen. ‘Still got that crate cart?’ asked Grandfather. ‘Yes.’ ‘Strong enough for two old friends between here and the orchard?’ ‘Who’s coming with you?’ ‘The younger one is just as old as his friend.’”
+«فَرَشْتُ الْعَرَبَةَ بِبِسَاطِ سُعَادَ الْأَحْمَرِ وَوَضَعْتُ عَلَيْهِ وِسَادَتَيْنِ. فَخَرَجَ جَدِّي وَمَعَهُ صُنْدُوقَانِ قَدِيمَانِ أَعْرِفُ أَحَدَهُمَا. قُلْتُ: هَذَا طَرِيقِي إِلَى التُّفَّاحِ! قَالَ: وَهَذَانِ صَدِيقَانِ لَمْ يَلْتَقِيَا مُنْذُ أَرْبَعِينَ سَنَةً.»|“I put Suad’s red rug in the cart and two cushions on it. Grandfather came out with two old boxes. I knew one. ‘My road to the apples!’ ‘These two friends haven’t seen each other for forty years.’”
+«نَقَلْنَا الصُّنْدُوقَيْنِ مِنْ بَابِ الْعَرَبَةِ وَوَضَعْنَا فَوْقَهُمَا اللَّوْحَ كَمَا فَعَلَ جَدِّي يَوْمَ الْغَدَاءِ الْأَوَّلِ. وَجَاءَ جَدِّي مَعَ أَبِي فِي عَرَبَةٍ كَبِيرَةٍ. وَعِنْدَمَا شَبِعْنَا نَاوَلَنِي قَلَمَهُ وَقَالَ: ضَعْ عَلَامَةَ الْحَزِّ الْخَامِسِ يَا صَالِحُ وَدَعْ لِي الْبَاقِيَ.»|“We brought the boxes in through the cart gate and laid the board on them as Grandfather had done at the first lunch. Father brought Grandfather in a big cart. When we’d eaten he handed me his pencil. ‘Mark the place for the fifth notch, Salih. Leave the rest to me.’”
+كَمْ بَلَغَ صَالِحٌ؟|How old was Salih?|ثَمَانِيَ عَشْرَةَ سَنَةً|Eighteen|خَمْسِينَ سَنَةً|Fifty|Born in year thirty-two.
+مَاذَا طَلَبَ الْجَدُّ؟|What did Grandfather request?|نَقْلَ صَدِيقَيْنِ|A lift for two friends|بَيْعَ الْعَرَبَةِ|Sale of the cart|To the orchard.
+مَا لَوْنُ الْبِسَاطِ؟|Which rug?|الْأَحْمَرُ|Red|الْأَخْضَرُ|Green|Suad’s.
+مَتَى اِلْتَقَى الصُّنْدُوقَانِ آخِرَ مَرَّةٍ؟|When did the boxes last meet?|قَبْلَ أَرْبَعِينَ سَنَةً|Forty years before|أَمْسِ|Yesterday|At the first lunch.
+مَنْ أَحْضَرَ الْجَدَّ؟|Who brought Grandfather?|أَبُو صَالِحٍ|Salih’s father|خَلِيلٌ|Khalil|A bigger cart.
+مَاذَا أَعْطَى حَفِيدَهُ؟|What did he hand his grandson?|قَلَمَهُ|His pencil|مِنْدِيلَهُ|His handkerchief|To make a mark.
+أَتْرُكُ الْوِسَادَتَيْنِ لِلصَّدِيقَيْنِ.|I’ll leave the cushions for the friends.|وَصَلَ الصُّنْدُوقَانِ فِي رَاحَةٍ تَامَّةٍ.|Both boxes arrived in perfect comfort.
+أَحْمِلُ الْقَلَمَ بَعْدَ الْغَدَاءِ.|I’ll carry the pencil after lunch.|قَالَ جَدِّي: اِحْفَظْهُ لِلْمَرَّةِ الْقَادِمَةِ.|Grandfather said, “Keep it for next time.”`;

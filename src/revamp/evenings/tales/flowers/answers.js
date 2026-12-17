@@ -1,0 +1,24 @@
+export const answers = `1|كَيْفَ وَفَّرَتَا عَلَى الْمُعَلِّمَةِ رِحْلَةً؟|How did they save their teacher a trip?|أَحْضَرَتَا مَا سَتَطْلُبُهُ|They brought what she would ask for|أَغْلَقَتَا الْبَابَ|They shut the door|What else came off the shelf?
+2|مَا الَّذِي نَسِيَتْهُ الْمُعَلِّمَةُ؟|What had the teacher forgotten?|صَاحِبَ كُلِّ زَهْرَةٍ|Whose flower was whose|أَسْمَاءَ الْأَمَاكِنِ|Names of places|She listed four places.
+3|مَا الَّذِي ظَهَرَ بِتَغْيِيرِ الضَّوْءِ؟|What came to light when the light changed?|أَثَرٌ مُسْتَدِيرٌ|A rounded mark|رَأْسُ سَهْمٍ|An arrowhead|The window.
+4|مَا سَبَبُ تَرْكِ الزَّهْرَةِ الْأَخِيرَةِ بِلَا لَوْنٍ؟|Why leave the final drawing uncoloured?|لَمْ يَتَّضِحْ لَوْنُهَا|Its colour was uncertain|نَفِدَ اللَّوْنُ|They had no colour left|Which shade would they use?
+5|هَلْ رَأَتْ رَفَا مَنْ خَاطَبَتْهُ إِيمَانُ فِي الْحَالِ؟|Did Rafa immediately see whom Iman addressed?|لَا، نَظَرَتْ أَوَّلًا فَلَمْ تَرَ أَحَدًا|No, at first she saw nobody|نَعَمْ، رَأَتْهُمَا قَبْلَهَا|Yes, she saw them before Iman|A branch nearby.
+6|لِمَاذَا فَاتَ رَفَا صَفٌّ؟|Why did Rafa miss a row?|كَانَ وَرَاءَهَا|It was behind her|كَانَ بَعِيدًا جِدًّا|It was very far off|Turn round.
+7|لِمَاذَا أَعْجَبَ إِيمَانَ رَسْمُ نُقْطَةٍ وَاحِدَةٍ؟|Why did Iman like the single dot?|لَمْ تَزِدْ رَفَا عَلَى مَا رَأَتْ|Rafa added nothing to what she saw|وَصَلَتْ رَفَا بَيْنَ زَهْرَتَيْنِ|Rafa connected two flowers|Where was the start?
+8|كَيْفَ خَرَجَ الْخَوْخُ مِنَ الْحِسَابِ؟|What ruled out peach blossom?|الشَّجَرَةُ أَحْدَثُ مِنَ الزَّهْرَةِ|The tree is newer than the flower|الشَّجَرَةُ بِلَا زَهْرٍ|The tree has no blossom|The grandson.
+9|لِمَاذَا لَمْ يَتَّفِقِ السَّهْمَانِ؟|Why did the arrows disagree?|تَقَابَلَتِ الْبِنْتَانِ|The girls were facing each other|تَغَيَّرَ مَجْرَى الْمَاءِ|The current changed|Home and school.
+10|أَيُّ شَيْءٍ أَدَّى دَوْرَ السِّتَارِ؟|What served as a curtain?|الْقُمْصَانُ|The shirts|أَغْصَانُ الْبُرْتُقَالِ|Orange branches|He lifted them.
+11|كَيْفَ عَرَفَتِ الْأُمُّ مَكَانَ الدَّرْسِ؟|How did his mother know where class had been?|مِنْ رَائِحَتِهِ|By his scent|مِنْ بَلَلِ ثِيَابِهِ|By his wet clothes|Something growing in the shade.
+12|لِمَاذَا لَمْ تَعْرِفْ رَفَا اِسْمَ الْغَسَّالِ؟|Why didn’t Rafa know the laundryman’s name?|كَانَتْ تَقُولُ لَهُ يَا عَمُّ|She addressed him as Uncle|كَانَ جَدِيدًا فِي الْقَرْيَةِ|He had just arrived|What did she always call him?
+13|لِمَاذَا لَمْ تَخْتَصِرْ رَفَا الِاسْمَ؟|Why keep the full name?|لِتَتْرُكَ لَهُ لَقَبَهُ|To let him keep his nickname|لِتَمْلَأَ الْوَرَقَةَ|To fill the paper|What could one friend copy from the other?
+14|أَيُّ قِرَاءَةٍ تُشِيرُ إِلَى شَكْلِ الصَّخْرَةِ؟|Which reading refers to the shape of the rock?|ظَهْرُ الْجَمَلِ|Camel’s Back|وَقْتُ الظُّهْرِ|Noon|A name shared with an animal.
+15|لِمَاذَا اِحْتَاجَتْ مَهَا إِلَى الْإِبْرَةِ أَصْلًا؟|Why did Maha carry a needle in the first place?|لِإِصْلَاحِ ثَوْبِهَا|To mend her dress|لِحَفْرِ الْخَشَبِ|To carve wood|Thorns.
+16|كَيْفَ عَرَفَتَا أَنَّهُ لَيْسَ غِطَاءً؟|What suggested this was no lid?|رَأَتْ مَهَا صَدِيقَتَهَا مِنْ خِلَالِهِ|Maha could see her friend through it|كَانَ مُرَبَّعًا|It was square|A yellow world.
+17|مَا الَّذِي دَلَّ سَلْوَى عَلَى مَنْ أَرْسَلَهُمَا؟|How could Salwa tell who sent them?|أَوَّلُ مَا طَلَبَتَاهُ|What they asked for first|الْخَطُّ عَلَى الْخَرِيطَةِ|The handwriting on the map|Nabil would have had another priority.
+18|مَا مَشْكِلَةُ تَدْوِيرِ الْحَلْقَةِ؟|What went wrong when Rafa rotated the ring?|صَارَتِ الْجُذُورُ فَوْقَ الْأَغْصَانِ|Roots ended up above the branches|اِخْتَفَتِ الشَّجَرَةُ|The tree vanished|What was up in the sky?
+19|لِمَاذَا رَفَعَتْ سَلْوَى النَّافِذَةَ مِنَ الْقَارِبِ؟|Why did Salwa hold up the window from her boat?|لِتَعْلَمَ الْمُعَلِّمَةُ أَنَّهَا قَرِيبَةٌ|So her teacher knew she was near|لِتُشِيرَ إِلَى مَكَانِ الشَّجَرَةِ|To point out the tree|Class had begun.
+20|أَيُّ شَيْءٍ جَعَلَ نَقْلَ الْمَدْرَسَةِ سَهْلًا؟|What made the school portable?|مَقَاعِدُ تُحْمَلُ|Seats they could carry|عَرَبَةٌ كَبِيرَةٌ|A large cart|In the bundle.
+21|مَتَى صَارَ الْيَمِينُ يَمِينًا لِلْغَسَّالِ؟|When did right become right again for the laundryman?|عِنْدَ الْخُرُوجِ|On leaving|عِنْدَ الْجُلُوسِ|On sitting down|A turn at the door.
+22|مَا أَثَرُ هَذِهِ الْأَشْيَاءِ الصَّغِيرَةِ؟|What had the little things achieved?|جَمَعَتِ الْأَصْدِقَاءَ|Brought friends together|أَخَّرَتِ السَّفَرَ|Delayed a journey|A reunion.
+23|مَاذَا نَفَعَ أَخَا رَفَا أَكْثَرَ مِنْ جَوَابٍ؟|What was more use to Rafa’s brother than an answer?|مَكَانٌ لِأَسْئِلَتِهِ|Space for his questions|رِسَالَةٌ مُغْلَقَةٌ|A sealed letter|The first page.
+24|مَا الشَّيْءُ الَّذِي رَسَمَتْهُ تِلْمِيذَةٌ مِنْ قَبْلُ؟|Which mark had an earlier pupil made too?|نُقْطَةٌ وَاحِدَةٌ|One dot|ثَلَاثَةُ خُطُوطٍ|Three lines|Remember Rafa in the orchard.`;
