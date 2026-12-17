@@ -4972,4 +4972,8 @@ Samar and Abdullah find a new place to say good morning on the Mountain. Lujayn 
 
 Yusra used to get her lessons in a coffee cup on the fourth stair. Her brother sold the story without her name. The first person in the crowd knew her by a chip in a tile.
 
-Where the story stands, The 46th Palace hearing adds 1,229 draft Arabic reading words and 243 in 24 notes. The three positions of the blue tile and three ways of giving a reader time are on the mat. Visit the cushions in the story room at the Evening Market for either conclusion.
+### 658. Ice in June and a room above the road
+
+The ninth and tenth shorter Grade Six books bring 9,704 draft Arabic words in forty sittings. The pass tells the traveller’s story in the second person and asks what they lost at each stop. A house for guests gives two girls the same night to remember. Together they add 326 passages, 81 glossary entries, forty restorations and forty evidence questions.
+
+Where the story stands, the local shelf has 104 books and 18 reading circles across 758 sittings with 364,589 draft Arabic story words. 19 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

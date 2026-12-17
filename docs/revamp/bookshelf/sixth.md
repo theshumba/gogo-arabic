@@ -51,3 +51,15 @@ Camp · 4,964 Arabic story words in 169 captioned passages · 20 sittings of 240
 On retiring from the post, Hind can at last tell an eleven-year-old what she saw from under a bench at that age. Two brothers take different roads to the same gate. Tell their hands apart by a rose on a cuff, follow the paint on the old post box and find out why the official result of the race needs a second page.
 
 Camp · 4,995 Arabic story words in 171 captioned passages · 20 sittings of 240 to 284 words · 38 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The pass · SHE-6-09
+
+Carry a block of ice over the pass in June. Two brothers share a box and very different ideas of what it ought to hold. You have an hour to give a school and a coach to catch. Trace the losses of weight, money and time separately as the story addresses you in the second person.
+
+Mountain · 4,864 Arabic story words in 172 captioned passages · 20 sittings of 240 to 249 words · 38 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## A house for guests · SHE-6-10
+
+Follow the room above the old road from its first visitor to a night when its own family needs a bed. Count Farha’s seven nights, read a schoolgirl’s first washing line, keep a watch over the potters and see why two girls can differ over a night neither will forget.
+
+Mountain · 4,840 Arabic story words in 154 captioned passages · 20 sittings of 240 to 253 words · 43 glossary entries · 20 restorations · 20 evidence questions · two recommendations.

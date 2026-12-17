@@ -48,6 +48,18 @@ export const editions = [
     true,
     () => import('./finishLine.js'),
   ],
+  [
+    'SHE-6-09|Mountain|The pass|الْمَمَرُّ|Jawad|Sky|When you set out you have a travelling companion who weighs twenty kilos and has no name. You’ll recognise your own footprint by the dark patch behind it.',
+    4864,
+    true,
+    () => import('./oneCrossing.js'),
+  ],
+  [
+    'SHE-6-10|Mountain|A house for guests|بَيْتٌ لِلضُّيُوفِ|Dunya|House|Our new house had one room too many. Then I came along, followed by a small crowd of people I took to be my relations.',
+    4840,
+    true,
+    () => import('./overTheRoad.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -66,4 +78,8 @@ export const opening = {
     'Keep both parties in view at the first fold. Is the edge in the country or on the sheet?',
   'SHE-6-08':
     'Keep track of which side of the line each witness could see. Whose hands do you see when you shut your eyes?',
+  'SHE-6-09':
+    'Note each time you change the way you carry your load. How many different things did you promise would arrive?',
+  'SHE-6-10':
+    'Keep two lists, the people who have slept here and the members of the family. When does a visitor begin to appear on both lists?',
 };
