@@ -188,4 +188,16 @@ export const editions = [
     false,
     () => import('./stories/papyrus.js'),
   ],
+  [
+    'SHE-5-05|Farmland|The water court|مَحْكَمَةُ الْمَاءِ|Siham|Jug|I keep two bowls for the judges, twelve pages for the summer and four melon seeds for you. Leave a seed with each verdict you’d like to hear us try again.',
+    10934,
+    false,
+    () => import('./stories/court.js'),
+  ],
+  [
+    'CIR-09|Palace|The shortest will|أَقْصَرُ وَصِيَّةٍ|Jinan|Pen|On his last day at the palace the clerk leaves seven words on a card. Nine people have a hand in moving his desk. Where does the new clerk get to make her first mistake?',
+    3568,
+    false,
+    () => import('./stories/gap.js'),
+  ],
 ];

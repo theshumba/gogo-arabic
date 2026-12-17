@@ -4494,4 +4494,8 @@ The two shorter Farmland books each keep a separate place for the extra activity
 
 Put each pupil’s correction back on the right sheet. If you leave the desk, your place in the pile is safe. At the gate, take either side of a conversation that began back in the Oasis.
 
-Where the story stands, the trader and the teacher each have six visits after the book is bound. The two remaining teaching chapters are on this Mac with the forty corrections. The public game carries the first ten chapters.
+### 566. Four seeds for twelve verdicts
+
+The water court has twelve hearings in Farmland. In The shortest will a retiring clerk leaves seven words on a card. The ninth circle asks how much space to give the person who takes his place.
+
+Where the story stands, the local shelf has 85 books and 9 reading circles across 405 sittings with 186,918 draft Arabic story words. 9 books and one circle are shorter editions. The public game bea22212 carries 84 books and eight circles. The latest circle still awaits its complete Firefox reading.

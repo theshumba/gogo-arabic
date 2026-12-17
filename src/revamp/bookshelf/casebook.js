@@ -1,6 +1,10 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-09':
+    'Collect Nadir’s parting words as the cards come to light. Which missing words change whose place at the desk is at stake?',
+  'SHE-5-05':
+    'Choose four Saturdays for another hearing, one for each melon seed. Pin the first piece of evidence that makes you change your mind.',
   'CIR-08':
     'Keep the two doctors apart. Who has read the book, who can put it on display and what is it that each man knows about the sea?',
   'SHE-5-04':
