@@ -1,6 +1,7 @@
 // Brass, cherry wood and glass in the service gallery.
 // Every marker uses both a position and a number. Moving the handle
 // never moves its label, even when a second gauge changes on the same pull.
+import { lens, beds, moulds, trolley } from './workshop.js';
 import { shutter, skiff } from './lockside.js';
 const digits = [
   '75557',
@@ -416,6 +417,19 @@ function cart(g, x, fill) {
 export function make(g, x, key, n, max, t) {
   const f = n / max;
   switch (key) {
+    case 'mint':
+      beds(g, x, f);
+      break;
+    case 'lens':
+      lens(g, x, f);
+      break;
+    case 'soap':
+      moulds(g, x, f);
+      break;
+    case 'redcart':
+    case 'bluecart':
+      trolley(g, x, f, key);
+      break;
     case 'canvas':
       shutter(g, x, 1 - f, true);
       break;

@@ -1,10 +1,11 @@
 // The final fault is tied to its own governor. Each job can be left on
 // the bench. Save control presses, never a guessed reading or reward.
 import { shutters } from './diagrams/shutters.js';
+import { wheels } from './diagrams/wheels.js';
 import { drums } from './diagrams/drums.js';
 import { move, aligned, unwind, diagram, rescue } from './instrument.js';
 
-export const cabinets = [drums, shutters];
+export const cabinets = [drums, shutters, wheels];
 export const faults = cabinets.flat().sort((a, b) => a.id - b.id);
 export const byId = Object.fromEntries(faults.map((p) => [p.id, p]));
 const known = (id) => Number.isInteger(id) && Object.hasOwn(byId, id);

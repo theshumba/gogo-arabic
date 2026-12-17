@@ -37,6 +37,24 @@ const sets = [
     'shutter shutter water',
     'shutter skiff shutter',
   ],
+  [
+    'mill mill sack',
+    'wheel wheel rack',
+    'hot soap rack',
+    'pump wheel rack',
+    'wheel wheel cart',
+    'redcart bluecart water',
+    'cart rack dial',
+    'mint mint rack',
+    'wheel wheel dial',
+    'shade shade water',
+    'wheel lens dial',
+    'wheel wheel cart',
+    'water water rack',
+    'wheel dye wheel',
+    'shade canvas wheel',
+    'cart wheel wheel',
+  ],
 ];
 export function fittings(id) {
   const key = sets[id % 10]?.[Math.floor(id / 10)];

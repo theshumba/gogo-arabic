@@ -4480,4 +4480,8 @@ Five mail boats must pass an inner gate at dawn. Borrow space from the outer gat
 
 The new public copy bea22212 waits for the walker. The release route held the bedroom back, pressed Escape, let the room arrive and used just one Escape to close the menu. Three roads, all earlier rooms and the offline route reached their stops in the public build. The school now carries you from the first cushion to Farah’s tea.
 
-Where the story stands, 1,621 of 1,850 draft subjects and 45 of 64 game milestones are published. Fourteen selections contain 372,776 words to read and 32,844 of model replies, with repeated sentences counted once. The first two sets of sixteen last faults remain local.
+### 563. A scratch on the small wheel
+
+As you focus the lens, two scratches appear where the inspector thought there was one. At the school fountain, work out who gets the permit next. The third lamp is lit for the coupled wheels.
+
+Where the story stands, 48 machines have a personal repair. Each of the first three workshops has a separate book page, accessible in quiet play.
