@@ -203,6 +203,11 @@ export async function countDrafts(root) {
     const { read } = group('Workshop post');
     for (const note of Object.values(lettersByJob)) read(note);
   }
+  if (present('vault/glasshouse/calls')) {
+    const { gardens } = await get('vault/glasshouse/calls');
+    const { read } = group('Glasshouse');
+    for (const garden of gardens) for (const message of garden.notes) read(message);
+  }
   return rows();
 }
 

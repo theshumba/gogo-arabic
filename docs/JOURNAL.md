@@ -4524,4 +4524,10 @@ A small farm has twelve private days on the ground. The boy who did not laugh is
 
 All three roads now reach their last stop. Sort ten orders under Bassam’s lamp, settle a water measure between two towns and take Mum’s blue thread to Sakina’s sister.
 
-Where the story stands, the trader, teacher and traveller now have six playable chapters each. There are 16,826 draft caption words, 10,384 words in separate readings, 432 responses and 1,275 words of writing. The last conversation has five interruptions to answer in Arabic with a model or your own words. Keep a local transcript before leaving. Both routes to the last three stops worked in silent Firefox after correcting a negative button index and a trailing space in the play script. Player prose stays out of the save.
+### 573. Three bells above the water
+
+In the first room you can smell the dry grass. Heat it and strike lightly. The keeper asks for three things in Arabic. Aim at the right bells, make your way to the wheel and wake it up. Come back to the pool and see the little loaf the baker has traced there.
+
+The glasshouse opens at fourteen real landmarks and from Cisterns. Fourteen tools change reach, recovery or the shape of a stroke. Current follows water, ice cuts it off and a blow can break the ice. In Live the clock stops for reading. In Plan a turn, a new message interrupts the queue. In my time waits through every decision. The first touch run stopped at “A clue” after opening the English. Translation and next-step advice now stand apart, and either keeps that attempt out of the independent reading record.
+
+Where the story stands, 42 messages in all eight districts worked on one disposable Firefox save, including the controller simulation, touch, pauses, a reload, free aim, planning and live play. The 14 checks also covered the 588 pairings of tool and message and 126 possible records. The 285 new words are draft reading. The progress pier has 47 built milestones, 45 published, and 1,637 of 1,850 subjects in the local game. The public version is still bea22212.

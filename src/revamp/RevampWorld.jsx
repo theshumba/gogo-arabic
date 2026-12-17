@@ -16,6 +16,7 @@ import { PANELS, panelFor } from './shell/panels/index.js';
 import { loadTrailBonuses } from './nature/companion.js';
 import { readCharacter, writeCharacter } from './character/profile.js';
 import { childhood } from './character/yesterday.js';
+import { afterGlass } from './vault/glasshouse/doors.js';
 import { fieldNote } from './inquiry/table.js';
 import { choicesAt } from './story/offers.js';
 import { memoryAt } from './reading/kept.js';
@@ -117,6 +118,8 @@ function World({ soundScape, playerRow, onQuit }) {
     if (oldMemory) next.push(oldMemory);
     const trace = type === 'look' && fieldNote(placeId.current, detail.name);
     if (trace) next.push({ en: trace });
+    const glass = type === 'look' && afterGlass(placeId.current, detail.name);
+    if (glass) next.push({ en: glass });
     if (offer && tripAvailable(offer.id, openingState(), panelFor)) next.at(-1).trip = offer;
     else if (type === 'look') {
       const [trip, second] = choicesAt(placeId.current, detail.name, openingState(), panelFor);

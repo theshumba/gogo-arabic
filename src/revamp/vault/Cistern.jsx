@@ -19,6 +19,9 @@ import { paint } from './draw.js';
 import './vault.css';
 import { useMenuPad } from './deckInput.js';
 import Crew from './Crew.jsx';
+import { doorFor } from './glasshouse/doors.js';
+import Glasshouse from './glasshouse/Glasshouse.jsx';
+import { loadOffice } from './operation.js';
 const buttonMap = {
   ArrowUp: 'up',
   ArrowDown: 'down',
@@ -79,7 +82,13 @@ function Room({ game }) {
 }
 function Cistern({ onClose, sound, entry }) {
   const [s, set] = useState(load),
-    [crew, openCrew] = useState(() => entry === 'crew' && !s.run),
+    [crew, openCrew] = useState(() =>
+      entry === 'crew' && !s.run
+        ? true
+        : (doorFor(entry) != null || s.glasshouse?.active) && (!s.run || s.run.ended)
+          ? 'glass'
+          : false
+    ),
     [hold, pause] = useState(true),
     [help, show] = useState(false),
     [issue, flag] = useState(false);
@@ -152,6 +161,21 @@ function Cistern({ onClose, sound, entry }) {
     pause(false);
     show(false);
   }
+  if (crew === 'glass')
+    return (
+      <Glasshouse
+        {...{ legacy: s, onClose, sound, issue }}
+        room={doorFor(entry)}
+        back={() => openCrew(false)}
+        save={(glasshouse, bolts) =>
+          set((old) => {
+            if (!bolts) return { ...old, glasshouse };
+            const ops = loadOffice(old);
+            return { ...old, glasshouse, ops: { ...ops, bolts: ops.bolts + bolts } };
+          })
+        }
+      />
+    );
   if (crew)
     return (
       <Crew
@@ -188,6 +212,9 @@ function Cistern({ onClose, sound, entry }) {
                 !s.ops?.underways?.active && (
                   <button onClick={() => openCrew('Headworks')}>Headworks</button>
                 )}
+              <button onClick={() => openCrew('glass')}>
+                {s.glasshouse?.active ? 'Resume glasshouse' : 'Glasshouse'}
+              </button>
               <button onClick={() => openCrew(true)}>
                 {s.ops?.active ||
                 s.ops?.cup?.race ||

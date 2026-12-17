@@ -1,4 +1,7 @@
 // A fresh Firefox context, never a player's save. Pass the release directory or --live.
+import { start as openGarden, step as gardenStep } from '../../../src/revamp/vault/glasshouse/round.js';
+import { advice as gardenHint } from '../../../src/revamp/vault/glasshouse/guide.js';
+import { bells as glassBells } from '../../../src/revamp/vault/glasshouse/floor.js';
 import { diagram } from '../../../src/revamp/vault/faults/instrument.js';
 import { byId } from '../../../src/revamp/vault/faults/cabinet.js';
 import { enter, initial, tick, warning } from '../../../src/revamp/vault/engine.js';
@@ -467,6 +470,45 @@ try {
         await btn(/^Back to market$/);
       }
       if (label === 'Cisterns') {
+        await btn(/^Glasshouse$/);
+        await btn(/^Enter the glasshouse$/);
+        await page.locator('.gl-pad').waitFor();
+        await page.waitForTimeout(390);
+        await shot('glass-room');
+        let garden = openGarden();
+        const glassKeys = {
+          rest: 'r', guard: 'c', tap: 'z', press: 'x', up: 'ArrowUp', down: 'ArrowDown',
+          right: 'ArrowRight', left: 'ArrowLeft', dash: 'Space',
+        };
+        let captured = false;
+        for (let i = 0; i < 90 && !garden.done; i++) {
+          if (!garden.pending.length && !captured) {
+            captured = true;
+            await page.locator('.gl-ar').waitFor();
+            await page.waitForTimeout(2200);
+            await shot('glass-bells');
+          }
+          const { cmd } = gardenHint(garden);
+          if (cmd.startsWith('sleeve@')) await page.keyboard.press(String(1 + Number(cmd.at(-1))));
+          else if (cmd.startsWith('aim@')) {
+            const target = Number(cmd.slice(4));
+            const index = glassBells.indexOf(target);
+            if (index !== -1) await page.locator('[data-bell="' + index + '"]').click();
+            else {
+              const canvas = page.locator('.gl-roof canvas');
+              const box = await canvas.boundingBox();
+              await canvas.click({ position: {
+                x: Math.round(((36 + 20 * (target % 15)) * box.width) / 352),
+                y: Math.round(((68 + 20 * Math.floor(target / 15)) * box.height) / 256),
+              } });
+            }
+          } else await page.keyboard.press(glassKeys[cmd]);
+          garden = gardenStep(garden, cmd);
+        }
+        assert.equal(garden.done, 'restored');
+        await page.getByText('Water reaches the garden', {exact:true}).waitFor();
+        await btn(/^Choose a room$/);
+        await btn(/^Cisterns$/);
         await btn('Enter the cistern');
         let state = enter(initial());
         const send = async (a) => {
