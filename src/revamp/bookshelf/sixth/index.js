@@ -30,6 +30,12 @@ export const editions = [
     true,
     () => import('./earthCarts.js'),
   ],
+  [
+    'SHE-6-06|Farmland|Three sisters and a mill|ثَلَاثُ أَخَوَاتٍ وَطَاحُونَةٌ|Basim|Hay|I was told to keep count of the sacks. For one day only, the miller also wanted me to count the words.',
+    4881,
+    true,
+    () => import('./sisters.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -42,4 +48,6 @@ export const opening = {
     'Find a name for each shore’s morning. What event can a boatman see from the river that the driver cannot see from the road?',
   'SHE-6-05':
     'Count the journeys of the empty cart. Pin the first place where an old path disappears and the first place it turns up again.',
+  'SHE-6-06':
+    'Mark the moment the stones start turning and keep an eye on the window over the river. Which reply can the witness actually count?',
 };

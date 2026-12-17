@@ -33,3 +33,9 @@ Marketplace · 4,906 Arabic story words in 143 captioned passages · 20 sittings
 Crews from three villages are digging towards one another. The carter Rana has two prices for moving earth and a very good reason for bringing some of it back. Work out who has left a mark on a stone, trace a loaf across a mat and decide how many homes a map has missed.
 
 Farmland · 4,869 Arabic story words in 140 captioned passages · 20 sittings of 240 to 274 words · 33 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## Three sisters and a mill · SHE-6-06
+
+Three sisters want a month with the mill key. Their apprentice has orders to time their silences in sacks of flour. The rules seem simple until a customer brings half a sack, a school coat turns up in conversation and Grandmother asks someone to read the underside of a chair. Follow five acts through one morning and its aftermath. Try both ways to say the last letter of the word for mill.
+
+Farmland · 4,881 Arabic story words in 168 captioned passages · 20 sittings of 240 to 269 words · 32 glossary entries · 20 restorations · 20 evidence questions · two recommendations.

@@ -4890,4 +4890,8 @@ The last two Coast serials have 48 nights, 432 replies, eight recaps and 48 matc
 
 The long canal is the fifth Grade Six book, a shorter edition. It gives Rana twenty sittings and 4,869 story words in 140 captioned passages. The first four Grade Six books were already packed when this one was ready.
 
-Where the story stands, the local shelf has 97 books and 16 reading circles across 624 sittings with 311,204 draft Arabic story words. 14 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 640. Three sisters and a mill
+
+Three sisters and a mill brings 168 captioned passages, 4,881 Arabic story words and twenty choices based on things the sisters actually said. Basim keeps the tally. This shorter edition follows The long canal and both await the next crossing.
+
+Where the story stands, the local shelf has 98 books and 16 reading circles across 644 sittings with 316,085 draft Arabic story words. 15 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
