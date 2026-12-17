@@ -143,6 +143,7 @@ it('checks the complete text, attached glossary, answers and evidence on every p
       t.id === 'CIR-09' ||
       t.id === 'CIR-10' ||
       t.id === 'CIR-11' ||
+      t.id === 'CIR-12' ||
       t.id === 'SHE-5-01' ||
       t.id === 'SHE-5-02' ||
       t.id === 'SHE-5-03' ||
@@ -150,6 +151,7 @@ it('checks the complete text, attached glossary, answers and evidence on every p
       t.id === 'SHE-5-05' ||
       t.id === 'SHE-5-06' ||
       t.id === 'SHE-5-07' ||
+      t.id === 'SHE-5-08' ||
       [
         'SHE-4-01',
         'SHE-4-04',

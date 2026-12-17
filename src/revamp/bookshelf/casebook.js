@@ -1,6 +1,10 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-12':
+    'Which way would you have gone? Trace the rider, a runner who knows the way and a visitor looking for water.',
+  'SHE-5-08':
+    'Look for a word, a sound or an object that changes the way the story comes out on another night.',
   'CIR-11':
     'Keep a count of the cakes as the blue cloth travels. Where does the eighth ear of wheat belong?',
   'SHE-5-07':

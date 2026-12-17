@@ -4630,4 +4630,8 @@ Four 24-night Camp serials join the travelling cushion and the carpenter’s nam
 
 The four serials each include 216 replies, 24 short practices, 24 optional returns and four recaps. All 96 nights ran in quiet disposable Firefox including the report and restore paths. Read in steps is also available on their reading pages. The nine writing collections use the shared guide at the reading points set out in docs/revamp/reading-guide.md. A range of tools can now follow a new subject as it arrives. Review of the Arabic, pacing and teaching sequence is still outstanding.
 
-Where the story stands, 30 of 48 serials are playable as shorter drafts, beside 216 standalone evenings. These entries bring the local count to 1,667 distinct writing subjects and 51 completed milestones.
+### 591. A hundred readings at the long shelf
+
+Twelve evenings with my uncle gives Hiba a deadline and twelve visits at Camp. A road sign changed for a prank sends two strangers on different errands in the Palace reading circle. Both full texts reached their last page in muted Firefox. The reading guide stays on every page.
+
+Where the story stands, the local shelf has 88 books and 12 reading circles across 456 sittings with 230,095 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still c0fd1439. Teacher review and study time are open.

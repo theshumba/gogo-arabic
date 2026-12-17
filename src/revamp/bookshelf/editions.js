@@ -224,4 +224,16 @@ export const editions = [
     false,
     () => import('./stories/share.js'),
   ],
+  [
+    'SHE-5-08|Camp|Twelve evenings with my uncle|اِثْنَتَا عَشْرَةَ لَيْلَةً مَعَ خَالِي|Widad|Door|A man takes his front door into the desert. I get as far as writing the first line and Uncle wants to turn the page.',
+    10854,
+    false,
+    () => import('./stories/hinge.js'),
+  ],
+  [
+    'CIR-12|Palace|The road sign|لَافِتَةُ الطَّرِيقِ|Abeer|Mark|Three people are to receive a letter of thanks. Four are to report to the keeper of the road. The same name heads both lists.',
+    3518,
+    false,
+    () => import('./stories/switchback.js'),
+  ],
 ];
