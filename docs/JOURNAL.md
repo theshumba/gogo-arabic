@@ -5024,4 +5024,10 @@ Go to the storage jars at Husna’s date store. You can still ask about the ladd
 
 One chip in a rim, a bent corner of a paper and a toy boat with two good ends. They help you decide what you can tell a customer about a jar. The new invitation leaves the earlier investigation on the first button and saves the new one separately.
 
+### 669. Read the words in any order
+
+At the jar a reader who always chose the first of three extracts to appear in the paragraph would have scored 66 of 90. In The council against itself it was 25 of 30. The alternatives are now chosen across a sitting. In the two files the same shortcut returns 36 of 90 and 12 of 30. The original answer stays with each question. A reader of the boat case now has to find the part of the cargo destined for the wall, since more than one thing went in that boat.
+
+The 1,620 questions have 571 answers first in the paragraph, 542 in the middle and 507 last. The three buttons have 533, 547 and 540 respectively. No single position accounts for more than six out of the fifteen in any sitting. An editor can protect a reviewed set of three. The same choices come back after a reload. A reader still needs to flag any passage where more than one answer makes sense.
+
 Where the story stands, the second of the 24 long questions gives Husna six visits. Its 90 pages and 18 replies in the margin have 4,445 draft Arabic reading words. There are 54 written notes with 448 words in the model lines. The six little models work by touch or by reading their captions. Leave clay samples on the counter or a blank line for a name. Each changes what you find back at the jars.

@@ -1,6 +1,6 @@
 import { longLimits, isHearing, turns } from './progress.js';
 import { mix } from '../study/text.js';
-import { excerpts } from './excerpts.js';
+import { readingChoices } from './excerpts.js';
 
 // A part has three sources. In each source the square brackets enclose
 // the extract that answers a question. Curly brackets are other things
@@ -34,6 +34,7 @@ export function bindMatter(id, text) {
         part.sources.push(src);
         break;
       case '-': {
+        const fixed = a.startsWith('!');
         const answer = b.match(/\[([^\]]+)\]/gu) || [],
           alternatives = b.match(/\{([^}]+)\}/gu) || [];
         const labels = [...answer, ...alternatives].map((s) => s.slice(1, -1));
@@ -41,14 +42,17 @@ export function bindMatter(id, text) {
           c && answer.length === 1 && alternatives.length === 2 && new Set(labels).size === 3,
           i
         );
+        if (fixed)
+          requireRow(a.length > 1 && new Set(labels.map((s) => s.split(' ').length)).size === 1, i);
         const ar = b.replace(/[[\]{}]/gu, '');
         src.pages.push({
           kind: 'page',
-          prompt: a,
+          prompt: fixed ? a.slice(1) : a,
+          fixed,
           ar,
           en: c,
           answer: 0,
-          labels: excerpts(ar, labels),
+          labels,
         });
         break;
       }
@@ -75,6 +79,22 @@ export function bindMatter(id, text) {
   for (const p of parts) {
     requireRow(p.sources.length === 3 && p.ways.length === 2, 0);
     for (const s of p.sources) requireRow(s.pages.length === 5 && s.ink.length === width - 5, 0);
+    const pages = p.sources.flatMap((s) => s.pages);
+    const sets = readingChoices(pages);
+    const seed = id + '.' + parts.indexOf(p);
+    // Independent of where each answer appears in the paragraph. Each
+    // learner sees the same order again after leaving the desk or reloading.
+    const places = mix(
+      mix([4, 5, 6], seed).flatMap((n, k) => Array(n).fill(k)),
+      seed + '.places'
+    );
+    pages.forEach((page, i) => {
+      const labels = sets[i];
+      const options = mix(labels.slice(1), seed + '.options.' + i);
+      options.splice(places[i], 0, labels[0]);
+      page.labels = labels;
+      page.options = options;
+    });
   }
   return { id, court, parts, width, goal: longLimits[id] };
 }
@@ -92,6 +112,6 @@ export function currentTurn(book, at, choices = '') {
   const src = part.sources[slot];
   const i = k % width;
   const t = i < 5 ? src.pages[i] : src.ink[i - 5];
-  const options = i < 5 ? mix(t.labels, id + '-' + at) : [];
+  const options = i < 5 ? t.options : [];
   return { start, part, n, slot, carry, src, t, i, options };
 }

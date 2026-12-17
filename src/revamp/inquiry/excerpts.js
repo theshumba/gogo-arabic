@@ -14,10 +14,14 @@ const joiner = /^(?:وَ|فَ)/u;
 const article = /^ال/u;
 const openEnded = (s) => needsMore.has(s) || (/^[وف]/u.test(s) && needsMore.has(s.slice(1)));
 
-export function excerpts(ar, [answer, left, right]) {
+function candidates(ar, [answer, left, right], fixed) {
+  if (fixed) {
+    const rank = [left, right].filter((s) => ar.indexOf(s) < ar.indexOf(answer)).length;
+    return [{ rank, score: 0, labels: [answer, left, right] }];
+  }
   const spans = [...ar.matchAll(/[\p{L}\p{M}]+/gu)];
   const width = answer.split(' ').length;
-  if ([left, right].every((s) => s.split(' ').length === width)) return [answer, left, right];
+  const slates = new Array(3);
   const start = ar.indexOf(answer);
   const end = start + answer.length;
   const key = canonical(answer, false);
@@ -30,6 +34,7 @@ export function excerpts(ar, [answer, left, right]) {
     const b = last.index + last[0].length;
     if (a < end && b > start) continue;
     const text = ar.slice(a, b);
+    if (ar.indexOf(text) !== a) continue;
     const bare = words.slice(i, i + width).join(' ');
     if (bare === key) continue;
     const anchors = (text.includes(left) ? 1 : 0) | (text.includes(right) ? 2 : 0);
@@ -61,8 +66,7 @@ export function excerpts(ar, [answer, left, right]) {
   // answer, with extra weight for earlier context when there is room.
   const turn = hash(ar) % 16;
   const preferred = turn < 4 ? 0 : turn < 8 ? 1 : 2;
-  let best = -Infinity,
-    pair;
+  const marked = [left, right].every((s) => s.split(' ').length === width);
   for (let i = 0; i < choices.length; i++) {
     const p = choices[i];
     for (let j = i + 1; j < choices.length; j++) {
@@ -75,12 +79,47 @@ export function excerpts(ar, [answer, left, right]) {
             ? 1
             : 0;
       const rank = q.b <= start ? 2 : p.b <= start ? 1 : 0;
-      const score = p.score + q.score + anchors * 5 - Math.abs(rank - preferred) * 9;
-      if (score > best) {
-        pair = [p.text, q.text];
-        best = score;
-      }
+      const same = marked && p.text === left && q.text === right;
+      const score = same ? 38 : p.score + q.score + anchors * 5 - Math.abs(rank - preferred) * 4;
+      if (!slates[rank] || score > slates[rank].score)
+        slates[rank] = { rank, score, labels: [answer, p.text, q.text] };
     }
   }
-  return [answer, ...(pair || [left, right])];
+  const results = slates.filter(Boolean);
+  if (results.length) return results;
+  const rank = [left, right].filter((x) => ar.indexOf(x) < start).length;
+  return [{ rank, score: 0, labels: [answer, left, right] }];
+}
+// Pick a set for each sitting, preserving as many of the original pairs
+// as possible. Choosing the earliest quotation should be no easier than
+// choosing the middle one or the latest one. Fifteen pages give at most
+// 136 ways to divide a sitting between those three positions.
+export function readingChoices(pages) {
+  let paths = [{ tally: [0, 0, 0], score: 0, rows: [] }];
+  for (const page of pages) {
+    const next = new Map();
+    const options = candidates(page.ar, page.labels, page.fixed);
+    for (const path of paths) {
+      for (const { rank, labels, score } of options) {
+        const tally = path.tally.slice();
+        tally[rank]++;
+        const key = tally.join();
+        const value = path.score + score;
+        if (!next.has(key) || value > next.get(key).score)
+          next.set(key, { tally, score: value, rows: [...path.rows, labels] });
+      }
+    }
+    paths = [...next.values()];
+  }
+  const target = pages.length / 3;
+  const merit = (p) =>
+    p.score -
+    p.tally.reduce(
+      (cost, n) => cost + Math.max(0, Math.abs(n - target) - 1) * 100 + Math.abs(n - target) * 5,
+      0
+    );
+  return paths.reduce((best, row) => (merit(row) > merit(best) ? row : best)).rows;
+}
+export function excerpts(ar, labels) {
+  return readingChoices([{ ar, labels }])[0];
 }

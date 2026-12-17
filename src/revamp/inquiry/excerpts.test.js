@@ -1,7 +1,8 @@
 import { it, expect } from 'vitest';
 import { canonical } from '../study/text.js';
 import { readMatter, docket } from './docket.js';
-import { excerpts } from './excerpts.js';
+import { currentTurn } from './testimony.js';
+import { excerpts, readingChoices } from './excerpts.js';
 
 it('uses three distinct extracts with the same number of words, in the original voice', async () => {
   let pages = 0;
@@ -45,4 +46,47 @@ it('keeps hand-selected alternatives and has a literal fallback for short quotat
   ]) {
     expect(excerpts(labels.join(', '), labels)).toEqual(labels);
   }
+});
+it('limits guessing by paragraph order or button position within each sitting', async () => {
+  for (const { id } of docket) {
+    const book = await readMatter(id);
+    const again = await readMatter(id);
+    for (let i = 0; i < book.parts.length; i++) {
+      const position = [0, 0, 0],
+        buttons = [0, 0, 0];
+      for (
+        let at = (i * book.goal) / book.parts.length;
+        at < ((i + 1) * book.goal) / book.parts.length;
+        at++
+      ) {
+        const { t, options } = currentTurn(book, at);
+        if (t.kind !== 'page') continue;
+        const [right] = t.labels;
+        const start = t.ar.indexOf(right);
+        position[t.labels.filter((label) => t.ar.indexOf(label) < start).length]++;
+        buttons[options.indexOf(right)]++;
+        expect(currentTurn(again, at).options).toEqual(options);
+      }
+      const tag = [id, i + 1, position, buttons].join(' · ');
+      for (const counts of [buttons, position]) {
+        expect(Math.max(...counts), tag).toBeLessThanOrEqual(6);
+        expect(Math.min(...counts), tag).toBeGreaterThanOrEqual(4);
+        expect(
+          counts.reduce((a, b) => a + b),
+          tag
+        ).toBe(15);
+      }
+    }
+  }
+});
+it('keeps a reviewed trio even when automatic selection would prefer a different order', () => {
+  const page = {
+    ar: 'north south east west centre',
+    labels: ['east', 'west', 'centre'],
+    fixed: true,
+  };
+  const group = Array(15).fill(page);
+  expect(readingChoices(group)).toEqual(group.map((p) => p.labels));
+  const editable = group.map((p) => ({ ...p, fixed: false }));
+  expect(readingChoices(editable)).not.toEqual(group.map((p) => p.labels));
 });
