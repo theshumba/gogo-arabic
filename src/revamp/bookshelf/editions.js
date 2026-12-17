@@ -290,4 +290,10 @@ export const editions = [
     false,
     () => import('./stories/hatch.js'),
   ],
+  [
+    'CIR-17|Palace|The language of the house|لُغَةُ الْبَيْتِ|Iman|Cup|On the night my brother spoke both our languages backwards I was trying to translate my grandmother’s laugh.',
+    3520,
+    false,
+    () => import('./stories/familyMap.js'),
+  ],
 ];

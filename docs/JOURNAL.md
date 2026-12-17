@@ -4914,4 +4914,8 @@ Hani carries the very same note both ways. A clipped corner makes it possible to
 
 Jalal found the wax box. He lost it too. Two children have been promised first place. See who gets to choose the seal and who takes the first bookmark home.
 
-Where the story stands, the 39th Palace hearing has 1,425 draft Arabic reading words and 229 words in 24 notes. Six arrangements have descriptions. Look at the box of documents outside the Library archive afterwards to see what Dunya and Farid did. Both choices at each sitting lead back to that box.
+### 645. The language of the house
+
+Five evenings in the Palace circle add 3,520 draft Arabic words. Follow the two grandmothers upstairs, put the loose pages in order and listen for a laugh Iman is trying to translate.
+
+Where the story stands, the local shelf has 99 books and 17 reading circles across 661 sittings with 330,452 draft Arabic story words. 15 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

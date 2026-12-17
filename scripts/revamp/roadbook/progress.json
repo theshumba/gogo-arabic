@@ -1,31 +1,31 @@
 {
-  "stamp": "2026-12-17T20:42:51Z",
+  "stamp": "2026-12-17T20:42:52Z",
   "release": "0afabe4c",
   "next": ["2026-12-17T22:30:00Z", "2026-12-17T23:15:00Z"],
-  "note": "Jalal found the wax box. He lost it too. Two children have been promised first place. See who gets to choose the seal and who takes the first bookmark home.",
+  "note": "Iman maps who hears each sentence in Arabic and Swahili. One line belongs to neither language.",
   "recent": "Look at the lamp downstairs after binding the manuscript. The eight drawers hold letters from all 56 District stories. The Palace has 14 more hearings, including the loaf in the Souk. Try four new Grade Six books and finish the last Coast serials.",
-  "headline": "First on the steps",
+  "headline": "The language of the house",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 258, 258, 264, "216 single evenings and 42 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 112, 115, 176, "99 books, including 15 shorter editions. 16 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 112, 116, 176, "99 books, including 15 shorter editions. 17 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 157, 160, 192, "120 language patterns, 39 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T20:42:51Z", "0afabe4c", "First on the steps", "Jalal found the wax box. He lost it too. Two children have been promised first place. See who gets to choose the seal and who takes the first bookmark home.", 54, 1751, 1745],
     ["2026-12-17T20:37:15Z", "0afabe4c", "Two pieces of paper and the fourth button", "Follow an answer back to the question it belongs to. The journey takes a little boy’s boat to the bridge and the thread from Asma’s old coat to the low table at the inn.", 54, 1750, 1745],
     ["2026-12-17T20:36:10Z", "0afabe4c", "A letter downstairs", "All 36 new subjects are ashore. Open the long shelf or look for mail at home. The gold bar counts new drafts as they become playable here.", 54, 1748, 1745],
     ["2026-12-17T20:32:51Z", "8599e78d", "The ferry has left the quay", "The 36 new subjects are on their way. Rana’s canal, Basim’s mill and Usayd’s petition are already waiting for the next boat.", 54, 1748, 1709],
     ["2026-12-17T20:31:50Z", "8599e78d", "A door in the wall", "A woman walks the length of the Palace wall to ask for a way through it. Usayd and his father laid every stone.", 54, 1748, 1709],
     ["2026-12-17T20:30:17Z", "8599e78d", "Three sisters and a mill", "Basim usually counts sacks. This morning the miller asks him to count words as well. The sixth Grade Six book is on the shelf.", 54, 1747, 1709],
-    ["2026-12-17T20:26:11Z", "8599e78d", "Where did all that earth go?", "Rana’s new Farmland book traces earth dug from a long canal. She was paid to carry it, and the map only shows the water.", 54, 1746, 1709],
-    ["2026-12-17T20:19:34Z", "8599e78d", "The next ferry is packed", "The boat carries 36 new subjects, all seven Palace district scenes, the first four Grade Six books and the last Coast serials. The letters at home travel too.", 54, 1745, 1709]
+    ["2026-12-17T20:26:11Z", "8599e78d", "Where did all that earth go?", "Rana’s new Farmland book traces earth dug from a long canal. She was paid to carry it, and the map only shows the water.", 54, 1746, 1709]
   ],
-  "work": [13,6,0,16,39,1],
+  "work": [13,6,0,17,39,1],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["0afabe4c",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",118210,0],["Long letters",6027,2572],["Long shelf",306103,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",48887,8959],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [

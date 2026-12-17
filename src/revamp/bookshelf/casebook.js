@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'CIR-17':
+    'Which words were meant for the person who heard them? Trace the fingers, pens and pins as well as both colours of line.',
   'SHE-5-13':
     'Who gets a turn to ask the question, and where does the person who has to answer sit? Keep a place for the person who never climbs the steps.',
   'CIR-16':
