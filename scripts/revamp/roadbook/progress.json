@@ -1,31 +1,31 @@
 {
-  "stamp": "2026-12-17T22:01:09Z",
+  "stamp": "2026-12-17T22:04:13Z",
   "release": "0afabe4c",
   "next": ["2026-12-17T22:30:00Z", "2026-12-17T23:15:00Z"],
-  "note": "At Safiya’s tent the tenth cup of water costs Ayub two mornings at school. In the Palace, Sadiqa gives up her seat and asks you to hear a case against the council itself.",
+  "note": "In Flour, Mum has until morning to trace a loaf of bread back to its field. Amal needs it on the school map. Mum only finds out why on the way home from the mill.",
   "recent": "Look at the lamp downstairs after binding the manuscript. The eight drawers hold letters from all 56 District stories. The Palace has 14 more hearings, including the loaf in the Souk. Try four new Grade Six books and finish the last Coast serials.",
-  "headline": "The last two hearings",
+  "headline": "A field for Amal’s loaf",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 258, 264, 264, "216 single evenings and 48 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 112, 122, 176, "104 books, including 19 shorter editions. 18 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 112, 123, 176, "105 books, including 19 shorter editions. 18 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 157, 169, 192, "120 language patterns, 48 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T22:01:09Z", "0afabe4c", "The last two hearings", "At Safiya’s tent the tenth cup of water costs Ayub two mornings at school. In the Palace, Sadiqa gives up her seat and asks you to hear a case against the council itself.", 55, 1773, 1745],
     ["2026-12-17T22:00:21Z", "0afabe4c", "The last chair at the Palace", "The short editions of all 48 serials now cover 1,152 distinct nights alongside 216 single evenings. Hilal follows two retired weavers, Jumana asks what each bank of the canal said and Rashida finds out who needs the empty chair.", 55, 1771, 1745],
     ["2026-12-17T21:56:17Z", "0afabe4c", "Ice in June and a room above the road", "On the Mountain you carry ice over the pass with a coach to catch. Farha has kept a room for other people all her life. One night her own family needs a bed.", 54, 1768, 1745],
     ["2026-12-17T21:39:50Z", "0afabe4c", "The coffee cup that never sighed", "Yusra used to get her lessons in a coffee cup on the fourth stair. Her brother sold the story without her name. The first person in the crowd knew her by a chip in a tile.", 54, 1766, 1745],
     ["2026-12-17T21:31:55Z", "0afabe4c", "The chair under the pear tree and the judge at the wrong end", "Samar and Abdullah find a new place to say good morning on the Mountain. Lujayn takes her wheat receipt up to the Palace after the race at the harbour.", 54, 1765, 1745],
     ["2026-12-17T21:30:59Z", "0afabe4c", "A spoon behind glass", "Musa is looking for the porter who brought everyone lunch. The man who wants his spoon back has a different story.", 54, 1763, 1745],
-    ["2026-12-17T21:26:17Z", "0afabe4c", "From under a bench", "In The witness, Hind recalls a race she saw at eleven. The new Grade Six book hides a clue in a rose sewn onto a cuff.", 54, 1762, 1745],
-    ["2026-12-17T21:21:29Z", "0afabe4c", "A gardener’s book of mistakes", "Wajdi keeps a page for each side of a mistake. The same walk to the bench has two lengths, and someone has been keeping count since he was a boy.", 54, 1761, 1745]
+    ["2026-12-17T21:26:17Z", "0afabe4c", "From under a bench", "In The witness, Hind recalls a race she saw at eleven. The new Grade Six book hides a clue in a rose sewn onto a cuff.", 54, 1762, 1745]
   ],
-  "work": [14,10,0,18,48,1],
+  "work": [15,10,0,18,48,1],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["0afabe4c",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",118210,0],["Long letters",6027,2572],["Long shelf",306103,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",48887,8959],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [

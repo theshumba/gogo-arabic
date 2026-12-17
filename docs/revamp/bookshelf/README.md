@@ -117,3 +117,5 @@ The language of the house (CIR-17, Palace) follows Iman and Sami between an Arab
 SHE-5-14, *A gardener's book of mistakes*, adds 10,890 Arabic words in 209 passages, 12 sittings, 4 restorations and 185 runs of loose pages. Wajdi has a book for each side of a mistake and two different lengths for a walk to the bench. The question of who can speak for the garden takes him back to his first visit as a boy. Continues the day off at the Palace as a separate original draft.
 
 CIR-18, *What the porter carried*, adds 3,584 Arabic words in 67 passages, five sittings, one restoration and 57 runs of loose pages. A retiring porter wants a wooden spoon from behind glass. Musa follows the people who bring one another lunch, trying to prove which man carried which load.
+
+SHE-5-15, *Flour*, adds 10,857 Arabic words in 201 passages, twelve sittings, four restorations and 177 runs of loose pages. Mum has until tomorrow morning to trace one loaf of bread to its field. Amal has promised to put it on the school map. Only on the way back from the mill does Mum learn why.

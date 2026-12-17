@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'SHE-5-15':
+    'Pin the first thing the blue thread can tell you. When can you put a dot beside a field on Amal’s map?',
   'CIR-18':
     'Collect one detail from above the tray, one from underneath and one that helps you see how a man’s name might be used twice.',
   'SHE-5-14':

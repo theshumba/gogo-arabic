@@ -308,4 +308,10 @@ export const editions = [
     false,
     () => import('./stories/porterTray.js'),
   ],
+  [
+    'SHE-5-15|Home|Flour|الدَّقِيقُ|Mum|Loaf|Amal wants the name of the field this loaf came from. We’ve a pinch or two left in the jar. I’ve carried flour for a living. Give me till tomorrow.',
+    10857,
+    false,
+    () => import('./stories/grainHouse.js'),
+  ],
 ];

@@ -4988,4 +4988,8 @@ At Safiya’s tent the tenth cup of water costs Ayub two mornings at school. In 
 
 The same rule has followed the traveller all the way through the court. Each speaker has to recognise their account before anybody makes a proposal. The last person to be asked to wait is the one who wrote that rule.
 
-Where the story stands, the final pair of Palace hearings add 2,538 draft Arabic words in the accounts and 489 words in 48 written notes. A transparent vase shows how the water dropped just out of reach. Three marks on paper lead to three voices under the awning. In the last sitting the player takes the chair behind the desk and each nod lights a circle. The view outside and the note at the small council room door remember whether people will use wooden discs or speak in their own time. All 48 hearings now have two sittings and two places to try out an idea. The 23 remaining six-visit investigations are still to come.
+### 661. A field for Amal’s loaf
+
+The fifteenth Grade Five book adds 10,857 draft Arabic reading words across twelve sittings. Flour has 201 passages, 177 sets of loose pages and four restorations. The eighteenth reading circle has its place at the porter’s tray.
+
+Where the story stands, the local shelf has 105 books and 18 reading circles across 770 sittings with 375,446 draft Arabic story words. 19 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
