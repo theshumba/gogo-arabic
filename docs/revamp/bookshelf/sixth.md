@@ -9,3 +9,9 @@ These are short editions. RETURN proposes 1,200 reading words per sitting for Gr
 Mundhir answers a librarian who is reading a title aloud. To find out what went missing, compare a list of expenses with an old loan record. A sale is two days away. Keep track of the size of a child’s hand, the direction in which a carpenter writes, and the height of the person telling the story.
 
 The 20 sittings contain 4,088 Arabic reading words in 121 captioned passages. Each sitting has a word restoration and an evidence question. The book has 22 glossary entries and two different notes for the next reader.
+
+## The interpreter's notebook · SHE-6-02
+
+Manal interprets between a visiting theatre company and the local seamstresses. Her daughter keeps a record of what happens afterwards. Follow a yellow invitation from the kitchen to the stage, compare three notices and decide who’s getting paid to make the curtain. Manal renders the other shore’s language in Arabic. The differences she describes belong to the fiction.
+
+Library · 4,863 Arabic story words in 140 captioned passages · 20 sittings of 240 to 250 words · 25 glossary entries · 20 restorations · 20 evidence questions · two recommendations.

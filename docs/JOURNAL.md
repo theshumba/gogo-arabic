@@ -4814,4 +4814,8 @@ On the Coast, Safiya’s crew vote by tying knots. Match the wishes of 24 crew m
 
 A fourth year box at the blue door brings back a story about a bottle. Each new invitation begins in an earlier evening. The two serials lead through 48 nights with 432 replies, eight recaps and two dozen more choices in each notebook. The journeys ran quietly through to the end, including the invitation, interruptions and return.
 
-Where the story stands, the local shelf has 216 evenings and 38 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 625. Manal’s third line
+
+The second Grade 6 book asks who gets paid to make the curtain. Follow a yellow invitation out of the kitchen and onto the stage across 140 passages. The short edition has 20 sittings of 240 to 250 words and twenty questions about the evidence. It adds 4,863 words and 25 glossary entries.
+
+Where the story stands, the local shelf has 93 books and 15 reading circles across 547 sittings with 282,122 draft Arabic story words. 11 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
