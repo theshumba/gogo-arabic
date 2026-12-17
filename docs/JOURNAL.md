@@ -4942,4 +4942,8 @@ Follow Nuha’s ribbon to a little peg known as the third hand. Follow the pale 
 
 At the pottery Rabab wants the story of a crack. She is about to put the first signature of every child in her class into one pot, right down to the name that has to be folded twice.
 
-Where the story stands, the forty-second Palace hearing adds 1,344 draft Arabic reading words and 238 words in 24 written notes. Place the ruler on the counter and then hang a card where it can be read. The two endings leave different details by the clay on the Craft Streets.
+### 651. The last of twelve
+
+Walid has all twelve cups and everyone has left the room. The light goes out. Someone still has two steps left. Stand at the keeper’s window, then take Razan’s lantern down to the square.
+
+Where the story stands, the forty-third Palace hearing adds 1,401 draft Arabic reading words and 237 in 24 written notes. Either answer leaves something at the lantern in the Evening Market. The keeper’s three views and the three places for a light have written descriptions. All six visits to the first long inquiry, through two returns in the grove, still work with the equally long choices.

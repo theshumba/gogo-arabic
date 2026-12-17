@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'evening-square|lantern',
+    [
+      'HRG-43',
+      'A folded market register is tied to the post. Beside two names sits a little drawing of a flight of steps. The bookseller’s seat is waiting for him by the story room.',
+      'A small book hangs in a bag from the lantern post. A dot in the last word is a little boat. Beneath it the teacher has put the date the two schools next meet.',
+      'In the Marketplace, look at the lantern in the Evening Market square.',
+    ],
+  ],
+  [
     'pottery|clay',
     [
       'HRG-42',

@@ -3,6 +3,50 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-43': [
+    {
+      title: 'Bashir’s window',
+      clue: both(
+        'اِرْفَعِ الْحَائِطَ حَتَّى تَرَى الدَّرَجَةَ الْأُولَى وَحْدَهَا عِنْدَ الْبَابِ.',
+        'Raise the wall until you see only the first step at the door.'
+      ),
+      action: 'What can Bashir see after the summer work?',
+      moves: ['Low', 'Higher', 'Up to the door'],
+      captions: [
+        'All six steps are in view, just as they were in the drawing.',
+        'The top step shows. The other five are behind the wall.',
+        'The wall hides every step and the bottom of the doorway.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'Find the view that lets him see someone at the very top but hides the next step.',
+      found: both(
+        'غَابَ الْمُعَلِّمُ عَنْ عَيْنِ بَشِيرٍ وَهُوَ لَا يَزَالُ عَلَى الدَّرَجِ.',
+        'The teacher was still on the steps when Bashir lost sight of him.'
+      ),
+    },
+    {
+      title: 'Razan’s lantern',
+      clue: both(
+        'ضَعِ الْفَانُوسَ عِنْدَ أَسْفَلِ الدَّرَجِ لِتَرَى الدَّرَجَتَيْنِ الْبَاقِيَتَيْنِ.',
+        'Set the lantern at the foot of the steps so you can see the last two.'
+      ),
+      action: 'Where can Maysun see the edges of the steps from below?',
+      moves: ['By the papers', 'At the door', 'Coffee room'],
+      captions: [
+        'The lantern lights the bottom steps and the paving beside two pages.',
+        'The doorway is bright. The lower steps remain in shadow.',
+        'The bench by the coffee room is lit across the square. The stair is dark.',
+      ],
+      start: 2,
+      answer: 0,
+      retry: 'Maysun had come to pick up two loose pages at the foot of the steps.',
+      found: both(
+        'نَزَلَ الْمُعَلِّمُ إِلَى السَّاحَةِ فِي ضَوْءِ فَانُوسِ رَزَانَ.',
+        'The teacher came down into the square by the light of Razan’s lantern.'
+      ),
+    },
+  ],
   'HRG-42': [
     {
       title: 'The flower and the line',

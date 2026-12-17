@@ -36,6 +36,7 @@ import { paintWax } from '../../../src/revamp/inquiry/wax.js';
 import { paintPasture } from '../../../src/revamp/inquiry/pasture.js';
 import { paintRib } from '../../../src/revamp/inquiry/rib.js';
 import { paintRabab } from '../../../src/revamp/inquiry/rabab.js';
+import { paintLastLight } from '../../../src/revamp/inquiry/lastLight.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -377,6 +378,14 @@ for (let j = 0; j < 2; j++)
   for (let pos = 0; pos < 3; pos++)
     sheet('rabab-' + j + '-' + pos, 'The little pot', ...size, (plot, _paste, _actor, take) =>
       paintRabab(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'lastLight-' + j + '-' + pos,
+      'The last of twelve',
+      ...size,
+      (plot, _paste, _actor, take) => paintLastLight(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

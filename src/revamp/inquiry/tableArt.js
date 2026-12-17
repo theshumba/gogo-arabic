@@ -37,6 +37,7 @@ import { paintWax } from './wax.js';
 import { paintPasture } from './pasture.js';
 import { paintRib } from './rib.js';
 import { paintRabab } from './rabab.js';
+import { paintLastLight } from './lastLight.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -340,6 +341,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'HRG-40') return paintPasture(plot, part, position, take);
   if (id === 'HRG-41') return paintRib(plot, part, position, take);
   if (id === 'HRG-42') return paintRabab(plot, part, position, take);
+  if (id === 'HRG-43') return paintLastLight(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

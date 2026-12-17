@@ -196,3 +196,7 @@ The fortieth and forty-first Palace hearings add 2,542 draft Arabic reading word
 ## A whole year of names
 
 The forty-second Palace hearing adds 1,344 draft Arabic reading words and 238 words in 24 written notes. Place the ruler on the counter and then hang a card where it can be read. The two endings leave different details by the clay on the Craft Streets.
+
+## The last of twelve
+
+The forty-third Palace hearing adds 1,401 draft Arabic reading words and 237 in 24 written notes. Either answer leaves something at the lantern in the Evening Market. The keeper’s three views and the three places for a light have written descriptions. All six visits to the first long inquiry, through two returns in the grove, still work with the equally long choices.

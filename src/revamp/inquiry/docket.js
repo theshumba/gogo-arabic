@@ -304,6 +304,13 @@ export const docket = [
     'Sold as new. The mend is the strongest part of it.',
     () => import('./matters/HRG-42.js'),
   ],
+  [
+    'HRG-43',
+    'Palace',
+    'The lamp that went out',
+    'Nobody was hurt. Somebody could have been, and everybody knows it.',
+    () => import('./matters/HRG-43.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({
