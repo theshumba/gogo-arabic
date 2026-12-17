@@ -491,6 +491,14 @@ try {
         await shot('waterworks');
       }
       if (label === 'Homestead') {
+        await btn(/^Walk the rows$/);
+        await btn(/^Show meaning$/);
+        await btn(/^Mark the spot$/);
+        await btn(/^Hint for one step$/);
+        assert.equal(await page.locator('.hs-grove-grid button').count(), 20);
+        await page.waitForTimeout(600);
+        await shot('walk-rows');
+        await btn(/^Back to beds$/);
         await btn(/^Walk$/);
         await page.keyboard.press('ArrowRight');
         await page.getByText(/Kitchen beds · Plot 3/).waitFor();
@@ -568,6 +576,16 @@ try {
         await shot('quarter');
       }
       if (label === 'Field guide') {
+        await btn(/^Shore$/);
+        await page.getByLabel('Calm mode').check();
+        await btn(/^Fish with a rod$/);
+        const position = page.getByRole('slider', { name: 'Cast position' });
+        await position.press('Home');
+        await position.press('ArrowRight');
+        assert.equal(await position.inputValue(), '1');
+        await page.waitForTimeout(500);
+        await shot('cast-rod');
+        await btn(/^Back to shore$/);
         await btn('Trails');
         await page.locator('canvas.fg-path').waitFor();
         await btn('Go to sign');

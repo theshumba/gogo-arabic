@@ -4220,4 +4220,10 @@ The new book has eight sittings and 4,846 words of draft Arabic. A reader can re
 
 Haniya’s wool sits on spindles to the right of the loom. Pick a thread and weave a strip in the order Mum remembers. Try your own design, compare it with hers or keep a picture for yourself.
 
-Where the story stands, Mum has thirty local evenings with 19,835 shared words of draft reading and 1,510 to copy. Camp is the fifth world. No new voice is claimed.
+### 513. The line and the furrow
+
+The public build now takes a rod to six shores. The work in the fields has twelve routes. Both appear in the December pictures beside the older ways to fish and plant. Dima, Mum and Sadiqa have seven serials, twenty-four evenings and ten hearings on this release.
+
+The game was packaged at 29a8f546. All 876 tests passed. The private Firefox run opened nineteen destinations both locally and on Pages, including a keyboard move on the new fishing line and a hint in the garden. After downloading 1,775 files the offline copy opened a save, a lesson and the Palace with the network disconnected. This used a test save with earlier trials supplied.
+
+Where the story stands, the public build is daf5cec4. It contains 1,492 of 1,850 writing subjects as drafts, with 219,563 reading words and 28,175 model words across the ten counted collections. Human review and measured 2,200-hour routes are outstanding.

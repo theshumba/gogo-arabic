@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=d71c8b89). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=d71c8b89&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=daf5cec4). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=daf5cec4&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -50,11 +50,21 @@ Look closely at a date palm in the grove after Mum gives you the first errand. C
 
 Help Lina with both petitions at the Palace. Step inside the small council room at the Consultation court and look at Sadiqa’s table. In **The handshake**, change the time of day to see when a reading table is free. Take a paper boat along a map and choose where to hold the next lesson. The kept file has a clue to where that decision will show up.
 
-## Six evenings at home
+For **The dress nobody will wear**, compare the boxes in the weavers’ lane and try loosening three threads. Keep the ending and visit the pattern board in Camp. In **A well with no water in it**, turn the drawing until the two keys agree. Read the girls’ record of four days of work, then take a look at the trough in Farmland.
+
+## Twenty-four evenings at home
 
 After the manuscript, choose **Sit with Mum** at the downstairs table. Return to an earlier question and ask the other one. In the notebook you can rebuild a line, draw something you remember and download a private copy. Try **The seven doors of Husna’s aunt** in Evening stories for another family’s week. Following the key takes twenty-four nights.
 
+Mum now has six evenings for each of the first four worlds. In **The library that moved house** in Evening stories, follow the new reading room through Dima’s 24 nights, four summaries and forty carts.
+
+## A morning on the water
+
+From Pause, open **Field guide**, **Shore**, then **Fish with a rod**. Try Calm mode. Use the wind arrow and the Arabic cue before you cast. Pause a cast and keep it for later or stay with the same fish while you choose a tide. [Tackle and controls](fishing.md).
+
 ## A day in Farmland
+
+Open **Homestead** and **Walk the rows**. Read the row and column in Arabic, or choose **Show meaning**. Take water across neighbouring beds. Try a flower trail or look at a damaged leaf. The ranch needs a hive and flowers before a pollination run. [What the next morning remembers](walk-the-rows.md).
 
 In The reading room choose Farmland and find The jar that hisses. Asma’s first two accounts agree on the noise. Look for the difference between hearing something beside a jar and hearing it come from a jar. Complete seven replies, pick a signal and visit the preserving kitchen in the sorting yard.
 
