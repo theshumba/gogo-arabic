@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'CIR-16':
+    'Look for the questions Lubna leaves off the form. Which answer would have changed the way she read the first six lines?',
   'SHE-5-12':
     'Keep a finger on Hisham’s pocket. What does his father suppose is in there, and when does he wait long enough to find out?',
   'CIR-15':

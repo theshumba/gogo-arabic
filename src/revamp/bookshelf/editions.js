@@ -278,4 +278,10 @@ export const editions = [
     false,
     () => import('./stories/grumble.js'),
   ],
+  [
+    'CIR-16|Palace|Nobody asked|لَمْ يَسْأَلْ أَحَدٌ|Lubna|Plate|At four the tower fell. At five I received eleven accounts of the noise. I need one account of the quiet just before it.',
+    3559,
+    false,
+    () => import('./stories/tower.js'),
+  ],
 ];

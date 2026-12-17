@@ -4860,4 +4860,8 @@ Compare the white dots on three blue cups and work out who has already been paid
 
 Naima’s green pencil shows the difference between paying a potter and replacing money borrowed from a purse. For Bahij, agreement in a verb tells him what must go back down the street.
 
-Where the story stands, two Palace hearings bring the total to 34. Across four sittings there are 2,540 Arabic reading words, 60 passages with evidence questions and 48 notes containing 492 words before repeated material is removed. Twelve painted arrangements can also be read as descriptions. After either ending, come back to the ledgers in the Marketplace or the jars at the pottery. These are original drafts for language review.
+### 634. The silence before the tower fell
+
+Nobody asked takes the Palace circle through five sittings, 70 passages and 3,559 Arabic story words. Reassemble two damaged passages and compare what each speaker had a chance to notice.
+
+Where the story stands, the local shelf has 96 books and 16 reading circles across 604 sittings with 306,335 draft Arabic story words. 13 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
