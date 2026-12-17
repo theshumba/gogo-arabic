@@ -1406,4 +1406,258 @@ export const orders = {
       'At the bend Labib shrugged. This time I shrugged too. We laughed till we sat down on the ground.',
     ],
   },
+  'ROA-TRV-4': {
+    name: 'At the harbour steps',
+    goal: 'Close the sorting list for Safiya and answer two questions on the quay. Zaki wants to keep one part of the night for himself.',
+    rounds: [
+      {
+        who: 'Bassam',
+        ar: 'أَقُولُ فِي دَفْتَرِي إِنَّ لِقَرْيَةِ النَّخْلِ عِنْدَ الْفَجْرِ رُزْمَتَيْنِ فِي آخِرِ الصُّنْدُوقِ. أَصَحِيحٌ هٰذَا؟',
+        en: 'I’ve written down that Palm gets two bundles from the bottom of the box at dawn. Right?',
+        task: 'Correct just the count.',
+        choices: [
+          ['بَلْ رِسَالَةٌ وَاحِدَةٌ.', 'One letter.', 'You gave the count for Salt.'],
+          [
+            'بَلْ رِسَالَتَانِ فِي رُزْمَةٍ.',
+            'Two letters in one bundle.',
+            'He corrects one word and adds two.',
+          ],
+          ['نَعَمْ، رُزْمَتَانِ.', 'Yes, two bundles.', 'The number counted letters.'],
+        ],
+        right: 1,
+      },
+      {
+        who: 'A sorter',
+        ar: 'أَلَيْسَتِ الرِّسَالَةُ الْأَخِيرَةُ لِلْمِلْحِ؟',
+        en: 'Isn’t the last letter for Salt?',
+        task: 'Answer the negative question with a positive statement.',
+        choices: [
+          [
+            'بَلَى، هِيَ لِلْمِلْحِ.',
+            'Indeed it is for Salt.',
+            'The evening letter goes in its place.',
+          ],
+          ['لَيْسَتْ لِلْمِلْحِ.', 'It isn’t for Salt.', 'The lamp gave you two lines.'],
+          ['لَا أَعْرِفُ.', 'I don’t know.', 'Zaki called all three marks back.'],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Zaki’s neighbour',
+        ar: 'سَمِعْتُ أَنَّ زَكِيًّا أَفْلَتَ الْحَبْلَ فِي اللَّيْلِ. أَمِنْكِ خَرَجَ الْخَبَرُ؟',
+        en: 'I heard Zaki let go of the rope in the night. Did you tell anyone?',
+        task: 'Keep the promise and give credit for his work.',
+        choices: [
+          [
+            'نَعَمْ، رَأَيْتُهُ بِنَفْسِي.',
+            'Yes, I saw him myself.',
+            'He asked you to leave that story to him.',
+          ],
+          ['مَا عَمِلَ شَيْئًا.', 'He did nothing.', 'He read each mark.'],
+          [
+            'لَا، إِنَّمَا قُلْتُ إِنَّهُ قَرَأَ الْعَلَامَاتِ.',
+            'No. I only said he read the marks.',
+            'The neighbour asks for a place in the next sorting team.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Safiya',
+        ar: 'بَقِيَ فِي الْقَائِمَةِ مَكَانٌ لِاسْمِ مَنْ يَقْرَأُ مَعَنَا غَدًا. أَلَكِ طَلَبٌ؟',
+        en: 'One space left for tomorrow’s reader. Any request?',
+        task: 'Respect Zaki’s right to put himself forward.',
+        choices: [
+          [
+            'اُكْتُبِي اِسْمَهُ مِنْ غَيْرِ سُؤَالٍ.',
+            'Add him without asking.',
+            'Zaki wanted to write his own name.',
+          ],
+          [
+            'دَعِي الْقَلَمَ لِزَكِيٍّ.',
+            'Leave the pen to Zaki.',
+            'She slides the list towards him.',
+          ],
+          ['اُمْحِي اِسْمَهُ.', 'Rub out his name.', 'Did he ask to come off the list?'],
+        ],
+        right: 1,
+      },
+    ],
+    ending: [
+      'عِنْدَ آخِرِ السُّلَّمِ عَادَ زَكِيٌّ إِلَى السَّفِينَةِ. نَسِيَ أَنْ يَضَعَ نُقْطَةَ الزَّايِ.',
+      'From the foot of the steps Zaki went back on board. He’d forgotten the dot on the first letter of his name.',
+    ],
+  },
+  'ROA-TRV-5': {
+    name: 'Leave a line on the bridge',
+    goal: 'Answer the two men, give the field courier his reply and leave instructions that still work when the mud comes back.',
+    rounds: [
+      {
+        who: 'Man from the Mill',
+        ar: 'عِنْدِي وَرَقَةٌ مِنَ الْوَاحَةِ عَنْ فَيَضَانٍ. أَشَهِدْتِ بِمَا جَاءَ فِيهَا؟',
+        en: 'A sheet from the Oasis about a flood. Did you witness what it describes?',
+        task: 'Tell him how to check your part.',
+        choices: [
+          [
+            'شَهِدْتُ بِكُلِّ كَلِمَةٍ.',
+            'I witnessed every word.',
+            'Your name on a page doesn’t make the entire page yours.',
+          ],
+          ['شَهِدَ صَاحِبُ الطَّاحُونَةِ.', 'The miller witnessed it.', 'Was he there?'],
+          [
+            'اِقْرَأْ مَا نُسِبَ إِلَيَّ وَحْدَهُ.',
+            'Read only what’s attributed to me.',
+            'He studies the place by your name.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Man from the Fields',
+        ar: 'أَتَقُولِينَ إِنَّكِ لَمْ تَقْرَئِي حَرْفًا مِنْ كَلَامِ الْخَبَّازَةِ؟',
+        en: 'You mean you haven’t read a single letter the baker wrote?',
+        task: 'Distinguish the two answers she gave you.',
+        choices: [
+          [
+            'قَرَأْتُ جَوَابَهَا الْعَامَّ دُونَ الْخَاصِّ.',
+            'I read the public reply only.',
+            'He pushes the little slip across the table.',
+          ],
+          ['مَا قَرَأْتُ شَيْئًا.', 'I read nothing.', 'You read that entire slip.'],
+          ['قَرَأْتُ الْجَوَابَيْنِ.', 'I read both replies.', 'One remains sealed.'],
+        ],
+        right: 0,
+      },
+      {
+        who: 'The field courier',
+        ar: 'جِئْتُ أَطْلُبُ جَوَابَ صَاحِبَةِ الْمَخْبَزِ. أَتَرَوْنَ أَنْ أَقْرَأَهُ هُنَا؟',
+        en: 'I’ve come for the baker’s answer. Shall I read it here?',
+        task: 'Return the letter without exerting pressure.',
+        choices: [
+          [
+            'لَنْ تَأْخُذَهُ حَتَّى تَقْرَأَهُ لَنَا.',
+            'Only if you read it out.',
+            'His letter. His decision.',
+          ],
+          [
+            'خُذْهُ وَاقْرَأْهُ حَيْثُ شِئْتَ.',
+            'Take it and read it where you like.',
+            'He goes over to his father.',
+          ],
+          [
+            'سَنَحْفَظُهُ فِي السِّجِلِّ.',
+            'We’ll keep it in the register.',
+            'He’s been waiting for his own delivery.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'The boy',
+        ar: 'مَحَا الطِّينُ حَرْفًا فَبَقِيَتِ الْوَاوُ وَحْدَهَا. أَتَكْفِي الْوَاوُ بَيْنَ الْعَدَدَيْنِ؟',
+        en: 'Mud took one letter. Just the w remains. Is that enough between the numbers?',
+        task: 'Offer the two measures as alternatives.',
+        choices: [
+          ['نَعَمْ، سِتٌّ وَثَلَاثٌ.', 'Yes. Six and three.', 'That adds the shares together.'],
+          ['لَا، بَلْ تِسْعٌ.', 'No. Nine.', 'That’s how many trips both towns make together.'],
+          [
+            'لَا، اُكْتُبْ سِتٌّ أَوْ ثَلَاثٌ.',
+            'No. Write six or three.',
+            'He puts back a little upright stroke and gives it a careful head.',
+          ],
+        ],
+        right: 2,
+      },
+    ],
+    ending: [
+      'أَنْزَلَ الرَّجُلَانِ كُرْسِيِّي عَنِ الْجِسْرِ وَحَمَلَاهُ مَعًا إِلَى بَابِ الْحُقُولِ. ثُمَّ عَادَ أَحَدُهُمَا بِهِ إِلَى الْجِسْرِ.',
+      'The two men carried my chair off the bridge to the Fields gate. Then one of them brought it back to the bridge.',
+    ],
+  },
+  'ROA-TRV-6': {
+    name: 'A letter older than you',
+    goal: 'One story for Salma, one promise to her son and one delivery to make in person.',
+    rounds: [
+      {
+        who: 'Salma',
+        ar: 'إِذَا عُدْتِ إِلَى الْمَكْتَبَةِ فَلِمَنْ تُعْطِينَ جَوَابِي؟',
+        en: 'When you get back to the Library, who will you give my answer to?',
+        task: 'Don’t let the old address send these letters to the wrong desk.',
+        choices: [
+          [
+            'أَتْرُكُهُ عِنْدَ إِلْيَاسَ.',
+            'I’ll leave it with Ilyas.',
+            'He has a different letter.',
+          ],
+          [
+            'أَحْمِلُهُ إِلَى سَكِينَةَ فِي الْقَصْرِ.',
+            'I’ll take it to Sakina at the Palace.',
+            'She puts the present address on both covers.',
+          ],
+          [
+            'أَرُدُّهُ إِلَى الْوَاحَةِ.',
+            'I’ll take it back to the Oasis.',
+            'Both sisters left the Oasis.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'Salma’s son',
+        ar: 'أَيُّ شَيْءٍ تُرِينَهَا قَبْلَ أَنْ تَقْرَأَ رِسَالَتَيْ أُمِّي؟',
+        en: 'What will you show her before she reads Mum’s two letters?',
+        task: 'Remember what her nephew wanted to find out.',
+        choices: [
+          ['اِسْمَكَ عَلَى الْغِلَافِ.', 'Your name on the envelope.', 'Let her read the cloth.'],
+          ['صُورَةَ الْمَعْصَرَةِ.', 'A drawing of the press.', 'The test was of his writing.'],
+          [
+            'قِطْعَةَ الصُّوفِ وَحْدَهَا.',
+            'Just the piece of wool.',
+            'He tucks in the last loose end.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Ilyas, on the return journey',
+        ar: 'أَأُصَحِّحُ سَطْرَ سَكِينَةَ عَنِ الْخَبَرِ فِي رِسَالَتِهَا الْقَدِيمَةِ؟',
+        en: 'Should I correct Sakina’s line about the news from home in her old letter?',
+        task: 'Preserve what she knew then.',
+        choices: [
+          [
+            'دَعْهُ كَمَا كَتَبَتْهُ.',
+            'Leave it as she wrote it.',
+            'He puts a fresh date on a separate page.',
+          ],
+          ['اُمْحُهُ كُلَّهُ.', 'Rub it all out.', 'Was it wrong when she wrote it?'],
+          [
+            'اُكْتُبْ مَكَانَهُ خُبْزًا.',
+            'Put bread instead.',
+            'He has a different line for bread.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Sakina, at the Palace',
+        ar: 'مَنْ كَتَبَ عَلَى الصُّوفِ؟ اِنْتَظِرِي. لَا تَقُولِي. أَتَرَيْنَ مَا فِي آخِرِ الِاسْمِ؟',
+        en: 'Who wrote on this wool? Wait. Don’t tell me. Can you see the end of the name?',
+        task: 'Give her space for the test and hand back both letters.',
+        choices: [
+          ['أَقْرَأُهُ لَكِ.', 'I’ll read it for you.', 'Wait. She’s still tracing it.'],
+          [
+            'خُذِي وَقْتَكِ وَهَاتَانِ رِسَالَتَا أُخْتِكِ.',
+            'Take your time. These are both from your sister.',
+            'Her finger follows the thread to the last letter.',
+          ],
+          ['لَمْ تَكْتُبْ أُخْتُكِ.', 'Your sister didn’t write.', 'Look at both hands.'],
+        ],
+        right: 1,
+      },
+    ],
+    ending: [
+      'قَرَأَتِ اسْمَهُ. ثُمَّ مَدَّتْ يَدَيْهَا فَجَعَلْتُ فِي كُلِّ وَاحِدَةٍ مِنْهُمَا رِسَالَةً. قَالَتْ لِعَادِلٍ مَا مَعْنَاهُ أَنَّ الشَّايَ سَيَبْرُدُ مَرَّةً أُخْرَى.',
+      'She read his name. Then she held out her hands. I put one letter in each. She gave Adil to understand that the tea would be getting cold again.',
+    ],
+  },
 };

@@ -13,6 +13,9 @@ import bench from './bench.js';
 import adil from './adil.js';
 import needle from './needle.js';
 import labib from './labib.js';
+import night from './night.js';
+import well from './well.js';
+import salma from './salma.js';
 export const stories = [
   price,
   usual,
@@ -29,5 +32,8 @@ export const stories = [
   adil,
   needle,
   labib,
+  night,
+  well,
+  salma,
 ];
 export const byId = Object.fromEntries(stories.map((s) => [s.id, s]));

@@ -73,7 +73,13 @@ for (const s of stories) {
       continue;
     }
     for (const pair of job.options || [job.left, job.right]) register(...pair);
-    if (job.kind === 'relay') {
+    if (job.kind === 'watch') {
+      assert.equal(job.target.length, job.steps.length * job.take);
+      assert.equal(job.marks.length, job.options.length);
+      assert(job.target.every((i) => job.options[i]));
+      for (const row of job.steps) register(...row);
+    }
+    if (job.kind === 'relay' || job.kind === 'door') {
       assert.equal(job.steps.length, job.target.length);
       for (const pair of job.steps) register(...pair);
     }

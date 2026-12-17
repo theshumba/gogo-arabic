@@ -4,6 +4,9 @@ import { guide } from '../mumsRoad/guide.js';
 import { Action, Pair } from '../mumsRoad/Line.jsx';
 import { words } from '../mumsRoad/script.js';
 import { Amend } from './Amend.jsx';
+import { Buckets } from './Buckets.jsx';
+import { Door } from './Door.jsx';
+import { Watch } from './Watch.jsx';
 import { Choices, Compose, HandsOn } from './Activities.jsx';
 
 function Line({ story, text, meaning, help, toggle }) {
@@ -179,10 +182,30 @@ export function Moment({ p, go, help, toggle, review, next, back }) {
                 <>
                   {job.kind === 'amend' ? (
                     <Amend {...{ p, go, help, toggle }} />
+                  ) : job.kind === 'watch' ? (
+                    <Watch {...{ job, help, toggle }} finish={(q) => go('read', q)} />
+                  ) : job.kind === 'door' ? (
+                    <Door {...{ job, help, toggle }} finish={(q) => go('read', q)} />
+                  ) : job.kind === 'buckets' ? (
+                    <Buckets {...{ job, help, toggle }} finish={(q) => go('read', q)} />
                   ) : (
                     <HandsOn {...{ job, help, toggle }} finish={(q) => go('read', q)} />
                   )}
-                  <Action onClick={() => start(false)}>Check the evidence</Action>
+                  {['door', 'watch', 'buckets'].includes(job.kind) ? (
+                    <details>
+                      <summary>Check the evidence</summary>
+                      {part.document.map(([ar, en]) => (
+                        <article key={ar}>
+                          <bdi lang="ar" dir="rtl">
+                            {ar}
+                          </bdi>
+                          {help && <p>{en}</p>}
+                        </article>
+                      ))}
+                    </details>
+                  ) : (
+                    <Action onClick={() => start(false)}>Check the evidence</Action>
+                  )}
                 </>
               ) : (
                 <Action first primary data-job onClick={() => start(true)}>

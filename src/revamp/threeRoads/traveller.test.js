@@ -9,6 +9,9 @@ it('the author of the report and its messenger stay distinct even after moving t
     ['ROA-TRV-1', 'OAS-7'],
     ['ROA-TRV-2', 'CMP-3'],
     ['ROA-TRV-3', 'OAS-7'],
+    ['ROA-TRV-4', 'CST-2'],
+    ['ROA-TRV-5', 'OAS-7'],
+    ['ROA-TRV-6', 'LIB-5'],
   ]) {
     const results = [];
     for (const pick of [0, 1]) {
@@ -48,4 +51,38 @@ it('Adil hands over eight whole letters, with only three in need of an extra que
   const { job } = page(walkTo('ROA-TRV-1'), 2);
   expect(job.steps).toHaveLength(8);
   expect(job.target.filter(Boolean)).toHaveLength(3);
+});
+it('the two towns receive equal water at either end of the board', () => {
+  for (const lead of [true, false]) {
+    let s = walkTo('ROA-TRV-5');
+    for (let i = 0; i < 34; i++) s = play(s, lead);
+    const { job } = page(s);
+    expect(job.kind).toBe('buckets');
+    expect(job.capacity).toEqual(lead ? [2, 1] : [1, 2]);
+    for (let x = 0; x <= 12; x++)
+      for (let y = 0; y <= 12; y++) {
+        const first = x * job.capacity[0],
+          last = y * job.capacity[1];
+        expect(step(s, 'read', [x, y]) !== s).toBe(first === last && first + last === 12);
+      }
+  }
+});
+it('the last door passes five meanings to the ledger and never a transcript', () => {
+  let s = walkTo('ROA-TRV-6');
+  for (let i = 0; i < 42; i++) s = play(s);
+  const { job } = page(s);
+  expect(job.kind).toBe('door');
+  expect(job.steps).toHaveLength(5);
+  expect(new Set(job.target).size).toBe(5);
+  expect(
+    step(
+      s,
+      'read',
+      job.target.map((j) => job.options[j][0])
+    )
+  ).toBe(s);
+  const next = step(s, 'read', job.target);
+  expect(isRoads(next)).toBe(true);
+  expect(page(next).kind).toBe('talk');
+  expect(JSON.stringify(next)).not.toMatch(/\p{Script=Arabic}/u);
 });

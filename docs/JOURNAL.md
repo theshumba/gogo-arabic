@@ -4520,4 +4520,8 @@ Every one of the 160 jobs now has its own last repair. Open the note from the pe
 
 A small farm has twelve private days on the ground. The boy who did not laugh is the tenth reading circle. Both are complete draft editions. The ninth circle and the farm have played through in quiet Firefox. The tenth circle still awaits its own playthrough.
 
-Where the story stands, the local shelf has 86 books and 10 reading circles across 422 sittings with 201,324 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still bea22212. The draft totals are for the full shelf before removing repeated sentences. Language review and study time remain open.
+### 572. At the edge of the map
+
+All three roads now reach their last stop. Sort ten orders under Bassam’s lamp, settle a water measure between two towns and take Mum’s blue thread to Sakina’s sister.
+
+Where the story stands, the trader, teacher and traveller now have six playable chapters each. There are 16,826 draft caption words, 10,384 words in separate readings, 432 responses and 1,275 words of writing. The last conversation has five interruptions to answer in Arabic with a model or your own words. Keep a local transcript before leaving. Both routes to the last three stops worked in silent Firefox after correcting a negative button index and a trailing space in the play script. Player prose stays out of the save.

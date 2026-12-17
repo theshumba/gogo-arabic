@@ -49,6 +49,77 @@ try {
     assert(isRoads(saved));
     return saved;
   }
+  async function door(job, id) {
+    const sample = job.options[1][0].split('.')[0] + '.';
+    for (const [i, j] of job.target.entries()) {
+      await pick('door', i).waitFor();
+      if (!i) {
+        await pick('personal').fill('private');
+        await tap('samples');
+        assert(await pick('personal').isVisible());
+        await pick('personal').fill(sample);
+      }
+      await tap('samples');
+      await tap('tool', (j + 1) % job.options.length);
+      await tap('tool', j);
+      if (!i) {
+        await shot(id + '-response');
+        await tap('edit');
+        assert.equal(await pick('personal').inputValue(), sample);
+        await tap('samples');
+        await tap('tool', j);
+        await tap('accept');
+      }
+    }
+    await pick('door', 5).waitFor();
+    const event = p.waitForEvent('download');
+    await tap('export');
+    const file = await event;
+    assert.equal(file.suggestedFilename(), 'Salma.txt');
+    const stream = await file.createReadStream();
+    let buf = '';
+    stream.setEncoding('utf8');
+    for await (const t of stream) buf += t;
+    assert(buf.includes(sample));
+    assert(!JSON.stringify(await save()).includes(sample));
+  }
+  async function buckets(job, id) {
+    assert(await pick('fetch', 1).isDisabled());
+    await tap('fetch', 0);
+    await tap('return', 0);
+    await pick('remains', 12).waitFor();
+    await tap('proof');
+    await pick('remains', 12).waitFor();
+    for (const [i, n] of job.target.entries()) {
+      for (let j = 0; j < n; j++) await tap('fetch', i);
+    }
+    await pick('remains', 0).waitFor();
+    assert(await pick('fetch', 0).isDisabled());
+    assert(await pick('fetch', 1).isDisabled());
+    await shot(id + '-water-' + job.capacity[0]);
+  }
+  async function night(job, k, id) {
+    const t = job.take;
+    for (const [j] of job.steps.entries()) {
+      await pick('watch', j).waitFor();
+      await tap('cover');
+      const answer = job.target.slice(j * t, (j + 1) * t);
+      if (j === 0) {
+        await tap('tool', 0);
+        await tap('undo');
+        await tap('tool', (answer[0] + 1) % job.options.length);
+        for (const i of answer.slice(1)) await tap('tool', i);
+        await tap('proof');
+        assert(await pick('tool', 0).isEnabled());
+        await tap('glance');
+        await shot(id + '-order-' + k);
+        await tap('glance');
+      }
+      for (const i of answer) await tap('tool', i);
+      await tap('proof');
+    }
+    await pick('watch', job.steps.length).waitFor();
+  }
   async function shot(name) {
     await settle();
     const reveal = p.getByRole('button', { name: 'Show all', exact: true });
@@ -81,7 +152,7 @@ try {
   if (process.env.GOGO_THREE_MARKET || process.env.GOGO_THREE_OASIS || school || rain) {
     const records = {};
     if (rain === '0' || rain === '1') {
-      for (const event of ['OAS-7', 'CMP-3', 'CST-2'])
+      for (const event of ['OAS-7', 'CMP-3', 'CST-2', 'LIB-5'])
         records[event] = { step: 1, pick: Number(rain) };
     }
     for (const [i, code] of [...(process.env.GOGO_THREE_MARKET || '')].entries()) {
@@ -208,12 +279,15 @@ try {
       if (job.kind === 'relay') {
         if (job.marks || job.clues) await shot(id + '-code-' + k);
 
-        await tap('tool', 1 - job.target[0]);
+        await tap('tool', job.target[0] ? 0 : 1);
         for (const seq of job.target.slice(1)) await tap('tool', seq);
         await tap('proof');
         await pick('relay', 0).waitFor();
       }
-      if (job.kind === 'count') for (let n = 0; n < job.goal; n++) await tap('more');
+      if (job.kind === 'door') await door(job, id);
+      else if (job.kind === 'buckets') await buckets(job, id);
+      else if (job.kind === 'watch') await night(job, k, id);
+      else if (job.kind === 'count') for (let n = 0; n < job.goal; n++) await tap('more');
       else if (job.kind === 'amend') {
         await tap('tool', 1 - job.target[0]);
         await pick('slip', job.previous).waitFor();
@@ -303,7 +377,7 @@ try {
       const [a, b, c, d] = [...school].map(Number);
       assert.equal(saved.records[id].witness, [a, (b + 1) * 3 + c, d][Number(id.at(-1)) - 2]);
     }
-    if (rain && /^ROA-TRV-[1-5]$/u.test(id)) assert.equal(saved.records[id].witness, Number(rain));
+    if (rain && /^ROA-TRV-[1-6]$/u.test(id)) assert.equal(saved.records[id].witness, Number(rain));
     await shot(id + '-consequences');
     await tap('again');
     await tap('home');

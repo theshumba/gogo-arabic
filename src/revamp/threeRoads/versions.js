@@ -54,6 +54,168 @@ const grateful = [
   'Three free loaves lie on the travellers’ platter. Each bears a circle. Someone has tied Rida’s little spoon beside them.',
 ];
 export const versions = {
+  'ROA-TRV-6': {
+    0: {
+      replace: {
+        2: {
+          ...orders['ROA-TRV-6'].rounds[2],
+          ar: 'رَدَدْتِ النُّقَطَ فِي طَلَبِ حَمِيدٍ فَأَكَلَ الْحَرَسُ خُبْزًا. أَتَجْعَلِينَ فِي سَطْرِ سَكِينَةَ عَنِ الْبَيْتِ خُبْزًا أَيْضًا؟',
+          en: 'You put the dots back and the watch got bread. Bread again in Sakina’s line about home?',
+          task: 'This line needs news and it belongs to its author.',
+          choices: [
+            [
+              'لَا، كَتَبَتْ أَنَّهُ لَا خَبَرَ مِنَ الْبَيْتِ.',
+              'No. She wrote that there was no news from home.',
+              'He leaves the line untouched.',
+            ],
+            ['نَعَمْ، خُبْزٌ سَاخِنٌ.', 'Yes, warm bread.', 'This is a letter about a family.'],
+            ['أَجْعَلُ فِيهَا حِبْرًا.', 'I’ll put ink in it.', 'Ink was in a different line.'],
+          ],
+        },
+      },
+      ending: [
+        'نَظَرَتْ إِلَى آخِرِ الْخَيْطِ وَقَرَأَتِ اسْمَهُ. أَخَذَتْ مِنِّي الرِّسَالَتَيْنِ فِي يَدَيْهَا وَقَالَتْ لِعَادِلٍ عَلَيْكَ أَنْتَ أَنْ تَقْسِمَ الْخُبْزَ الْيَوْمَ.',
+        'At the end of the thread she read his name. A letter in each hand. Adil, you’ll have to share out the bread today.',
+      ],
+    },
+    1: {
+      replace: {
+        2: {
+          ...orders['ROA-TRV-6'].rounds[2],
+          ar: 'حَمَلْتِ يَوْمًا خُبْزًا وَحِبْرًا مَعًا إِلَى السَّطْحِ. فَهَلْ تَحْمِلِينَ إِلَى سَكِينَةَ الْيَوْمَ شَيْئًا غَيْرَهُمَا؟',
+          en: 'You once carried both bread and ink up to the roof. Anything different for Sakina today?',
+          task: 'Tell him about the delivery without opening anything.',
+          choices: [
+            [
+              'نَعَمْ، مَعِي خَبَرٌ مِنَ الْبَيْتِ.',
+              'Yes. I have news from home.',
+              'He puts a very small dot on his page.',
+            ],
+            [
+              'سَأَقْرَأُ لَكَ مَا كَتَبَتْ أُخْتُهَا.',
+              'I’ll read you what her sister wrote.',
+              'For Sakina’s eyes.',
+            ],
+            [
+              'لَا، خُبْزٌ وَحِبْرٌ فَقَطْ.',
+              'No. Just bread and ink.',
+              'The bag holds two more letters.',
+            ],
+          ],
+        },
+      },
+      ending: [
+        'قَرَأَتِ اسْمَهُ وَضَمَّتْ رِسَالَتَيْ أُخْتِهَا إِلَى صَدْرِهَا ثُمَّ نَادَتْ عَادِلًا. يَا عَادِلُ، قَدْ فَرَغَ الْحِبْرُ عِنْدِي مَرَّةً أُخْرَى.',
+        'She read his name. She held her sister’s letters to her chest. Adil, she called. I’ve run out of ink again.',
+      ],
+    },
+  },
+  'ROA-TRV-5': {
+    0: {
+      replace: {
+        0: {
+          ...orders['ROA-TRV-5'].rounds[0],
+          ar: 'فِي وَرَقَةِ الْوَاحَةِ فَرَاغٌ فِي الْوَسَطِ. أَتَتْرُكِينَ لَنَا فَرَاغًا مِثْلَهُ هُنَا؟',
+          en: 'A gap at the centre of the Oasis sheet. Are you going to leave us one here too?',
+          task: 'There’s one thing you actually saw this time.',
+          choices: [
+            [
+              'لَمْ أَرَ مِنَ اللَّوْحِ شَيْئًا.',
+              'I saw nothing of the board.',
+              'You set it up yourself.',
+            ],
+            ['أَكْتُبُ مَا فِي الرِّسَالَةِ.', 'I’ll copy the letter.', 'Not yours to read.'],
+            [
+              'أَكْتُبُ مَا رَأَيْتُهُ تَحْتَ الطِّينِ.',
+              'I’ll record what I saw beneath the mud.',
+              'The boy points out two words.',
+            ],
+          ],
+        },
+      },
+      ending: [
+        'تَرَكْتُ بَيْنَ السَّطْرَيْنِ مَكَانًا لِمَا رَأَيْتُهُ بِنَفْسِي. هٰذِهِ الْمَرَّةَ مَلَأْتُهُ بِكَلِمَتَيْنِ. بِدَلْوِ الْبِئْرِ.',
+        'I left a space between the lines for what I’d seen myself. This time I filled it with two words. With the well’s bucket.',
+      ],
+    },
+    1: {
+      replace: {
+        0: {
+          ...orders['ROA-TRV-5'].rounds[0],
+          ar: 'مِنْ بَلَلِ حِذَاءِ عَادِلٍ جَاءَنَا مَرْكَبٌ. وَمِنْ بُقْعَةِ الْمَرَقِ جَاءَنَا خَبَرُ رِسَالَةٍ مَفْتُوحَةٍ. مَا الَّذِي رَأَيْتِهِ أَنْتِ؟',
+          en: 'From Adil’s wet shoes we got a boat. From a spot of broth we got news of an opened letter. What did you see?',
+          task: 'Name the evidence, now and then.',
+          choices: [
+            [
+              'مَرْكَبًا وَرِسَالَةً مَفْتُوحَةً.',
+              'A boat and an open letter.',
+              'Those are other people’s additions.',
+            ],
+            ['بُقْعَةً عَلَى الْمَرْكَبِ.', 'A spot on the boat.', 'Where did the boat come from?'],
+            [
+              'بَلَلًا عَلَى الْحِذَاءِ وَبُقْعَةً عَلَى الْغِلَافِ.',
+              'Wet shoes and a spot on an envelope.',
+              'He studies the two small marks.',
+            ],
+          ],
+        },
+      },
+      ending: [
+        'نَظَرَ عَادِلٌ إِلَى حِذَائِهِ وَقَالَ بِلَا مُقَدِّمَةٍ إِنَّهُ اشْتَرَى حِذَاءً جَدِيدًا. أَمَّا الْمَرْكَبُ فَلَا يَزَالُ يَنْتَظِرُهُ.',
+        'Out of nowhere Adil looked down at his feet and announced he’d bought new shoes. Still waiting for the boat.',
+      ],
+    },
+  },
+  'ROA-TRV-4': {
+    0: {
+      replace: {
+        2: {
+          ...orders['ROA-TRV-4'].rounds[2],
+          who: 'Safiya',
+          ar: 'طَلَبْتِ مِنِّي مَرَّةً أَنْ أُمْهِلَ زَكِيًّا. أَتُخْبِرِينَنِي الْآنَ بِالسَّبَبِ؟',
+          en: 'You asked me once to give Zaki more time. Will you tell me why now?',
+          task: 'The story is still his to tell.',
+          choices: [
+            ['كَانَ يَخَافُ مِنَ الْبَحْرِ.', 'He was afraid of the sea.', 'He trusted you.'],
+            [
+              'لَمْ أَطْلُبْ مِنْكِ شَيْئًا.',
+              'I asked for nothing.',
+              'She remembers what you asked.',
+            ],
+            [
+              'سَلِيهِ إِنْ شَاءَ أَنْ يَقُولَ.',
+              'Ask him if he’d like to say.',
+              'The question goes to Zaki.',
+            ],
+          ],
+        },
+      },
+      ending: [
+        'سَأَلَتْهُ صَفِيَّةُ أَيَحْتَاجُ إِلَى وَقْتٍ آخَرَ. قَالَ نَعَمْ، نَسِيتُ أَنْ أَضَعَ نُقْطَةَ الزَّايِ.',
+        'Safiya asked him if he needed more time. Yes, he said. I forgot to dot the first letter of my name.',
+      ],
+    },
+    1: {
+      replace: {
+        2: {
+          ...orders['ROA-TRV-4'].rounds[2],
+          who: 'Zaki',
+          ar: 'عَدَدْنَا الْحِبَالَ ذَاتَ يَوْمٍ عِنْدَ هٰذَا الْعَمُودِ. أَتَذْكُرِينَ مَا فَعَلْتُ عِنْدَ الْأَخِيرِ؟',
+          en: 'We counted ropes one day at this post. Remember what I did when we got to the last one?',
+          task: 'He’s asking you quietly. Answer just him.',
+          choices: [
+            ['أَخَذْتَ الْمِصْبَاحَ.', 'You took the lamp.', 'You were on the quay.'],
+            ['قَطَعْتَ الْحَبْلَ.', 'You cut the rope.', 'No rope went missing that day.'],
+            ['أَشَرْتَ إِلَيْهِ بِيَدِكَ.', 'You pointed to it.', 'He remembers the number too.'],
+          ],
+        },
+      },
+      ending: [
+        'عَدَدْنَا هٰذِهِ الْمَرَّةَ نُقَطَ اسْمِهِ. قَالَ لِي ثَلَاثٌ وَأَشَارَ إِلَى الْأُولَى ثُمَّ إِلَى الْأُخْرَيَيْنِ.',
+        'This time we counted the dots in his name. Three, he said, pointing first to one and then to the other two.',
+      ],
+    },
+  },
   'ROA-TRV-3': {
     0: {
       replace: {

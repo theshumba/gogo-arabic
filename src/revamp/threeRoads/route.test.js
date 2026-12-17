@@ -110,8 +110,8 @@ for (const story of stories)
             expect(job?.title).toBeTruthy();
             expect(step(s, 'read', null)).toBe(s);
             expect(step(s, 'read', [])).toBe(s);
-            if (job.kind === 'relay') {
-              expect(job.target.length).toBe(job.steps.length);
+            if (job.kind === 'relay' || job.kind === 'door' || job.kind === 'watch') {
+              expect(job.target.length).toBe(job.steps.length * (job.take ?? 1));
               for (const i of job.target.keys()) {
                 const arr = [...job.target];
                 arr[i] = (arr[i] + 1) % job.options.length;

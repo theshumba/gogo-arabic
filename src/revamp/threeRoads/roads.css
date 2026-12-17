@@ -17,6 +17,24 @@
   display: grid;
   gap: 5px;
 }
+.tr-panel .tr-paper[data-door] * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.tr-panel .tr-paper .tr-pair > div {
+  min-width: 0;
+}
+.tr-panel [data-remains] .tr-count {
+  gap: 2px;
+}
+.tr-panel .tr-paper .tr-row[aria-live] {
+  display: flex;
+  justify-content: center;
+}
+.tr-panel .tr-paper .tr-row .tr-mark {
+  min-width: 44px;
+  text-align: center;
+}
 .tr-panel .tr-paper .tr-pair button[data-tool] {
   min-width: 0;
   overflow-wrap: anywhere;

@@ -42,6 +42,9 @@ export function match(job, items) {
         items.length === job.target.length &&
         job.target.every((i) => items.includes(i))
       );
+    case 'buckets':
+    case 'door':
+    case 'watch':
     case 'amend':
     case 'relay':
     case 'order':

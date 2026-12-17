@@ -1,6 +1,14 @@
 import { loadJournal } from '../thread/journal.js';
 import { done } from './archive.js';
 const memories = {
+  'LIB-5': [
+    'You restored the missing dots for bread on Hamid’s order for the watch.',
+    'You took bread and ink together to the watch above the Library.',
+  ],
+  'CST-2': [
+    'You asked Safiya to give Zaki time without saying why.',
+    'You counted ropes with Zaki until he let go to point at the last one.',
+  ],
   'CMP-3': [
     'You drew a little arrow on Siham’s chart to show which way you were looking.',
     'You sketched a bend from memory. Siham laid the drawings together. One hill seemed to be two.',
@@ -65,7 +73,9 @@ const carried = {
   'ROA-TRV-1': ['OAS-7'],
   'ROA-TRV-2': ['CMP-3'],
   'ROA-TRV-3': ['OAS-7'],
+  'ROA-TRV-4': ['CST-2'],
   'ROA-TRV-5': ['OAS-7'],
+  'ROA-TRV-6': ['LIB-5'],
 };
 // Each earlier yes/no encounter may also be absent. The first two
 // in these classrooms are kept independently as two base-three digits.
@@ -383,6 +393,67 @@ export function afterword(s, id) {
       picks[23] === '1'
         ? 'Labib’s cup on the chart has a tiny handle.'
         : 'The buckle on the map is still absurdly large.',
+    ];
+  if (id === 'ROA-TRV-4')
+    return [
+      picks[3] === '1'
+        ? 'There’s chalk on the buckle.'
+        : 'A white line on the cloth survives the night.',
+      picks[7] === '1'
+        ? 'A piece of sailcloth keeps your place.'
+        : 'The copy catches the first light through the open lid.',
+      picks[11] === '1' ? 'A whole line to say no.' : 'Zaki can see your underline from the steps.',
+      picks[15] === '1'
+        ? 'By the fold a number points to the last line.'
+        : 'Evening just fits across the fold.',
+      picks[19] === '1'
+        ? 'A knot for Bassam’s daughter to recognise.'
+        : 'Bassam’s pockets turn four colours.',
+      picks[23] === '1'
+        ? 'The lamp has shifted. Zaki’s name runs up the edge of the page.'
+        : 'A name where the pen was left.',
+    ];
+  if (id === 'ROA-TRV-5')
+    return [
+      picks[3] === '1'
+        ? 'The bolt stays off the gate well after the meeting.'
+        : 'Tea from Naim’s flask goes round at the well.',
+      picks[7] === '1'
+        ? 'The boy’s mother is already looking for lentils.'
+        : 'The cloth dries on the side of the cart.',
+      picks[11] === '1'
+        ? 'Three pairs of stones beside the big bucket.'
+        : 'Six single stones beside the little bucket.',
+      picks[15] === '1'
+        ? 'Hajar tears the loaf in two and passes the halves in opposite directions.'
+        : 'A piece of bread makes its way back to the mill that ground the flour.',
+      picks[19] === '1'
+        ? 'The boy has put the brass ring back in his drawing.'
+        : 'Three rings left by a little cup.',
+      picks[23] === '1'
+        ? 'Adil puts the old bag back in your hands at the gate.'
+        : 'Under the chair you find a familiar worn strap.',
+    ];
+  if (id === 'ROA-TRV-6')
+    return [
+      picks[3] === '1'
+        ? 'A page in Raif’s book stayed open for Sakina.'
+        : 'The two dates are still together on the slip.',
+      picks[7] === '1'
+        ? 'A little strap runs from the bottom of the old bag to the top.'
+        : 'Three pockets on a square of leather.',
+      picks[11] === '1'
+        ? 'Salma remembers a blue thread round the first word.'
+        : 'Salma kept the loop from beside the seal.',
+      picks[15] === '1'
+        ? 'You made the higher ring with room to spare.'
+        : 'A small ring still low enough for the children.',
+      picks[19] === '1'
+        ? 'They keep the stool with the blue seat for couriers.'
+        : 'There’s room on the stone for two.',
+      picks[23] === '1'
+        ? 'She reads about the baby before she meets the dyer on the next page.'
+        : 'She meets the dyer, then finds him asleep as a baby on his mother’s lap.',
     ];
   return [];
 }
