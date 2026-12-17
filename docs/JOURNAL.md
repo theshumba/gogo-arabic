@@ -4132,4 +4132,10 @@ The public release is d71c8b89 from 94befd1d. The small court, the crooked row o
 
 All 823 checks of the frozen game passed. The nineteen stops opened locally and on Pages. The offline bundle held 1,762 assets and the 543 V4 recordings. Starting again offline reached Continue, the desk and the Palace. A damaged bundle did not replace a working one. Clearing the offline copy left the save in place. The harbour shows 1,462 published writing subjects and six more built here.
 
-Where the story stands, all 36 completed milestones can be played from the public game. Neither the short editions nor the number of subjects establish a 2,200-hour route. The next batch starts with the six Library evenings at home.
+### 495. A description with edges
+
+Amina bought a quiet mare. The seller pictured books in a saddlebag. Amina was thinking of her whole travelling library. Find both coins and open the little door.
+
+The first approach stopped before the note. Two later runs opened both outcomes on the same object. The play script now has a separate local world without live edits to other rooms interrupting the run. The mare stays in the field while the carpenter tries the door.
+
+Where the story stands, The horse that was described has 1,281 words of draft reading and 212 to reconstruct. At the mill in the Workshop court you can find a blue ticket or a drawing of two tails in the shade. Knowing which pieces of brass touched is different from knowing why a mare moved.

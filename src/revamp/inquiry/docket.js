@@ -45,6 +45,13 @@ export const docket = [
     'The friends shake hands and agree to meet after the lesson. Both know which lesson. Or do they?',
     () => import('./matters/HRG-05.js'),
   ],
+  [
+    'HRG-06',
+    'Palace',
+    'The horse that was described',
+    'Amina needs a quiet horse for her travelling library. Did she mention the cart? There is a strange ringing behind the door.',
+    () => import('./matters/HRG-06.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

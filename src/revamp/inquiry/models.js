@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-06': [
+    {
+      title: 'The coins for the bread',
+      clue: both(
+        'أَخْفَيْتُ الدِّرْهَمَيْنِ تَحْتَ طَرَفِ مِنْدِيلِي.',
+        'I hid the two dirhams under a corner of my handkerchief.'
+      ),
+      action: 'Where can you still see both coins after the noise?',
+      moves: ['By the wheel', 'On the door', 'In the basket'],
+      captions: [
+        'A pair of tracks and three pale stones lie in the dust beside the wheel.',
+        'A single metal ring hangs inside the door. There is a little scratch on one side.',
+        'One corner of a white handkerchief lifts. Two silver coins lie under it, touching at the edges.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Yusra never heard a coin roll. Try looking higher on the cart.',
+      found: both(
+        'بَقِيَ الدِّرْهَمَانِ فِي السَّلَّةِ. فَمَا الَّذِي رَنَّ؟',
+        'Both coins stayed in the basket. What made the ringing sound?'
+      ),
+    },
+    {
+      title: 'The tip of the crescent',
+      clue: both(
+        'يَلْتَقِي أَثَرَانِ لَامِعَانِ ثُمَّ تَبْتَعِدُ الْحَلْقَةُ.',
+        'Two bright marks meet. Then the ring moves away.'
+      ),
+      action: 'Move the door slowly. Find the moment when two pieces of brass touch.',
+      moves: ['Just opening', 'Halfway', 'Fully open'],
+      captions: [
+        'The ring catches the very tip of the brass crescent. Two lines of polished metal meet.',
+        'A narrow strip of wood shows between the ring and the crescent on the new shelf.',
+        'The ring falls against the door, well clear of the shelf. The second sound is a soft knock.',
+      ],
+      start: 2,
+      answer: 0,
+      retry:
+        'Look at the curved piece on the shelf. At which angle can the ring reach as far as its tip?',
+      found: both(
+        'عَرَفْنَا مَصْدَرَ الصَّوْتِ. وَلَمْ نَعْرِفْ بَعْدُ مَا أَخَافَ فَرِيدَةَ.',
+        'We know where the sound came from. We still don’t know what frightened Farida.'
+      ),
+    },
+  ],
   'HRG-05': [
     {
       title: 'The book and the open box',

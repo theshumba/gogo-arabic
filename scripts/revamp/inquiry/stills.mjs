@@ -1,4 +1,5 @@
 import { paintPromise } from '../../../src/revamp/inquiry/handshake.js';
+import { paintCart } from '../../../src/revamp/inquiry/cart.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -109,6 +110,14 @@ for (let j = 0; j < 2; j++)
   for (let pos = 0; pos < 3; pos++)
     sheet('HRG-05-' + j + '-' + pos, 'The handshake', ...size, (plot, _paste, _actor, take) =>
       paintPromise(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'HRG-06-' + j + '-' + pos,
+      'The travelling library',
+      ...size,
+      (plot, _paste, _actor, take) => paintCart(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

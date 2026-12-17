@@ -1,12 +1,16 @@
 import { it, expect } from 'vitest';
 import { matching, size, stillEvidence } from './tableArt.js';
-import { deskLooks, fieldNote, trailFor } from './table.js';
+import { docket } from './docket.js';
+import { turns, longLimits, isHearing } from './progress.js';
+import { deskLooks, fieldNote, trailFor, fieldStops } from './table.js';
 import { readFileSync } from 'node:fs';
 import { exhibit } from './models.js';
 it('lets the player distinguish the evidence by its description and its painted state', () => {
   const prints = new Set();
-  for (const id of ['HRG-01', 'HRG-02', 'HRG-03', 'HRG-04', 'HRG-05', 'INQ-01']) {
-    for (const part of id === 'INQ-01' ? [0, 1, 2, 3, 4, 5] : [0, 1]) {
+  let count = 0;
+  for (const { id } of docket) {
+    for (let part = 0; part < longLimits[id] / turns(id); part++) {
+      count += 3;
       const task = exhibit(id, part);
       expect(task.start).not.toBe(task.answer);
       expect(task.moves).toHaveLength(3);
@@ -27,7 +31,7 @@ it('lets the player distinguish the evidence by its description and its painted 
       }
     }
   }
-  expect(prints.size).toBe(48);
+  expect(prints.size).toBe(count);
   expect([0, 1, 2].map(matching)).toEqual([2, 3, 1]);
   expect(matching(exhibit('HRG-02', 1).answer)).toBe(3);
 });
@@ -46,13 +50,8 @@ it('keeps every edge of the hearing table off the door, seats and existing invit
 
 it('leaves a clue on an existing object only once the last reply is kept', () => {
   const notes = new Set();
-  for (const [id, place, name] of [
-    ['HRG-01', 'village-corner', 'well'],
-    ['HRG-02', 'palace-gate', 'the garden office'],
-    ['HRG-03', 'souk-bakery', 'oven'],
-    ['HRG-04', 'farm-square', 'basket'],
-    ['HRG-05', 'script-court', 'the school house'],
-  ]) {
+  expect(fieldStops.map(([id]) => id).sort()).toEqual(docket.map(({ id }) => id).sort());
+  for (const [id, place, name] of fieldStops.filter(([id]) => isHearing(id))) {
     const obj = JSON.parse(
       readFileSync('public/revamp/places/' + place + '/place.json')
     ).looks.find((l) => l.name === name);

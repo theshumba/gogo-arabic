@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'workshop-court|the mill',
+    [
+      'HRG-06',
+      'The miller has made his own blue tickets. The first says “Farida, quiet on the mill road.” The line about carts is blank. Beside the ticket someone has drawn two little bags of flour.',
+      'A postcard lies on the mill step. Yusra has drawn a wide field and, in the corner, two tails hanging out of a very small patch of shade.',
+      'In the Workshop court in Farmland, look at the mill.',
+    ],
+  ],
+  [
     'village-corner|well',
     [
       'HRG-01',
@@ -85,6 +94,7 @@ const memories = new Map([
     ],
   ],
 ]);
+export const fieldStops = [...memories].map(([key, [id]]) => [id, ...key.split('|')]);
 const trails = new Map([...memories.values()].map(([id, , , hint]) => [id, hint]));
 export const trailFor = (id) => trails.get(id);
 export function fieldNote(place, name, storage) {

@@ -69,3 +69,9 @@ A carpenter promises to bring a table after the lesson. The pupils never see it.
 Open a kept file and choose Play with the models. Move back and forth between the objects, test a position and unfold the original decision. This practice keeps the same file, without new time, marks or choices. Each file with a memory has directions below its last reply. The first five court decisions leave traces on the village well, the garden office, the Souk oven, the farm basket and the school house. Other people can still use these objects for older stories.
 
 Run `node scripts/revamp/inquiry/returns.mjs` with the local game running for both outcomes at each object. The fixture supplies a completed hearing. The longer run in `hearing.mjs` uses the real decisions, rehearses the models and checks that the file does not change.
+
+Run `node scripts/revamp/inquiry/file.mjs HRG-06` to play the file and both returns in an isolated local server. A change to another part of the game cannot interrupt a walk there. The in-game decisions are made in the first profile. Both endings use fixture saves in the second.
+
+## A description with edges
+
+The horse that was described has 1,281 words of draft reading and 212 to reconstruct. At the mill in the Workshop court you can find a blue ticket or a drawing of two tails in the shade. Knowing which pieces of brass touched is different from knowing why a mare moved.
