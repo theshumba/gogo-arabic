@@ -227,6 +227,13 @@ export const docket = [
     'She has brought it herself, with dates and witnesses.',
     () => import('./matters/HRG-31.js'),
   ],
+  [
+    'HRG-32',
+    'Palace',
+    'A debt that nobody wrote down',
+    'Both agree that there is one. They each think that the other is being generous.',
+    () => import('./matters/HRG-32.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-32': [
+    {
+      title: 'The small darn',
+      clue: both(
+        'ضَعِ الْقِطْعَةَ الْأَرَقَّ بَيْنَ الْقِطْعَتَيْنِ اللَّتَيْنِ احْتَاجَتْ رَوَانُ إِلَى مَقْعَدٍ لِرَفْعِهِمَا.',
+        'Put the thinner piece between the two that Rawan had to stand on a stool to lift.'
+      ),
+      action: 'Where did Nada remember the thin edge?',
+      moves: ['In the middle', 'On the left', 'On the right'],
+      captions: [
+        'The middle piece is thinner and has a little darn.',
+        'The little darn and the thinner edge are on the left.',
+        'The little darn and the thinner edge are on the right.',
+      ],
+      start: 2,
+      answer: 0,
+      retry:
+        'Look for the little patch of mending. Leave a pair of knots on either side of that piece.',
+      found: both(
+        'لَا يَدُلُّ عَدَدُ الْعُقَدِ وَحْدَهُ عَلَى طُولِ الْقُمَاشِ.',
+        'The number of knots alone does not tell you the length of the cloth.'
+      ),
+    },
+    {
+      title: 'Seven in a row',
+      clue: both(
+        'اِجْعَلِ الرَّتْقَ فَوْقَ الْمَقْعَدِ الثَّالِثِ مِنَ الْيَسَارِ بَيْنَ خَيْطَيْنِ أَصْفَرَيْنِ.',
+        'Put the darn over the third bench from the left, between two yellow seams.'
+      ),
+      action: 'Start at the left. Where must the short piece go?',
+      moves: ['First bench', 'Fifth bench', 'Third bench'],
+      captions: [
+        'The short piece hangs over the first bench, then two long pieces and the darker cloth.',
+        'Two long pieces, then a short one at the fifth bench just before the darker cloth.',
+        'One long piece, one short at the third bench, another long piece and the darker cloth at the end.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Leave room for the first long piece to reach the end of the second bench.',
+      found: both(
+        'سَتَرَتِ الْقِطَعُ الثَّلَاثُ خَمْسَةَ مَقَاعِدَ وَبَقِيَ مَقْعَدَانِ لِقُمَاشِ زَهْرَةَ.',
+        'Three pieces shaded five benches. Two benches remained for Zahra’s cloth.'
+      ),
+    },
+  ],
   'HRG-31': [
     {
       title: 'The last yellow sail',

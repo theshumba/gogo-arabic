@@ -159,3 +159,7 @@ The tree that fell and The letter opened by mistake add 2,479 draft reading word
 ## A spoon and a fleet of boats
 
 A promise to a child adds 1,288 Arabic reading words and 262 model words. Both endings leave something for the player beside the fountain in the Palace gardens. The dry season is part of the story. Neither ending needs water.
+
+## Three pieces, five benches
+
+A debt that nobody wrote down adds 1,333 draft Arabic reading words and 257 model words. The first picture uses the little darn on the thinner middle piece. The blue lines at the beginning and end of each piece meet the yellow seams in the second picture. Return to the red cloth in the weavers’ court at Camp for the result.

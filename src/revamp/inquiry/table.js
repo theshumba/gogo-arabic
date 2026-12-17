@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'weavers-court|red cloth',
+    [
+      'HRG-32',
+      'Behind the red cloth is a drawing of a shirt. A child has put one hand through the pocket and is waving out of the other side. Below the shirt are three lines above five little benches.',
+      'Next to the red cloth a girl has borrowed two wooden clips. Both edges of her little curtain are held up. She has set out two cups side by side for visitors who arrive together.',
+      'At Camp, look at the red cloth in the weavers’ court.',
+    ],
+  ],
+  [
     'palace-gardens|fountain',
     [
       'HRG-31',

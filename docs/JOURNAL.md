@@ -4834,4 +4834,10 @@ Nine-year-old Ruba takes a calendar to the Palace. A postponed show at the fount
 
 The seven boats and the eighth are drawn at one scale. The player can rearrange the whole exhibition without moving the clerk’s things. The 31st hearing ran quietly through to the desk and both visits back to the fountain.
 
-Where the story stands, A promise to a child adds 1,288 Arabic reading words and 262 model words. Both endings leave something for the player beside the fountain in the Palace gardens. The dry season is part of the story. Neither ending needs water.
+### 629. Three pieces, five benches
+
+Two neighbours want to settle what one owes the other. Look under three pairs of knots, then move a patch along a school curtain until the blue lines are where the teacher remembers.
+
+The counting lesson works in words as well as pictures. There are now 32 hearings and a six-visit investigation on the same desk. The new case ran through 56 turns and both return notes at the drying line.
+
+Where the story stands, A debt that nobody wrote down adds 1,333 draft Arabic reading words and 257 model words. The first picture uses the little darn on the thinner middle piece. The blue lines at the beginning and end of each piece meet the yellow seams in the second picture. Return to the red cloth in the weavers’ court at Camp for the result.
