@@ -60,3 +60,6 @@ There are 4,395 words in the eighteen accounts and acknowledgements, 90 question
 ## Fallen figs
 
 Three knots in a handle give Harun’s sister a reason to speak at the hearing. Lift the basket to see why the neighbour leaves a green leaf in the bottom. Lower a striped curtain and find out where the fruit will roll. The two sittings offer 30 questions about 1,250 words of draft accounts and acknowledgements, plus 214 words in 24 written notes. Both weekly arrangements are by agreement between neighbours.
+## The handshake
+
+A carpenter promises to bring a table after the lesson. The pupils never see it. Change the time of day between the school and the workshop, then steer a paper boat on the travellers’ map. Both friends give back what they understood. The original wager premise is replaced by a loan of furniture with no money, stake or prize. The fifth case has 1,276 words in its accounts and acknowledgements, 30 questions and 212 words to write.

@@ -1,4 +1,5 @@
 // Close-up work on Sadiqa's mat. Coordinates are source pixels on the 240 by 88 stage.
+import { paintPromise } from './handshake.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -264,6 +265,7 @@ function wall(g, part, pos) {
   blossom(g, 226, 56);
 }
 export function stillEvidence(plot, id, part, position, take) {
+  if (id === 'HRG-05') return paintPromise(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-05': [
+    {
+      title: 'The book and the open box',
+      clue: both(
+        'خَرَجَ الصِّغَارُ مِنْ مَدْرَسَتِهِمْ وَبَدَأَ دَرْسُ النِّجَارَةِ.',
+        'The children left school and the carpentry lesson began.'
+      ),
+      action: 'Find the hour when the two classes changed over. The open box marks the workshop.',
+      moves: ['Morning', 'Midday', 'Late afternoon'],
+      captions: [
+        'The shadow points right. The books are open. The long table stands empty at the workshop.',
+        'The sun is high. The shadow is shortest and a wooden box stands on the long table.',
+        'The shadow points left. The workshop is empty and the table has come across the lane.',
+      ],
+      start: 0,
+      answer: 1,
+      retry:
+        'Bashir’s pupils need the table to study their first box. Has it reached the other side yet?',
+      found: both(
+        'تَغَيَّرَ مَوْعِدُ دَرْسِ النِّجَارَةِ مُنْذُ الرَّبِيعِ.',
+        'The time of the carpentry lesson changed in spring.'
+      ),
+    },
+    {
+      title: 'Rafi’s little captain',
+      clue: both(
+        'تَوَقَّفَ الْمَرْكَبُ عِنْدَ أَوَّلِ قَرْيَةٍ بَعْدَ الْجَبَلِ.',
+        'The boat stopped at the first village after the mountain.'
+      ),
+      action: 'Show the reader where Rafi wants the boat to wait as each village is named.',
+      moves: ['First village', 'By the mountain', 'At sea'],
+      captions: [
+        'The boat has turned the first bend in the river, just below the first few houses.',
+        'The boat is at the foot of the mountain. All the villages lie ahead.',
+        'The boat has crossed the mended strip and reached open water.',
+      ],
+      start: 2,
+      answer: 0,
+      retry: 'Move back along the blue thread. At the mountains the journey has only just begun.',
+      found: both(
+        'تَسِيرُ السَّفِينَةُ عَلَى قَدْرِ مَا يَقْرَأُ الْوَلَدُ.',
+        'The boat moves at the pace of the child’s reading.'
+      ),
+    },
+  ],
   'INQ-01': [
     {
       title: 'Buthayna’s little brush',

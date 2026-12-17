@@ -4098,4 +4098,10 @@ The court now keeps its own files together when the field desk has a question as
 
 At Camp, a travelling artist has left a diary. The city library needs to decide which entries it can trust. Read eight sittings across three days, 4,831 words. Five wells is a shorter edition with 1,433 words and eight sittings of its own. Every dot counts a drink, but only once you know whose question the child was answering.
 
-Where the story stands, 70 books and a circle, 225 sittings and 69,851 draft Arabic words. There are 66 loose passages to restore.
+### 489. After the lesson
+
+The handshake is about a loan of a long table. Each of two friends thinks the other knows which lesson ends first. Each must say what the other understood. The map for the children’s lesson is torn across the river just above the sea. Try a day between the classrooms and help a paper boat reach the first village.
+
+The fifth hearing played through both sittings, a changed time and the choice of a place to read. The wager in the original title and premise is out. No money or prize changes hands.
+
+Where the story stands, the small court has five cases. All ten sittings have a model and a route through the accounts without needing the picture.

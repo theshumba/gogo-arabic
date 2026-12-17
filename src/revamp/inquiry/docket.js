@@ -38,6 +38,13 @@ export const docket = [
     'The tree is in Harun’s yard. The figs land on the washing next door. What is the green leaf for?',
     () => import('./matters/HRG-04.js'),
   ],
+  [
+    'HRG-05',
+    'Palace',
+    'The handshake',
+    'The friends shake hands and agree to meet after the lesson. Both know which lesson. Or do they?',
+    () => import('./matters/HRG-05.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({
