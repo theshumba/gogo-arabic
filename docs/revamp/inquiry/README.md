@@ -111,3 +111,7 @@ The fourteenth hearing has 1,212 words of draft reading and 231 to reconstruct. 
 ## A cup before sunrise
 
 The fifteenth Palace hearing has 1,225 words of draft reading and 224 to reconstruct. All 56 steps and both endings opened in Firefox. In the loom tent at Camp, check Haniya’s loom for two drawings of the cup or two halves of a wheel.
+
+## One thumb short
+
+The sixteenth hearing has 1,213 words of draft reading and 224 to reconstruct. Firefox reached both endings and all 56 steps. In the shared kitchen in the Marketplace, look in the basket for Akram’s folded paper or two splendid moustaches made of raisins.

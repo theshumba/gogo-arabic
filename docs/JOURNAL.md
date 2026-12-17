@@ -4348,4 +4348,8 @@ The harbour now opens a list of everything still to do, from the endings at home
 
 Both the loose Desktop page and the copy on port 3131 opened the same list at phone and laptop widths. Opening the log folds the list away. No saves or audio are involved.
 
-Where the story stands, 42 of 64 milestones and 1,553 of 1,850 writing subjects are ready here. The latest is the fifteenth hearing. Look at Haniya’s loom after moving a cup and loading two carts. The public game still has thirteen hearings.
+### 536. One thumb short
+
+Zubayda wants her present back. It was a very good pan. Slide a drawing under the copper, then work out where the thumb of a left-handed cook will rest.
+
+Where the story stands, the sixteenth hearing has 1,213 words of draft reading and 224 to reconstruct. Firefox reached both endings and all 56 steps. In the shared kitchen in the Marketplace, look in the basket for Akram’s folded paper or two splendid moustaches made of raisins.

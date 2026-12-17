@@ -115,6 +115,13 @@ export const docket = [
     'The weaver has an order for six blankets. The baby next door has other ideas. Harith sets out a cup of water.',
     () => import('./matters/HRG-15.js'),
   ],
+  [
+    'HRG-16',
+    'Palace',
+    'A present, asked for back',
+    'They are no longer friends. It was a very good pan.',
+    () => import('./matters/HRG-16.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

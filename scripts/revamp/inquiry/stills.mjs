@@ -9,6 +9,7 @@ import { paintRoses } from '../../../src/revamp/inquiry/roses.js';
 import { paintPupil } from '../../../src/revamp/inquiry/pupil.js';
 import { paintMaster } from '../../../src/revamp/inquiry/master.js';
 import { paintDawnLoom } from '../../../src/revamp/inquiry/dawnLoom.js';
+import { paintPan } from '../../../src/revamp/inquiry/pan.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -181,6 +182,11 @@ for (let j = 0; j < 2; j++)
   for (let pos = 0; pos < 3; pos++)
     sheet('HRG-15-' + j + '-' + pos, 'The loom at dawn', ...size, (plot, _paste, _actor, take) =>
       paintDawnLoom(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('HRG-16-' + j + '-' + pos, 'Two olive handles', ...size, (plot, _paste, _actor, take) =>
+      paintPan(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'shared-kitchen|basket',
+    [
+      'HRG-16',
+      'A slip folded straight down the middle. Hold it up to the window. Each of the two thumbs is pressing the print of the other. Underneath, someone has drawn an enormous wooden spoon.',
+      'The school has sent a paper plate back to the kitchen. Two little cakes sit on it. Each cake has a very splendid moustache made out of raisins.',
+      'In the shared kitchen in the Marketplace, look at the basket.',
+    ],
+  ],
+  [
     'loom-tent|loom',
     [
       'HRG-15',

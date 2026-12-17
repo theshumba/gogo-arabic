@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-16': [
+    {
+      title: 'A drawing at the window',
+      clue: both(
+        'ضَعِ الرَّسْمَ تَحْتَ الْمِقْلَاةِ ذَاتِ الثُّقْبَيْنِ الْمُتَقَارِبَيْنِ.',
+        'Slip the drawing under the pan with the two holes close together.'
+      ),
+      action: 'Which pan was the present?',
+      moves: ['Under the left pan', 'In between', 'Under the right pan'],
+      captions: [
+        'The copper comes to the edge of the circle. Two nails nearly touch on the long grip.',
+        'The middle of the circle shows between the pans. A nail hole peeps out beside the smaller pan.',
+        'The smaller pan sits in a larger circle. One nail is far from the other.',
+      ],
+      start: 1,
+      answer: 0,
+      retry: 'Look at the two dots on the wood. Only one pair sits close enough.',
+      found: both(
+        'مَالَ أَحَدُ الْمِسْمَارَيْنِ نَحْوَ الْآخَرِ.',
+        'One of the nails leans towards the other.'
+      ),
+    },
+    {
+      title: 'One thumb short',
+      clue: both(
+        'اُتْرُكِ الثُّقْبَيْنِ فِي مَكَانَيْهِمَا وَانْقُلِ الْحُفْرَةَ إِلَى الْيَمِينِ.',
+        'Leave the holes where they are and move the hollow to the right.'
+      ),
+      action: 'How will the new handle fit Suad’s left hand?',
+      moves: ['Left edge', 'Middle', 'Right edge'],
+      captions: [
+        'Both hollows sit on the left, beside the long stripe of light on the wood.',
+        'The fresh hollow is directly below the nails on the new handle.',
+        'The thumb rests face away from each other. On the new handle the hollow meets the right edge.',
+      ],
+      start: 0,
+      answer: 2,
+      retry:
+        'Suad holds her pan in the other hand. The new thumbprint goes across from the old one.',
+      found: both(
+        'تَرْفَعُ سُعَادُ الْمِقْلَاةَ بِيَدِهَا الْيُسْرَى.',
+        'Suad lifts the pan with her left hand.'
+      ),
+    },
+  ],
   'HRG-15': [
     {
       title: 'Two lights in a cup',
