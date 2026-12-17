@@ -4186,8 +4186,14 @@ One account of the sea passes through twelve writers. Each has a sitting to chan
 
 The water run, flower trail and leaf patrol follow the plots the player has actually planted. Read the row and column, ask for a meaning or take one hint at a time. A detour can leave more plants watered, pollinated or guarded. A heat day shortens the water run.
 
-The kitchen beds, fruit grove, bee garden and ranch offer eleven routes as planted. Place a hive and flowers on the ranch to open the twelfth. Thirty covered days are not assumed. Only confirmed work goes in the household. The crop, honey, season and pest rules apply at home.
+The kitchen beds, fruit grove, bee garden and ranch offer eleven routes as planted. Place a hive and flowers on the ranch to open the twelfth. Only confirmed work goes in the household. The crop, honey, season and pest rules apply at home.
 
 Both fresh Firefox runs completed all twelve paths, a rest, Undo and restoration. One used taps, the other mouse and drag. Both used the keyboard. There are 117 farm, household and keepsake tests and 83 distinct finished Arabic prompts in the round and leaf studies. These remain drafts.
 
-Where the story stands, 38 of the 64 game milestones now work here. The water, flower and patrol work and the fishing rod await publication.
+### 506. The old wheel
+
+Six more of Mum’s evenings take us to Farmland. The field paths meet at the mill. Count thirty marks from the wheat to the crescent, or retrace them one at a time. Listen in words to the four calls before setting them in order.
+
+Across the twenty-four kitchen stories there are 15,957 shared narrative words and 1,203 words for the notebook. The readings remain drafts. The view through the wooden arch fits a phone as well as the larger table.
+
+Where the story stands, twenty-six of the main story subjects now have playable scenes.

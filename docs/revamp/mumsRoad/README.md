@@ -47,6 +47,21 @@ Source anchors include 04-Marketplace, 08-Coast, the checked cloth in the openin
 
 On the checked cloth, trace adjacent squares with a pointer or finger, use the four buttons or press W A S D while a route button is focused. A backwards step undoes the last stitch. Hints and corrections leave the completed part of each path in place.
 
+## Farmland
+
+| Source | Moment | Second activity | Reading | Copy |
+| --- | --- | --- | ---: | ---: |
+| MUM-FRM-1 | The wrong wood | Count from the end of each board to the knot in the carpenter’s rope | 668 | 52 |
+| MUM-FRM-2 | Thirty notches | Count six ways across the illustrated beam between Mum’s wheat and Sakina’s moon | 685 | 51 |
+| MUM-FRM-3 | The flies | Trace a circle with a green knot and repeat the rhythms of a loose reed | 659 | 52 |
+| MUM-FRM-4 | A month of shouting | Send four calls from the mill window and turn the wheel to hear back in writing | 674 | 52 |
+| MUM-FRM-5 | Walking and reading | Keep the right place in the book as the women travel past the canal | 642 | 50 |
+| MUM-FRM-6 | The goat at the wedding | Set places for supper and find the person everybody forgot | 636 | 52 |
+
+The mill is a view within the telling, drawn at 320 × 224. Count by touching or dragging across the beam, using the controls, or pressing A and D with focus on those buttons. For the calls, touch a village or choose its name. Assemble the sentence from the family and load, then tap the brass wheel or use its button for each turn. Every response is written. Reduced motion leaves the wheel still.
+
+The old beam, windmill, fields and canal are based on 05-Farmland. The calls are additional incidents in Mum’s account. The practice measurements and seating plan remain at the table. Mum’s explanations of the timber, the thirty marks and the wet clothes leave room for the three WIT accounts. The lost voice remains unexplained. Marwan’s little wooden board waits for a reader on the mountain.
+
 The writing brief comes from the local RETURN files, particularly 01-Continuity, 02-Oasis, 10-After-the-manuscript, 11-List-1-story and the MUM section in 11-Time-evidence. This is original prose. The well girl is understood here to be Sakina. The two girls first speak at the Library. Mum draws her flour sack and retraces the embroidered wheat, which outlasts the faint outline. The gate account stands alongside a future recollection from Jaddah. The camel’s kneeling, Sakina’s report and Rashid’s denial remain separate.
 
 The counts above are Arabic words. The read count uses only the uninterrupted common narrative. It excludes questions, replies, alternate routes, duplicate sentences, exercises, English and interface text. The six notebook lines give the copy count. The activities are optional. There is no timing, proficiency or completion credit for rereading. No voice recordings were created.

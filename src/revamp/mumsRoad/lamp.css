@@ -227,6 +227,7 @@
   outline: 2px solid var(--accent-dark);
   cursor: crosshair;
 }
+.mr-panel .mr-mill,
 .mr-panel .mr-cloth {
   display: block;
   width: min(100%, 640px);
@@ -235,6 +236,17 @@
   cursor: crosshair;
   user-select: none;
   image-rendering: pixelated;
+}
+.mr-panel .mr-mill[data-beam='off'] {
+  touch-action: pan-y;
+}
+.mr-panel [data-add] {
+  min-width: 42px;
+  text-align: center;
+  font-weight: 700;
+}
+.mr-panel [data-add][aria-disabled='true'] {
+  opacity: 0.55;
 }
 .mr-panel .mr-route {
   display: grid;

@@ -1,5 +1,42 @@
 // One line per region story. Moment numbers match the numbers at Mum's table.
 export const trail = {
+  'MUM-FRM-1': [
+    [2, 'مَرْوَانَ', 'Marwāna', 'Marwan', 'The girl promises that he will pay.'],
+    [3, 'الطَّاحُونَةِ', 'aṭ-ṭāḥūnah', 'the mill', 'The girl expects to hear its wheel.'],
+    [11, 'الْفَرَحِ', 'al-faraḥ', 'joy', 'Mum’s toe bears the cost.'],
+  ],
+  'MUM-FRM-2': [
+    [1, 'مَرْوَانُ', 'Marwān', 'Marwan', 'He has moved the Library.'],
+    [7, 'النَّافِذَةِ', 'an-nāfidhah', 'the window', 'A good view of the road ahead.'],
+    [12, 'الْخَوْفِ', 'al-khawf', 'fear', 'What was Mum talking about after all?'],
+  ],
+  'MUM-FRM-3': [
+    [2, 'سَكِينَةَ', 'Sakīnata', 'Sakina', 'The buzz always comes back to her ear.'],
+    [9, 'الشُّبَّاكَ', 'ash-shubbāk', 'the window', 'Open it and the wind helps out.'],
+    [
+      7,
+      'يُضَايِقُنِي',
+      'yuḍāyiqunī',
+      'it annoys me',
+      'They come back just as Mum’s arm begins to ache.',
+    ],
+  ],
+  'MUM-FRM-4': [
+    [2, 'أَمَلُ', 'Amalu', 'Amal', 'Mum tells her about a missed breakfast.'],
+    [10, 'النَّافِذَةِ', 'an-nāfidhah', 'the window', 'The little girl drew back from here.'],
+    [6, 'يَضْحَكُ', 'yaḍḥak', 'laughing', 'Marwan lets a pebble slip.'],
+  ],
+  'MUM-FRM-5': [
+    [8, 'سَكِينَةُ', 'Sakīnatu', 'Sakina', 'She has just taken two steps backwards.'],
+    [9, 'الضَّفَّةِ', 'aḍ-ḍaffah', 'the bank', 'The farmer reached down over it.'],
+    [1, 'وَأَتَمَنَّى', 'wa-atamannā', 'and I wish', 'There’s a word under Mum’s little finger.'],
+  ],
+  'MUM-FRM-6': [
+    [5, 'سَلْمَى', 'Salmā', 'Salma', 'She will guard the seat.'],
+    [3, 'الْحَائِطِ', 'al-ḥāʾiṭ', 'the wall', 'Here the guests find a row of wooden seats.'],
+    [12, 'أَعْجَبَهَا', 'aʿjabahā', 'she liked', 'Samah can see everybody from here.'],
+  ],
+
   'MUM-MKT-1': [
     [2, 'سَكِينَةَ', 'Sakīnata', 'Sakina', 'Mum calls her to look at the desk.'],
     [1, 'الْمَخْزَنِ', 'al-makhzan', 'the storeroom', 'The father sends the boy there.'],

@@ -2,7 +2,7 @@
 export const key = 'gogo-revamp:mums-road-v1';
 export const places = ['OAS', 'LIB', 'MKT', 'FRM', 'CMP', 'MTN', 'CST', 'PAL'];
 // Only complete, playable evenings. Increase the relevant count at each release.
-const told = [6, 6, 6, 0, 0, 0, 0, 0];
+const told = [6, 6, 6, 6, 0, 0, 0, 0];
 export const ids = places.flatMap((place, k) =>
   Array.from({ length: told[k] }, (_, j) => 'MUM-' + place + '-' + (j + 1))
 );

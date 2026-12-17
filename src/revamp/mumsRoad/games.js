@@ -2,7 +2,9 @@
 // The feedback is part of each scene, including recoverable outcomes.
 import { libraryGames } from './games/library.js';
 import { marketplaceGames } from './games/marketplace.js';
+import { farmlandGames } from './games/farmland.js';
 export const games = {
+  ...farmlandGames,
   ...marketplaceGames,
   ...libraryGames,
   'MUM-OAS-1': {

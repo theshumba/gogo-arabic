@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Thread } from './Thread.jsx';
+import { Count, Calls } from './Mill.jsx';
 import { Scales } from './Scales.jsx';
 import { Action, Pair } from './Line.jsx';
 
@@ -207,9 +208,15 @@ function Tally({ game, at, help, go }) {
 }
 export function Workshop(props) {
   const { game, at } = props;
-  const Play = { repair: Repair, relay: Relay, tally: Tally, thread: Thread, scales: Scales }[
-    game.kind
-  ];
+  const Play = {
+    repair: Repair,
+    relay: Relay,
+    tally: Tally,
+    thread: Thread,
+    scales: Scales,
+    count: Count,
+    calls: Calls,
+  }[game.kind];
   return (
     <>
       <strong>

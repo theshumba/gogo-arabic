@@ -62,7 +62,23 @@ for (const s of stories) {
   const game = games[id];
   if (game) {
     add(id, ...game.ending);
-    if (game.kind === 'thread') {
+    if (game.kind === 'count') {
+      let last = 0;
+      for (const [cue, from, to, hint, reply] of game.rounds) {
+        add(id, ...cue);
+        add(id, ...reply);
+        assert(from === last && to >= 0 && to <= 30 && Number.isInteger(to) && hint);
+        last = to;
+      }
+    } else if (game.kind === 'calls') {
+      for (const row of [...game.villages, ...game.names, ...game.sacks]) add(id, ...row);
+      for (const [cue, [v, n, s], hints, replies] of game.rounds) {
+        add(id, ...cue);
+        assert(game.villages[v] && game.names[n] && game.sacks[s]);
+        assert(hints.length === 3 && replies.length === 3);
+        for (const row of replies) add(id, ...row);
+      }
+    } else if (game.kind === 'thread') {
       for (const r of [...game.directions, ...Object.values(game.names)]) add(id, ...r);
       for (const [cue, path, hint] of game.rounds) {
         add(id, ...cue);

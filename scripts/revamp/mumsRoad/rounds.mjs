@@ -2,7 +2,25 @@
 export function rehearsal(game) {
   const list = [];
   const send = () => list.push(['send', 0]);
-  if (game.kind === 'thread') {
+  if (game.kind === 'count') {
+    for (const [, from, to] of game.rounds) {
+      const gap = to - from;
+      if (!to) list.push(['add', 0]);
+      else {
+        for (let i = 0; i < Math.floor(Math.abs(gap) / 5); i++)
+          list.push(['add', Math.sign(gap) * 5]);
+        for (let i = 0; i < Math.abs(gap) % 5; i++) list.push(['add', Math.sign(gap)]);
+      }
+      send();
+      list.push(['count-next', 0]);
+    }
+  } else if (game.kind === 'calls') {
+    for (const [, goal] of game.rounds) {
+      goal.forEach((k, i) => list.push(['call', i + '-' + k]));
+      send();
+      list.push(['wheel', 0], ['wheel', 0], ['wheel', 0], ['call-next', 0]);
+    }
+  } else if (game.kind === 'thread') {
     for (const [, path] of game.rounds) {
       for (let j = 1; j < path.length; j++)
         list.push(['step', [-1, -7, 7, 1].indexOf(path[j] - path[j - 1])]);

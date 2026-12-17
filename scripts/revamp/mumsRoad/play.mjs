@@ -131,6 +131,14 @@ try {
     );
     await p.evaluate(() => document.fonts.ready);
   }
+  async function millTap(x, y) {
+    const view = p.locator('.mr-mill');
+    await view.scrollIntoViewIfNeeded();
+    await tick();
+    const box = await view.boundingBox();
+    await p.touchscreen.tap(box.x + (x * box.width) / 320, box.y + (y * box.height) / 224);
+    await tick();
+  }
   async function play(w) {
     await choose('play-again');
     await choose('match', 1);
@@ -143,7 +151,30 @@ try {
       if (sequence) {
         await p.setViewportSize(game.kind === 'tally' ? small : phone);
         await shot(w.id + '-table');
-        if (game.kind === 'thread') {
+        if (game.kind === 'count') {
+          await millTap(288, 182);
+          await p.locator('.mr-mill[aria-label*="30 of 30"]').waitFor();
+          await choose('send', 0);
+          await p.getByText(/Look closer to the wheat/).waitFor();
+          await millTap(62, 181);
+          await p.locator('.mr-mill[aria-label*="2 of 30"]').waitFor();
+          await d('add', 1).focus();
+          await p.keyboard.press('d');
+          await p.locator('.mr-mill[aria-label*="3 of 30"]').waitFor();
+          await choose('send', 0);
+          await choose('count-next', 0);
+          sequence.splice(0, 5);
+        } else if (game.kind === 'calls') {
+          await millTap(149, 80);
+          await choose('send', 0);
+          await p.getByText(/Red roofs on the left/).waitFor();
+          await millTap(79, 96);
+          for (const [k, v] of sequence.slice(1, 4)) await choose(k, v);
+          await millTap(33, 81);
+          await p.locator('.mr-mill[aria-label*="Wheel turns 1 of 3"]').waitFor();
+          await shot('mill-call');
+          sequence.splice(0, 5);
+        } else if (game.kind === 'thread') {
           const cloth = p.locator('.mr-cloth');
           await cloth.scrollIntoViewIfNeeded();
           await tick();
@@ -367,6 +398,25 @@ try {
   assert(await button('Undo stroke').isEnabled(), 'Mouse stroke');
   await button('Undo stroke').click();
   assert(await button('Undo stroke').isDisabled());
+  if (rest.some((w) => w.id === 'MUM-FRM-2')) {
+    await d('spot', 2).click();
+    await button('Farmland').click();
+    await d('memory', 'MUM-FRM-2').click();
+    await d('stage').click();
+    const view = p.locator('.mr-mill');
+    await view.scrollIntoViewIfNeeded();
+    await tick();
+    const b = await view.boundingBox();
+    const xy = (x) => [b.x + (b.width * x) / 320, b.y + (b.height * 183) / 224];
+    await p.mouse.move(...xy(32));
+    await p.mouse.down();
+    await p.mouse.move(...xy(289), { steps: 31 });
+    await p.locator('.mr-mill[aria-label*="30 of 30"]').waitFor();
+    await p.mouse.move(...xy(69), { steps: 12 });
+    await p.mouse.up();
+    await p.locator('.mr-mill[aria-label*="3 of 30"]').waitFor();
+    await shot('mill-desktop');
+  }
   if (rest.some((w) => w.id === 'MUM-MKT-6')) {
     await d('spot', 2).click();
     await button('Marketplace').click();

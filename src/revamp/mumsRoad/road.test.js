@@ -1,5 +1,6 @@
 import { it, expect } from 'vitest';
 import { spot, stitch, cell } from './cloth.js';
+import { beamCount, tooth, callPositions, wheelAt, villageAt } from './mill.js';
 import { games } from './games.js';
 import { ids, isMumsRoad } from './archive.js';
 import {
@@ -21,6 +22,23 @@ import { stories } from './stories.js';
 const plainQuestion = (text) => text.replace(/[\u064b-\u0652\u0670]/gu, '');
 import { guide } from './guide.js';
 
+it('finds every mark on the illustrated beam, all three routes and the brass wheel separately', () => {
+  expect(beamCount(33)).toBe(0);
+  expect(beamCount(289)).toBe(30);
+  for (let n = 0; n < 30; n++) {
+    const x = tooth(n);
+    for (let k = 0; k < 4; k++) expect(beamCount(x + k)).toBe(n + 1);
+    expect(villageAt(x, 184)).toBe(-1);
+  }
+  for (const [n, [x, y]] of callPositions.entries()) {
+    expect(villageAt(x, y)).toBe(n);
+    expect(villageAt(x, y - 32)).toBe(n);
+    expect(wheelAt(x, y)).toBe(false);
+  }
+  expect(villageAt(33, 81)).toBe(-1);
+  expect(wheelAt(33, 81)).toBe(true);
+  expect(wheelAt(33, 55)).toBe(true);
+});
 it('retains only guided progress and refuses out of order, unknown and unsafe records', () => {
   const id = ids[0],
     s = start();
