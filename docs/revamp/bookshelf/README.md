@@ -41,3 +41,5 @@ How we learned to plough has eight full sittings and 4,902 Arabic words. Amal an
 At Camp, Five wells is a shorter edition with 1,433 words across eight sittings. Lubna and the twins each record what their party drinks. Match their dots to work out which question each child was answering. The guest’s diary runs to 4,831 Arabic words in eight full sittings. Follow a travelling artist’s pencil over three days and decide which entries the city library ought to trust.
 
 The weaver’s daughter asks gives forty exchanges across eight shorter sittings, 1,225 Arabic words. Every line of the story is a question and reply. As the daughter takes up the work, her mother’s replies get shorter by exactly one written word each time, from forty down to one. The last vowel matters. The shelf test counts all forty turns.
+
+Above the last house gives eight full Mountain sittings and 4,870 words. A bookbinder spends a week looking for a sound she can send her granddaughter. Compare what three people hear at the top and foot of a flight of stairs.

@@ -4138,4 +4138,8 @@ Amina bought a quiet mare. The seller pictured books in a saddlebag. Amina was t
 
 The first approach stopped before the note. Two later runs opened both outcomes on the same object. The play script now has a separate local world without live edits to other rooms interrupting the run. The mare stays in the field while the carpenter tries the door.
 
-Where the story stands, The horse that was described has 1,281 words of draft reading and 212 to reconstruct. At the mill in the Workshop court you can find a blue ticket or a drawing of two tails in the shade. Knowing which pieces of brass touched is different from knowing why a mare moved.
+### 496. Above the last house
+
+Up in Mountain, a bookbinder wants to send a sound to her granddaughter Layla. Read the sentence she finally chooses. Whose help does she need to make that sound? Three people can hear the same flight of stairs from very different places.
+
+Where the story stands, the new book has eight full sittings with 4,870 words. The shelf now has 73 titles, including a circle, and 75,946 words across 241 sittings.

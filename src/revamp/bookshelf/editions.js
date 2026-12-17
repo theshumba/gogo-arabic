@@ -68,4 +68,10 @@ export const editions = [
     true,
     () => import('./stories/weaver.js'),
   ],
+  [
+    'SHE-4-12|Mountain|Above the last house|فَوْقَ آخِرِ بَيْتٍ|Layla|House|My grandmother took seven days to finish one sentence for me. When you get to the end tell me how many people you need to make the sound she chose.',
+    4870,
+    false,
+    () => import('./stories/high.js'),
+  ],
 ];
