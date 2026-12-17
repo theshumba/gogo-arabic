@@ -326,3 +326,15 @@ it('lets readers compare three passages without offering later pages or exercise
   expect(pins).toEqual([0, highest, t.chapters[1].start]);
   expect(flipPin(t, pins, highest, highest)).toEqual([0, t.chapters[1].start]);
 });
+
+it('passes one word back to the daughter with each successive reply', () => {
+  const t = byId.get('SHE-4-11');
+  const exchanges = t.chapters.flatMap((h) => h.lines);
+  expect(exchanges).toHaveLength(40);
+  for (const [i, line] of exchanges.entries()) {
+    const [question, answer] = line.ar.split('» «');
+    expect(question).toMatch(/^«[^«»]+؟$/u);
+    expect(answer).toMatch(/^[^«»]+»$/u);
+    expect(answer.split(/\s+/u)).toHaveLength(40 - i);
+  }
+});

@@ -4110,4 +4110,8 @@ After deciding who feeds the dog, try the well back in the village. Either a mud
 
 Replay the models without rewriting the file. The boat and the classroom both played again. All ten returns opened on their own objects. The grove invitation run stopped before opening the tree, so its route now tries the closest palm first. The longer replay there is still to run.
 
-Where the story stands, five court cases and the row of palms have two endings apiece and a way to play with their models after filing the report.
+### 491. The question that needed just one word
+
+The weaver’s daughter asks is on the shelf at Camp. It takes eight sittings. Every line is a question or an answer. Nasiba grows more sure of her hands and the answers get shorter by exactly one word each time. Check the vowel on the last one.
+
+Where the story stands, the Camp shelf now includes 1,225 more words of draft reading. There are 71 books and a circle across 233 sittings.

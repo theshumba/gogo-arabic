@@ -62,4 +62,10 @@ export const editions = [
     false,
     () => import('./stories/guest.js'),
   ],
+  [
+    "SHE-4-11|Camp|The weaver's daughter asks|اِبْنَةُ النَّسَّاجَةِ تَسْأَلُ|Nasiba|Thread|My mother answered forty questions in one night. Count the words in her last five replies. Then see if the pattern goes all the way back.",
+    1225,
+    true,
+    () => import('./stories/weaver.js'),
+  ],
 ];
