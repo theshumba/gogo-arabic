@@ -75,3 +75,9 @@ Coast · 4,858 Arabic story words in 162 captioned passages · 20 sittings of 24
 Suad has a two-page school newspaper assignment and a question of her own. The answers take an entire winter to tell. Compare two keepers’ accounts of a lamp, a single lemon and a picture you can read only by holding two objects together. Let the women choose which parts they want to share.
 
 Coast · 4,842 Arabic story words in 152 captioned passages · 20 sittings of 240 to 256 words · 37 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The waiting room · SHE-6-13
+
+A door opens exactly once in each sitting. Collect twenty people in a waiting room and follow the fortunes of a thousand loaves through two very different readings of the same announcement. A retired lettuce seller, a copyist, a joiner and a woman with a box of cherry ice all have a use for a public voice. Keep track of who has to nod before a speaker can answer.
+
+Palace · 4,847 Arabic story words in 166 captioned passages · 20 sittings of 240 to 275 words · 38 glossary entries · 20 restorations · 20 evidence questions · two recommendations.

@@ -5038,4 +5038,8 @@ In the margin fills twenty-eight sets of printer’s proofs with a family story.
 
 Basim’s question about tomorrow takes him over the stones of the road Asim laid. The stone-setter’s road carries the reader from his doorstep to a stream, the market and the washhouse in twelve sittings, with four passages to piece back together.
 
-Where the story stands, the local shelf has 110 books and 19 reading circles across 883 sittings with 410,018 draft Arabic story words. 23 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 672. The waiting room
+
+The next short Grade Six book takes place in a single room at the Palace. A door opens once in each of its twenty sittings. Watch the person a speaker looks at before answering. That small gesture matters when the same notice is read aloud a second time.
+
+Where the story stands, the local shelf has 111 books and 19 reading circles across 903 sittings with 414,865 draft Arabic story words. 24 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

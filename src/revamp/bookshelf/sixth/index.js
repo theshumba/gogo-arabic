@@ -72,6 +72,12 @@ export const editions = [
     true,
     () => import('./aHundredMornings.js'),
   ],
+  [
+    'SHE-6-13|Palace|The waiting room|غُرْفَةُ الِانْتِظَارِ|Rasha|Door|Twenty people. One door. At noon the Palace wants to hear its new public reader. Each time the door opens there’s one more person who knows how the notice ought to sound.',
+    4847,
+    true,
+    () => import('./theGreenChair.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -98,4 +104,6 @@ export const opening = {
     'Try reading just the two outside entries of an opening. What does the clerk have to leave out to make them balance?',
   'SHE-6-12':
     'Keep the two women’s accounts side by side. Which things on this rock belong to both of them, and which can they carry home alone?',
+  'SHE-6-13':
+    'Follow the green chair. When an argument starts, who’s capable of making the other person nod? Keep an ear out for a pause that might close an entire market.',
 };
