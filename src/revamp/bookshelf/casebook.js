@@ -1,6 +1,10 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-10':
+    'Who laughed at the onion? Keep separate slips for what happened before the name, during the reading and after it. Find a laugh only one person could hear.',
+  'SHE-5-06':
+    'Save the sound of a door at three distances. Who waits for whom before it closes? Keep an eye on the borrowed shoes.',
   'CIR-09':
     'Collect Nadir’s parting words as the cards come to light. Which missing words change whose place at the desk is at stake?',
   'SHE-5-05':

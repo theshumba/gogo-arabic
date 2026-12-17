@@ -1,29 +1,29 @@
 {
-  "stamp": "2026-12-17T08:04:18Z",
+  "stamp": "2026-12-17T08:25:24Z",
   "release": "bea22212",
   "next": ["2026-12-17T08:30:00Z", "2026-12-17T10:00:00Z"],
-  "note": "Every one of the 160 jobs now has its own last repair. Open the note from the person who wrote to you and answer a question about something that happened after the work. The seal opens on a little print of your repair.",
+  "note": "Spend twelve days on a small farm, then take your seat at a council interrupted by an onion.",
   "recent": "A slow room now waits for the traveller before opening the menu. After binding the book, choose Three roads for six visits with the trader and four in the school. Try the brass scales at the market or the basket line in Expeditions.",
-  "headline": "Ten lamps on the workshop pier",
+  "headline": "An onion at the council",
   "writing": [
     ["Story scenes", 120, 125, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons and 15 chapters of Three roads."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 234, 238, 264, "216 single evenings and 22 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 92, 94, 176, "85 books, including 9 shorter editions. 9 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 92, 96, 176, "86 books, including 9 shorter editions. 10 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 139, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T08:04:18Z", "bea22212", "Ten lamps on the workshop pier", "Every one of the 160 jobs now has its own last repair. Open the note from the person who wrote to you and answer a question about something that happened after the work. The seal opens on a little print of your repair.", 46, 1632, 1621],
     ["2026-12-17T07:57:29Z", "bea22212", "Eight letters in the traveller’s bag", "Learn Labib’s signs from both sides of the conversation. Siham remembers what happened in Camp and the road brings you back to a report you left in Oasis.", 45, 1632, 1621],
     ["2026-12-17T07:50:28Z", "bea22212", "Seven pots and a quiet mill", "In Farmland, hang the two halves of Samah’s family notes and find out who helped. In Marwan’s mill, move the red peg along the queue to see which witness could have seen what happened.", 45, 1629, 1621],
     ["2026-12-17T07:32:21Z", "bea22212", "A word in three pieces", "Set three brass blocks in order from the right to make the Arabic word for a pen. Take the watch at the harbour and hang three lamps on the launch. There are seven lights on the workshop counter now.", 45, 1627, 1621],
     ["2026-12-17T07:28:46Z", "bea22212", "Four seeds for twelve verdicts", "Siham gives you four melon seeds. Leave one beside each water dispute you want the court to hear again. At the Palace nine people have a say in where the next clerk should sit.", 45, 1627, 1621],
     ["2026-12-17T07:27:17Z", "bea22212", "Forty different corrections", "Put each pupil’s correction back on the right sheet. If you leave the desk, your place in the pile is safe. At the gate, take either side of a conversation that began back in the Oasis.", 45, 1625, 1621],
-    ["2026-12-17T07:16:39Z", "bea22212", "The year the river moved", "Plot a route for Shafi on one side of the river. Turn the map and guide Hanan on the other. At the farm a family joke about a donkey has left twenty-four days of jobs to divide between the cousins.", 45, 1623, 1621],
-    ["2026-12-17T07:13:01Z", "bea22212", "A scratch on the small wheel", "As you focus the lens, two scratches appear where the inspector thought there was one. At the school fountain, work out who gets the permit next. The third lamp is lit for the coupled wheels.", 45, 1621, 1621]
+    ["2026-12-17T07:16:39Z", "bea22212", "The year the river moved", "Plot a route for Shafi on one side of the river. Turn the map and guide Hanan on the other. At the farm a family joke about a donkey has left twenty-four days of jobs to divide between the cousins.", 45, 1623, 1621]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "batch": ["Headworks faults",160,160,16],

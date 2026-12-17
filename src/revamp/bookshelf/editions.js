@@ -200,4 +200,16 @@ export const editions = [
     false,
     () => import('./stories/gap.js'),
   ],
+  [
+    'SHE-5-06|Farmland|A small farm|مَزْرَعَةٌ صَغِيرَةٌ|Layth|Hay|One ordinary day a month. It’s the only news Father wants from the farm. Before the first letter can go out, Layth has to decide whether to mend the door his father could hear from the far side of the field.',
+    10892,
+    false,
+    () => import('./stories/footstep.js'),
+  ],
+  [
+    'CIR-10|Palace|The boy who did not laugh|الصَّبِيُّ الَّذِي لَمْ يَضْحَكْ|Abeer|Quiet|Someone has put an onion on the council table. The reader gets as far as its name. Six people tell you what was funny and the seventh wants the onion back.',
+    3514,
+    false,
+    () => import('./stories/onion.js'),
+  ],
 ];

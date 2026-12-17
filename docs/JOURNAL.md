@@ -4516,4 +4516,8 @@ Learn Labib’s signs from both sides of the conversation. Siham remembers what 
 
 Every one of the 160 jobs now has its own last repair. Open the note from the person who wrote to you and answer a question about something that happened after the work. The seal opens on a little print of your repair.
 
-Where the story stands, there are 7,490 reachable configurations, including jams. Shortest repairs run from four to fifteen moves and total 1,196 moves. All 160 were repaired for gold and all 160 notes read in one disposable Firefox save. The comparison checks distinct mechanisms even if the gauges are renamed and the buttons reordered. A clue in the crossing note initially failed “expected 'عَبَرَتِ امْرَأَةٌ' to contain 'اِمْرَأَةٌ'”. The clue now uses the same vowel marks as the line. The first reading filter mixed all faults with unread notes, producing “locator.tap: Timeout 9500ms exceeded”. The filters are now separate and a regression covers the full first page. The reading questions await teacher review.
+### 571. An onion at the council
+
+A small farm has twelve private days on the ground. The boy who did not laugh is the tenth reading circle. Both are complete draft editions. The ninth circle and the farm have played through in quiet Firefox. The tenth circle still awaits its own playthrough.
+
+Where the story stands, the local shelf has 86 books and 10 reading circles across 422 sittings with 201,324 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still bea22212. The draft totals are for the full shelf before removing repeated sentences. Language review and study time remain open.
