@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=8599e78d). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=8599e78d&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=0afabe4c). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=0afabe4c&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -73,6 +73,14 @@ Mum now has six evenings for each of the eight worlds. Choose **What the others 
 Choose **Expeditions**, then **Basket line**. Salma wants apples before honey. Find each parcel and aim for the high window. Try the hand crank first. The lost letter is worth a detour. [Cross the valley](expedition/basket-line.md).
 
 In **Town square**, find **Brass scales** in the market. Read the clue, choose the word for the packet and place weights on the other pan. Work out the change. If the pantry is bare, use the customer’s own stock. Return to that lane in the evening. [Work in the market](household/brass-scales.md).
+
+## A letter downstairs
+
+Finish one of the seven **District stories** in any world. After you bind the manuscript, look at the lamp downstairs at home or choose **By the lamp** in District stories. Open a drawer and look for a white envelope. Choose **Which words were yours** to see if you remember the exchange. Your first answer remains safe. Your reply will put a picture on Mum’s cloth. The last one brings tea for two.
+
+At the Palace, read **Smoke** in the small council room after helping Lina with both petitions. Look for the washing on the roof. When the clerk has put his papers away, go to Fatima’s bakery in the Oasis and look at the sign.
+
+At the Library, try **The interpreter’s notebook** in Grade 6 of **The long shelf**. Find out what Manal’s daughter writes on the third line. On the Coast, look for **The ship with no captain** in Evening stories. Who can speak for a deck full of people?
 
 ## Two paths in the same street
 
