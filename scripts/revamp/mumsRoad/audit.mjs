@@ -1,5 +1,6 @@
 // The route floor uses only Mum's shared narrative on one uninterrupted pass.
 // Ignore replies, choices, activities, translated text and writing exercises.
+import { invitation } from '../../../src/revamp/mumsRoad/invitation.js';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { stories } from '../../../src/revamp/mumsRoad/stories.js';
@@ -62,7 +63,23 @@ for (const s of stories) {
   const game = games[id];
   if (game) {
     add(id, ...game.ending);
-    if (game.kind === 'shelter') {
+    if (game.kind === 'shore') {
+      for (const row of [...game.places, ...game.listen, ...game.marks, ...game.voices])
+        add(id, ...row);
+      for (const [cue, goal, hint] of game.rounds) {
+        add(id, ...cue);
+        assert(game.listen[goal] && game.places[goal] && hint, id);
+      }
+      assert(new Set(game.rounds.map((r) => r[1])).size === 6 && game.voices.length === 3, id);
+    } else if (game.kind === 'opposite') {
+      for (const [cue, words, goal, reasons, why, hint, reply] of game.rounds) {
+        for (const row of [cue, ...words, ...reasons, reply]) add(id, ...row);
+        assert(
+          cue.every((s) => s.includes('…')) && goal > 0 && words[goal] && reasons[why] && hint,
+          id
+        );
+      }
+    } else if (game.kind === 'shelter') {
       for (const row of [...game.marks, ...game.search]) add(id, ...row);
       for (const [cue, start, goal, hint, reply, where] of game.rounds) {
         add(id, ...cue);
@@ -265,6 +282,7 @@ for (const s of stories) {
   narrative += read;
   writing += copy;
 }
+for (const row of [...invitation.parts.flat(), invitation.wait]) add('MUM-CST-4', ...row);
 assert.deepEqual(checkMechanical(texts), []);
 for (const [field, findings] of Object.entries(checkHarakat(texts)))
   assert.deepEqual(findings, [], field);

@@ -128,6 +128,54 @@ it('keeps one evening, lets you play its hand game and offers a private copy on 
   tap('Leave without keeping private work here');
   expect(onClose).toHaveBeenCalledOnce();
 });
+it('gives the reader a way to defer, asks for their own question and keeps no text', () => {
+  const entry = 'MUM-CST-4';
+  open({ entry });
+  const question = 'Mum, would you like to tell me about your first time by the sea?';
+  expect(document.querySelector('[data-telling]')).toBeNull();
+  tap('Leave the letter for later');
+  expect(read().state.records[entry]).toBeUndefined();
+  at('memory', entry);
+  const input = screen.getByLabelText('My question about the sea');
+  press(input, 'Mum, tell me.');
+  tap('Read it back');
+  expect(screen.getByRole('status').textContent).toContain('coast');
+  press(input, question);
+  tap('Read it back');
+  expect(screen.getByText(question)).toBeTruthy();
+  expect(document.querySelector('[data-telling]')).toBeNull();
+  tap('Change my question');
+  expect(screen.getByLabelText('My question about the sea').value).toBe(question);
+  tap('Read it back');
+  tap('Ask gently and give her time');
+  expect(document.querySelector('[data-telling]')).toBeTruthy();
+  expect(read().state.records[entry].answers).toEqual([]);
+  expect(localStorage.getItem(key)).not.toContain(question);
+  cleanup();
+  open({ entry });
+  expect(document.querySelector('[data-telling]')).toBeTruthy();
+  for (let i = 0; i < 12; i++) {
+    at('say', 0);
+    if (i === 11) expect(screen.getByText('In the kitchen')).toBeTruthy();
+    at('turn', i);
+  }
+  expect(localStorage.getItem(key)).not.toContain(question);
+});
+it('lets a reader compose the question from Arabic, undo a phrase and accept', () => {
+  const entry = 'MUM-CST-4';
+  open({ entry });
+  tap('Build with Arabic phrases');
+  at('kind-word', '0-1');
+  at('kind-word', '1-2');
+  tap('Undo part');
+  at('kind-word', '1-0');
+  at('kind-word', '2-0');
+  at('kind-word', '3-2');
+  tap('Read it back');
+  tap('Ask gently and give her time');
+  expect(document.querySelector('[data-telling]')).toBeTruthy();
+  expect(read().state.records[entry].answers).toEqual([]);
+});
 it.each(Object.keys(games))(
   'replays %s at the table with a second activity and no save changes',
   (id) => {
@@ -140,7 +188,7 @@ it.each(Object.keys(games))(
     };
     localStorage.setItem(key, JSON.stringify(state));
     open({ entry: id });
-    if (['thread', 'count', 'calls', 'loom', 'trace'].includes(game.kind))
+    if (['thread', 'count', 'calls', 'loom', 'trace', 'shore'].includes(game.kind))
       vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockImplementation(() => null);
     tap(game.title);
     const sequence = rehearsal(game);
@@ -169,6 +217,11 @@ it.each(Object.keys(games))(
         tap('Undo edit');
         expect(screen.getByText('Day 5 · Blue · Knot')).toBeTruthy();
         expect(screen.getByRole('button', { name: 'Undo edit' }).disabled).toBe(true);
+      }
+      if (game.kind === 'shore') {
+        at('shore-mark', 1);
+        at('shore-mark', 0);
+        expect(screen.getByText('When the tide goes out · 2 of 2')).toBeTruthy();
       }
       tap('Play again');
       for (const [k, v] of sequence) at(k, v);

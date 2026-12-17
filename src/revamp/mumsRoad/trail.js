@@ -1,5 +1,36 @@
 // One line per region story. Moment numbers match the numbers at Mum's table.
 export const trail = {
+  'MUM-CST-1': [
+    [6, 'فَاضِلٌ', 'Fāḍilun', 'Fadil', 'The man who writes down who comes and goes.'],
+    [1, 'الْبَحْرَ', 'al-baḥra', 'the sea', 'What Mum had never seen.'],
+    [12, 'أَفْزَعَنِي', 'afzaʿanī', 'it frightened me', 'She takes the sound home.'],
+  ],
+  'MUM-CST-2': [
+    [2, 'لُبَابَةُ', 'Lubābatu', 'Lubaba', 'The owner of the window.'],
+    [9, 'الرَّصِيفِ', 'ar-raṣīfi', 'the quay', 'Where the food is going.'],
+    [4, 'غَاضِبَةٌ', 'ghāḍibatun', 'angry', 'The cook, before she gives them bread.'],
+  ],
+  'MUM-CST-3': [
+    [7, 'سَكِينَةُ', 'Sakīnatu', 'Sakina', 'She can show you every house.'],
+    [6, 'الْمَطْبَخِ', 'al-maṭbakhi', 'the kitchen', 'A room to leave for another time.'],
+    [5, 'أُفَكِّرُ', 'ufakkiru', 'I’m wondering', 'Where will she put her bread?'],
+  ],
+  'MUM-CST-4': [
+    [6, 'سَكِينَةَ', 'Sakīnata', 'Sakina', 'The open hand.'],
+    [2, 'السُّوقِ', 'as-sūqi', 'the market', 'What you see from the high window.'],
+    [5, 'مَخَافَةَ', 'makhāfata', 'for fear', 'The way she holds the letter.'],
+  ],
+  'MUM-CST-5': [
+    [3, 'لُبَابَةَ', 'Lubābata', 'Lubaba', 'Mum says goodbye at the window.'],
+    [1, 'الرَّصِيفِ', 'ar-raṣīfi', 'the quay', 'It takes a long time to walk along on this day.'],
+    [9, 'عَجِبْتُ', 'ʿajibtu', 'I was surprised', 'Other people remember more words.'],
+  ],
+  'MUM-CST-6': [
+    [3, 'سَكِينَةُ', 'Sakīnatu', 'Sakina', 'The friend who has an answer to everything.'],
+    [8, 'الطَّاحُونَةِ', 'aṭ-ṭāḥūnati', 'the mill', 'Someone starts shouting again.'],
+    [9, 'اشْتَقْتُ', 'ishtaqtu', 'I missed', 'Why she wants the salt.'],
+  ],
+
   'MUM-MTN-1': [
     [5, 'خَدِيجَةَ', 'Khadījata', 'Khadija', 'A neighbour in a dream has a big request.'],
     [1, 'الْجَبَلِ', 'al-jabal', 'the mountain', 'Mum turns out the lamp.'],

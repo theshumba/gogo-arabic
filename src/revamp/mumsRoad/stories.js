@@ -34,6 +34,12 @@ import mtn3 from './stories/mtn-3.js';
 import mtn4 from './stories/mtn-4.js';
 import mtn5 from './stories/mtn-5.js';
 import mtn6 from './stories/mtn-6.js';
+import cst1 from './stories/cst-1.js';
+import cst2 from './stories/cst-2.js';
+import cst3 from './stories/cst-3.js';
+import cst4 from './stories/cst-4.js';
+import cst5 from './stories/cst-5.js';
+import cst6 from './stories/cst-6.js';
 export const stories = [
   oas1,
   oas2,
@@ -71,5 +77,11 @@ export const stories = [
   mtn4,
   mtn5,
   mtn6,
+  cst1,
+  cst2,
+  cst3,
+  cst4,
+  cst5,
+  cst6,
 ];
 export const catalogue = new Map(stories.map((w) => [w.id, w]));

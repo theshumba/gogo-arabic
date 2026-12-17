@@ -2,6 +2,8 @@ import { useEffect, useMemo, useRef, useState, useLayoutEffect } from 'react';
 import { useNavKeys } from '../shell/keys.js';
 import { useMenuPad } from '../vault/deckInput.js';
 import { stories, catalogue } from './stories.js';
+import { Invite } from './Invite.jsx';
+import { letter } from './invitation.js';
 import { Table } from './Table.jsx';
 import { Action } from './Line.jsx';
 import { TableGame } from './TableGame.jsx';
@@ -85,11 +87,13 @@ function Shelf({ s, back, open, only }) {
                 <strong>{story.title}</strong>
                 <span>
                   {destinations[where(story.id)]} ·{' '}
-                  {heard(r)
-                    ? 'On the shelf'
-                    : r.answers.length
-                      ? 'Continue · ' + r.answers.length + ' of 12'
-                      : 'Begin'}
+                  {story.id === letter && !s.records[letter]
+                    ? 'Ask about the sea'
+                    : heard(r)
+                      ? 'On the shelf'
+                      : r.answers.length
+                        ? 'Continue · ' + r.answers.length + ' of 12'
+                        : 'Begin'}
                 </span>
               </Action>
             );
@@ -127,7 +131,13 @@ function Kitchen({ entry, onClose, onSection, opening }) {
   const next = nextStory(s);
   const expanded = wide ?? atStart(place, r);
   const privatePages = stories.filter((w) => notes[w.id]?.trim() || drawings[w.id]?.length);
-  const page = confirm ? 'confirm' : id + '-' + place + '-' + r.at;
+  const waiting = id === letter && !s.records[id];
+  const page =
+    waiting && place === 1 && !confirm
+      ? 'invitation'
+      : confirm
+        ? 'confirm'
+        : id + '-' + place + '-' + r.at;
   function dispatch(op, value) {
     const newState = change(hand.current, op, value);
     if (newState === hand.current) return;
@@ -290,7 +300,13 @@ function Kitchen({ entry, onClose, onSection, opening }) {
                 ) : (
                   <>
                     <h3>{story.title}</h3>
-                    {place === 1 ? (
+                    {waiting && place === 1 ? (
+                      <Invite
+                        {...{ help, explain }}
+                        enter={() => dispatch('invite')}
+                        back={() => visit(0)}
+                      />
+                    ) : place === 1 ? (
                       r.at === 12 ? (
                         <After
                           {...props}

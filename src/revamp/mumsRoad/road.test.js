@@ -108,6 +108,10 @@ it('replays all twelve turns in every available memory and preserves the other n
   for (const [done, story] of stories.entries()) {
     s = change(s, 'open', story.id);
     expect(sitting(s).answers).toEqual([]);
+    if (story.id === 'MUM-CST-4') {
+      expect(change(s, 'answer', 0)).toBe(s);
+      s = change(s, 'invite');
+    }
     let n = 0;
     for (let i = 0; i < 12; i++) {
       s = change(s, 'answer', i % 3);

@@ -2,7 +2,7 @@ import { games } from './games.js';
 import { useState, useLayoutEffect, useRef } from 'react';
 import { Arabic, Action, Pair, Passage } from './Line.jsx';
 import { script, reply, comparison, route, tiles, plainWords } from './script.js';
-import { indexWords, heard, written } from './road.js';
+import { indexWords, heard, written, speaker } from './road.js';
 
 export function FormQuestion({ option, choose, cancel, line = false }) {
   const [typing, type] = useState(false),
@@ -154,7 +154,7 @@ function Exchange({ r, story, dispatch, help, passed, answer, write }) {
         <section className="mr-inset" data-reply={answer}>
           <small>My words</small>
           <Pair row={choice} help={help} />
-          <strong>Mum</strong>
+          <strong>{speaker(story, at)}</strong>
           <Pair row={choice.slice(2)} help={help} />
         </section>
       )}

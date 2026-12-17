@@ -208,7 +208,13 @@ try {
           await p.locator('.mr-mill[aria-label*="Wheel turns 1 of 3"]').waitFor();
           await shot('mill-call');
           sequence.splice(0, 5);
-        } else if (game.kind === 'thread') {
+        } else if (game.kind === 'shore') {
+          await millTap(151, 147);
+          await p.locator('canvas[data-hear="3"]').waitFor();
+          await shot('shore-pebbles');
+          await choose('send', 0);
+          sequence.splice(0, 2);
+        } else if (game.kind === 'thread' && w.id === 'MUM-MKT-6') {
           const cloth = p.locator('.mr-cloth');
           await cloth.scrollIntoViewIfNeeded();
           await tick();
@@ -244,6 +250,18 @@ try {
           sequence.splice(0, 5);
         }
         for (const [k, v] of sequence) await choose(k, v);
+        if (game.kind === 'shore') {
+          await p.setViewportSize(small);
+          await millTap(47, 128);
+          await p.locator('canvas[data-hear="6"]').waitFor();
+          await shot('shore-ear');
+          await millTap(112, 135);
+          await p.locator('canvas[data-hear="7"]').waitFor();
+          await p.getByText('When the tide goes out · 2 of 2').waitFor();
+          await shot('shore-moon');
+          await choose('shore-mark', 0);
+          await p.locator('canvas[data-hear="6"]').waitFor();
+        }
         if (game.kind === 'trace') {
           await choose('plank-word', 1);
           await p.locator('canvas[data-plank="1"]').waitFor();
@@ -393,6 +411,24 @@ try {
       }[group];
     await tap(world);
     await choose('memory', w.id);
+    if (w.id === 'MUM-CST-4') {
+      await p.setViewportSize(small);
+      await shot('coast-invite');
+      const question = 'Mum, could I ask you about the sea?';
+      await p.getByLabel('My question about the sea').fill(question);
+      await choose('review-question');
+      await p.locator('[data-question]').waitFor();
+      await tap('Change my question');
+      await choose('kind-mode');
+      for (const part of ['0-2', '1-0', '2-1', '3-0']) await choose('kind-word', part);
+      await choose('review-question');
+      await shot('coast-private');
+      await choose('offer');
+      await p.locator('[data-telling]').waitFor();
+      assert(!JSON.stringify(await get(key)).includes(question));
+      assert.equal((await record()).answers.length, 0);
+      await p.setViewportSize(desktop);
+    }
     for (let i = 0; i < 12; i++) {
       await choose('say', (i + 1) % 2);
       await choose('turn', i);

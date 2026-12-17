@@ -2,7 +2,18 @@
 export function rehearsal(game) {
   const list = [];
   const send = () => list.push(['send', 0]);
-  if (game.kind === 'shelter') {
+  if (game.kind === 'shore') {
+    for (const [, goal] of game.rounds) {
+      list.push(['listen', goal]);
+      send();
+    }
+  } else if (game.kind === 'opposite') {
+    for (const [, , goal, , why] of game.rounds) {
+      list.push(['contrary', goal], ['because', why]);
+      send();
+      list.push(['pass', 0]);
+    }
+  } else if (game.kind === 'shelter') {
     for (const [, start, goal, , , where] of game.rounds) {
       if (where != null) list.push(['search-place', where]);
       for (let i = 0; i < 3; i++) {

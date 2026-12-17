@@ -92,6 +92,21 @@ The snowbound shelter, the two friends’ walls and the register draw on 07-Moun
 
 On the plank, follow the blue dot or take each shape in turn using its button. Find the shape that joins the next letter. Mum’s first word can be read back beside the other one. These are two original drawings to trace. The board provides a model and a comparison, with no handwriting recognition or penalty for using the buttons.
 
+## Coast
+
+| Source | Moment | Second activity | Reading | Copy |
+| --- | --- | --- | ---: | ---: |
+| MUM-CST-1 | I thought it would be quieter | Locate six sounds by their written descriptions, then look for two carvings at low tide | 640 | 51 |
+| MUM-CST-2 | How to befriend somebody who is cross | Give the cook a useful opinion even when the bread is good | 640 | 55 |
+| MUM-CST-3 | The cloth | Stitch the last breakfast routes through the town before dividing the cloth | 641 | 52 |
+| MUM-CST-4 | The letter | Make four short lines about looking after Mum | 660 | 52 |
+| MUM-CST-5 | What we said on the quay | Keep what was said apart from what was thought | 651 | 49 |
+| MUM-CST-6 | Nobody to argue with | Disagree with Mum and back it up with a reason | 653 | 49 |
+
+The shore uses the two marks and the passage through the rock in 08-Coast. Choose a sound on the picture or use its matching word below. When the tide recedes, each of the two sides of the passage accepts taps all around its carving. Words and descriptions carry the voices.
+
+Before the fourth evening, ask about the sea in your own words in Arabic or English, or compose a question from Arabic phrases. The word check recognises a topic. You decide for yourself whether your invitation leaves her room to say no. Read it back with the offer to wait, change it, ask or leave the letter for another time. Only asking opens the evening. This creates an ordinary entry with zero answers, so on a return visit Mum is ready to tell it. No text of the question is kept. Her last reply is followed by an action in the kitchen. Her answer belongs beside Fadil’s line if the player later chooses to take it there.
+
 The writing brief comes from the local RETURN files, particularly 01-Continuity, 02-Oasis, 10-After-the-manuscript, 11-List-1-story and the MUM section in 11-Time-evidence. This is original prose. The well girl is understood here to be Sakina. The two girls first speak at the Library. Mum draws her flour sack and retraces the embroidered wheat, which outlasts the faint outline. The gate account stands alongside a future recollection from Jaddah. The camel’s kneeling, Sakina’s report and Rashid’s denial remain separate.
 
 The counts above are Arabic words. The read count uses only the uninterrupted common narrative. It excludes questions, replies, alternate routes, duplicate sentences, exercises, English and interface text. The six notebook lines give the copy count. The activities are optional. There is no timing, proficiency or completion credit for rereading. No voice recordings were created.

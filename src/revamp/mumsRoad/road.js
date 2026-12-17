@@ -1,3 +1,4 @@
+import { letter } from './invitation.js';
 import { ids, isMumsRoad, key, places, whole } from './archive.js';
 export const destinations = [
   'Oasis',
@@ -48,6 +49,7 @@ export function change(s, op, value) {
     { at, answers } = r;
   const keep = (edit) => ({ ...s, records: { ...s.records, [id]: { ...r, ...edit } } });
   if (op === 'open' && ids.includes(value) && value !== s.active) return { ...s, active: value };
+  if (id === letter && !s.records[id]) return op === 'invite' ? keep({}) : s;
   if (op === 'answer' && at < 12 && [0, 1, 2].includes(value) && answers[at] !== value) {
     const replies = answers.slice();
     replies[at] = value;
@@ -86,13 +88,15 @@ export function save(s, storage) {
     return false;
   }
 }
+export const speaker = (story, at) => (story.id === letter && at === 11 ? 'In the kitchen' : 'Mum');
 export function copyText(story, r, note) {
   const lines = [story.title, destinations[where(story.id)]];
   for (let j = 0; j < r.answers.length; j++) {
     const [title, ar, en, a, b, slip] = story.body[j],
       chosen = [a, b][r.answers[j]];
     lines.push('', title, ar, en);
-    if (chosen) lines.push('', 'My turn', chosen[0], chosen[1], 'Mum', chosen[2], chosen[3]);
+    if (chosen)
+      lines.push('', 'My turn', chosen[0], chosen[1], speaker(story, j), chosen[2], chosen[3]);
     if (slip && written(r, Math.floor(j / 2))) lines.push('', 'In my notebook', ...slip);
   }
   if (note?.trim()) lines.push('', 'My own words', note.trim());

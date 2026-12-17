@@ -4260,4 +4260,10 @@ The jasmine had reached the bakery window thanks to Salwa. The first blossom wen
 
 A rainy day is missing from a set of accounts. Farah wants the pupils to find the date and say what happened from another day’s point of view. Tasnim’s mother has taken every page of a dictionary away with her. The children make another one. An eye and a spring share a word and a drop of ink can send it to the wrong shelf.
 
-Where the story stands, the Library has two more serials. The nine serials run for twenty-four nights each in shorter editions with a long first night. The 216 separate evenings remain available. All new Arabic awaits review.
+### 520. Mum reads for herself
+
+The pier changes colour six times. There is a sign on either side of the stone arch and enough room around each mark to find it by touch. The sea is quieter for someone using the words in place of the sounds, but every clue is there.
+
+Before Mum reads a whole letter unaided, the player has to think how to ask her a question with room for her to decline. The invitation can be written in Arabic or English or made from short phrases. Only the answer counts are saved. Another evening distinguishes what Mum said on the quay from what she thought.
+
+Where the story stands, Mum has 42 evenings and 27,667 words of draft Arabic on this Mac. The Palace is the last stop on her road. The current public game is daf5cec4.
