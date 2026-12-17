@@ -6,6 +6,7 @@ import { restoreLog } from '../reading/storage.js';
 import { restore as readKnots } from '../thread/journal.js';
 import { isRoads } from '../threeRoads/archive.js';
 import { isEpisodes } from '../episodes/archive.js';
+import { isBalcony } from '../study/paths/archive.js';
 import { isHands } from '../hands/archive.js';
 import { isMumsRoad } from '../mumsRoad/archive.js';
 import { isInquiry } from '../inquiry/progress.js';
@@ -35,6 +36,7 @@ export const portable = [
   'writers-v1',
   'inquiry-v1',
   'hands-v1',
+  'balcony-v1',
   'episodes-v1',
   'three-roads-v1',
   'mums-road-v1',
@@ -121,6 +123,7 @@ function checkField(key, value) {
   if (key === 'evenings-v1') valid(value.length <= 512 * 1024 && isEvenings(data));
   if (key === 'three-roads-v1') valid(value.length <= 16 * 1024 && isRoads(data));
   if (key === 'episodes-v1') valid(value.length <= 8192 && isEpisodes(data));
+  if (key === 'balcony-v1') valid(value.length <= 4096 && isBalcony(data));
   if (key === 'hands-v1') valid(value.length <= 4096 && isHands(data));
   if (key === 'mums-road-v1') valid(value.length <= 16 * 1024 && isMumsRoad(data));
   if (key === 'inquiry-v1') valid(value.length <= 128 * 1024 && isInquiry(data));

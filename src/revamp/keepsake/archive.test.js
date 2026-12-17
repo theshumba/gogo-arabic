@@ -410,11 +410,46 @@ it('carries the two places at Mum’s table and leaves unpublished writing out',
   for (const bad of [
     { ...data, active: 'MUM-OAS-7' },
     { ...data, hand: 1 },
-    ...[{ at: 3 }, { written: 2 }, { answers: [0, 3] }, { note: 'private words' }].map(
-      (patch) => ({ ...data, records: { [id]: { ...record, ...patch } } })
-    ),
+    ...[{ at: 3 }, { written: 2 }, { answers: [0, 3] }, { note: 'private words' }].map((patch) => ({
+      ...data,
+      records: { [id]: { ...record, ...patch } },
+    })),
   ]) {
     storage.setItem(k, JSON.stringify(bad));
     expect(() => snapshot(o, storage)).toThrow();
   }
+});
+it('brings both balcony bookmarks and sealed letters along without written drafts', async () => {
+  const { o, storage, f } = fixture(),
+    k = key('balcony-v1'),
+    before = snapshot(o, storage);
+  const rows = Object.fromEntries(Array.from({ length: 7 }, (_, i) => [i, [4, 1, 2]]));
+  const good = {
+    v: 1,
+    lane: 1,
+    at: [5, 2],
+    inside: true,
+    rows: { ...rows, 58: [2, 2, 0] },
+    mail: { 0: 0 },
+  };
+  storage.setItem(k, JSON.stringify(good));
+  const save = await decode(await encode(snapshot(o, storage)));
+  restore(before, save, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(save, before, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(good);
+  for (const bad of [
+    { at: [3, 56] },
+    { rows: { 112: [4, 0, 0] } },
+    { mail: { 8: 1 } },
+    { rows: { 0: [4, 0, 0] } },
+    { rows: { ...rows, 58: [2, 7, 0] } },
+    { draft: 'mine' },
+  ]) {
+    storage.setItem(k, JSON.stringify({ ...good, ...bad }));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+  storage.setItem(k, JSON.stringify(good));
+  wipeSave(vi.fn(), storage);
+  expect(f.has(k)).toBe(false);
 });

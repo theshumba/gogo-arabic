@@ -4652,4 +4652,10 @@ At Camp, turn a day into a strip of weaving. Sit at the fire and choose a story 
 
 Seven new Camp visits include a missing herd mark, a changing message and a chart drawn from spoken directions in print. Their 77 replies and 43 written turns include four possible stories for the fire. The muted run covered twenty routes. The only material in the new balcony so far is draft writing for Oasis and Library.
 
-Where the story stands, 35 of the 56 district scenes have their own playable stories. The first writing list has 162 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.
+### 595. Two ways to reach the window
+
+Every district and master has an illustrated delivery, two accounts of a different problem, three possible reports and a follow-up question about the evidence. Every town ends with a choice of what to send ahead. The two routes can earn all sixteen seals on one save. A different choice on the same letter never counts as another piece of practice.
+
+There are 32 possible replies and a private bookmark on each road. The keepsake admits only small numbers and flags for progress. Visiting a lesson cannot open a world. Returning to a street requires an earned crossing. All six route checks and 15 keepsake checks passed.
+
+Where the story stands, the new words and game rules are here. The player still needs the buttons to walk the balcony. There are 1,683 draft adaptations on this Mac, with 1,663 on the public game at c0fd1439.
