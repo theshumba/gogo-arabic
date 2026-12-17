@@ -4168,4 +4168,8 @@ The eighteen evenings have 11,993 words of common narrative and 894 words to cop
 
 At the rope shop, step sideways until you can see what Faraj saw behind the scales. Cut the paper strip to separate the two pictures. Choose what Maryam takes home.
 
-Where the story stands, The rope that broke has 1,311 draft reading words and 217 to reconstruct across two sittings. Look at the rope in the keeper’s yard in Farmland to see which ending you kept.
+### 502. The fourth stamp
+
+Move a striped awning to bring back the shadow on a sundial. Then angle Saturday’s register until the missing stamp appears. The stamp tells you about the book. Ask who actually saw the ten workers.
+
+Where the story stands, A sundial in the shade has 1,247 draft reading words and 215 to reconstruct. Both ways of reopening the bindery leave something by the sundial at the Observatory in the Library. The usual weather reports are still there.

@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-08': [
+    {
+      title: 'Sun on the dial',
+      clue: both(
+        'لِلطَّرَفِ الْقَصِيرِ حَلَقَاتٌ خَاصَّةٌ بِهِ.',
+        'The short end has its own set of rings.'
+      ),
+      action: 'Make the shadow visible while keeping all four benches covered.',
+      moves: ['Full roof', 'Roll past pillar', 'Stop at pillar'],
+      captions: [
+        'The four stacks of paper sit in shade. So does the whole dial. No line of shadow marks the hour.',
+        'Two stacks remain covered. Two are sunlit. The upright casts a shadow across the dial.',
+        'The cloth ends at the pillar. All four stacks are in shade. A narrow shadow cuts across the sunlit dial.',
+      ],
+      start: 0,
+      answer: 2,
+      retry:
+        'The last pillar stands between the fourth bench and the dial. What happens if you only move the short piece?',
+      found: both(
+        'بَقِيَ الْوَرَقُ فِي الظِّلِّ وَعَادَ ضَوْءُ الشَّمْسِ إِلَى الْمِزْوَلَةِ.',
+        'The paper stayed in shade and sunshine returned to the dial.'
+      ),
+    },
+    {
+      title: 'An empty inkpot',
+      clue: both(
+        'لِلْكَأْسِ عُرْوَةٌ عَنِ الْيَمِينِ وَقَاعُهَا نَاقِصٌ.',
+        'The cup has a handle on the right and a piece missing from the base.'
+      ),
+      action: 'Turn the page towards the light until you can see the fourth stamp.',
+      moves: ['By the gap', 'Under the window', 'Shutters closed'],
+      captions: [
+        'Light falls across the paper from one side. A shallow cup mark appears after the boat. Its handle is on the right, with a gap in the base below it.',
+        'Light falls from above. Mint, key, boat. The book has space for ten names in each of four groups.',
+        'Dark bars fall across the book. There are traces of blue ink in three places.',
+      ],
+      start: 1,
+      answer: 0,
+      retry: 'Let the edge of the impression cast a shadow. Look for light coming from one side.',
+      found: both(
+        'مَسَّ الْخَاتَمُ الْوَرَقَةَ. فَمَنْ رَأَى الْعَشَرَةَ مَعًا؟',
+        'The stamp touched the page. Who saw all ten people together?'
+      ),
+    },
+  ],
   'HRG-07': [
     {
       title: 'A sliver of yellow',

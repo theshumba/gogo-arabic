@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'observatory-court|sundial',
+    [
+      'HRG-08',
+      'A striped scrap of canvas marks a place in the new notebook. The boy who wrote down the times has pressed a cup into the last page with no ink at all.',
+      'One flag after another goes up in the bindery window. The fourth has a cup missing the very tip of its base. From here the handle looks impossibly small.',
+      'At the Observatory in the Library, look at the sundial.',
+    ],
+  ],
+  [
     'keepers-yard|rope',
     [
       'HRG-07',

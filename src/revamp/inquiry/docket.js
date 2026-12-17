@@ -59,6 +59,13 @@ export const docket = [
     'One cow, two ropes. Why did everyone think the blue parcel was the right one?',
     () => import('./matters/HRG-07.js'),
   ],
+  [
+    'HRG-08',
+    'Palace',
+    'A sundial in the shade',
+    'The bindery stops when the sun disappears. Where did ten of its workers go?',
+    () => import('./matters/HRG-08.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

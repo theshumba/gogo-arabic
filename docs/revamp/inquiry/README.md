@@ -79,3 +79,7 @@ The horse that was described has 1,281 words of draft reading and 212 to reconst
 ## A word in the fold
 
 The rope that broke has 1,311 draft reading words and 217 to reconstruct across two sittings. Look at the rope in the keeper’s yard in Farmland to see which ending you kept.
+
+## The fourth stamp
+
+A sundial in the shade has 1,247 draft reading words and 215 to reconstruct. Both ways of reopening the bindery leave something by the sundial at the Observatory in the Library. The usual weather reports are still there.
