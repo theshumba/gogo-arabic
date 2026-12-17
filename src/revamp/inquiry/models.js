@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-09': [
+    {
+      title: 'Two brown boxes',
+      clue: both(
+        'مَا ظَنَّهُ خَلَفٌ بَكَرَةً ثَالِثَةً كَانَ عُقْدَةً فِي حَبْلٍ.',
+        'What Khalaf thought was a third reel was a knot in a cord.'
+      ),
+      action: 'Find the box where Khalaf put the letter.',
+      moves: ['First door', 'By the oven', 'End of the lane'],
+      captions: [
+        'Two reels of blue thread and a blue knot hang over the door. The scissors on the brown box are closed.',
+        'Two loaves hang above a hot oven. There is no box here.',
+        'Three reels of blue thread hang above the door. The scissors on the brown box are open.',
+      ],
+      start: 2,
+      answer: 0,
+      retry:
+        'Khalaf was saying “two loaves and two reels” all the way down the lane. How many real reels can you see?',
+      found: both(
+        'وَضَعَ خَلَفٌ الرِّسَالَةَ فِي صُنْدُوقِ أَسْمَاءَ عِنْدَ الْبَابِ الْأَوَّلِ.',
+        'Khalaf put the letter in Asma’s box at the first door.'
+      ),
+    },
+    {
+      title: 'Six flowers',
+      clue: both(
+        'فِي طَرَفِ الْخَيْطِ عُقْدَةٌ صَغِيرَةٌ عِنْدَ أَوَّلِ زَهْرَةٍ.',
+        'There is a little knot in the end of the thread by the first flower.'
+      ),
+      action: 'Try a thread on the sample. Lift the whole band away for washing.',
+      moves: ['Between flowers', 'Under the band', 'At the last stem'],
+      captions: [
+        'The long blue thread draws the six flowers together. The cotton stays attached.',
+        'The yellow thread slips out of its six holes. The flowers lift away together, leaving plain cotton.',
+        'The green stem draws straight under the last flower. The thread under all six is still in place.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'Look for long stitches running in and out of the dress, underneath the flowers.',
+      found: both(
+        'اِنْفَصَلَ الشَّرِيطُ عَنِ الثَّوْبِ وَبَقِيَتِ الْأَزْهَارُ السِّتَّةُ فِي مَكَانِهَا.',
+        'The band came away from the dress and all six flowers stayed in place.'
+      ),
+    },
+  ],
   'HRG-08': [
     {
       title: 'Sun on the dial',

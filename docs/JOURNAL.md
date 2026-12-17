@@ -4200,4 +4200,8 @@ Across the twenty-four kitchen stories there are 15,957 shared narrative words a
 
 The diary of a man who hated weather gives Nabil eight days at the station. Compare his first impressions with his notes. On Tuesday, the vowel marks matter.
 
-Where the story stands, the local shelf holds 74 books and two circles across 266 sittings. The new diary has 1,179 words of draft Arabic and counts as a short edition.
+### 508. A thread you can pull
+
+Khalaf remembered the number of loaves and forgot how many reels to look for above the door. Find his letter, then lift the flowers from Naima’s dress without undoing her grandmother’s work.
+
+Where the story stands, The dress nobody will wear has 1,286 words of draft Arabic to read and 220 to reconstruct. The pattern board at the Weavers court in Camp shows how the school used the cotton. Both outcomes keep the embroidered band with Naima.

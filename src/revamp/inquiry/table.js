@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'weavers-court|pattern board',
+    [
+      'HRG-09',
+      'Pinned beside the drawing of Naima’s band is a pattern for a cotton bag. Someone has made a miniature one. Three tiny books peep out of the top.',
+      'Someone has cut twelve paper windows in the picture of the book covers. A different flower peeps out of every one. The stems are all in Grandmother’s green.',
+      'At the Weavers court in Camp, look at the pattern board.',
+    ],
+  ],
+  [
     'observatory-court|sundial',
     [
       'HRG-08',

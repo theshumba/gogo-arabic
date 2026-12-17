@@ -83,3 +83,7 @@ The rope that broke has 1,311 draft reading words and 217 to reconstruct across 
 ## The fourth stamp
 
 A sundial in the shade has 1,247 draft reading words and 215 to reconstruct. Both ways of reopening the bindery leave something by the sundial at the Observatory in the Library. The usual weather reports are still there.
+
+## A thread you can pull
+
+The dress nobody will wear has 1,286 words of draft Arabic to read and 220 to reconstruct. The pattern board at the Weavers court in Camp shows how the school used the cotton. Both outcomes keep the embroidered band with Naima.

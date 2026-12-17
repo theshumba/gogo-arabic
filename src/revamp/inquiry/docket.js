@@ -66,6 +66,13 @@ export const docket = [
     'The bindery stops when the sun disappears. Where did ten of its workers go?',
     () => import('./matters/HRG-08.js'),
   ],
+  [
+    'HRG-09',
+    'Palace',
+    'The dress nobody will wear',
+    'A letter went missing between two sewing rooms. Naima has plans for the white cotton.',
+    () => import('./matters/HRG-09.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

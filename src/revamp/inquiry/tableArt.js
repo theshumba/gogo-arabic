@@ -3,6 +3,7 @@ import { paintPromise } from './handshake.js';
 import { paintCart } from './cart.js';
 import { paintCord } from './cord.js';
 import { paintDial } from './dial.js';
+import { paintHem } from './hem.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -272,6 +273,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'HRG-06') return paintCart(plot, part, position, take);
   if (id === 'HRG-07') return paintCord(plot, part, position, take);
   if (id === 'HRG-08') return paintDial(plot, part, position, take);
+  if (id === 'HRG-09') return paintHem(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));
