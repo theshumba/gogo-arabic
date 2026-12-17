@@ -22,6 +22,8 @@ import {
   BARTER,
   RIVER,
   STABLE,
+  HARVEST,
+  MILL,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -82,6 +84,8 @@ const titles = {
   [BARTER]: 'The night market',
   [RIVER]: 'The year the river moved',
   [STABLE]: 'The donkey who inherited a farm',
+  [HARVEST]: 'Seven bad harvests',
+  [MILL]: "The miller's silence",
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',

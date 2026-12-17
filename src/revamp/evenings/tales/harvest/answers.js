@@ -1,0 +1,24 @@
+export const answers = `1|مَاذَا ظَنَّ سَامِي فِي أَوَّلِ الْأَمْرِ؟|What did Sami assume at first?|أَنَّ الْوَرَقَةَ تَحْمِلُ الثَّمَنَ|The slip gave the price|أَنَّ الْوَرَقَةَ لِأَبِيهِ|The slip was his father’s|He found it behind a pot.
+2|لِمَاذَا طَوَى الْأَبُ الْكِيسَيْنِ؟|Why did Father fold both sacks?|لَمْ يَكُنْ هُنَاكَ قَمْحٌ لِلْبَيْعِ|There was no wheat to sell|كَانَ الْمَقْعَدُ مُبْتَلًّا|The seat was wet|A little grain for sowing.
+3|بِمَاذَا أَخْبَرَهَا الْمِسْمَارُ؟|What did the nail tell her?|أَنَّ أَبَاهَا تَذَكَّرَ مَقْعَدَهَا|Father had remembered her seat|أَنَّ الْبَيْعَ لَمْ يَتِمَّ|The sale had failed|The gift in the basket.
+4|كَيْفَ صَارَتِ السَّلَّةُ عَرَبَةً؟|How did the basket become a cart?|حَمَلَتِ الْبِضَاعَةَ|It carried the goods|صَارَ لَهَا مَقْعَدٌ|It acquired a seat|A visit to each house.
+5|مَا مَعْنَى تَحِيَّةِ السُّنْبُلَةِ الْأَخِيرَةِ؟|What did the last ear’s greeting mean?|أَنَّهَا اِنْحَنَتْ|It had bent over|أَنَّهَا نَمَتْ|It had grown|Fawwaz imitated it.
+6|مَا سَبَبُ تَأَخُّرِ سَمَاحَ فِي النُّهُوضِ؟|Why did Samah get up late?|اِنْتَقَلَتِ الرَّحَى|The mill had moved|تَوَقَّفَتْ أُمُّهَا عَنِ الطَّحْنِ|Mother had stopped grinding|The familiar sound.
+7|لِمَاذَا اِسْتَعْمَلَتَا الْمِغْرَفَةَ نَفْسَهَا؟|Why use the same scoop?|لِيَتَسَاوَى الْمِقْدَارُ|To keep the measure equal|لِتَدْفَعَ نُورَةُ أَقَلَّ|So Nura paid less|Not one extra grain.
+8|لِمَاذَا سَبَقَهَا فَوَّازٌ فِي الْعَدِّ؟|Why did Fawwaz finish counting first?|لِقِلَّةِ الْخِيَارِ|There were few cucumbers|لِقِلَّةِ الْجِرَارِ|There were few jars|One row of jars.
+9|مَاذَا فَهِمَتِ الْأُمُّ حِينَ رَأَتِ اللَّوْحَ؟|What did Mother realise on seeing the board?|أَنَّهُمْ تَرَكُوا الدُّكَّانَ|They had given up the shop|أَنَّهُمْ بَاعُوا الْمُخَلَّلَ|They had sold the pickles|She went back without speaking.
+10|مَا الَّذِي تَغَيَّرَ فِي حَيَاةِ عَادِلٍ؟|What has changed for Adil?|صَارَ يَصْنَعُ الرُّفُوفَ|He now makes shelves|صَارَ يَبِيعُ الْمُخَلَّلَ|He now sells pickles|Tomorrow’s visit.
+11|بِمَ تَأَثَّرَ الْمُشْتَرُونَ؟|What influenced the buyers?|مَنْظَرُ الثَّمَرِ|How the fruit looked|ثَمَنُ الصُّنْدُوقِ|The cost of the box|Marks on the skin.
+12|لِمَاذَا سَمَّتْهُمَا الْأُمُّ أُذُنَيْنِ؟|Why did Mother call them ears?|لِأَنَّهُمَا عَلَى جَانِبَيِ الْقِدْرِ|They were at the sides of the pot|لِأَنَّهُمَا لِلسَّمْعِ|They were for hearing|The loops in the picture.
+13|كَيْفَ تَبَادَلَتِ الْمَرْأَتَانِ الْأَدْوَارَ؟|How did the women exchange roles?|صَارَتِ الْأُمُّ تُعَلِّمُ سَلْمَى|Mother became Salma’s teacher|صَارَتْ سَلْمَى تَبِيعُ الْقُدُورَ|Salma began selling pots|Two ways to write.
+14|لِمَاذَا سَمَّوْهُ زَيْتُونَ السَّفَرِ؟|Why call them travelling olives?|ثَمَنُهُ لِلرِّحْلَةِ|Their price would pay for the trip|سَيُقَدَّمُ فِي الْعُرْسِ|They’d be served at the wedding|The cost of going to town.
+15|مَا الَّذِي يَبْقَى مَعَ لَيْلَى؟|What can Layla keep?|الْمِنْدِيلُ|The handkerchief|الْوِشَاحُ|The shawl|Only one is on loan.
+16|مَا جَوَابُ سَمَاحَ عَنْ طَلَبِ لَيْلَى؟|What was Samah’s answer to Layla?|أَذِنَتْ لِسَلْمَى أَنْ تَلْبَسَهُ|She let Salma wear it|طَلَبَتْهُ فِي الْحَالِ|She wanted it back at once|There was still a walk home.
+17|مَا سَبَبُ اِخْتِلَافِ الْعَدَدَيْنِ؟|Why do the counts of plates and spoons differ?|تَعَوَّدَا الْعَشَاءَ مَعَ أَبِيهِمَا|They were used to eating with Father|نَسِيَا ضَيْفًا|They forgot a guest|One place was empty.
+18|مَاذَا أَرَادَ فَوَّازٌ أَنْ تَلْحَظَ أُخْتُهُ؟|What did Fawwaz want his sister to notice?|أَنَّهُ يَنْتَظِرُ سُؤَالَهَا|He was waiting for her to ask|أَنَّهُ بَاعَ الْبُذُورَ|He had sold the seeds|A letter from across the table.
+19|كَيْفَ جَاءَ جَوَابُ الْأَبِ؟|How did Father reply?|بِرَسْمٍ|With a drawing|بِزِيَارَةٍ|With a visit|Two hands on one page.
+20|لِمَاذَا كَانَ الْعَدُّ الْأَخِيرُ مُؤْلِمًا؟|Why was the last count painful?|لِقِلَّةِ مَا سَلِمَ|Little was sound|لِكَثْرَةِ الْأَكْيَاسِ السَّلِيمَةِ|There were many sound sacks|Insects among the grain.
+21|بِمَ اِخْتَلَفَ الْأَبُ عَنْ يَوْمِ بَيْعِ الْعَرَبَةِ؟|What did Father do differently this time?|طَلَبَ رَأْيَ أُسْرَتِهِ|He asked his family’s opinion|أَخْفَى الْبَيْعَ|He hid the sale|He reminded Samah of the cart.
+22|أَيَّ خُبْزٍ تَرَاهُ مِنَ النَّافِذَةِ؟|What bread could she see from the window?|خُبْزًا مِنْ قَمْحٍ سَتَزْرَعُهُ|Bread from wheat she would sow|خُبْزَ نُورَةَ الْجَاهِزَ|Nura’s finished bread|She was thinking ahead.
+23|لِمَاذَا كَتَبُوا نَحْنُ الْأَرْبَعَةُ؟|Why did they write “the four of us”?|لِأَنَّهُمْ تَعَاوَنُوا|They worked together|لِأَنَّهُمْ بَاعُوا أَرْبَعَةَ حُقُولٍ|They sold four fields|Each had a say.
+24|مَا الَّذِي جَمَعَ بَيْنَ سَامِي وَنُورَةَ؟|What links Sami and Nura?|خَمْسَةُ أَرْغِفَةٍ|Five loaves|رِحْلَةٌ إِلَى الْمَدِينَةِ|A trip to town|Think back to the first year.`;

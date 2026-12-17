@@ -1,5 +1,33 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const MILL = 'SER-FRM-4';
+export const SACK_BOOK = 'EVE-FRM-19';
+export const millLimit = (file) =>
+  [4, 5, 7, 12, 13, 23, 24, 24, 24, 24, 24, 24].filter((n) => n <= file.marks.length).length;
+export function canAskMarwan(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[MILL] ||
+    log.files?.[SACK_BOOK] ||
+    f?.farmWorkshopsPassed ||
+    f?.farmlandMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const HARVEST = 'SER-FRM-3';
+export const HEN_BOOK = 'EVE-FRM-07';
+export const harvestCount = (file) => Math.max(0, Math.floor((file.marks.length - 1) / 3));
+export const harvestLimit = (file) => harvestCount(file) * 2 + (file.marks.length >= 23 ? 7 : 0);
+export function canAskSamah(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[HARVEST] ||
+    log.files?.[HEN_BOOK] ||
+    f?.farmVillagePassed ||
+    f?.farmlandMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const STABLE = 'SER-FRM-2';
 export const MEADOW_BOOK = 'EVE-FRM-09';
 export const stableLimit = (file) => Math.floor(file.marks.length / 4) * 8;
@@ -239,6 +267,8 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === MILL && k === 'heard') &&
+        !(id === HARVEST && k === 'hung') &&
         !(id === STABLE && ['asked', 'assigned'].includes(k)) &&
         !(id === RIVER && ['pivot', 'traced'].includes(k)) &&
         !(id === BARTER && ['flipped', 'linked'].includes(k)) &&
@@ -273,6 +303,12 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === MILL) {
+    if (Object.hasOwn(file, 'heard') && !indexed(file.heard, millLimit(file))) return false;
+  }
+  if (id === HARVEST) {
+    if (Object.hasOwn(file, 'hung') && !indexed(file.hung, harvestLimit(file))) return false;
+  }
   if (id === STABLE) {
     if (Object.hasOwn(file, 'asked') && (step !== 1 || file.asked !== true)) return false;
     if (Object.hasOwn(file, 'assigned') && !indexed(file.assigned, stableLimit(file))) return false;
@@ -417,6 +453,8 @@ export function validSeries(series) {
         BARTER,
         RIVER,
         STABLE,
+        HARVEST,
+        MILL,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

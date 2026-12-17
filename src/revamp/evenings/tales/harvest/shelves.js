@@ -1,0 +1,51 @@
+export const shelves = `9|Two lines on a board
+«عِنْدَ الْمَسَاءِ جَاءَ أَبِي يَحْمِلُ لَوْحًا عَلَى كَتِفِهِ. وَكَانَ اللَّوْحُ أَطْوَلَ مِنَ الْبَابِ وَأَعْرَضَ مِنَ النَّافِذَةِ الصَّغِيرَةِ، فَلَمْ يَعْرِفْ كَيْفَ يَدْخُلُ بِهِ. خَرَجَتْ أُمِّي تُعِينُهُ، فَلَمَّا رَأَتِ اللَّوْحَ تَرَكَتْهُ وَرَجَعَتْ إِلَى الْفُرْنِ مِنْ غَيْرِ كَلَامٍ.»|“Father came back that evening with a board on his shoulder. Longer than the door and wider than the little window, it defeated him. Mother went out to help. When she saw it she left him and went back to the oven without a word.”
+«كَانَ ذَلِكَ رَفَّ الدُّكَّانِ. عَرَفْتُهُ مِنْ خَطَّيْنِ قَصِيرَيْنِ عَلَى طَرَفِهِ. كُنَّا كُلَّ صَيْفٍ نَرْفَعُهُ وَنُسْنِدُهُ إِلَى الْحَائِطِ وَنَقِيسُ بِهِ طُولِي وَطُولَ فَوَّازٍ. قَالَ أَبِي: رَدَدْتُ الْمِفْتَاحَ إِلَى صَاحِبِ الدُّكَّانِ. لَا قُدْرَةَ لَنَا عَلَى دَفْعِ الْأُجْرَةِ.»|“It was the shop shelf. I knew the two short lines at one end. Each summer we’d stand it against the wall and mark my height and Fawwaz’s. ‘I’ve returned the key to the owner. We can’t manage the rent.’”
+«أَمْسَكْتُ بِطَرَفِ اللَّوْحِ وَاسْتَدَرْتُ حَتَّى صَارَ طَرَفُهُ الْآخَرُ فِي وَجْهِ الْبَابِ. فَضَحِكَ أَبِي وَقَالَ: كُنْتُ أَحْمِلُهُ بِالْعَرْضِ! وَدَخَلْنَا بِهِ. فَإِذَا أُمِّي عِنْدَ النَّافِذَةِ وَفِي يَدِهَا خَيْطٌ تَقِيسُ بِهِ عَرْضَ الْحَائِطِ تَحْتَهَا.»|“I took an end and turned till the other pointed at the door. Father laughed. ‘I was carrying it sideways!’ We got it in. There was Mother at the window measuring the wall beneath it with a piece of string.”
+عَلَى مَاذَا حَمَلَ الْأَبُ اللَّوْحَ؟|Where did Father carry the board?|عَلَى كَتِفِهِ|On his shoulder|عَلَى ظَهْرِهِ|On his back|One end stuck out.
+إِلَى أَيْنَ عَادَتِ الْأُمُّ؟|Where did Mother go back to?|إِلَى الْفُرْنِ|The oven|إِلَى الدُّكَّانِ|The shop|She said nothing.
+كَيْفَ عَرَفَتْ سَمَاحُ الرَّفَّ؟|How did Samah recognise the shelf?|مِنْ خَطَّيْنِ|By two lines|مِنْ ثُقْبٍ|By a hole|They used it every summer.
+لِمَنْ أَعَادَ الْأَبُ الْمِفْتَاحَ؟|Who got the key back?|لِصَاحِبِ الدُّكَّانِ|The shop owner|لِلتَّاجِرِ|The trader|The rent was too high.
+مَنْ أَدَارَ اللَّوْحَ؟|Who turned the board?|سَمَاحُ|Samah|فَوَّازٌ|Fawwaz|She took an end.
+بِمَ قَاسَتِ الْأُمُّ الْحَائِطَ؟|How did Mother measure the wall?|بِخَيْطٍ|With string|بِمِنْدِيلٍ|With a cloth|She stood by the window.
+أُقَارِنُ الْخَطَّيْنِ.|I’ll compare the lines.|كُنْتَ أَطْوَلَ مِنْ فَوَّازٍ بِإِصْبَعٍ وَاحِدَةٍ.|You were a finger taller than Fawwaz.
+أُلْقِي نَظْرَةً مِنَ النَّافِذَةِ.|I’ll look out of the window.|رَأَيْتَ بَابَ نُورَةَ فِي آخِرِ الدَّرْبِ.|You saw Nura’s door at the end of the lane.
+
+10|Bread at the window
+«لَمْ تَسْأَلْ أُمِّي أَبِي عَنِ الدُّكَّانِ تِلْكَ اللَّيْلَةَ. سَأَلَتْهُ عَنِ الرَّفِّ وَقَالَتْ: أَتَسْتَطِيعُ أَنْ تُثَبِّتَهُ هُنَا مِنَ الْخَارِجِ؟ قَالَ: أَلَا تَخَافِينَ عَلَيْهِ مِنَ الْمَطَرِ؟ قَالَتْ: مَا أَحْوَجَنَا إِلَى الْمَطَرِ! وَإِذَا جَاءَ رَفَعْنَاهُ.»|“Mother didn’t ask about the shop that night. ‘Could you put the shelf up here, outside?’ ‘Aren’t you worried about rain?’ ‘We could do with rain! When it comes we’ll bring the shelf in.’”
+«فِي الصَّبَاحِ نَادَتْ أُمِّي أَوْلَادَ الْجِيرَانِ مِنَ النَّافِذَةِ. وَوَضَعَتْ عَلَى الرَّفِّ أَرْغِفَةً صَغِيرَةً مُسْتَدِيرَةً وَوَضَعَتْ بَيْنَهَا جَرَّةَ الْمُخَلَّلِ الْوَحِيدَةَ. وَكَانَ أَقْصَرُ الْأَوْلَادِ يُسَمَّى عَادِلًا. وَقَفَ عَلَى أَطْرَافِ أَصَابِعِهِ وَنَادَى: لَا أَرَى شَيْئًا!»|“Next morning Mother called the neighbours’ children to the window. She put little round loaves on the shelf and our one jar of pickles between them. The shortest child, Adil, stood on tiptoe and called, ‘I can’t see a thing!’”
+«فَجَاءَ أَبِي وَخَفَضَ الرَّفَّ حَتَّى بَلَغَ صَدْرَ عَادِلٍ. وَقُلْتُ لِسَامِي: كَتَبْنَا عَلَى الْوَرَقَةِ الثَّالِثَةِ الدُّكَّانَ وَالرَّفَّ. فَقَالَ: أَتَعْنِينَ عَادِلًا النَّجَّارَ؟ قُلْتُ: نَعَمْ. وَهُوَ الَّذِي سَيَأْتِي غَدًا لِيُثَبِّتَ لَنَا رَفًّا عِنْدَ النَّافِذَةِ الْجَدِيدَةِ.»|“Father lowered the shelf to Adil’s chest. ‘On the third slip we wrote shop and shelf,’ I told Sami. ‘Do you mean Adil the carpenter?’ ‘Yes. He’s coming tomorrow to put up a shelf at our new window.’”
+أَيْنَ أَرَادَتِ الْأُمُّ الرَّفَّ؟|Where did Mother want the shelf?|فِي الْخَارِجِ|Outside|فِي الْمَخْزَنِ|In the store|Accessible from the lane.
+مَا الَّذِي خَافَهُ الْأَبُ؟|What worried Father?|الْمَطَرُ|Rain|الْغُبَارُ|Dust|They would take the shelf down.
+مَا شَكْلُ الْأَرْغِفَةِ؟|What shape were the loaves?|مُسْتَدِيرَةٌ|Round|مُرَبَّعَةٌ|Square|Small loaves at the window.
+لِمَاذَا وَقَفَ عَادِلٌ عَلَى أَطْرَافِ أَصَابِعِهِ؟|Why was Adil on tiptoe?|لِيَرَى|To see|لِيَقْفِزَ|To jump|He was the shortest.
+مَنْ خَفَضَ الرَّفَّ؟|Who lowered the shelf?|الْأَبُ|Father|عَادِلٌ|Adil|When Adil was a boy.
+مَا مِهْنَةُ عَادِلٍ الْيَوْمَ؟|What is Adil’s trade now?|النِّجَارَةُ|Carpentry|الْخِيَاطَةُ|Sewing|He will come tomorrow.
+أَضَعُ رَغِيفًا عِنْدَ الطَّرَفِ.|I’ll put a loaf near the edge.|مَدَّ عَادِلٌ يَدَهُ وَأَخَذَهُ دُونَ أَنْ يَرْفَعَ عَقِبَيْهِ.|Adil took it without lifting his heels.
+أَتَأَمَّلُ النَّافِذَةَ الْجَدِيدَةَ.|I’ll study the new window.|وَضَعَ سَامِي يَدَهُ عَلَى صَدْرِهِ لِيَقِيسَ الِارْتِفَاعَ.|Sami held a hand to his chest to judge the height.
+
+11|The fruit that came back
+«قَالَ سَامِي: لَوْ كَانَ لِي دُكَّانٌ لَبِعْتُ فِيهِ الْمِشْمِشَ. قُلْتُ: وَهَذَا مَا أَرَدْنَاهُ فِي السَّنَةِ الرَّابِعَةِ. وَكَانَتْ أُمْنِيَتِي أَنْ يَجِيءَ التَّاجِرُ قَبْلَ أَنْ يَصْفَرَّ الْمِشْمِشُ كُلُّهُ. وَكَانَ يَرْسِلُ إِلَيْنَا كُلَّ يَوْمٍ مَنْ يَقُولُ: غَدًا، غَدًا.»|“‘I’d sell apricots if I had a shop,’ Sami said. ‘That was our plan the fourth year. I wanted the buyer to come before all the apricots turned yellow. Every day he sent somebody to say, Tomorrow, tomorrow.’”
+«وَجَاءَ يَوْمَ سَقَطَتْ فِيهِ أَوَّلُ ثَمَرَةٍ مِنْ شِدَّةِ الْحَرِّ. وَأَخَذَ صُنْدُوقًا وَاحِدًا لِيُجَرِّبَ بَيْعَهُ فِي الْمَدِينَةِ. وَعِنْدَ الْمَسَاءِ عَادَ بِالصُّنْدُوقِ نَفْسِهِ. وَقَالَ: لَمْ يَشْتَرِ أَحَدٌ شَيْئًا. اُنْظُرُوا إِلَى هَذِهِ الْبُقَعِ عَلَى الْقِشْرَةِ.»|“He came the day the first fruit fell in the heat. He took one box to try selling it in town and brought back the very same box that evening. ‘Nobody bought any. Look at these marks on the skin.’”
+«أَخَذَتْ أُمِّي ثَمَرَةً فَشَقَّتْهَا وَوَضَعَتْ نِصْفًا فِي يَدِي وَنِصْفًا فِي يَدِ فَوَّازٍ. وَمَا أَظُنُّ أَنِّي ذُقْتُ مِثْلَ حَلَاوَتِهَا بَعْدَ ذَلِكَ. ثُمَّ فَتَحَتْ دَفْتَرًا قَدِيمًا، وَأَرَتْنِي دَائِرَةً فِي أَعْلَى الصَّفْحَةِ. قَالَتْ: هَلْ تَعْرِفِينَ مَا هَذِهِ؟»|“Mother split one fruit. Half for me and half for Fawwaz. I doubt I’ve tasted one as sweet since. Then she opened an old notebook and pointed to a circle at the top of the page. ‘Do you know what that is?’”
+مَاذَا يُرِيدُ سَامِي أَنْ يَبِيعَ؟|What would Sami sell?|الْمِشْمِشَ|Apricots|الْخِيَارَ|Cucumbers|His imaginary shop.
+مَاذَا كَانَ رَسُولُ التَّاجِرِ يَقُولُ؟|What did the trader’s messenger say?|غَدًا|Tomorrow|الْيَوْمَ|Today|One word repeated.
+كَمْ صُنْدُوقًا أَخَذَ التَّاجِرُ؟|How many boxes did he take?|وَاحِدًا|One|أَرْبَعَةً|Four|A trial sale.
+أَيْنَ رَأَى الْبُقَعَ؟|Where did he see marks?|عَلَى الْقِشْرَةِ|On the skin|عَلَى الْخَشَبِ|On the wood|He was looking at the apricots.
+مَعَ مَنْ تَقَاسَمَتْ سَمَاحُ الثَّمَرَةَ؟|Who shared the fruit with Samah?|مَعَ فَوَّازٍ|Fawwaz|مَعَ سَامِي|Sami|Her brother.
+مَاذَا رَأَتْ فِي الدَّفْتَرِ؟|What did she see in the notebook?|دَائِرَةً|A circle|مُثَلَّثًا|A triangle|At the top of the page.
+أُنْصِتُ لِلرَّسُولِ.|I’ll listen to the messenger.|قَالَ سَامِي مَعَهُ: غَدًا، غَدًا!|Sami joined in. “Tomorrow, tomorrow!”
+أَتَذَوَّقُ الْمِشْمِشَ.|I’ll taste an apricot.|أَعْطَتْكَ سَمَاحُ نِصْفًا وَأَخَذَتِ النِّصْفَ الْآخَرَ.|Samah gave you half and took half.
+
+12|What a big pot costs
+«قُلْتُ: هَذِهِ صُورَةُ الشَّمْسِ. فَضَحِكَتْ أُمِّي وَقَالَتْ: وَهَلْ تَرَيْنَ لِلشَّمْسِ أُذُنَيْنِ؟ وَأَشَارَتْ إِلَى حَلْقَتَيْنِ صَغِيرَتَيْنِ عِنْدَ طَرَفَيِ الدَّائِرَةِ. وَعِنْدَ ذَلِكَ عَرَفْتُ قِدْرَنَا الْكَبِيرَةَ الَّتِي اشْتَرَاهَا جَدِّي مِنَ النَّحَّاسِ يَوْمَ وُلِدَتْ أُمِّي.»|“‘It’s the sun.’ Mother laughed. ‘Does the sun have ears?’ She pointed out two little loops beside the circle and I recognised our big pot, the one Grandfather bought from the coppersmith the day Mother was born.”
+«وَعَمِلْنَا مَعَ أُمِّي يَوْمَيْنِ حَتَّى مَلَأْنَا الرُّفُوفَ بِمُرَبَّى الْمِشْمِشِ. وَفِي صَبَاحِ الْيَوْمِ الثَّالِثِ جَاءَ رَجُلٌ يَطْلُبُ ثَمَنَ السُّكَّرِ. فَأَعْطَتْهُ أُمِّي مَا مَعَهَا مِنَ النُّقُودِ. فَعَدَّهَا وَقَالَ: بَقِيَ نِصْفُ الثَّمَنِ. وَسَكَتَتْ أُمِّي.»|“Two days working with Mother filled the shelves with apricot jam. On the third morning a man came for the price of the sugar. Mother gave him the money she had. He counted it. ‘Half still owing.’ Mother said nothing.”
+«وَفِي الْمَسَاءِ بَاعَتِ الْقِدْرَ لِصَاحِبِ الْمَطْعَمِ وَأَدَّتْ ثَمَنَ السُّكَّرِ كُلَّهُ. وَحِينَ جَلَسْنَا لِلْعَشَاءِ رَأَيْتُهَا تَمْسَحُ بِطَرَفِ كُمِّهَا بُقْعَةً عَلَى صَفْحَةِ الدَّفْتَرِ. قُلْتُ: دَعِيهَا يَا أُمِّي. مَا زِلْتُ أَرَى الْأُذُنَيْنِ. فَقَالَتْ: وَأَنَا أَيْضًا.»|“That evening she sold the pot to the restaurant owner and paid for the sugar in full. At supper she was rubbing a stain on the notebook page with her sleeve. ‘Leave it, Mother. I can still see the ears.’ ‘So can I.’”
+مَاذَا ظَنَّتْ سَمَاحُ الدَّائِرَةَ؟|What did Samah think the circle was?|شَمْسًا|A sun|قَمَرًا|A moon|Mother laughed.
+مَنْ اشْتَرَى الْقِدْرَ أَوَّلًا؟|Who first bought the pot?|الْجَدُّ|Grandfather|الْأَبُ|Father|On Mother’s birthday.
+كَمْ يَوْمًا عَمِلُوا؟|How many days did they work?|يَوْمَيْنِ|Two|ثَلَاثَةَ أَيَّامٍ|Three|Before the man arrived.
+مَا الَّذِي بَقِيَ مِنَ الثَّمَنِ؟|How much was still owing?|نِصْفُهُ|Half|ثُلُثُهُ|A third|The man counted.
+لِمَنْ بَاعَتِ الْقِدْرَ؟|Who bought the pot from her?|لِصَاحِبِ الْمَطْعَمِ|The restaurant owner|لِلنَّحَّاسِ|The coppersmith|It was evening.
+بِمَ مَسَحَتِ الْبُقْعَةَ؟|What did she rub the stain with?|بِطَرَفِ كُمِّهَا|Her sleeve|بِمِنْدِيلٍ|A handkerchief|At supper.
+أَطْوِي الصَّفْحَةَ.|I’ll fold the page.|بَقِيَتْ إِحْدَى الْحَلْقَتَيْنِ ظَاهِرَةً.|One little loop still showed.
+أَسْأَلُ عَنِ الْمَطْعَمِ.|I’ll ask about the restaurant.|كَانَ صَاحِبُهُ يَعْرِضُ قُدُورَهُ عِنْدَ الْبَابِ.|The owner displayed his pots at the door.`;

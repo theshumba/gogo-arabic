@@ -4502,4 +4502,10 @@ The water court has twelve hearings in Farmland. In The shortest will a retiring
 
 Set three brass blocks in order from the right to make the Arabic word for a pen. Take the watch at the harbour and hang three lamps on the launch. There are seven lights on the workshop counter now.
 
-Where the story stands, the wind, clock, letter and lamp rooms bring the workshop to 112 different repairs. All 112 finished as gold in a disposable silent Firefox save. The 6,089 reachable positions include jams. The shortest solutions total 848 moves. The reset control can lose focus after a tap, so keyboard moves are now received anywhere on the open puzzle outside text fields.
+### 568. Seven pots and a quiet mill
+
+In Farmland, hang the two halves of Samah’s family notes and find out who helped. In Marwan’s mill, move the red peg along the queue to see which witness could have seen what happened.
+
+Seven bad harvests and The miller’s silence are both playable for 24 nights. They keep their own clues when you close the book and come back. The mill opens from the bag of wheat as well as the shelf. The first mill run reported “expected 23 to be 24”. Removing the repeated move let both stories finish. The 150 focused checks passed. These are quiet drafts.
+
+Where the story stands, the local shelf has 216 evenings and 22 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

@@ -24,6 +24,8 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { mill, nextReport } from '../../../src/revamp/evenings/tales/mill/index.js';
+import { harvest, nextTag } from '../../../src/revamp/evenings/tales/harvest/index.js';
 import { stable, nextShift } from '../../../src/revamp/evenings/tales/stable/index.js';
 import { river, nextLeg } from '../../../src/revamp/evenings/tales/river/index.js';
 import { barter, nextExchange } from '../../../src/revamp/evenings/tales/barter/index.js';
@@ -54,6 +56,10 @@ import {
   BARTER,
   RIVER,
   STABLE,
+  HARVEST,
+  MILL,
+  SACK_BOOK,
+  HEN_BOOK,
   MEADOW_BOOK,
   SLUICE_BOOK,
   CUSHION_BOOK,
@@ -85,6 +91,8 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inMill = mode.includes('mill') || mode.includes('all');
+const inHarvest = mode.includes('harvest') || mode.includes('all');
 const inStable = mode.includes('stable') || mode.includes('all');
 const inRiver = mode.includes('river') || mode.includes('all');
 const inBarter = mode.includes('barter') || mode.includes('all');
@@ -151,7 +159,7 @@ try {
             ...(inCoast || inPalace || inHome ? WORLDS.coast.trials : []),
             ...(inPalace || inHome ? WORLDS.palace.trials : []),
           ]
-        : inFarm || inRiver || inStable
+        : inFarm || inRiver || inMill || inHarvest || inStable
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
           : inMarket || inReceipts || inCounter || inPledge || inKiln || inInn || inBarter
             ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
@@ -2303,6 +2311,147 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inMill)
+    await playSerial({
+      id: MILL,
+      bookId: SACK_BOOK,
+      title: "The miller's silence",
+      teller: 'Marwan',
+      first: 'mill',
+      returnTo: 'A noise in the grain store',
+      journey: mill,
+      world: 'Farmland',
+      streetEntry: true,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('mill-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Count with Hana');
+          await button('Count with Hana').scrollIntoViewIfNeeded();
+          await snap('mill-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextReport(await state())) return;
+        await tap(/^Ask the witnesses/);
+        for (let w = nextReport(await state()); w; w = nextReport(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('mill-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Ask the witnesses/);
+            assert.equal((await state()).heard, 1);
+            await tap('Meaning');
+            await tap('Ask Hana');
+            await snap('mill-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 6) {
+            await tap('Close');
+            await visit();
+            await tap(/^Check the evidence/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('mill-evidence-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).heard, w.cursor + 1);
+        }
+        await tap('Back to the mill');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).heard, 12);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the accounts/);
+        await tap('Meaning');
+        await snap('mill-list');
+        await tap('Back to the mill');
+        await tap('Meaning');
+      },
+    });
+  if (inHarvest)
+    await playSerial({
+      id: HARVEST,
+      bookId: HEN_BOOK,
+      title: 'Seven bad harvests',
+      teller: 'Samah',
+      first: 'harvest',
+      returnTo: 'Three ways to catch a hen',
+      journey: harvest,
+      world: 'Farmland',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('harvest-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Samah');
+          await button('Read with Samah').scrollIntoViewIfNeeded();
+          await snap('harvest-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        await tap(/^Hang the slips/);
+        for (let w = nextTag(await state()); w; w = nextTag(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('harvest-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Hang the slips/);
+            assert.equal((await state()).hung, 1);
+            await tap('Meaning');
+            await tap('Ask Samah');
+            await snap('harvest-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 14) {
+            await tap('Close');
+            await visit();
+            await tap(/^Fill in the names/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('harvest-fold-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).hung, w.cursor + 1);
+        }
+        await tap('Back to the kitchen');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).hung, 21);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the list/);
+        await tap('Meaning');
+        await snap('harvest-list');
+        await tap('Back to the kitchen');
+        await tap('Meaning');
       },
     });
   if (inStable)

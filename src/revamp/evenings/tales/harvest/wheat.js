@@ -1,0 +1,51 @@
+export const wheat = `5|The bent ear
+«فِي السَّنَةِ الثَّانِيَةِ مُلِئَ الرُّكْنُ الْجَافُّ قَمْحًا، وَاشْتَرَيْنَا بِثَمَنِ الْخُبْزِ بُذُورًا لِبَقِيَّةِ الْحَقْلِ. وَأَوَّلُ مَنْ رَأَى السَّنَابِلَ تَنْحَنِي فِي الرِّيحِ كَانَ فَوَّازًا. جَاءَ إِلَى الْبَيْتِ يَنْحَنِي مَرَّةً بَعْدَ مَرَّةٍ وَيَقُولُ: هَكَذَا تُسَلِّمُ عَلَيْكُمْ سَنَابِلُنَا!»|“In the second year our dry corner filled with wheat. Bread money bought seed for the rest. Fawwaz was first to see the ears bow in the wind. He came home bowing over and over. ‘Our wheat sends you its greetings!’”
+«خَرَجَ أَبِي وَنَادَانَا. وَجَدْنَا حَقْلًا مُنْبَسِطًا كَالْحَصِيرِ، وَوَجَدْنَا فِي وَسَطِهِ عُودًا وَاحِدًا قَائِمًا. قَالَ أَبِي: إِذَا جِئْتُمْ غَدًا فَابْدَؤُوا مِنْ هُنَا. وَشَدَّ مِنْدِيلَهُ إِلَى الْعُودِ. وَفِي الصَّبَاحِ لَمْ نَجِدِ الْمِنْدِيلَ وَلَا الْعُودَ.»|“Father called us outside. The field lay flat as a mat, with one stalk standing in the middle. ‘Start here tomorrow.’ He tied his handkerchief to it. In the morning neither cloth nor stalk was to be seen.”
+«نَادَى فَوَّازٌ مِنْ بَعِيدٍ: هُنَا! وَحِينَ بَلَغْنَاهُ وَجَدْنَاهُ مُنْحَنِيًا يَمُدُّ إِلَيْنَا الْمِنْدِيلَ. قَالَ: لَقَدْ سَلَّمَتْ عَلَيْنَا السُّنْبُلَةُ الْأَخِيرَةُ أَيْضًا. وَأَخَذْنَا نَرْفَعُ الْقَمْحَ عَنِ التُّرَابِ بِأَيْدِينَا. وَلَمْ نَمْلَأْ فِي آخِرِ النَّهَارِ إِلَّا كِيسًا وَاحِدًا.»|“‘Here!’ We found Fawwaz bending down, holding the handkerchief out to us. ‘The last ear sends its greetings too.’ We lifted wheat from the earth by hand. At the end of the day we had filled just one sack.”
+مِنْ أَيْنَ جَاءَ ثَمَنُ الْبُذُورِ؟|What paid for seed?|مِنْ بَيْعِ الْخُبْزِ|Bread sales|مِنْ بَيْعِ الْقَمْحِ|Wheat sales|Remember Nura.
+كَيْفَ حَيَّاهُمْ فَوَّازٌ؟|How did Fawwaz greet them?|بِالِانْحِنَاءِ|By bowing|بِرَفْعِ الْيَدِ|By waving|He copied the wheat.
+بِمَ شَبَّهَتْ سَمَاحُ الْحَقْلَ؟|What did Samah compare the field to?|بِالْحَصِيرِ|A mat|بِالسَّلَّةِ|A basket|It lay flat.
+مَاذَا رَبَطَ الْأَبُ؟|What did Father tie on?|مِنْدِيلَهُ|His handkerchief|قَمِيصَهُ|His shirt|To mark the spot.
+مَنْ وَجَدَ الْمِنْدِيلَ؟|Who found it?|فَوَّازٌ|Fawwaz|الْأَبُ|Father|A call from far away.
+كَمْ كِيسًا مَلَؤُوا؟|How many sacks did they fill?|كِيسًا وَاحِدًا|One sack|كِيسَيْنِ|Two sacks|A day’s work.
+أَفْرُدُ الْمِنْدِيلَ.|I’ll spread the handkerchief.|عَلِقَتْ بِهِ حَبَّتَانِ مِنَ الْقَمْحِ.|Two grains had caught in the cloth.
+أُحَيِّي فَوَّازًا.|I’ll greet Fawwaz.|اِنْحَنَى فَوَّازٌ حَتَّى كَادَ يَلْمَسُ الْأَرْضَ.|He bowed almost to the ground.
+
+6|A quiet morning
+«كَانَتْ فِي دَارِنَا رَحًى لَهَا حَجَرَانِ كَبِيرَانِ. إِذَا أَدَارَتْهَا أُمِّي فِي الصَّبَاحِ عَرَفْنَا أَنَّ وَقْتَ النُّهُوضِ قَدْ حَانَ. وَفِي يَوْمٍ مِنْ أَيَّامِ تِلْكَ السَّنَةِ فَتَحْتُ عَيْنَيَّ فَإِذَا الشَّمْسُ فِي وَسَطِ السَّمَاءِ. وَلَمْ أَسْمَعْ صَوْتَ الرَّحَى.»|“Our handmill had two large stones. When Mother turned it in the morning we knew it was time to get up. One day that year I opened my eyes to see the sun high in the sky. I hadn’t heard the mill.”
+«سَأَلْتُ أُمِّي: لِمَ لَمْ تَطْحَنِي الْيَوْمَ؟ قَالَتْ: بَلْ طَحَنْتُ، وَلَكِنْ عِنْدَ جَارَتِنَا سُعَادَ. بِعْنَاهَا الرَّحَى بِأَكْيَاسٍ مِنَ الْقَمْحِ، وَاتَّفَقْنَا عَلَى أَنْ أَسْتَعْمِلَهَا سَاعَةً مِنْ كُلِّ صَبَاحٍ. قُلْتُ: وَمَنْ يُوقِظُنَا بَعْدَ الْيَوْمِ؟»|“‘Why didn’t you grind today?’ ‘I did, at our neighbour Suad’s. We sold her the mill for sacks of wheat. We agreed I can use it for an hour each morning.’ ‘Who’s going to wake us now?’”
+«قَالَ فَوَّازٌ: أَعْرِفُ شَيْئًا لَمْ نَبِعْهُ. وَأَخْرَجَ مِنْ تَحْتِ إِبْطِهِ مِغْرَفَةً مِنْ خَشَبٍ كُنَّا نَكِيلُ بِهَا الْقَمْحَ، وَضَرَبَ بِهَا قَاعَ قِدْرٍ فَارِغَةٍ. فَنَادَتْ سُعَادُ مِنْ دَارِهَا: شُكْرًا يَا فَوَّازُ، أَنَا أَيْضًا قَدِ اسْتَيْقَظْتُ!»|“‘I know one thing we didn’t sell.’ Fawwaz brought out the wooden scoop we used to measure wheat and struck the bottom of an empty pot. ‘Thank you, Fawwaz!’ Suad called from her house. ‘I’m awake too!’”
+كَمْ حَجَرًا لِلرَّحَى؟|How many stones did the mill have?|حَجَرَانِ|Two|ثَلَاثَةٌ|Three|They were large.
+مَتَى فَتَحَتْ سَمَاحُ عَيْنَيْهَا؟|When did Samah open her eyes?|مُتَأَخِّرَةً|Late|قَبْلَ طُلُوعِ الشَّمْسِ|Before sunrise|The sun was high.
+مَاذَا أَخَذُوا مُقَابِلَ الرَّحَى؟|What did they get for the mill?|قَمْحًا|Wheat|نُقُودًا|Coins|It came in sacks.
+كَمْ تَسْتَعْمِلُهَا الْأُمُّ كُلَّ صَبَاحٍ؟|How long can Mother use it each morning?|سَاعَةً|An hour|نِصْفَ سَاعَةٍ|Half an hour|The agreement with Suad.
+مِمَّ صُنِعَتِ الْمِغْرَفَةُ؟|What was the scoop made of?|مِنْ خَشَبٍ|Wood|مِنْ نُحَاسٍ|Copper|Fawwaz carried it under his arm.
+مَنْ نَادَى مِنَ الدَّارِ الْأُخْرَى؟|Who called from next door?|سُعَادُ|Suad|نُورَةُ|Nura|The new owner.
+أَكْتُبُ وَقْتَ الطَّحْنِ.|I’ll note the grinding hour.|وَجَدْتَ الْمَوْعِدَ مَكْتُوبًا عَلَى الْحَائِطِ.|You found the time on the wall.
+أَضَعُ الْقِدْرَ بَعِيدًا.|I’ll move the pot away.|قَالَ فَوَّازٌ: بَقِيَتْ سِتُّ قُدُورٍ!|“There are six more pots,” Fawwaz said.
+
+7|A level measure
+«كَانَتْ أُمِّي تَحْمِلُ الْمِغْرَفَةَ مَعَهَا إِلَى دَارِ سُعَادَ، وَتَعُودُ وَفِي قَعْرِهَا قَلِيلٌ مِنَ الدَّقِيقِ. وَكُنْتُ أَقُولُ لَهَا: يَا أُمِّي، دَعِي الْمِغْرَفَةَ هُنَاكَ إِلَى الْغَدِ، فَتَقُولُ: إِنَّ لِلْمِغْرَفَةِ عَمَلًا آخَرَ قَبْلَ أَنْ تَعُودَ إِلَى الرَّحَى.»|“Mother took the scoop to Suad’s and brought it back with a little flour in the bottom. ‘Leave it there till tomorrow,’ I’d say. ‘The scoop has another job before it goes back to the mill.’”
+«فِي الْمَسَاءِ جَاءَتْ نُورَةُ تَحْمِلُ قَمْحًا ثَمَنًا لِلْخُبْزِ. فَأَخَذَتِ الْمِغْرَفَةَ وَمَلَأَتْهَا مَرَّتَيْنِ وَمَسَحَتْ وَجْهَهَا بِظَهْرِ كَفِّهَا. وَقَالَتْ: بِهَذِهِ كَانَتْ أُمُّكِ تَكِيلُ لِي، وَبِهَذِهِ أَكِيلُ لَهَا. فَلَا تَزِيدُ حَبَّةٌ وَلَا تَنْقُصُ حَبَّةٌ.»|“Nura came that evening with wheat to pay for the bread. She filled the scoop twice, levelling it with the back of her hand. ‘Your mother measured for me with this one, and with this one I measure for her. Not a grain more or less.’”
+«عَلَّقْتُ الْوَرَقَةَ الثَّانِيَةَ وَعَلَيْهَا الرَّحَى وَالْمِغْرَفَةُ. وَسَأَلَنِي سَامِي: وَمِنْ أَيْنَ جَاءَ هَذَا الْمِسْمَارُ؟ قُلْتُ: مِنَ الصُّنْدُوقِ الَّذِي حَمَلُوا فِيهِ حَجَرَيِ الرَّحَى. قَالَ: وَأَيْنَ الْمِغْرَفَةُ الْآنَ؟ فَقُلْتُ: اُنْظُرْ إِلَى يَدِكَ الْيُمْنَى. فَأَلْقَاهَا مِنَ الدَّهْشَةِ.»|“On the second slip I hung up ‘mill’ and ‘scoop’. ‘Where did this nail come from?’ Sami asked. ‘From the box they carried the millstones in.’ ‘Where’s the scoop now?’ ‘Look in your right hand.’ He dropped it in surprise.”
+إِلَى أَيْنَ تَذْهَبُ الْمِغْرَفَةُ صَبَاحًا؟|Where does the scoop go in the morning?|إِلَى دَارِ سُعَادَ|To Suad’s|إِلَى دَارِ نُورَةَ|To Nura’s|The mill is there.
+مَا الَّذِي بَقِيَ فِي قَعْرِهَا؟|What was left at the bottom?|دَقِيقٌ|Flour|مَاءٌ|Water|After grinding.
+بِمَ دَفَعَتْ نُورَةُ ثَمَنَ الْخُبْزِ؟|How did Nura pay for bread?|بِالْقَمْحِ|With wheat|بِالدَّقِيقِ|With flour|She filled the scoop.
+كَمْ مَرَّةً مَلَأَتْهَا؟|How often did she fill it?|مَرَّتَيْنِ|Twice|مَرَّةً|Once|Each time she levelled it.
+مِنْ أَيْنَ أَخَذُوا الْمِسْمَارَ؟|Where was the nail from?|مِنْ صُنْدُوقٍ|A box|مِنْ مَقْعَدٍ|A seat|For transporting stones.
+فِي أَيِّ يَدٍ كَانَتِ الْمِغْرَفَةُ؟|Which hand held the scoop?|فِي الْيُمْنَى|The right|فِي الْيُسْرَى|The left|Where Sami looked.
+أَلْتَقِطُ الْمِغْرَفَةَ.|I’ll pick up the scoop.|أَرَتْكَ سَمَاحُ خَطًّا حَفَرَتْهُ نُورَةُ فِي الْمِقْبَضِ.|Samah showed you the line Nura cut in the handle.
+أَتَذَكَّرُ الصُّنْدُوقَ.|I’ll remember the box.|كَانَ لِكُلِّ حَجَرٍ مَوْضِعٌ فِي الْخَشَبِ.|Each stone had its place in the wood.
+
+8|The cucumber count
+«أَمَّا السَّنَةُ الثَّالِثَةُ فَأَذْكُرُهَا كُلَّمَا رَأَيْتُ خِيَارَةً مُعْوَجَّةً. فَقَدْ زَرَعْنَا الْخِيَارَ هَذِهِ الْمَرَّةَ وَوَعَدْنَا تَاجِرًا فِي الْمَدِينَةِ بِأَرْبَعِينَ جَرَّةً مِنَ الْمُخَلَّلِ. وَكَانَ لَنَا فِي السُّوقِ دُكَّانٌ صَغِيرٌ نَسْتَأْجِرُهُ فِي الصَّيْفِ وَنَعْرِضُ فِيهِ بَضَاعَتَنَا.»|“A crooked cucumber always reminds me of the third year. We’d planted cucumbers and promised a city trader forty jars of pickles. Every summer we rented a little shop in the market to display our wares.”
+«جَاءَتْ رِيحٌ حَارَّةٌ تَحْمِلُ التُّرَابَ. وَحِينَ سَكَنَتْ رَأَيْنَا مِنَ الْوَرَقِ الْأَصْفَرِ أَكْثَرَ مِمَّا رَأَيْنَا مِنَ الْأَخْضَرِ. قَالَ أَبِي: يَا سَمَاحُ، عُدِّي الْجِرَارَ. وَيَا فَوَّازُ، عُدَّ الْخِيَارَ. فَسَبَقَنِي أَخِي إِلَى آخِرِ الْعَدَدِ وَأَنَا بَعْدُ فِي الصَّفِّ الْأَوَّلِ.»|“A hot wind carried in dust. When it died down we saw more yellow leaves than green. ‘Samah, count the jars. Fawwaz, count the cucumbers.’ My brother finished while I was still on the first row.”
+«قُلْتُ لَهُ: أَعِدِ الْعَدَّ. فَقَالَ: إِنْ شِئْتِ عَدَدْتُ هَذِهِ مَرَّتَيْنِ. وَرَفَعَ خِيَارَةً طَوِيلَةً قَدِ الْتَوَى طَرَفُهَا حَتَّى مَسَّ رَأْسَهَا. قَالَ أَبِي: لَوْ عَدَدْنَاهَا عَشْرَ مَرَّاتٍ مَا مَلَأْنَا جَرَّتَيْنِ. وَأَخَذَ مِفْتَاحَ الدُّكَّانِ مِنْ فَوْقِ الْبَابِ وَخَرَجَ.»|“‘Count again.’ ‘I could count this one twice.’ He held up a cucumber so long and curled its ends touched. ‘Even ten times over we wouldn’t fill two jars,’ Father said. He took the shop key from above the door and went out.”
+كَمْ جَرَّةً وَعَدُوا بِهَا التَّاجِرَ؟|How many jars had they promised?|أَرْبَعِينَ|Forty|أَرْبَعًا|Four|A city order.
+مَتَى يَسْتَأْجِرُونَ الدُّكَّانَ؟|When do they rent the shop?|فِي الصَّيْفِ|In summer|فِي الشِّتَاءِ|In winter|The market season.
+مَاذَا حَمَلَتِ الرِّيحُ؟|What did the wind carry?|التُّرَابَ|Dust|الْمَطَرَ|Rain|It was hot.
+مَنْ فَرَغَ أَوَّلًا؟|Who finished first?|فَوَّازٌ|Fawwaz|سَمَاحُ|Samah|Still on the first row.
+مَاذَا اقْتَرَحَ فَوَّازٌ؟|What did Fawwaz suggest?|عَدَّ خِيَارَةٍ مَرَّتَيْنِ|Counting one cucumber twice|بَيْعَ الْجِرَارِ|Selling the jars|The two ends touched.
+مَاذَا أَخَذَ الْأَبُ؟|What did Father take?|الْمِفْتَاحَ|The key|الْخِيَارَةَ|The cucumber|It was above the door.
+أَرْسُمُ الْخِيَارَةَ.|I’ll draw the cucumber.|طَلَبَ مِنْكَ سَامِي أَنْ تَرْسُمَ لَهُ خَاتَمًا مِثْلَهَا.|Sami asked for a drawing of a ring just like it.
+أَصُفُّ الْجِرَارَ.|I’ll line up the jars.|تَرَكْتَ أَمَامَكَ جَرَّةً وَاحِدَةً وَحَمَلْتَ الْبَاقِيَ إِلَى الْمَخْزَنِ.|You left one jar out and carried the rest to the store.`;

@@ -21,11 +21,15 @@ import {
   BARTER,
   RIVER,
   STABLE,
+  HARVEST,
+  MILL,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { mill } from './mill/index.js';
+import { harvest } from './harvest/index.js';
 import { stable } from './stable/index.js';
 import { river } from './river/index.js';
 import { barter } from './barter/index.js';
@@ -64,4 +68,6 @@ export const serials = Object.freeze({
   [BARTER]: barter,
   [RIVER]: river,
   [STABLE]: stable,
+  [HARVEST]: harvest,
+  [MILL]: mill,
 });
