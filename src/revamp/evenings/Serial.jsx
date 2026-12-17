@@ -540,7 +540,7 @@ export default function Serial({ tale, title, log, commit, onClose, leave, leave
     (view === 'overview' && n === 24);
   const step =
     view === 'matching'
-      ? (file.packed ?? file.written ?? file.mapped ?? file.jobs ?? file.sorted ?? 0)
+      ? (file.packed ?? file.written ?? file.mapped ?? file.jobs ?? file.sorted ?? file.sent ?? 0)
       : view === 'long'
         ? file.long
         : view === 'play'

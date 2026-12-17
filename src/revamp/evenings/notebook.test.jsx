@@ -11,10 +11,14 @@ import {
   HOURS,
   DOORSTEP,
   SAFIYA_TENT,
+  CARTS,
+  DIMA_BOOK,
 } from './serialLog.js';
 import { well, pilot } from './tales/well/index.js';
 import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
+import { carts } from './tales/carts/index.js';
+import { plates } from './tales/carts/road.js';
 import { doorstep } from './tales/doorstep/index.js';
 import { friends, labels } from './tales/doorstep/notes.js';
 import { hours } from './tales/hours/index.js';
@@ -31,6 +35,7 @@ vi.mock('./art/twilight.js', async (importOriginal) => ({
   castArt: async () => null,
 }));
 vi.mock('./art/caravan.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
+vi.mock('./art/carts.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/doorstep.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/hours.js', () => ({
   composition: () => ({ seats: [] }),
@@ -414,5 +419,63 @@ describe('the tucked note', () => {
     expect(screen.getByRole('status').textContent).toBe(doorstep[0].slip.note);
     click(labels[0].ar);
     expect(loadLog().series[DOORSTEP]).toMatchObject({ sorted: 1 });
+  });
+});
+
+describe('the library on the road', () => {
+  it('keeps later shelves out of a new Oasis and returns to the opening invitation', async () => {
+    fixture({ long: 19 });
+    const section = vi.fn();
+    const initial = show({ entry: CARTS });
+    expect(screen.queryByText(/Meet Dima/)).toBeNull();
+    expect(screen.queryByText(/The library that moved house/)).toBeNull();
+    initial.unmount();
+    show({ entry: DIMA_BOOK, placeId: 'catalogue-hall', onSection: section });
+    click('Ask Dima · The library that moved house');
+    expect(section).toHaveBeenLastCalledWith(CARTS);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click('Deliver here');
+    expect(screen.getByRole('status').textContent).toContain('back');
+    click('1 towards back');
+    expect(loadLog().series[CARTS]).toMatchObject({ step: 1, cart: 3, corrections: 1 });
+    click('Your nights');
+    click('The blue one');
+    expect(section).toHaveBeenLastCalledWith(DIMA_BOOK);
+    click('Stories');
+    expect(screen.queryByText(/Dates on the doorstep/)).toBeNull();
+    click(/^The library that moved house/);
+    click(/^Continue night 1/);
+    click('Deliver here');
+    expect(loadLog().series[CARTS].step).toBe(2);
+    expect(screen.getByText(plates[2].ar)).toBeTruthy();
+    click('Where were we?');
+    for (const q of carts[0].questions) click(q.answer);
+    click(carts[0].keepsakes[0].ar);
+    expect(loadLog().series[CARTS].marks).toBe('0');
+    expect(status().long).toBe(19);
+  });
+  it('restores a cart without requiring the local world visit to be replayed', async () => {
+    fixture({ long: 8 });
+    const old = loadLog();
+    localStorage.setItem(
+      logKey,
+      JSON.stringify({
+        ...old,
+        series: { ...old.series, [CARTS]: { ...firstEpisode(), cart: 38, step: 1 } },
+      })
+    );
+    show({ entry: CARTS });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    expect(screen.getByText(plates[37].ar)).toBeTruthy();
+    click('Your nights');
+    click('Stories');
+    expect(get(/^The library that moved house/)).toBeTruthy();
+    click('Choose a story');
+    click(/^Oasis ·/);
+    expect(screen.queryByText(/The library that moved house/)).toBeNull();
+    expect(get(/^The well with two owners/)).toBeTruthy();
   });
 });

@@ -1,5 +1,20 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const CARTS = 'SER-LIB-1';
+export const DIMA_BOOK = 'EVE-LIB-09';
+export const cartLimit = (file) =>
+  file.marks.length === 24 ? 48 : Math.floor(file.marks.length / 4) * 4;
+export function canAskDima(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[CARTS] ||
+    log.files?.[DIMA_BOOK] ||
+    f?.metDima ||
+    f?.cataloguePassed ||
+    f?.libraryMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const DOORSTEP = 'SER-OAS-6';
 export const SAFIYA_TENT = 'EVE-OAS-24';
 export const guessNights = Object.freeze([4, 8, 12, 16, 20, 23]);
@@ -25,6 +40,7 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === CARTS && ['cart', 'sent'].includes(k)) &&
         !(id === DOORSTEP && ['guesses', 'sorted'].includes(k)) &&
         !(id === HOURS && ['hand', 'jobs'].includes(k)) &&
         !(id === DOORS && ['traces', 'mapped'].includes(k)) &&
@@ -45,6 +61,11 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === CARTS) {
+    if (Object.hasOwn(file, 'cart') && (step !== 1 || !indexed(file.cart, 40) || file.cart === 0))
+      return false;
+    if (Object.hasOwn(file, 'sent') && !indexed(file.sent, cartLimit(file))) return false;
+  }
   if (id === DOORSTEP) {
     const through = marks.length + Number(step >= 2);
     const expected = guessNights.filter((n) => n <= through).length;
@@ -95,7 +116,8 @@ export function validSeries(series) {
   if (!series || typeof series !== 'object' || Array.isArray(series)) return false;
   return Object.entries(series).every(
     ([id, file]) =>
-      [WELL, CARAVAN, SLATE, DOORS, HOURS, DOORSTEP].includes(id) && validEpisodeState(file, id)
+      [WELL, CARAVAN, SLATE, DOORS, HOURS, DOORSTEP, CARTS].includes(id) &&
+      validEpisodeState(file, id)
   );
 }
 export function canAskJaddah(opening, log) {

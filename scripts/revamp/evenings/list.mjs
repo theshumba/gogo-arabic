@@ -10,6 +10,7 @@ import {
   DOORS,
   HOURS,
   DOORSTEP,
+  CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
 import { serials } from '../../../src/revamp/evenings/tales/serials.js';
 import { pilot } from '../../../src/revamp/evenings/tales/well/index.js';
@@ -56,6 +57,7 @@ console.log(books.length + ' of ' + planned + ' single-evening drafts present.')
 const plannedSerials = entries.filter((row) => row[0].startsWith('SER-')).length;
 const length = (rows) => rows.reduce((n, row) => n + row.ar.trim().split(/\s+/u).length, 0);
 const titles = {
+  [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',
   [HOURS]: 'The man who was always on time',
   [SLATE]: 'The boy who sold questions',
@@ -69,7 +71,7 @@ console.log(
 for (const [id, nights] of Object.entries(serials)) {
   const source = list.get(id);
   assert.equal(source.title, titles[id]);
-  assert.equal(source.region, 'Oasis');
+  assert.equal(source.region, regions[id.split('-')[1]].name);
   assert.equal(source.kind, id === DOORSTEP ? 'find' : 'comes');
   assert.equal(source.units, nights.length);
   const lengths = nights.map((b) => length(b.pages));

@@ -18,10 +18,13 @@ import { doors, household } from '../../../src/revamp/evenings/tales/doors/index
 import { entry as houseEntry } from '../../../src/revamp/evenings/tales/doors/ledger.js';
 import { doorstep } from '../../../src/revamp/evenings/tales/doorstep/index.js';
 import { nextSlip } from '../../../src/revamp/evenings/tales/doorstep/notes.js';
+import { carts } from '../../../src/revamp/evenings/tales/carts/index.js';
+import { pickup } from '../../../src/revamp/evenings/tales/carts/post.js';
 import { hours } from '../../../src/revamp/evenings/tales/hours/index.js';
 import { times } from '../../../src/revamp/evenings/tales/hours/clock.js';
 import { nextDuty } from '../../../src/revamp/evenings/tales/hours/timetable.js';
 import {
+  CARTS,
   CARAVAN,
   WELL,
   SLATE,
@@ -39,6 +42,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
 const out = '/tmp/gogo-evenings/';
 await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
+const inCarts = mode.includes('carts') || mode.includes('all');
 const inDoorstep = mode.includes('doorstep') || mode.includes('all');
 const inHours = mode.includes('hours') || mode.includes('all');
 const inDoors = mode.includes('doors') || mode.includes('all');
@@ -97,7 +101,7 @@ try {
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
           : inMarket
             ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
-            : inLibrary
+            : inLibrary || inCarts
               ? OASIS_AND_LIBRARY
               : OASIS_AND_LIBRARY.slice(0, 7)
     ),
@@ -1615,6 +1619,144 @@ try {
     if (inHours) assert.equal((await log()).series[HOURS].jobs, 24);
     console.log(
       'Completed 24 nights, six private guesses, 216 replies and four summaries, sorted 24 notes after street entry.'
+    );
+  }
+  if (inCarts) {
+    await page.setViewportSize(wide);
+    const state = async () => (await log()).series[CARTS];
+    const cards = room.locator('.ev-cards button');
+    const shelf = async () => {
+      await open();
+      if (await button('Stories').count()) await tap('Stories');
+      await tap('Choose a story');
+      await tap(/^Library ·/);
+    };
+    const visit = async () => {
+      await shelf();
+      await tap(/^The library that moved house/);
+    };
+    await shelf();
+    await room.locator('.ev-grid button').filter({ hasText: 'The blue one' }).first().tap();
+    await tap('Next line');
+    await tap('Ask Dima · The library that moved house');
+    await tap('The blue one');
+    assert.equal((await log()).files['EVE-LIB-09'].page, 1);
+    await tap('Stories');
+    await tap(/^The library that moved house/);
+    await tap('Read the brass plates');
+    await tap('31 to 40');
+    await snap('carts-plates');
+    await tap('Put the plates away');
+    await tap('Start night 1');
+    for (const b of carts) {
+      const n = b.number;
+      if ([1, 5, 9, 13, 17, 24].includes(n)) await snap('carts-night-' + n);
+      if (n === 2) await page.setViewportSize(small);
+      if (n === 11) await page.setViewportSize({ width: 960, height: 540 });
+      if (n === 3 || n === 12) await page.setViewportSize(wide);
+      await tap('Next page');
+      if (n === 1) {
+        await tap('Deliver here');
+        await tap('Meaning');
+        await tap('See the route');
+        await snap('carts-clue');
+        await tap('Meaning');
+      }
+      if (n === 2) {
+        await button('Deliver here').scrollIntoViewIfNeeded();
+        await snap('carts-road-small');
+      }
+      let at = b.start;
+      while (at !== b.destination) {
+        const d = b.destination - at;
+        const stride = Math.abs(d) >= 5 ? 5 : 1;
+        await tap(stride + ' towards ' + (d < 0 ? 'front' : 'back'));
+        at += Math.sign(d) * stride;
+        assert.equal((await state()).cart, at);
+        if (n === 6 && at === b.start + 2) {
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 6/);
+          assert.equal((await state()).cart, at);
+          await snap('carts-resumed');
+        }
+      }
+      await tap('Deliver here');
+      assert.equal((await state()).step, 2);
+      assert.equal((await state()).cart, undefined);
+      await tap('Where were we?');
+      for (const [i, q] of b.questions.entries()) {
+        const pick = q.choices.findIndex((c) => c.ar === q.answer);
+        if (n === 10 && i === 2) {
+          await cards.nth((pick + 1) % 3).tap();
+          if (!(await button('The catalogue card').count())) await tap('Dima’s words');
+          await tap('The catalogue card');
+          await snap('carts-question');
+          await tap('Type instead');
+          await room.getByRole('textbox').fill(canonical(q.answer, false));
+          await press('Enter');
+          continue;
+        }
+        if (n === 10 && i === 3) await tap('Choose instead');
+        if (n === 4 && i === 5) {
+          await tap(/^Dima’s register/);
+          await tap('Previous book');
+          if (!(await button('The message route').count())) await tap('Dima’s words');
+          await tap('The message route');
+          await snap('carts-register');
+          await tap(/^Dima’s register/);
+        }
+        await cards.nth(pick).tap();
+      }
+      if (b.recap) for (const row of b.recap) await cards.filter({ hasText: row.ar }).tap();
+      await cards.nth(n % 2).tap();
+      assert.equal((await state()).marks.length, n);
+      if (n === 24) await tap('All 24 nights');
+      if (n % 4 === 0) {
+        await tap(/^Match the requests/);
+        for (let p = pickup(await state()); p; p = pickup(await state())) {
+          const j = (await state()).sent ?? 0;
+          const idx = p.choices.findIndex((c) => c.key === p.book.id);
+          if (j === 1) {
+            await cards.nth((idx + 1) % 4).tap();
+            await tap('See the passage');
+            await tap('Show this match');
+            await snap('carts-dispatch');
+            await tap('Close');
+            await visit();
+            await tap(/^Match the requests/);
+            assert.equal((await state()).sent, 1);
+          }
+          if (j === 24) {
+            assert(p.back);
+            await page.setViewportSize(phone);
+            await tap('Meaning');
+            await tap('See the passage');
+            await snap('carts-home-phone');
+            await tap('Meaning');
+            await page.setViewportSize(wide);
+            await tap('Back to Dima');
+            await tap(/^Find the readers/);
+          }
+          await cards.nth(idx).tap();
+          assert.equal((await state()).sent, j + 1);
+        }
+        await tap(/^Dispatch book/);
+        if (n === 24) await snap('carts-complete');
+        await tap('Back to Dima');
+        console.log('Retold ' + n + ' nights, filled ' + (await state()).sent + ' slips.');
+      }
+      if (n < 24) await tap('Start night ' + (n + 1));
+    }
+    assert.equal((await state()).sent, 48);
+    assert.equal((await state()).corrections, 2);
+    assert.equal((await log()).files['EVE-LIB-09'].page, 1);
+    await snap('carts-end');
+    await tap('Return to the last night');
+    await tap('Summary');
+    await tap('Close');
+    console.log(
+      'Completed Dima’s 24 nights, 24 cart deliveries, 216 replies and four summaries, sorted 24 requests and 24 addresses.'
     );
   }
   assert(isEvenings(await log()));

@@ -4208,4 +4208,8 @@ Khalaf remembered the number of loaves and forgot how many reels to look for abo
 
 Turn Wafa’s old family drawing to find the well. Her sister has kept a record of four days’ work on a string and a separate promise in a drawing of three fish.
 
-Where the story stands, the tenth hearing, A well with no water in it, has 1,188 words of draft reading and 239 to reconstruct. The letters on the old sheet hide a story about a bucket. Look at the trough in Farmland for Rafi’s answer.
+### 510. The library that moved house
+
+Dima has forty carts of books to unpack. Play her account over twenty-four nights. Match the dispatch notes, follow a volume into the new reading room and put the journey back together in four summaries.
+
+Where the story stands, seven of the forty-eight serials have short playable editions. Dima’s nights have 90 to 94 words each, 216 replies across the story and four 70-word summaries.

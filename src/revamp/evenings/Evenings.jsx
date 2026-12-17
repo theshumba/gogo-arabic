@@ -68,6 +68,9 @@ import {
   canAskHusna,
   canAskKhadija,
   canAskSafiya,
+  canAskDima,
+  CARTS,
+  DIMA_BOOK,
   DOORSTEP,
   SAFIYA_TENT,
   HOURS,
@@ -115,12 +118,25 @@ const longTales = [
   },
   {
     id: DOORSTEP,
+    invitation: SAFIYA_TENT,
+    returnTo: 'Safiya’s tent',
+    ask: 'Safiya',
     title: 'Dates on the doorstep',
     ready: canAskSafiya,
     hint: 'Find Safiya’s tent on Caravan Road. She has a question for you about a parcel.',
     load: () => import('./Doorstep.jsx'),
   },
-].map((t) => ({ ...t, Screen: whenOpened(t.title, t.load) }));
+  {
+    id: CARTS,
+    title: 'The library that moved house',
+    ready: canAskDima,
+    invitation: DIMA_BOOK,
+    returnTo: 'The blue one',
+    ask: 'Dima',
+    hint: 'Meet Dima in the Catalogue hall or open The blue one in the Library.',
+    load: () => import('./Carts.jsx'),
+  },
+].map((t) => ({ ...t, world: t.id.split('-')[1], Screen: whenOpened(t.title, t.load) }));
 function Painting({ book, morning, artwork }) {
   const ref = useRef(null);
   useEffect(() => {
@@ -227,8 +243,9 @@ function Invitation({ log, visit, world, chooseWorld, earned, opening, enter }) 
             {shelf ? 'Close the shelf' : 'Choose a story'}
           </Key>
         </div>
-        {world === 'OAS' &&
-          longTales.map((t) =>
+        {longTales
+          .filter((t) => t.world === world)
+          .map((t) =>
             t.ready(opening, log) ? (
               <Key key={t.id} onClick={() => enter(t)}>
                 {t.title} · {log.series?.[t.id]?.marks.length ?? 0}/24 nights
@@ -1335,10 +1352,14 @@ function Rehearsal({ book, finish }) {
 export default function Evenings({ opening, placeId, entry, onClose, onSection }) {
   const root = useRef(null);
   const [log, setLog] = useState(() => loadLog());
-  const [serial, setSerial] = useState(() =>
-    longTales.find((t) => entry === t.id && t.ready(opening, log))
-  );
   const { earned, local } = shelves(opening, placeId, log.files);
+  // A transferred serial can predate the local world visit. Make its shelf
+  // reachable even in the absence of an ordinary single evening there.
+  for (const t of longTales)
+    if (log.series?.[t.id] && !earned.includes(t.world)) earned.push(t.world);
+  const [serial, setSerial] = useState(() =>
+    longTales.find((t) => entry === t.id && earned.includes(t.world) && t.ready(opening, log))
+  );
   const [arrival] = useState(() =>
     validId(entry) && earned.includes(library[entry].world) ? entry : null
   );
@@ -1418,6 +1439,7 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
     setSerial(t);
     onSection?.(t.id);
   }
+  const invited = id && longTales.find((t) => t.invitation === id && t.ready(opening, log));
   if (serial)
     return (
       <serial.Screen
@@ -1426,10 +1448,10 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
         log={log}
         commit={commit}
         onClose={onClose}
-        leaveLabel={id === SAFIYA_TENT ? 'Safiya’s tent' : undefined}
+        leaveLabel={invited?.returnTo}
         leave={() => {
           setSerial(null);
-          chooseWorld('OAS');
+          chooseWorld(serial.world);
           onSection?.(id || undefined);
         }}
       />
@@ -1491,11 +1513,11 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
                 ) : (
                   <Goodbye book={book} send={send} />
                 )}
-                {id === SAFIYA_TENT && (
+                {invited && (
                   <div className="ev-before">
-                    <small>Safiya has another story. Your place here will be kept.</small>
-                    <Key onClick={() => enter(longTales.find((t) => t.id === DOORSTEP))}>
-                      Ask Safiya · Dates on the doorstep
+                    <small>{invited.ask} has another story. Your place here will be kept.</small>
+                    <Key onClick={() => enter(invited)}>
+                      Ask {invited.ask} · {invited.title}
                     </Key>
                   </div>
                 )}
