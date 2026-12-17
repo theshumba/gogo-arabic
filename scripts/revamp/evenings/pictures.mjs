@@ -8,6 +8,19 @@ const route = process.env.GOGO_STUDY || 'oasis';
 const out = '/tmp/gogo-evenings' + (route === 'oasis' ? '' : '/' + route);
 fs.mkdirSync(out, { recursive: true });
 const studies = {
+  doors: [
+    [
+      'date-store',
+      'weaver-room',
+      'grain-store',
+      'timber-shop',
+      'palace-gardens',
+      'spice-shop',
+      'coffee-room',
+      'downstairs',
+    ],
+    [1, 4, 7, 10, 13, 16, 19, 24],
+  ],
   slate: [
     [
       'village-corner',
@@ -98,29 +111,31 @@ try {
       const base = await import('/src/revamp/evenings/art/twilight.js');
       const { castArt, paint } = base;
       const { composition, scene } =
-        route === 'slate'
-          ? await import('/src/revamp/evenings/art/slate.js')
-          : route === 'caravan'
-            ? await import('/src/revamp/evenings/art/caravan.js')
-            : route === 'well'
-              ? await import('/src/revamp/evenings/art/well.js')
-              : route === 'home'
-                ? await import('/src/revamp/evenings/art/return.js')
-                : route === 'palace'
-                  ? await import('/src/revamp/evenings/art/court.js')
-                  : route === 'coast'
-                    ? await import('/src/revamp/evenings/art/harbour.js')
-                    : route === 'mountain'
-                      ? await import('/src/revamp/evenings/art/peaks.js')
-                      : route === 'camp'
-                        ? await import('/src/revamp/evenings/art/canvas.js')
-                        : route === 'farm'
-                          ? await import('/src/revamp/evenings/art/green.js')
-                          : route === 'market'
-                            ? await import('/src/revamp/evenings/art/yard.js')
-                            : route === 'library'
-                              ? await import('/src/revamp/evenings/art/gallery.js')
-                              : base;
+        route === 'doors'
+          ? await import('/src/revamp/evenings/art/doors.js')
+          : route === 'slate'
+            ? await import('/src/revamp/evenings/art/slate.js')
+            : route === 'caravan'
+              ? await import('/src/revamp/evenings/art/caravan.js')
+              : route === 'well'
+                ? await import('/src/revamp/evenings/art/well.js')
+                : route === 'home'
+                  ? await import('/src/revamp/evenings/art/return.js')
+                  : route === 'palace'
+                    ? await import('/src/revamp/evenings/art/court.js')
+                    : route === 'coast'
+                      ? await import('/src/revamp/evenings/art/harbour.js')
+                      : route === 'mountain'
+                        ? await import('/src/revamp/evenings/art/peaks.js')
+                        : route === 'camp'
+                          ? await import('/src/revamp/evenings/art/canvas.js')
+                          : route === 'farm'
+                            ? await import('/src/revamp/evenings/art/green.js')
+                            : route === 'market'
+                              ? await import('/src/revamp/evenings/art/yard.js')
+                              : route === 'library'
+                                ? await import('/src/revamp/evenings/art/gallery.js')
+                                : base;
       const people = await castArt(),
         screens = {},
         images = {};
@@ -137,8 +152,8 @@ try {
         images[name] = full.toDataURL().split(',')[1];
         screens[name] = { label, things, zoom, squarePx: 16, camera };
       }
-      const night = make(716, 904),
-        compare = make(716, 904);
+      const night = make(716, places.length * 152 - 8),
+        compare = make(716, places.length * 152 - 8);
       for (const [k, place] of places.entries()) {
         const book = books[k];
         for (const day of [false, true]) {
@@ -164,6 +179,7 @@ try {
             h: 21 / 16,
             note: 'Shared by the two speakers',
           });
+          if (info.landmarks) things.push(...info.landmarks);
           save(
             sheet,
             (day ? 'morning-' : 'evening-') + book + '.png',

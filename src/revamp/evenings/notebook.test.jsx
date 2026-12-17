@@ -2,10 +2,11 @@ import { afterEach, describe, it, expect, vi } from 'vitest';
 import { act, render, screen, fireEvent, cleanup } from '@testing-library/react';
 import Evenings from './Evenings.jsx';
 import { blank, loadLog, logKey } from './log.js';
-import { firstEpisode, WELL, CARAVAN, SLATE } from './serialLog.js';
+import { firstEpisode, WELL, CARAVAN, SLATE, DOORS } from './serialLog.js';
 import { well, pilot } from './tales/well/index.js';
 import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
+import { doors, household } from './tales/doors/index.js';
 import { slate } from './tales/slate/index.js';
 import { nextLine, pages } from './tales/slate/desk.js';
 import { canonical } from '../study/text.js';
@@ -18,6 +19,7 @@ vi.mock('./art/twilight.js', async (importOriginal) => ({
   castArt: async () => null,
 }));
 vi.mock('./art/caravan.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
+vi.mock('./art/doors.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/slate.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/well.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 
@@ -275,5 +277,31 @@ describe('the folded notebook', () => {
     click('Letters at your desk');
     expect(screen.getByText(pages[0].ar)).toBeTruthy();
     expect(status().long).toBe(22);
+  });
+
+  it('keeps the door count in text and records only the chosen lead on return', async () => {
+    fixture({ long: 20 });
+    const first = show({ opening: { facts: { errand: true, grovesPassed: true } } });
+    click(/^The seven doors/);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    expect(screen.getByText(household[0].stud.ar)).toBeTruthy();
+    expect(screen.getByText(/One brass stud/)).toBeTruthy();
+    click('Next page');
+    click(doors[0].traces[1].ar);
+    expect(screen.getByText(doors[0].traces[1].after)).toBeTruthy();
+    click('Previous');
+    expect(screen.queryByRole('group', { name: 'Investigate' })).toBeNull();
+    first.unmount();
+    show({ entry: DOORS });
+    click(/^Husna’s notebook/);
+    expect(screen.getByText(doors[0].traces[1].after)).toBeTruthy();
+    expect(screen.queryByText(doors[0].traces[0].after)).toBeNull();
+    click(/^Continue night 1/);
+    click('Where were we?');
+    for (const q of doors[0].questions) click(q.answer);
+    click(doors[0].keepsakes[1].ar);
+    expect(loadLog().series[DOORS]).toMatchObject({ traces: '1', marks: '1', step: 0 });
+    expect(status().long).toBe(20);
   });
 });

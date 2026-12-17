@@ -1,5 +1,5 @@
 import { mix, compareWritten, canonical } from '../study/text.js';
-import { firstEpisode, recapDue, WELL, longPages, SLATE } from './serialLog.js';
+import { firstEpisode, recapDue, WELL, longPages, SLATE, DOORS } from './serialLog.js';
 // A stable order across restores. Give both sides four or five right answers
 // and avoid long runs of a single position among the nine questions.
 const orders = mix(
@@ -95,6 +95,12 @@ export function seriesEvent(log, event, series, id = WELL) {
   if (id === SLATE && file.step === 1) {
     if (type !== 'quote' || !Number.isInteger(value) || value < 0 || value > 3) return log;
     return amend({ step: 2, quotes: (file.quotes ?? '') + value });
+  }
+  // In the family house a lead is a decision. It survives review and is
+  // offered again as evidence when putting the ledger in order.
+  if (id === DOORS && file.step === 1) {
+    if (type !== 'trace' || (value !== 0 && value !== 1)) return log;
+    return amend({ step: 2, traces: (file.traces ?? '') + value });
   }
   if (file.step < 3) return type === 'read' ? right() : log;
   if (file.step < 12) {

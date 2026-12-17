@@ -1,14 +1,14 @@
 {
-  "stamp": "2026-12-17T00:15:44Z",
+  "stamp": "2026-12-17T00:17:03Z",
   "release": "b7854f2f",
   "next": ["2026-12-17T00:30:00Z", "2026-12-17T02:00:00Z"],
-  "note": "At Camp, Nasiba puts forty questions to her mother. As she learns the work, the replies get shorter. Can you find the rule?",
+  "note": "Follow Husna through seven doors in 24 nights. Brass studs help you recognise the room. Finish her house book to try all the leads you left behind.",
   "recent": "Look for Jaddah’s 24 nights in Evening stories. Visit The long shelf for The night copyist. At the end of the journey find The door she came home to in Writing room.",
-  "headline": "Forty questions, one last word",
+  "headline": "The key to Friday lunch",
   "writing": [
     ["Story scenes", 2, 8, 182, "Sentences, Faris’s account and Mum’s six Oasis evenings. Existing trials only count when their story is adapted."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 217, 219, 264, "One evening or one complete serial counts as a title."],
+    ["Evenings", 217, 220, 264, "One evening or one complete serial counts as a title."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
     ["Books and circles", 63, 72, 176, "71 books, including five short editions, and one short circle. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
@@ -17,13 +17,13 @@
     ["Inquiries", 120, 126, 192, "120 language patterns, five Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T00:15:44Z", "b7854f2f", "Forty questions, one last word", "At Camp, Nasiba puts forty questions to her mother. As she learns the work, the replies get shorter. Can you find the rule?", 36, 1461, 1431],
     ["2026-12-17T00:15:31Z", "b7854f2f", "A paw print at the well", "Open a finished case to play with its models. A clue in the report points to a place where somebody remembers what you decided.", 36, 1460, 1431],
     ["2026-12-17T00:09:54Z", "b7854f2f", "After which lesson?", "Try The handshake in the small court. Set the hour between the school and Bashir’s workshop, then steer Rafi’s paper boat to the first village.", 36, 1460, 1431],
     ["2026-12-17T00:09:31Z", "b7854f2f", "A diary from Camp", "Follow a travelling artist’s pencil through three days in The guest’s diary. In Five wells, Lubna and the twins each record what their party drinks. Compare the marks they made.", 36, 1459, 1431],
     ["2026-12-17T00:02:17Z", "b7854f2f", "Fallen figs", "A leaf in the basket keeps soft fruit from falling out. Lift the handle to see what Harun missed. Try the neighbours’ plan with a curtain and three balls of wool.", 36, 1457, 1431],
     ["2026-12-16T23:57:01Z", "b7854f2f", "At Mum’s table", "Sit with Mum after the manuscript to hear about the other girl at the well and the camel. Earlier in the story, visit a date palm for the six parts of Omar’s map mystery. These evenings and investigations have written Arabic and English help.", 36, 1456, 1431],
-    ["2026-12-16T23:53:11Z", "b7854f2f", "Inside the public copy", "The Arabic hours screen now lists reading and model replies by room. It follows one answer at each fork and drops repeated sentences. These counts change with each public release.", 36, 1449, 1431],
-    ["2026-12-16T23:51:04Z", "b7854f2f", "Four feet on hard ground", "In How we learned to plough, Amal and Fadil each write half the book. Follow the ox’s tracks through their eight sittings to find the path they overlooked.", 36, 1449, 1431]
+    ["2026-12-16T23:53:11Z", "b7854f2f", "Inside the public copy", "The Arabic hours screen now lists reading and model replies by room. It follows one answer at each fork and drops repeated sentences. These counts change with each public release.", 36, 1449, 1431]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["b7854f2f",["Cases",13024,6219],["Evenings",26030,0],["Long letters",6047,2578],["Long shelf",44223,0],["At work",5207,1187],["Conversations",13019,2373],["Writing room",2889,5741],["Patterns",15294,5177]],

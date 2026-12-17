@@ -1,5 +1,8 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const DOORS = 'SER-OAS-4';
+export const roomLimit = (file) =>
+  file.marks.length === 24 ? 28 : Math.floor(file.marks.length / 3) * 3;
 export const SLATE = 'SER-OAS-3';
 export const CARAVAN = 'SER-OAS-2';
 export const WELL = 'SER-OAS-1';
@@ -13,6 +16,7 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === DOORS && ['traces', 'mapped'].includes(k)) &&
         !(id === SLATE && ['quotes', 'written'].includes(k)) &&
         !(id === CARAVAN && k === 'packed')
     ) ||
@@ -30,6 +34,18 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === DOORS) {
+    const expected = marks.length + Number(step >= 2);
+    if (
+      Object.hasOwn(file, 'traces')
+        ? typeof file.traces !== 'string' ||
+          file.traces.length !== expected ||
+          !/^[01]{0,24}$/.test(file.traces)
+        : expected !== 0
+    )
+      return false;
+    if (Object.hasOwn(file, 'mapped') && !indexed(file.mapped, roomLimit(file))) return false;
+  }
   if (id === SLATE) {
     const expected = marks.length + Number(step >= 2);
     if (
@@ -50,7 +66,8 @@ function validEpisodeState(file, id) {
 export function validSeries(series) {
   if (!series || typeof series !== 'object' || Array.isArray(series)) return false;
   return Object.entries(series).every(
-    ([id, file]) => (id === WELL || id === CARAVAN || id === SLATE) && validEpisodeState(file, id)
+    ([id, file]) =>
+      (id === WELL || id === CARAVAN || id === SLATE || id === DOORS) && validEpisodeState(file, id)
   );
 }
 export function canAskJaddah(opening, log) {
@@ -85,5 +102,15 @@ export function canAskTariq(opening, log) {
     f?.roadOpen ||
     f?.caravanPassed ||
     f?.boundManuscript
+  );
+}
+
+export function canAskHusna(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[DOORS] ||
+    f?.grovesPassed ||
+    f?.boundManuscript ||
+    [17, 22, 23].some((n) => log.files?.['EVE-OAS-' + n])
   );
 }

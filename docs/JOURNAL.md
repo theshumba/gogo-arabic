@@ -4114,4 +4114,10 @@ Replay the models without rewriting the file. The boat and the classroom both pl
 
 The weaver’s daughter asks is on the shelf at Camp. It takes eight sittings. Every line is a question or an answer. Nasiba grows more sure of her hands and the answers get shorter by exactly one word each time. Check the vowel on the last one.
 
-Where the story stands, the Camp shelf now includes 1,225 more words of draft reading. There are 71 books and a circle across 233 sittings.
+### 492. One key, seven doors
+
+Husna sets a pair of little slippers beside the others. She sorts the family’s work by room and follows a single key through seven pairs of hands to a Friday meal. Count brass studs or use the spoken number written in Arabic and its meaning. Her house book fills every three nights. Finish it and the leads passed over become available beside the twenty-four she followed.
+
+The book needed to move its revision on each entry. It now remembers early choices and can reopen the last room. The whole story ran through the small screens and the longer notes with 216 replies and four summaries. Branches are for revisiting. They do not double the time.
+
+Where the story stands, all 216 short evenings and four of the longer serials are in the game.
