@@ -4094,4 +4094,8 @@ Fallen figs starts with a leaf and a white shirt. Hear from the basket maker bef
 
 The court now keeps its own files together when the field desk has a question as well. The fourth case played through both sittings, including the pictures, a difficult passage and a return to the final finding.
 
-Where the story stands, 120 language patterns, four hearings and the first six-visit inquiry. All of the new writing is draft.
+### 488. A travelling pencil
+
+At Camp, a travelling artist has left a diary. The city library needs to decide which entries it can trust. Read eight sittings across three days, 4,831 words. Five wells is a shorter edition with 1,433 words and eight sittings of its own. Every dot counts a drink, but only once you know whose question the child was answering.
+
+Where the story stands, 70 books and a circle, 225 sittings and 69,851 draft Arabic words. There are 66 loose passages to restore.

@@ -125,7 +125,7 @@ it('checks the complete text, attached glossary, answers and evidence on every p
     expect(t.chapters.length, t.id).toBe(sittingCounts[t.grade]);
     if (
       (t.grade > 0 && t.grade <= 3) ||
-      ['SHE-4-01', 'SHE-4-04', 'SHE-4-06', 'SHE-4-08'].includes(t.id)
+      ['SHE-4-01', 'SHE-4-04', 'SHE-4-06', 'SHE-4-08', 'SHE-4-10'].includes(t.id)
     ) {
       expect(t.shortEdition, t.id).toBe(false);
       for (const h of t.chapters)

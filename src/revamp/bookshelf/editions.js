@@ -50,4 +50,16 @@ export const editions = [
     false,
     () => import('./stories/ox.js'),
   ],
+  [
+    'SHE-4-09|Camp|Five wells|خَمْسُ آبَارٍ|Lubna|Jug|Only seven little cups of cold water and nine of us. Every one of us has made a generous offer. I should have begun by finding out who wanted tea.',
+    1433,
+    true,
+    () => import('./stories/wells.js'),
+  ],
+  [
+    "SHE-4-10|Camp|The guest's diary|يَوْمِيَّاتُ الضَّيْفِ|Widad|Pen|He stayed with us for three days and wrote down everything. I’ve only added the names of the places. Keep an eye on his pencil. He never could.",
+    4831,
+    false,
+    () => import('./stories/guest.js'),
+  ],
 ];

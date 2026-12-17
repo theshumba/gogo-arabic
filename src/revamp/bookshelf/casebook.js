@@ -1,6 +1,10 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'SHE-4-09':
+    'Did a dot mean the traveller was thirsty, polite or pleased? Compare what each child was asked to record.',
+  'SHE-4-10':
+    'Keep the director’s instructions beside Harith’s drawings. How many places could seat a reader at once?',
   'SHE-4-08':
     'Where do the four feet stop each day? Compare the sounds with what Amal and Fadil see at the gates.',
   'SHE-4-07':
