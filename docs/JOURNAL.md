@@ -4750,4 +4750,10 @@ These seven add six new subjects. The story of Faris was also told from the wind
 
 The last two grades have room for books of twenty and twenty-eight sittings. Each writer can now supply a separate catalogue with named evidence clues. One reader still opens every volume. A card on its own cannot be read or added to the harbour count. New checks pair each clue with its story and catch a duplicate name before it can move a ribbon.
 
-Where the story stands, there are still 90 numbered books and fourteen reading circles in this copy. All sixteen shelf checks pass. These changes add no book, word or hour to the count.
+### 613. The first parcels reach both shores
+
+An early reader can label a parcel and send it on to the next world. A confident reader can sort out a disagreement and choose a letter to send ahead. Now they can both do it from the public game. Each road has 56 stops and its own bookmark. The same ferry carried fourteen district scenes, five Mountain serials, three more readings and four Palace hearings.
+
+The public game is 8599e78d. The snapshot of 0352f0c1 passed 1,396 checks across 227 files. A missing file did not cost the player a save. After the film, Continue worked. Both copies made the trip through the menu and back after closing. A cold offline return reopened the desk and the last world, including a partial request for a registered recording. The 1,862 assets include 543 V4 takes.
+
+Where the story stands, 52 of 64 milestones and 1,709 of 1,850 draft subjects are live. There are 538,060 reading words and 35,232 model words in 22 selected groups after repeated sentences are set aside. The next crossing is pencilled in for 20:30 to 21:15 UK time. No teacher review, timing or voice count is inferred from the length of the shelf.
