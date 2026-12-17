@@ -4634,4 +4634,10 @@ The four serials each include 216 replies, 24 short practices, 24 optional retur
 
 Twelve evenings with my uncle gives Hiba a deadline and twelve visits at Camp. A road sign changed for a prank sends two strangers on different errands in the Palace reading circle. Both full texts reached their last page in muted Firefox. The reading guide stays on every page.
 
-Where the story stands, the local shelf has 88 books and 12 reading circles across 456 sittings with 230,095 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still c0fd1439. Teacher review and study time are open.
+### 592. The travelling counter
+
+Through a new wooden frame, the street on each manuscript page becomes a balcony. One thread connects seven stops. The player can see which seals are earned and which belong to the rest of the road. The shopkeeper sets out three things on a cloth. Each of the 56 miniatures has its own close study. Captions and counter positions stay separate from the drawings.
+
+The earlier desk and the eight studies are together in GoGo-Arabic-Window.html on the Desktop. GoGo-Arabic-Parcels.html includes the miniatures. A missing height on a measuring mark in the first pass is fixed. Both comparisons are shown before the new buttons go in.
+
+Where the story stands, these are drawings only. The earlier table still plays. The local shelf has a hundred readings. 51 of 64 milestones are built and 50 are public. The public game is c0fd1439.
