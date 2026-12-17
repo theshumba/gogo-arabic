@@ -219,6 +219,12 @@ export async function countDrafts(root) {
     const { read } = group('Glasshouse');
     for (const garden of gardens) for (const message of garden.notes) read(message);
   }
+  if (present('beacons/pennant/letters')) {
+    const { slips, supper } = await get('beacons/pennant/letters');
+    const { read } = group('The borrowed sash');
+    for (const slip of slips) read(slip.ar);
+    for (const [,request] of supper) read(request);
+  }
   return rows();
 }
 

@@ -308,12 +308,14 @@ function botGoal(g, p, index, event) {
   const next = diversion(g, p, event);
   if (next != null) return next;
   if (
-    g.config.away === 1 &&
+    (g.config.away === 1 || g.config.pennant != null) &&
     p.team === 1 &&
     g.tick < 10 &&
     [0, 1, 2, 4].includes(g.config.response)
   )
-    return lanes[g.meet.plans[p.team].slots[p.slot]].cell;
+    return open
+      ? lanes[g.config.response === 4 ? g.hot : g.config.response].cell
+      : lanes[g.meet.plans[p.team].slots[p.slot]].cell;
   if (g.meet) return considerRoute(g, p) ?? runAssignment(g, p, index, strength);
   const tactic = p.team === 0 && !open ? g.config.tactic : 0;
   if (tactic === 1) return lanes[p.home].cell;

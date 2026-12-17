@@ -251,7 +251,7 @@ export function Draft({ league, course, change, back }) {
     </>
   );
 }
-export function Lobby({ league, course, change, show, start, tour, calmDefault }) {
+export function Lobby({ league, course, change, show, start, tour, sash, calmDefault }) {
   const d = league.draft,
     cfg = matchConfig(league, course);
   const [spot, focus] = useState(0);
@@ -270,9 +270,10 @@ export function Lobby({ league, course, change, show, start, tour, calmDefault }
         <span>
           {standing(league.ranking)} · {league.ranking} rating
         </span>
-        <button className="ba-main" onClick={tour}>
-          Away fixtures · {Object.keys(league.passport).length}/100
+        <button className="ba-main" onClick={sash}>
+          The borrowed sash
         </button>
+        <button onClick={tour}>Away fixtures · {Object.keys(league.passport).length}/100</button>
         <button onClick={() => show('book')}>Captain book</button>
         <button onClick={() => show('table')}>Standings</button>
         <button onClick={() => show('tapes')}>Replays · {league.results.length}</button>

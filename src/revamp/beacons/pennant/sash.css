@@ -1,0 +1,249 @@
+.ba .sash {
+  color: var(--ink);
+  line-height: 1.45;
+}
+.ba .sash-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+.ba .sash-top {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+.ba .sash-top strong {
+  font-size: clamp(15px, 1.6vw, 21px);
+}
+.ba .sash-panes,
+.ba .sash-pairs,
+.ba .sash-report {
+  display: grid;
+  grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(12px, 1.75vw, 24px);
+}
+.ba .sash-quay {
+  display: block;
+  background: var(--night);
+  border: 2px solid var(--surface-frame);
+  width: 100%;
+  height: auto;
+  aspect-ratio: 320/168;
+  image-rendering: pixelated;
+}
+.ba .sash-kicker {
+  font-size: 0.9em;
+  color: var(--ink-cool);
+  margin-top: 14px;
+}
+.ba .sash-days,
+.ba .sash-index {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  margin: 10px 0;
+}
+.ba .sash-days button,
+.ba .sash-index button {
+  padding-inline: 3px;
+}
+.ba .sash-days strong,
+.ba .sash-index strong {
+  font-size: 0.96em;
+}
+.ba .sash small {
+  display: block;
+  font-size: 0.9em;
+  margin: 3px 0 0;
+}
+.ba .sash h3 {
+  margin: 6px 0;
+  font-size: 1.28em;
+}
+.ba .sash p {
+  margin: 5px 0;
+}
+.ba .sash-paper {
+  background: var(--ba-spot);
+  border: 3px double var(--brass);
+  padding: clamp(9px, 1.3vw, 18px);
+  box-shadow: 0 3px var(--ba-coat);
+}
+.ba .sash-paperhead {
+  display: flex;
+  justify-content: space-between;
+  gap: 9px;
+  align-items: center;
+  color: var(--ink-cool);
+}
+.ba .sash-line {
+  font-size: clamp(24px, 2vw, 31px);
+  line-height: 1.63;
+  display: block;
+  margin-top: 9px;
+  text-align: right;
+}
+.ba .sash-line > span {
+  animation-duration: 100ms;
+  animation-fill-mode: both;
+}
+@keyframes sash-wake {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.ba .sash-text {
+  color: var(--ink-cool);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  padding: 5px 3px;
+  min-height: 38px;
+}
+.ba .sash-choices {
+  display: grid;
+  gap: 8px;
+  margin: 9px 0 14px;
+}
+.ba .sash-choices button,
+.ba .sash-reply {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 7px;
+  align-items: center;
+  justify-content: space-between;
+}
+.ba .sash-reply {
+  padding: 7px 10px;
+  background: var(--ba-coat);
+  border-left: 4px solid var(--sea);
+}
+.ba .sash-reply .sash-line {
+  margin: 0;
+}
+.ba .sash-choices button {
+  text-align: left;
+  background: var(--surface-panel);
+}
+.ba .sash-choices button[aria-pressed='true'] {
+  background: var(--sea);
+}
+.ba .sash-choices .ba-lang,
+.ba .sash-reply .ba-lang {
+  order: 2;
+  flex-grow: 1;
+  text-align: right;
+  font-size: clamp(21px, 1.8vw, 25px);
+  line-height: 1.45;
+}
+.ba .sash-play {
+  width: 100%;
+  margin: 4px 0 9px;
+  padding: 10px 8px;
+  font-size: 1.1em;
+}
+.ba .sash-tip {
+  margin-top: 12px;
+  border-top: 2px dotted var(--brass);
+  padding: 8px 0 0;
+}
+.ba .sash-tip summary {
+  min-height: 36px;
+  cursor: pointer;
+  padding: 7px 0;
+}
+.ba .sash-tip[open] summary {
+  color: var(--ink-cool);
+}
+.ba .sash-finish {
+  padding: 5px 12px;
+  background: var(--ba-spot);
+  margin-bottom: 12px;
+  border-left: 4px solid var(--sea);
+}
+.ba .sash-report {
+  border-top: 3px double var(--brass);
+  padding-top: 10px;
+  margin-top: 15px;
+}
+.ba .sash-quarter {
+  border-top: 2px dotted var(--brass);
+  margin-top: 12px;
+}
+.ba .sash-pairs {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ba .sash-plates {
+  width: 72%;
+  margin: 6px auto 12px;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 4px;
+}
+.ba .sash-plates button {
+  min-height: 46px;
+  padding: 4px;
+}
+.ba .sash-plates button[disabled] {
+  background: var(--sea);
+  color: var(--ink-on-dark);
+  opacity: 1;
+}
+.ba .sash-table-end p {
+  margin: 0.85em 0;
+}
+@media (max-width: 820px) {
+  .ba .sash-panes,
+  .ba .sash-pairs,
+  .ba .sash-report {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ba .sash-days button,
+  .ba .sash-index button {
+    min-height: 44px;
+  }
+  .ba .sash-top {
+    margin-bottom: 6px;
+  }
+  .ba .sash-top strong {
+    font-size: 1.02em;
+  }
+  .ba .sash-paper .sash-line {
+    font-size: 23px;
+    line-height: 1.45;
+  }
+  .ba .sash-kicker {
+    margin-top: 6px;
+  }
+  .ba .sash-plates {
+    width: 100%;
+  }
+  .ba .sash-days {
+    gap: 4px;
+  }
+  .ba .sash-days small {
+    font-size: 0.81em;
+  }
+  .ba .sash .sash-text {
+    min-height: 42px;
+  }
+  .ba .sash button {
+    min-height: 44px;
+  }
+  .ba .sash-pairs {
+    gap: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ba .sash-line > span {
+    animation: none !important;
+  }
+}

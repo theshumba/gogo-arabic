@@ -238,7 +238,7 @@ function Tactical({ g, send, p, call, setCall }) {
         {g.config.format !== 'open' && p.slot === 0 && (
           <label>
             <input type="checkbox" checked={call} onChange={(e) => setCall(e.target.checked)} />{' '}
-            Call a teammate
+            Call a teammate for the next run
           </label>
         )}
         <button onClick={() => send({ hold: true })}>Hold here</button>
@@ -322,8 +322,9 @@ function Tips({ g }) {
         your way to a lane to keep running afterwards.
       </p>
       <p>
-        Call a teammate and use a lane button to bring the nearest teammate for 24 beats. Arrows or
-        WASD take a step. Use 1 to 4 for skills, Space to advance in calm play and P to pause.
+        Choose Call a teammate before each lane order that needs help. The nearest teammate joins
+        for 24 beats. Arrows or WASD take a step. Use 1 to 4 for skills, Space to advance in calm
+        play and P to pause.
       </p>
       <p>
         On a controller use the direction pad to move, the four face buttons for skills and Start to

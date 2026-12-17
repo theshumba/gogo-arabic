@@ -4552,4 +4552,10 @@ After you take the bread home, look at Fatima’s oven. At the counting bench th
 
 The seven Oasis stories have 1,873 shared caption words, 365 more on paper, 75 replies and 43 words to write. They are draft formal Arabic. The lamp at home also opens the index. To leave the bread free for Three roads, the first invitation moved to the oven. After correcting a rehearsal that delivered the loaf before collecting it, both paths worked in muted Firefox with keyboard, touch and simulated controller, across desktop and 390 and 320 pixel phones. All 37 focused checks passed. A different practice ending never replaces the first one.
 
-Where the story stands, 7 of the 56 district scenes have their own playable stories. The first writing list has 135 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.
+### 578. A year on the quay
+
+The borrowed loom was one sentence in Saad’s old captain book. It now opens a trail through eight clubs. Read the weaver’s terms, send a small side to the opening race, run alone against five others, then return with a full team. The captain remembers a preferred lane and sends help there. Winning a series gives a brass cap. The pennant flies even if the team lost. Over winter the last knot opens and the boats on the cloth give each family a place to eat.
+
+Every meeting has its own three letters and three pitches. The signed terms change the actual stakes on the field for both teams. The first reading is kept apart from changes negotiated afterwards. A match came out 83 to 100 instead of 107 to 106. Calling a teammate applies to a single order. The button now says so and the rehearsal makes a fresh call each time. A single muted Firefox journey then reached all four season cups, eight caps, 72 points and the last table. The first misread kept the reading count at 23 of 24. Leaving during play, renegotiating and returning to the meal with bread already served all worked. The arena and coast checks passed 71 cases together.
+
+Where the story stands, 48 of the 64 milestones are built here, with 47 published. The 24 letters and six requests at the table add 305 draft words before any further cross-room duplicates. The local game has 1,646 writing subjects, the public game 1,637. The coast is the next stop.

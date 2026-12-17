@@ -1,3 +1,4 @@
+import { tagged, recordSash, restoreCloth, available, setTable } from './pennant/season.js';
 import { playRound, coach, clubId, rivalTeam } from './grounds/league.js';
 import { cleanPassport, fixture, recordAway } from './grounds/away.js';
 import { readBook, resultsBook } from './circuit/almanac.js';
@@ -26,12 +27,15 @@ export const newLeague = (runner = 0) => ({
   saved: null,
   book: {},
   passport: {},
+  sash: {},
+  supper: setTable(),
   results: [],
   kudos: {},
   favourites: [],
 });
 const validFixture = (f) =>
   legal(f?.config) &&
+  (f.config.pennant == null || tagged(f.config)) &&
   validRules(f.config) &&
   Number.isInteger(f.config.course) &&
   !!courses[f.config.course] &&
@@ -61,8 +65,16 @@ export function readLeague(data, runner = 0) {
     ...data,
     book: readBook(data.book),
     passport: cleanPassport(data.passport),
+    sash: restoreCloth(data.sash),
   };
   if (!validFixture(state.active) || state.active.tick >= gameLength) state.active = null;
+  state.supper = setTable(data.supper, state.sash);
+  const tag = state.active?.config?.pennant;
+  if (
+    tag != null &&
+    (!available(state.sash, tag) || state.sash[tag]?.choice !== state.active.config.agreement)
+  )
+    state.active = null;
   if (!Array.isArray(state.results)) state.results = [];
   if (!state.kudos || typeof state.kudos !== 'object' || Array.isArray(state.kudos))
     state.kudos = {};
@@ -151,6 +163,7 @@ export function matchConfig(league, course = 0) {
     grounds: 1,
     away: undefined,
     homeStyle: undefined,
+    pennant: undefined,
     coach: undefined,
     ranked,
     seed,
@@ -216,7 +229,9 @@ function finish(league, g, fixture) {
     played: league.played + 1,
     won: league.won + Number(won),
   };
-  return g.config.ranked ? ladder(tally, points, weekRecord(g, g.config, points)) : tally;
+  return g.config.ranked
+    ? ladder(tally, points, weekRecord(g, g.config, points))
+    : recordSash(tally, g);
 }
 export function progress(league, g, command = {}, steps = 1) {
   const f = league.active;

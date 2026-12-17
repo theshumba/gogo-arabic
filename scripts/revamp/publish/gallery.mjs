@@ -95,6 +95,8 @@ const places=[
  ['waterworks','A boat for one','After restoring the first cistern, choose another route, then Crew operations and Underways. Explore ten waterworks. A crossing can bring home two neighbours.'],
  ['relay','The beacon run','Take a lane, recover stamina and reach two towers first.'],
  ['arena','A side of your own','Visit Team arena in Beacon trials. Draft a team, hold the crossing and keep a replay.'],
+ ['club-letter','The borrowed sash','Choose Team arena and The borrowed sash. Agree the rules with Saad. Each meeting leaves a pennant on the quay.'],
+ ['club-run','Three against three','The weaving club opens the season. You can choose other terms for the return match.'],
  ['clubs','The Lantern Coast','Four clubs, eighteen districts. Join a team for a season of service, or opt into a contest for the districts.'],
  ['straits','A rescue call','Find the packs, carry them back to the landing and decide what to leave for the next crew.'],
  ['Careers','A shift in town','Choose a background and use the words you know to fill an order.'],

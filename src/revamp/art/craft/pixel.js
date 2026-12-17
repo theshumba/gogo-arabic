@@ -46,7 +46,7 @@ export const hash = (s) => {
   for (const c of s) a = (Math.imul(a, 33) + c.charCodeAt(0)) >>> 0;
   return a;
 };
-function brush(g, seed) {
+export function brush(g, seed) {
   const r = (x, y, w, h, c, opacity = 1) => {
     g.fillStyle = c;
     g.globalAlpha = opacity;

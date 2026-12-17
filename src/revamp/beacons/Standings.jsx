@@ -1,3 +1,5 @@
+import { SashResult } from './pennant/Sash.jsx';
+import { tagged } from './pennant/season.js';
 import Chase from './grounds/Chase.jsx';
 import { AwayResult, Scout } from './grounds/Trips.jsx';
 import { awayGame } from './grounds/away.js';
@@ -220,13 +222,15 @@ export function Replays({ league, watch, change }) {
             </strong>
             <small>
               {modes.find(([key]) => key === e.config.format)[1]} · {e.score.join(' / ')} ·{' '}
-              {awayGame(e.config)
-                ? 'Away'
-                : e.config.ranked
-                  ? 'Ranked'
-                  : e.config.watching
-                    ? 'Watched'
-                    : 'Practice'}
+              {tagged(e.config)
+                ? 'Sash'
+                : awayGame(e.config)
+                  ? 'Away'
+                  : e.config.ranked
+                    ? 'Ranked'
+                    : e.config.watching
+                      ? 'Watched'
+                      : 'Practice'}
             </small>
           </span>
           <div className="ba-line">
@@ -238,7 +242,7 @@ export function Replays({ league, watch, change }) {
     </>
   );
 }
-export function EndCard({ g, league, change, watch, again, back, desk, table }) {
+export function EndCard({ g, league, change, watch, again, back, desk, sash, table }) {
   const [seat, pick] = useState(1),
     [id, set] = useState(0);
   const r = league.results[0];
@@ -260,11 +264,14 @@ export function EndCard({ g, league, change, watch, again, back, desk, table }) 
         {g.config.ranked ? 'Rating ' + league.ranking + ' · ' + standing(league.ranking) : ''}
       </p>
       {g.config.ranked && <Chase league={league} wrap watch={table} />}
+      {tagged(g.config) && <SashResult league={league} config={g.config} jump={sash} />}
       <div className="ba-line">
         {awayGame(g.config) && <AwayResult league={league} g={g} desk={desk} />}
-        <button className="ba-main" onClick={again}>
-          {awayGame(g.config) ? 'Rematch' : g.config.ranked ? 'Next fixture' : 'Play another'}
-        </button>
+        {!tagged(g.config) && (
+          <button className="ba-main" onClick={again}>
+            {awayGame(g.config) ? 'Rematch' : g.config.ranked ? 'Next fixture' : 'Play another'}
+          </button>
+        )}
         <button onClick={() => watch(0)}>Watch replay</button>
         <button onClick={back}>Return to teams</button>
       </div>

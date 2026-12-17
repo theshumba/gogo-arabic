@@ -1,3 +1,5 @@
+import Sash from './pennant/Sash.jsx';
+import { startSash, tagged } from './pennant/season.js';
 import { AwayDesk } from './grounds/Trips.jsx';
 import { awayGame } from './grounds/away.js';
 import { Yearbook } from './circuit/Almanac.jsx';
@@ -77,10 +79,20 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
     visit(id);
     show('away');
   }
+  function sash(id) {
+    visit(id);
+    show('sash');
+  }
+  function openSash(i) {
+    startGame(startSash(league, i));
+  }
   function start(awayId) {
     const next = Number.isInteger(awayId)
       ? begin(league, awayId, true)
       : begin(league, relay.course);
+    startGame(next);
+  }
+  function startGame(next) {
     if (!next.active) return;
     const first = resume(next.active);
     commit({ league: next, game: first });
@@ -285,9 +297,12 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
             show={show}
             change={change}
             start={() => start()}
+            sash={() => sash(null)}
             tour={() => desk(null)}
             calmDefault={calmTrials}
           />
+        ) : page === 'sash' ? (
+          <Sash initial={stopId} league={league} change={change} play={openSash} />
         ) : page === 'away' ? (
           <AwayDesk opening={stopId} league={league} play={start} change={change} />
         ) : page === 'scout' ? (
@@ -342,6 +357,7 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
             watch={watch}
             again={() => start(awayGame(game.config) ? game.config.course : undefined)}
             desk={desk}
+            sash={sash}
             table={() => show('table')}
             back={() => show('lobby')}
           />
@@ -374,7 +390,8 @@ export default function Arena({ relay, update, back, onClose, sound, failed }) {
             }}
             leave={() => {
               commit({ league: leave(league), game: null });
-              if (awayGame(game.config)) desk(game.config.course);
+              if (tagged(game.config)) sash(game.config.pennant);
+              else if (awayGame(game.config)) desk(game.config.course);
               else show('lobby');
             }}
           />

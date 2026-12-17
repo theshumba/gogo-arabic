@@ -201,7 +201,7 @@ function createPlan(g, team, previous, event, selection) {
     team === 1 &&
     auto &&
     hasGround(g.config) &&
-    g.config.away === 1 &&
+    (g.config.away === 1 || g.config.pennant != null) &&
     [0, 1, 2, 4].includes(g.config.response)
   ) {
     // Leave one runner free for the field event. Choose a pair on the
