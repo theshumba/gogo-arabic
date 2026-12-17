@@ -320,4 +320,10 @@ export const editions = [
     false,
     () => import('./stories/bareNail.js'),
   ],
+  [
+    "SHE-5-16|Oasis|The stone-setter's road|طَرِيقُ الرَّصَّافِ|Asim|Sandal|One more day on the road and Asim can put his tools away. Just one job to finish. The order was put in fifty years ago and all it says is ‘Where the boy stops.’",
+    10859,
+    false,
+    () => import('./stories/setter.js'),
+  ],
 ];

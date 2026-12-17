@@ -5034,4 +5034,8 @@ The 1,620 questions have 571 answers first in the paragraph, 542 in the middle a
 
 In the margin fills twenty-eight sets of printer’s proofs with a family story. To get the cupboard out Hind needs to find the children who helped make it. The second shorter Grade Seven book has 5,359 Arabic reading words and 56 glossary entries.
 
-Where the story stands, the local shelf has 109 books and 19 reading circles across 871 sittings with 399,159 draft Arabic story words. 23 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 671. Asim has one job left
+
+Basim’s question about tomorrow takes him over the stones of the road Asim laid. The stone-setter’s road carries the reader from his doorstep to a stream, the market and the washhouse in twelve sittings, with four passages to piece back together.
+
+Where the story stands, the local shelf has 110 books and 19 reading circles across 883 sittings with 410,018 draft Arabic story words. 23 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

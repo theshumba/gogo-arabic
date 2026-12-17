@@ -121,3 +121,5 @@ CIR-18, *What the porter carried*, adds 3,584 Arabic words in 67 passages, five 
 SHE-5-15, *Flour*, adds 10,857 Arabic words in 201 passages, twelve sittings, four restorations and 177 runs of loose pages. Mum has until tomorrow morning to trace one loaf of bread to its field. Amal has promised to put it on the school map. Only on the way back from the mill does Mum learn why.
 
 CIR-19, *The day the rule was right*, adds 3,517 Arabic words in 75 passages, five sittings, one restoration and 65 runs of loose pages. Azza wants to stop reading old notices to a bare nail. The children need somebody to play an echo. On the square, ten doors answer a question she hasn’t asked.
+
+SHE-5-16, *The stone-setter's road*, adds 10,859 Arabic words, 210 passages, twelve sittings, four restorations and 186 runs of loose pages. Asim’s apprentice wants to know what a retired man will do in the morning. An old pair of sandals carries a claim on one more day of work. A trail of stones leads from a doorstep in the Oasis to the stream, the market and the washhouse.
