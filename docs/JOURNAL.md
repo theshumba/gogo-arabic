@@ -4438,4 +4438,8 @@ Razan has an hour to spare. Pass it round the night market, then go the other wa
 
 The eighteenth serial has 24 nights, 216 replies and a second side to each practice slip. The studies for the six Farmland books include the bridge, cart, mill, hives, harvest and fence.
 
-Where the story stands, the local shelf has 216 evenings and 18 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 553. A girl who has never seen the sea
+
+The eighth reading circle follows Layla and her sister to the book room. In Spindle Lane, listen to twelve people talk about two women and a missing ladder. Try to settle a quarrel without hearing either woman’s side.
+
+Where the story stands, the local shelf has 84 books and 8 reading circles across 388 sittings with 172,416 draft Arabic story words. 9 books and one circle are shorter editions. The public game is ec646e87. These new readings are captioned drafts. Language review and measured study time remain open.

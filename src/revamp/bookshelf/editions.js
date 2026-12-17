@@ -176,4 +176,16 @@ export const editions = [
     false,
     () => import('./stories/plums.js'),
   ],
+  [
+    'SHE-5-04|Marketplace|A quarrel among friends|خِلَافٌ بَيْنَ الْأَصْدِقَاءِ|Maimuna|Cloth|For as long as the market remembers, you could get a string bag at the Two Sisters. Now there are two doors and a sign neither woman will hang up. A dozen witnesses. Who would you ask to carry the ladder home?',
+    10874,
+    false,
+    () => import('./stories/quarrel.js'),
+  ],
+  [
+    'CIR-08|Palace|Two doctors|طَبِيبَانِ|Alya|Pen|The prize goes to a child who can describe a place she has been to. Everyone in the room knows Rasha has never seen the sea. Everyone except the stranger by the open window.',
+    3531,
+    false,
+    () => import('./stories/papyrus.js'),
+  ],
 ];

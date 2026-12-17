@@ -1,6 +1,10 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-08':
+    'Keep the two doctors apart. Who has read the book, who can put it on display and what is it that each man knows about the sea?',
+  'SHE-5-04':
+    'Pin one thing each witness saw firsthand and one thing they could only guess at. When did you first meet the colour yellow?',
   'CIR-07':
     'Hold the missing plum, a sentence on the back of a letter and the lamplighter’s invitation up against one another. Who heard a promise and who expected one?',
   'SHE-5-03':
