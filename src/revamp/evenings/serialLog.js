@@ -1,5 +1,18 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const MIST = 'SER-MTN-1';
+export const BOOTS_BOOK = 'EVE-MTN-03';
+export const mistLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskAdila(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[MIST] ||
+    log.files?.[BOOTS_BOOK] ||
+    f?.mountainArrivalPassed ||
+    f?.mountainMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const EMBERS = 'SER-CMP-6';
 export const ASH_BOOK = 'EVE-CMP-24';
 export const embersLimit = (file) => 4 * Math.floor(file.marks.length / 4);
@@ -357,6 +370,7 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === MIST && k === 'mail') &&
         !(id === EMBERS && k === 'handoffs') &&
         !(id === DRIFTS && k === 'routes') &&
         !(id === COUSIN && k === 'versions') &&
@@ -401,6 +415,9 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === MIST) {
+    if (Object.hasOwn(file, 'mail') && !indexed(file.mail, mistLimit(file))) return false;
+  }
   if (id === EMBERS) {
     if (Object.hasOwn(file, 'handoffs') && !indexed(file.handoffs, embersLimit(file))) return false;
   }
@@ -587,6 +604,7 @@ export function validSeries(series) {
         COUSIN,
         DRIFTS,
         EMBERS,
+        MIST,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

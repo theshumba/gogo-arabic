@@ -20,15 +20,15 @@ export const summit = `21|A star on the hill|Widad|Lamis|Write to Lamis about th
 
 22|The quiet after snow|Adila|Basim|Adila says there are four kinds of quiet. Basim has heard only three. Tell him which one has settled over the workshop.
 سُكُونٌ|sukūn|stillness|نَشَرَ|nashara|sawed|نَشَارَةٌ|nashāra|sawdust
-قَالَتْ عَدِيلَةُ إِنَّ لِلسُّكُونِ بَعْدَ الثَّلْجِ أَرْبَعَةَ أَنْوَاعٍ. فَأَخَذَ بَاسِمٌ قِطْعَةَ خَشَبٍ لِيَعُدَّهَا.|Adila says there are four kinds of quiet after snow. Basim picked up a piece of wood to tally them.
+قَالَتْ عَادِلَةُ إِنَّ لِلسُّكُونِ بَعْدَ الثَّلْجِ أَرْبَعَةَ أَنْوَاعٍ. فَأَخَذَ بَاسِمٌ قِطْعَةَ خَشَبٍ لِيَعُدَّهَا.|Adila says there are four kinds of quiet after snow. Basim picked up a piece of wood to tally them.
 قَالَتْ: «الْأَوَّلُ سُكُونُ اللَّيْلِ. النَّاسُ نِيَامٌ، وَالثَّلْجُ فِي الطَّرِيقِ، وَلَا أَحَدَ يَحْتَاجُ إِلَى كَلِمَةٍ.»|“First is night quiet. People are asleep, snow lies in the road and nobody needs a word.”
 «وَالثَّانِي سُكُونُ الصَّبَاحِ. كُلُّنَا عِنْدَ النَّوَافِذِ نَنْتَظِرُ أَنْ يَفْتَحَ أَوَّلُ جَارٍ بَابَهُ.»|“Second is morning quiet. We’re all at our windows waiting for the first neighbour to open a door.”
 «وَالثَّالِثُ يَأْتِي بَعْدَ النِّدَاءِ. نَنْتَظِرُ جَوَابَ آخِرِ بَيْتٍ.» فَحَفَرَ بَاسِمٌ خَطًّا ثَالِثًا.|“The third comes after the call. We’re waiting for the last house to answer.” Basim cut a third line.
 قَالَ: «وَالرَّابِعُ؟» فَأَشَارَتْ إِلَى الْوَرْشَةِ. كَانَ عِمَادٌ يَنْشُرُ لَوْحًا وَكَانَتْ لَامِيَةُ تَجْمَعُ النَّشَارَةَ.|“And the fourth?” She pointed towards the workshop. Imad was sawing a plank and Lamia was gathering the sawdust.
 قَالَ بَاسِمٌ: «لَا أَسْمَعُ شَيْئًا مِنْ شِدَّةِ الضَّجِيجِ!» وَفِي تِلْكَ اللَّحْظَةِ تَوَقَّفَ عِمَادٌ.|“I can’t hear a thing for the noise!” said Basim. At that very moment Imad stopped.
 قَرَّبَتْ لَامِيَةُ كُرْسِيًّا لِعِمَادٍ وَقَرَّبَ هُوَ كُرْسِيًّا لَهَا. وَجَلَسَا مَعًا تَحْتَ النَّافِذَةِ.|Lamia pulled a chair up for Imad and he pulled one up for her. They sat together beneath the window.
-قَالَتْ عَدِيلَةُ: «هَذَا سُكُونُ مَنْ فَرَغَا مِنَ الْعَمَلِ. لَا يَنْتَظِرَانِ شَيْئًا.» وَتَرَكَ بَاسِمٌ الْخَطَّ الرَّابِعَ لِلْغَدِ.|“That’s the quiet of two people who’ve finished their work,” said Adila. “They’re waiting for nothing.” Basim left the fourth line for tomorrow.
-كَمْ نَوْعًا ذَكَرَتْ عَدِيلَةُ؟|How many kinds did Adila name?|ذَكَرَتْ|أَرْبَعَةَ|أَنْوَاعٍ|Four kinds.|1|ثَلَاثَةَ|Count the one without a mark.
+قَالَتْ عَادِلَةُ: «هَذَا سُكُونُ مَنْ فَرَغَا مِنَ الْعَمَلِ. لَا يَنْتَظِرَانِ شَيْئًا.» وَتَرَكَ بَاسِمٌ الْخَطَّ الرَّابِعَ لِلْغَدِ.|“That’s the quiet of two people who’ve finished their work,” said Adila. “They’re waiting for nothing.” Basim left the fourth line for tomorrow.
+كَمْ نَوْعًا ذَكَرَتْ عَادِلَةُ؟|How many kinds did Adila name?|ذَكَرَتْ|أَرْبَعَةَ|أَنْوَاعٍ|Four kinds.|1|ثَلَاثَةَ|Count the one without a mark.
 مَتَى يَنَامُ النَّاسُ؟|When are people asleep?|فِي|السُّكُونِ|الْأَوَّلِ|In the first quiet.|2|الثَّانِي|No one at the windows yet.
 مَاذَا يَنْتَظِرُونَ صَبَاحًا؟|What do they wait for in the morning?|أَنْ يَفْتَحَ|جَارٌ|بَابَهُ|For a neighbour to open his door.|0|أَنْ يُغْلِقَ|Everyone is still inside.
 وَبَعْدَ النِّدَاءِ؟|And after the call?|يَنْتَظِرُونَ|جَوَابَ|آخِرِ بَيْتٍ|They wait for the last house’s answer.|1|وُصُولَ|The question crosses all the terraces.

@@ -14,7 +14,7 @@ export const hills = `1|24
 قَاسَ عِمَادٌ إِطَارَ اللَّوْحِ وَتَرَكَ عِنْدَ آخِرِهِ فَرَاغًا لِخَطٍّ آخَرَ.|Imad measured the frame round the plank and left space at the end for another stroke.
 تَحْتَ كُلِّ كُرْسِيٍّ حِذَاءٌ. وَأَحَدُهُمَا يَحْمِلُ رِسَالَةً.|There’s a pair of boots under each chair. One carries a letter.
 جَلَسَ عِمَادٌ عَلَى أَحَدِ الْكُرْسِيَّيْنِ لِيَقْرَأَ الْخَطَّ الْجَدِيدَ.|Imad sat in one of the two chairs to read the new writing.
-بَقِيَ خَطُّ بَاسِمٍ الْأَخِيرُ فَارِغًا. وَضَعَتْ عَدِيلَةُ إِلَى جَانِبِهِ رَسْمَ خُطْوَةٍ.|Basim’s last line was blank. Adila drew a footprint beside it.
+بَقِيَ خَطُّ بَاسِمٍ الْأَخِيرُ فَارِغًا. وَضَعَتْ عَادِلَةُ إِلَى جَانِبِهِ رَسْمَ خُطْوَةٍ.|Basim’s last line was blank. Adila drew a footprint beside it.
 
 4|23
 وَصَلَ رَغِيفٌ بِعَلَامَةِ زَيْتُونَةٍ إِلَى الْجَدَّةِ فِي الْبَيْتِ التَّاسِعِ.|A loaf with an olive mark reached Grandmother in the ninth house.

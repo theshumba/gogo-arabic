@@ -104,6 +104,9 @@ import {
   DRIFTS,
   canAskKhalida,
   EMBERS,
+  canAskAdila,
+  MIST,
+  BOOTS_BOOK,
   ASH_BOOK,
   SAND_BOOK,
   ARWA_BOOK,
@@ -435,6 +438,16 @@ const longTales = [
     ask: 'Khalida',
     hint: 'Open the folio on the table in the council tent and find Ashes.',
     load: () => import('./Embers.jsx'),
+  },
+  {
+    id: MIST,
+    title: 'The village above the cloud',
+    ready: canAskAdila,
+    invitation: BOOTS_BOOK,
+    returnTo: 'Two friends and one pair of boots',
+    ask: 'Adila',
+    hint: 'Open Two friends and one pair of boots or finish the Mountain Arrival trial.',
+    load: () => import('./Mist.jsx'),
   },
 ].map((t) => ({ ...t, world: t.id.split('-')[1], Screen: whenOpened(t.title, t.load) }));
 function Painting({ book, morning, artwork }) {

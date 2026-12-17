@@ -8,6 +8,51 @@ const route = process.env.GOGO_STUDY || 'oasis';
 const out = '/tmp/gogo-evenings' + (route === 'oasis' ? '' : '/' + route);
 
 const studies = {
+  mist: [
+    [
+      'mountain-arrival',
+      'hearth-lane',
+      'weather-station',
+      'shelter-yard',
+      'pass-gate',
+      'scholar-house',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  winters: [
+    [
+      'rest-house',
+      'mountain-arrival',
+      'hearth-lane',
+      'weather-station',
+      'hearth-kitchen',
+      'hearth-lane',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  guide: [
+    ['pass-gate', 'rest-house', 'hearth-lane', 'weather-station', 'shelter-yard', 'pass-gate'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  apprentice: [
+    ['healer-court', 'clinic', 'hearth-kitchen', 'weather-station', 'shelter-yard', 'healer-court'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  promise: [
+    ['shelter-workshop', 'pass-gate', 'scholar-house', 'weather-hut', 'shelter-yard', 'pass-gate'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  soup: [
+    [
+      'hearth-kitchen',
+      'hearth-lane',
+      'shelter-yard',
+      'rest-house',
+      'hearth-kitchen',
+      'scholar-house',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
   receipts: [
     ['council-court', 'souk-bakery', 'palm-groves', 'textile-room', 'order-desk', 'contract-room'],
     [1, 5, 9, 13, 17, 24],

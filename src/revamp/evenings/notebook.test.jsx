@@ -36,6 +36,8 @@ import {
   COUSIN,
   DRIFTS,
   EMBERS,
+  MIST,
+  BOOTS_BOOK,
   ASH_BOOK,
   SAND_BOOK,
   ARWA_BOOK,
@@ -65,6 +67,7 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { mist } from './tales/mist/index.js';
 import { embers } from './tales/embers/index.js';
 import { drifts } from './tales/drifts/index.js';
 import { cousin } from './tales/cousin/index.js';
@@ -111,6 +114,10 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/mist.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The stair lost in cloud' }] }),
   scene: () => null,
 }));
 vi.mock('./art/embers.js', () => ({
@@ -775,6 +782,38 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The village above the cloud', () => {
+  it('returns to the invitation between the two pages, with the wrong viewpoint corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: BOOTS_BOOK, placeId: 'mountain-arrival', onSection: section });
+    click('Next line');
+    click('Ask Adila · The village above the cloud');
+    expect(section).toHaveBeenLastCalledWith(MIST);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = mist[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[MIST].corrections).toBe(1);
+    click('Your nights');
+    click('Two friends and one pair of boots');
+    expect(section).toHaveBeenLastCalledWith(BOOTS_BOOK);
+    expect(loadLog().files[BOOTS_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: MIST });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[MIST].step).toBe(2);
+    click('Where were we?');
+    for (const q of mist[0].questions) click(q.answer);
+    click(mist[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[MIST]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The fire that was never put out', () => {

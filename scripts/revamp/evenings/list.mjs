@@ -32,6 +32,7 @@ import {
   COUSIN,
   DRIFTS,
   EMBERS,
+  MIST,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -102,6 +103,7 @@ const titles = {
   [COUSIN]: "Yusra's cousin and the wolf",
   [DRIFTS]: 'The map in the sand',
   [EMBERS]: 'The fire that was never put out',
+  [MIST]: 'The village above the cloud',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',

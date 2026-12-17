@@ -24,6 +24,7 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { mist, nextMountainPost } from '../../../src/revamp/evenings/tales/mist/index.js';
 import { embers, nextTray } from '../../../src/revamp/evenings/tales/embers/index.js';
 import { drifts, nextTrail } from '../../../src/revamp/evenings/tales/drifts/index.js';
 import { cousin, nextPairing } from '../../../src/revamp/evenings/tales/cousin/index.js';
@@ -74,6 +75,8 @@ import {
   COUSIN,
   DRIFTS,
   EMBERS,
+  MIST,
+  BOOTS_BOOK,
   ASH_BOOK,
   SAND_BOOK,
   ARWA_BOOK,
@@ -115,6 +118,7 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inMist = mode.includes('mist') || mode.includes('all');
 const inEmbers = mode.includes('embers') || mode.includes('all');
 const inDrifts = mode.includes('drifts') || mode.includes('all');
 const inCousin = mode.includes('cousin') || mode.includes('all');
@@ -150,6 +154,7 @@ const inHome = mode.includes('home') || mode.includes('all');
 const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
 const inMountain = mode.includes('mountain') || mode.includes('all');
+const needsMountain = inMountain || inMist;
 const inCamp = mode.includes('camp') || mode.includes('all');
 const errors = [];
 const browser = await firefox.launch();
@@ -181,7 +186,7 @@ try {
   assert.deepEqual(
     await passTrials(
       page,
-      inMountain ||
+      needsMountain ||
         inCamp ||
         inEmbers ||
         inDrifts ||
@@ -197,7 +202,7 @@ try {
             ...WORLDS.market.trials,
             ...WORLDS.farm.trials,
             ...WORLDS.camp.trials,
-            ...(inMountain || inCoast || inPalace || inHome ? WORLDS.mountain.trials : []),
+            ...(needsMountain || inCoast || inPalace || inHome ? WORLDS.mountain.trials : []),
             ...(inCoast || inPalace || inHome ? WORLDS.coast.trials : []),
             ...(inPalace || inHome ? WORLDS.palace.trials : []),
           ]
@@ -2353,6 +2358,77 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inMist)
+    await playSerial({
+      id: MIST,
+      bookId: BOOTS_BOOK,
+      title: 'The village above the cloud',
+      teller: 'Adila',
+      first: 'mist',
+      returnTo: 'Two friends and one pair of boots',
+      journey: mist,
+      world: 'Mountain',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('mist-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Change places with Adila');
+          await button('Change places with Adila').scrollIntoViewIfNeeded();
+          await snap('mist-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextMountainPost(await state())) return;
+        await tap(/^Sort the post/);
+        for (let w = nextMountainPost(await state()); w; w = nextMountainPost(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('mist-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Sort the post/);
+            assert.equal((await state()).mail, 1);
+            await tap('Meaning');
+            await tap('Ask Adila');
+            await snap('mist-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Sort the post/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('mist-mail-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).mail, w.cursor + 1);
+        }
+        await tap('Back to Adila');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).mail, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the delivered letters/);
+        await tap('Meaning');
+        await snap('mist-list');
+        await tap('Back to Adila');
+        await tap('Meaning');
       },
     });
   if (inEmbers)

@@ -4658,4 +4658,10 @@ Every district and master has an illustrated delivery, two accounts of a differe
 
 There are 32 possible replies and a private bookmark on each road. The keepsake admits only small numbers and flags for progress. Visiting a lesson cannot open a world. Returning to a street requires an earned crossing. All six route checks and 15 keepsake checks passed.
 
-Where the story stands, the new words and game rules are here. The player still needs the buttons to walk the balcony. There are 1,683 draft adaptations on this Mac, with 1,663 on the public game at c0fd1439.
+### 596. One village above the clouds
+
+The first Mountain serial sends one red basket and a paper shoe through the cloud. Sort 24 unsigned notes by thinking about who will receive them. This one is on the local shelf, just beyond the build now leaving for the public game.
+
+Enter from Two friends and one pair of boots or the Arrival trial. The red basket links two villages. There are 216 replies and four recaps. All 24 letters and the journey back worked in muted Firefox.
+
+Where the story stands, the local shelf has 216 evenings and 31 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
