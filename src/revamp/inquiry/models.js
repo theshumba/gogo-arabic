@@ -3,6 +3,50 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-11': [
+    {
+      title: 'Pomegranate Lane',
+      clue: both(
+        'أَمَامَ بَابِ الْمُعَلِّمَةِ دَرَجَةٌ وَاحِدَةٌ وَأَمَامَ بَابِ هَنَاءَ بِنْتِ سَلِيمٍ دَرَجَتَانِ.',
+        'One step at the teacher’s door. Two at the door of Hana, Salim’s daughter.'
+      ),
+      action: 'Where should Jamil have left the parcel for Salim’s daughter?',
+      moves: ['Left door', 'Under the awning', 'Right door'],
+      captions: [
+        'The parcel waits at a blue door. There is one step between the door and the street.',
+        'The parcel is in front of a green gown and some cloth. The shop opens straight onto the street.',
+        'Above the parcel there is a broad step, then a narrower step, then a dark red door.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'The green gown hangs between the houses. Count the steps at each door.',
+      found: both(
+        'وَجَدَتْ هَنَاءُ بِنْتُ سَلِيمٍ جَارَتَهَا عَلَى الدَّرَجَةِ الثَّانِيَةِ.',
+        'Hana, Salim’s daughter, found her neighbour on the second step.'
+      ),
+    },
+    {
+      title: 'The flat of the pen',
+      clue: both(
+        'لِلتَّمْرِ نُقْطَةٌ وَلِلَّوْزِ نُقْطَتَانِ وَلِلْبُرْتُقَالِ ثَلَاثُ نُقَطٍ.',
+        'One dot for dates, two for almonds, three for orange.'
+      ),
+      action: 'Which paper had held the orange cake? Lift a fold with the end of the pen.',
+      moves: ['First case', 'Blue line', 'Honey stain'],
+      captions: [
+        'The edge of the first case lies flat. A single dot shows. The next two cases still have a fold.',
+        'The second paper opens out. It has a long blue pen stroke and one dot on its edge.',
+        'The honey comes loose. Three dots show along the open edge of the last paper.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'Count the dots at the edge. The pupil made the long line when he tried his pen.',
+      found: both(
+        'أَكَلَ الصِّبْيَانُ كَعْكَتَيْنِ بِالتَّمْرِ وَوَاحِدَةً بِالْبُرْتُقَالِ، وَبَقِيَ كَعْكُ اللَّوْزِ كُلُّهُ.',
+        'The boys ate two date cakes and one orange cake. All the almond cakes were left.'
+      ),
+    },
+  ],
   'HRG-10': [
     {
       title: 'The old drawing',

@@ -5,6 +5,7 @@ import { paintCord } from './cord.js';
 import { paintDial } from './dial.js';
 import { paintHem } from './hem.js';
 import { paintDryWell } from './dryWell.js';
+import { paintParcel } from './parcel.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -276,6 +277,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'HRG-08') return paintDial(plot, part, position, take);
   if (id === 'HRG-09') return paintHem(plot, part, position, take);
   if (id === 'HRG-10') return paintDryWell(plot, part, position, take);
+  if (id === 'HRG-11') return paintParcel(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

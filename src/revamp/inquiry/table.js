@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'market-arrival|parcel',
+    [
+      'HRG-11',
+      'The parcel has a window cut in its sleeve. A little brass cup stares out from the first page, dent and all. A name runs across a strip of paper clear of the knot.',
+      'A card is tucked into the string. It slides out to show a dented cup, then slips back into the book against a recipe for orange cakes. The edge smells faintly of honey.',
+      'In the Marketplace, look at the parcel in the caravan arrival yard.',
+    ],
+  ],
+  [
     'farm-square|trough',
     [
       'HRG-10',

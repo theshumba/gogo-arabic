@@ -4244,4 +4244,10 @@ Mum has carried the miller’s board to the shelter. She can rub out the charcoa
 
 Six Mountain evenings follow the knock in the snow and a joke with two endings. They leave Mum’s first independent reading for the letter waiting on the Coast.
 
-Where the story stands, Mum has 36 evenings and 23,782 common draft Arabic words to read on this Mac. The public release is daf5cec4. The teacher review and three separate 2,200-hour journeys remain open.
+### 517. The parcel on the step
+
+Both women are called Hana. One opens a box and gives three little cakes to her pupils before the name under the string comes to light. Count the steps in Pomegranate Lane, then use the end of a pen to open a fold stuck down with honey.
+
+The teacher can work out what is left before a single child has to answer for his lunch. The real difficulty was that nobody knew how big a cup was when the sisters’ mother asked for two cups of flour.
+
+Where the story stands, the eleventh hearing has 1,188 words of draft Arabic and 223 to reconstruct. After the sisters choose a way to share their mother’s recipes, look at the parcel in the Marketplace arrival yard for the return journey.

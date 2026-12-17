@@ -80,6 +80,13 @@ export const docket = [
     'Four days, three fish and a circle on an old drawing. Whose mistake was it?',
     () => import('./matters/HRG-10.js'),
   ],
+  [
+    'HRG-11',
+    'Palace',
+    'The parcel that was opened',
+    'Two houses, two women called Hana and twelve little cakes. Three have gone.',
+    () => import('./matters/HRG-11.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

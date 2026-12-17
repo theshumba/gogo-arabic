@@ -91,3 +91,7 @@ The dress nobody will wear has 1,286 words of draft Arabic to read and 220 to re
 ## Two doorsteps
 
 the tenth hearing, A well with no water in it, has 1,188 words of draft reading and 239 to reconstruct. The letters on the old sheet hide a story about a bucket. Look at the trough in Farmland for Rafi’s answer.
+
+## The parcel on the step
+
+The eleventh hearing has 1,188 words of draft Arabic and 223 to reconstruct. After the sisters choose a way to share their mother’s recipes, look at the parcel in the Marketplace arrival yard for the return journey.
