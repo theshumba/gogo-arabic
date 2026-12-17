@@ -1,5 +1,31 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const NAMES = 'SER-CMP-2';
+export const SPOON_BOOK = 'EVE-CMP-04';
+export const namesLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskNahla(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[NAMES] ||
+    log.files?.[SPOON_BOOK] ||
+    f?.campWelcomePassed ||
+    f?.campMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const CROSSING = 'SER-CMP-1';
+export const SHORTCUT_BOOK = 'EVE-CMP-08';
+export const crossingLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskMurad(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[CROSSING] ||
+    log.files?.[SHORTCUT_BOOK] ||
+    f?.campDeparturePassed ||
+    f?.campMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const FENCE = 'SER-FRM-6';
 export const FIELDS_BOOK = 'EVE-FRM-17';
 export const fenceLimit = (file) => 3 * Math.floor(file.marks.length / 4);
@@ -286,6 +312,8 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === NAMES && k === 'initials') &&
+        !(id === CROSSING && k === 'guests') &&
         !(id === FENCE && k === 'bench') &&
         !(id === FLOWERS && k === 'labelled') &&
         !(id === MILL && k === 'heard') &&
@@ -324,6 +352,12 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === NAMES) {
+    if (Object.hasOwn(file, 'initials') && !indexed(file.initials, namesLimit(file))) return false;
+  }
+  if (id === CROSSING) {
+    if (Object.hasOwn(file, 'guests') && !indexed(file.guests, crossingLimit(file))) return false;
+  }
   if (id === FENCE) {
     if (Object.hasOwn(file, 'bench') && !indexed(file.bench, fenceLimit(file))) return false;
   }
@@ -485,6 +519,8 @@ export function validSeries(series) {
         MILL,
         FLOWERS,
         FENCE,
+        CROSSING,
+        NAMES,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

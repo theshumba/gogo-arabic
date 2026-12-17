@@ -1,0 +1,51 @@
+export const salt = `9|From the white fields
+«مَضَيْنَا مَعَ حَسَنٍ بَعْدَ شُرُوقِ الشَّمْسِ نَنْظُرُ إِلَى مَوْضِعٍ يَأْتِي مِنْهُ الْمِلْحُ. أَرْبَعَةُ أَحْوَاضٍ وَاسِعَةٍ فِي وَسَطِ أَرْضٍ بَيْضَاءَ. وَقَالَ لِي أَخِي: هَلْ وَصَلْنَا إِلَى الْبَحْرِ؟ فَهَذَا الْمَاءُ مَالِحٌ. فَقُلْتُ: لَوْ وَصَلْنَا لَرَأَيْنَا سُفُنًا أَكْبَرَ مِنْ هَذِهِ الْأَحْوَاضِ!»|“After sunrise Hasan took us to see where the salt came from. Four broad pans in the middle of white ground. ‘Are we at the sea?’ asked my brother. ‘This water’s salty.’ ‘If we were there we’d see ships bigger than these pans!’”
+«وَفِي الْمَسَاءِ دَعَوْنَا إِلَى الْعَشَاءِ رَجُلًا مِنْ أَهْلِ الْمَلَّاحَةِ اِسْمُهُ سُلَيْمَانُ. أَرَيْتُهُ حَبَّاتِ هِنْدٍ وَقَرَأْتُ لَهُ سُؤَالَهَا. فَقَالَ: هَذَا مِلْحِي. أَضَعُ كِيسِي قُرْبَ بِسَاطِهَا لِأَسْتَرِيحَ دَقِيقَةً. وَفِي طَرَفِ الْكِيسِ ثُقْبٌ صَغِيرٌ نَسِيتُ أَنْ أَخِيطَهُ.»|“We invited a man from the salt works called Sulayman to supper. I showed him Hind’s grains and read out her question. ‘My salt! I put my sack by her rug to rest a minute. Tiny hole at one end. I keep forgetting to stitch it up.’”
+«أَخْرَجَتْ أُمِّي خَيْطًا مِمَّا تَرَكَتْهُ فَهِيمَةُ وَنَاوَلَتْهُ إِبْرَةً. وَبَعْدَ أَنْ خَاطَ الْكِيسَ هَزَّهُ فَوْقَ بِسَاطِنَا فَلَمْ تَسْقُطْ حَبَّةٌ وَاحِدَةٌ. ثُمَّ كَتَبَ عَلَى وَرَقَةٍ: مَا الَّذِي يَزِنُهُ حَسَنٌ مَرَّتَيْنِ كُلَّ صَبَاحٍ؟»|“Mother got out some thread Fahima had left and handed him a needle. Once he’d sewn up the sack he shook it over our rug. Not a grain fell. Then he wrote, ‘What does Hasan weigh twice every morning?’”
+كَمْ حَوْضًا رَأَوْا؟|How many pans did they see?|أَرْبَعَةً|Four|سِتَّةً|Six|On white ground.
+مَا طَعْمُ الْمَاءِ؟|How did the water taste?|مَالِحٌ|Salty|حُلْوٌ|Sweet|Like the sea.
+أَيْنَ يَضَعُ سُلَيْمَانُ كِيسَهُ؟|Where does Sulayman set his sack?|قُرْبَ بِسَاطِ هِنْدٍ|By Hind’s rug|فِي بَيْتِ عِيسَى|At Isa’s house|A minute’s rest.
+أَيْنَ الثُّقْبُ؟|Where’s the hole?|فِي طَرَفِ الْكِيسِ|At one end of the sack|فِي الْبِسَاطِ|In the rug|The salt leaked out.
+مَنْ تَرَكَ الْخَيْطَ؟|Who left the thread?|فَهِيمَةُ|Fahima|رَابِعَةُ|Rabia|First guest.
+كَمْ مَرَّةً يَزِنُ حَسَنٌ شَيْئًا وَاحِدًا؟|How many times does Hasan weigh one thing?|مَرَّتَيْنِ|Twice|ثَلَاثَ مَرَّاتٍ|Three times|The question.
+أَنْظُرُ إِلَى الْبِسَاطِ.|I’ll look at the carpet.|قَالَ سُلَيْمَانُ: أَلَا تَرَى؟ لَمْ أَتْرُكْ لَكُمْ شَيْئًا.|“See? I’ve left you nothing,” said Sulayman.
+أَطْلُبُ مِنْ أَخِي أَنْ يَرْسُمَ سَفِينَةً.|I’ll ask my brother to draw a ship.|مَلَأَ الصَّفْحَةَ وَلَمْ يَبْقَ مَكَانٌ لِلشِّرَاعِ.|He filled the page and left no room for a sail.
+
+10|The lightest sack
+«فِي الصَّبَاحِ حَاوَلْتُ أَنْ أَعْرِفَ جَوَابَ سُؤَالِ سُلَيْمَانَ دُونَ أَنْ أَسْأَلَ حَسَنًا. وَقَفْتُ غَيْرَ بَعِيدٍ مِنَ الْمِيزَانِ أُرَاقِبُ مَا يَفْعَلُ. كُلَّمَا وَزَنَ كِيسًا كَتَبَ رَقْمًا وَحَمَلَتْهُ اِمْرَأَةٌ إِلَى السُّوقِ. لَمْ يَرْجِعْ إِلَى الْمِيزَانِ كِيسٌ وَاحِدٌ.»|“I tried to get the answer to Sulayman’s question without asking Hasan. I stood near the scales to watch. Each time he weighed a sack he wrote a number and a woman carried it to market. Not one sack came back.”
+«وَكَانَتْ تِلْكَ الْمَرْأَةُ ضَيْفَتَنَا عِنْدَ الْمَغْرِبِ. قَالَتْ: أَنَا نَجَاةُ. رَأَيْتُكَ تَنْظُرُ إِلَى أَكْيَاسِي. هَلْ فَقَدْتَ كِيسًا؟ قُلْتُ: رُبَّمَا. إِنِّي أَبْحَثُ عَنْ كِيسٍ يَزِنُهُ حَسَنٌ مَرَّتَيْنِ. قَالَتْ: فِي أَيِّ وَقْتٍ وَصَلْتَ؟ قُلْتُ: بَعْدَ أَنْ مَلَأْتُمْ أَوَّلَ كِيسٍ.»|“That woman was our guest that evening. ‘I’m Najat. I saw you looking at my sacks. Lost one?’ ‘Perhaps. I’m looking for a sack Hasan weighs twice.’ ‘When did you get there?’ ‘After you filled the first sack.’”
+«قَالَتْ: فَاتَكَ خَمْسُونَ كِيسًا! نَزِنُهَا أَوَّلًا فَارِغَةً وَنَكْتُبُ عَلَى كُلِّ كِيسٍ وَزْنَهُ. ثُمَّ نَزِنُهُ مَمْلُوءًا لِنَعْرِفَ وَزْنَ الْمِلْحِ وَحْدَهُ. وَوَضَعَتْ فِي جَيْبِنَا سُؤَالًا: مَا أَصْغَرُ شَيْءٍ حَمَلْتَهُ فِي كِيسٍ؟»|“‘You missed fifty sacks! We weigh them empty first and write the weight on each one. Then full so we know the weight of the salt alone.’ Into our pocket went a question. ‘What’s the smallest thing you’ve carried in a sack?’”
+لِمَاذَا وَقَفَ مُرَادٌ هُنَاكَ؟|Why stand there?|لِيُرَاقِبَ|To observe|لِيَشْتَرِيَ|To buy|No questions.
+مَاذَا يَفْعَلُ حَسَنٌ بَعْدَ الْوَزْنِ؟|What does Hasan do after weighing?|يَكْتُبُ رَقْمًا|Writes a number|يَفْتَحُ الْكِيسَ|Opens the sack|A record.
+مَا اِسْمُ حَامِلَةِ الْأَكْيَاسِ؟|Who carried the sacks?|نَجَاةُ|Najat|هِنْدٌ|Hind|That evening’s guest.
+مَتَى وَصَلَ إِلَى الْمِيزَانِ؟|When did he reach the scales?|بَعْدَ مَلْءِ الْكِيسِ الْأَوَّلِ|After filling the first sack|قَبْلَ الْعَمَلِ|Before work|Too late.
+كَمْ كِيسًا فَاتَهُ؟|How many sacks had he missed?|خَمْسُونَ|Fifty|خَمْسَةٌ|Five|All the empty sacks.
+عَلَى مَاذَا يَكْتُبُونَ الْوَزْنَ الْأَوَّلَ؟|Where do they note the first weight?|عَلَى الْكِيسِ|On the sack|عَلَى الْمِيزَانِ|On the scales|Each has its own.
+أَقْرَأُ رَقْمَ الْكِيسِ.|I’ll read the number on the sack.|قَالَتْ نَجَاةُ: اِطْرَحْهُ مِنَ الرَّقْمِ فِي دَفْتَرِ حَسَنٍ.|“Take it away from the number in Hasan’s book,” said Najat.
+أَذْهَبُ إِلَى السُّوقِ مُبَكِّرًا.|I’ll go to market early.|سَبَقَكَ حَسَنٌ بِكِيسٍ وَاحِدٍ.|Hasan beat you there by one sack.
+
+11|One seed for the mountain
+«خَرَجْنَا مِنَ السُّوقِ وَسِرْنَا بَيْنَ أَحْوَاضِ الْمِلْحِ وَالْجَبَلِ. وَعِنْدَ آخِرِ حَوْضٍ رَأَيْنَا شَيْخَةً تَفْتَحُ كِيسًا صَغِيرًا وَتَنْظُرُ فِيهِ ثُمَّ تَرْبِطُهُ. وَقَبْلَ أَنْ أَفْرُشَ لَهَا الْوِسَادَةَ فِي الْمَسَاءِ فَعَلَتْ ذَلِكَ ثَلَاثَ مَرَّاتٍ أُخْرَى.»|“Out of the market between the salt pans and the mountain. By the last pan we saw an old woman open a little bag, peer in and tie it up. She did it three more times before I laid out the cushion for her that evening.”
+«ضَحِكَتْ حِينَ قَرَأَتْ سُؤَالَ نَجَاةَ. قَالَتْ: أَنَا رُقَيَّةُ. وَلَا أَظُنُّ أَنِّي حَمَلْتُ فِي حَيَاتِي شَيْئًا أَصْغَرَ مِمَّا أَحْمِلُهُ الْآنَ. أَرْسَلَتْنِي حَفِيدَتِي إِلَى السُّوقِ لِآتِيَهَا بِبَذْرَةٍ وَاحِدَةٍ مِنْ بَذْرِ الْبِطِّيخِ. قُلْتُ: وَاحِدَةٍ فَقَطْ؟»|“She laughed at Najat’s question. ‘I’m Ruqayya. Don’t think I’ve ever carried anything smaller than I’ve got right here. My granddaughter sent me to market for a single watermelon seed.’ ‘Just one?’”
+«قَالَتْ: نَعَمْ. أَخُوهَا يَقُولُ لَهَا إِنَّ فِي بَذْرَةٍ وَاحِدَةٍ مَا يَكْفِي لِكُلِّ مَنْ فِي الْبَيْتِ. وَهِيَ تُرِيدُ أَنْ تُجَرِّبَ. ثُمَّ كَتَبَتْ لَنَا: كَمْ مَرَّةً نَظَرْتَ فِي كِيسِكَ الْيَوْمَ؟ وَفَتَحَتْ كِيسَهَا مَرَّةً أُخْرَى.»|“‘Yes. Her brother says there’s enough in one seed to feed the whole family. She wants to put that to the test.’ Then she wrote, ‘How often have you looked in your bag today?’ She opened hers one more time.”
+إِلَى أَيْنَ وَصَلُوا؟|Where did they get to?|إِلَى آخِرِ حَوْضٍ|The last pan|إِلَى شَاطِئِ الْبَحْرِ|The beach|The mountain was close.
+مَا الَّذِي رَبَطَتْهُ الْمَرْأَةُ؟|What did the woman tie up?|كِيسًا صَغِيرًا|A little bag|حَبْلَ الْقَارِبِ|The boat rope|In her hands.
+مَنْ أَرْسَلَ رُقَيَّةَ؟|Who sent Ruqayya?|حَفِيدَتُهَا|Her granddaughter|بِنْتُهَا|Her daughter|A grandmother’s errand.
+مَا نَوْعُ الْبَذْرَةِ؟|Which kind of seed?|بَذْرَةُ بِطِّيخٍ|Watermelon|بَذْرَةُ عِنَبٍ|Grape|A large fruit.
+مَنْ صَاحِبُ الْفِكْرَةِ؟|Who had the idea?|أَخُو الْحَفِيدَةِ|The granddaughter’s brother|سُلَيْمَانُ|Sulayman|A family discussion.
+مَاذَا فَعَلَتْ بَعْدَ الْكِتَابَةِ؟|What did she do after writing?|فَتَحَتِ الْكِيسَ|Opened the bag|زَرَعَتِ الْبَذْرَةَ|Planted the seed|Another look.
+أَضُمُّ يَدِي عَلَى بَذْرَةٍ.|I’ll cup a seed in my hand.|سَأَلَتْكَ رُقَيَّةُ: كَمْ شَخْصًا فِي بَيْتِكَ؟|“How many people live in your house?” asked Ruqayya.
+أَنْظُرُ فِي كِيسِي.|I’ll look in my bag.|قَالَ مُرَادٌ: هَذِهِ أَوَّلُ مَرَّةٍ أَرَاكَ تَفْعَلُ ذَلِكَ.|“First time I’ve seen you do that,” said Murad.
+
+12|The watchman’s answer
+«فِي اللَّيْلَةِ الثَّانِيَةَ عَشْرَةَ نَزَلَ عَلَيْنَا مَطَرٌ قَلِيلٌ. وَجَاءَ مِنْ نَاحِيَةِ الْأَحْوَاضِ رَجُلٌ عَلَى كَتِفِهِ كِيسٌ مِنْ جِلْدٍ. سَلَّمَ وَقَالَ: أَنَا حَامِدٌ، أَحْرُسُ الْمِلْحَ إِلَى نِصْفِ اللَّيْلِ وَالْآنَ جَاءَ صَاحِبِي مَكَانِي. أَعِنْدَكُمْ مَا أَتَدَفَّأُ بِهِ؟»|“On the twelfth night a little rain fell. A man came from the pans with a leather bag on his shoulder. ‘I’m Hamid. I watch over the salt till midnight. My friend’s just taken over. Have you something to warm me up?’”
+«نَاوَلْتُهُ شَايًا وَسَأَلْتُهُ عَنْ كِيسِهِ. قَالَ: مَا نَظَرْتُ فِيهِ الْيَوْمَ وَلَا أَمْسِ. وَإِنْ شِئْتَ عَدَدْتُ لَكَ مَا فِيهِ وَأَنَا مُغْمِضٌ عَيْنَيَّ. فَظَنَنْتُ أَنَّهُ سَيَقُولُ لِي مِثْلَ مَا قَالَتْ رُقَيَّةُ. بَذْرَةٌ وَاحِدَةٌ أَوْ حَبَّةُ مِلْحٍ.»|“I passed him tea and asked about the bag. ‘Haven’t looked today or yesterday. I can count out what’s in it for you with my eyes shut.’ I expected an answer like Ruqayya’s. One seed or one grain of salt.”
+«وَأَخَذَ يُسَمِّي لِي أَشْيَاءَ كَثِيرَةً. سِتَّةُ أَحْجَارٍ وَحَبْلٌ وَكُوبٌ وَكِتَابٌ صَغِيرٌ. فَقُلْتُ: أَتَحْفَظُهَا كُلَّهَا؟ قَالَ: مَا أَسْهَلَ ذَلِكَ وَالْكِيسُ مَفْتُوحٌ مِنْ تَحْتُ وَيَدِي دَاخِلَهُ! وَكَتَبَ: كَمْ حَجَرًا تَحْتَاجُ إِلَيْهِ لِتَدُلَّ غَرِيبًا عَلَى طَرِيقٍ؟»|“Quite a list. Six stones, a rope, a cup and a little book. ‘Remember all that?’ ‘Easy when the bag opens underneath and my hand’s inside it!’ He wrote, ‘How many stones do you need to show a stranger the way?’”
+مَاذَا نَزَلَ فِي تِلْكَ اللَّيْلَةِ؟|What fell that night?|مَطَرٌ|Rain|ثَلْجٌ|Snow|Just a little.
+مَتَى يَنْتَهِي عَمَلُ حَامِدٍ؟|When does Hamid finish work?|عِنْدَ نِصْفِ اللَّيْلِ|Midnight|عِنْدَ الْمَغْرِبِ|Sunset|A change of watch.
+مَاذَا شَرِبَ عِنْدَ مُرَادٍ؟|What did he drink at Murad’s?|شَايًا|Tea|لَبَنًا|Milk|To warm up.
+مَتَى نَظَرَ فِي كِيسِهِ؟|When did he look in the bag?|لَا الْيَوْمَ وَلَا أَمْسِ|Neither today nor yesterday|قَبْلَ سَاعَةٍ|An hour ago|Two days.
+كَمْ حَجَرًا فِي الْكِيسِ؟|How many stones inside?|سِتَّةٌ|Six|ثَمَانِيَةٌ|Eight|His first item.
+أَيْنَ يَدُ حَامِدٍ؟|Where was Hamid’s hand?|فِي الْكِيسِ|In the bag|تَحْتَ الْوِسَادَةِ|Under the cushion|An opening underneath.
+أَطْلُبُ مِنْهُ أَنْ يَفْتَحَ الْكِتَابَ.|I’ll ask him to open the book.|قَالَ: لِهَذَا عَلَيَّ أَنْ أَفْتَحَ عَيْنَيَّ!|“For that I’ll have to open my eyes!”
+أَعُدُّ الْحِجَارَةَ مَعَهُ.|I’ll count stones with him.|بَقِيَ فِي كَفِّكَ أَصْغَرُ حَجَرٍ.|You had the smallest stone left in your hand.`;

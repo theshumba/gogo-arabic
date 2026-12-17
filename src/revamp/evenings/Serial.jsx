@@ -563,6 +563,8 @@ export default function Serial({ tale, title, log, commit, onClose, leave, leave
         file.heard ??
         file.labelled ??
         file.bench ??
+        file.guests ??
+        file.initials ??
         0)
       : view === 'long'
         ? file.long

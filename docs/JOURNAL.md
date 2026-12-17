@@ -4564,4 +4564,10 @@ A boat needs light, a school has a tide chart and a letter has torn in half. Eac
 
 The watch has 30 draft calls. Send the rope on to another crew and the keeper can hold a lock open longer. Send the windscreen and the boat stays on course. The move rules, tide table, records and council changes run together in the local simulation. All 648 combinations of start, target, kit and season had a safe crossing without help from the district workshops.
 
-Where the story stands, the controls and the new page in Lantern Coast still have to go in. The pier shows the 18 maps drawn and keeps the game at 48 milestones.
+### 580. A place at the supper table
+
+At Camp, a travelling cushion brings a stranger to the fire each night. Everyone leaves a question for tomorrow’s guest. In the carpenter’s account, the initials of 24 borrowed names make a six-word message.
+
+The long way to the sea opens from Departure or Camp evening eight. The guest with no name opens from Camp welcome or evening four. There are 48 nights of 90 to 104 draft words, 432 replies and eight recaps. The guest book records the order of the visitors. A second notebook keeps the letters across each four-night gap. All 167 focused checks passed. Both stories, the guest book, the initials and a return after a correction reached their last pages in silent Firefox.
+
+Where the story stands, the local shelf has 216 evenings and 26 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

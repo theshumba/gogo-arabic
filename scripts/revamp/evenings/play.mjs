@@ -24,6 +24,8 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { names, nextName } from '../../../src/revamp/evenings/tales/names/index.js';
+import { crossing, nextGuest } from '../../../src/revamp/evenings/tales/crossing/index.js';
 import { fence, nextNotch } from '../../../src/revamp/evenings/tales/fence/index.js';
 import { flowers, nextBed } from '../../../src/revamp/evenings/tales/flowers/index.js';
 import { mill, nextReport } from '../../../src/revamp/evenings/tales/mill/index.js';
@@ -62,6 +64,10 @@ import {
   MILL,
   FLOWERS,
   FENCE,
+  CROSSING,
+  NAMES,
+  SPOON_BOOK,
+  SHORTCUT_BOOK,
   FIELDS_BOOK,
   ANT_BOOK,
   SACK_BOOK,
@@ -97,6 +103,8 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inNames = mode.includes('names') || mode.includes('all');
+const inCrossing = mode.includes('crossing') || mode.includes('all');
 const inFence = mode.includes('fence') || mode.includes('all');
 const inFlowers = mode.includes('flowers') || mode.includes('all');
 const inMill = mode.includes('mill') || mode.includes('all');
@@ -157,7 +165,7 @@ try {
   assert.deepEqual(
     await passTrials(
       page,
-      inMountain || inCamp || inCoast || inPalace || inHome
+      inMountain || inCamp || inNames || inCrossing || inCoast || inPalace || inHome
         ? [
             ...OASIS_AND_LIBRARY,
             ...WORLDS.market.trials,
@@ -2319,6 +2327,148 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inNames)
+    await playSerial({
+      id: NAMES,
+      bookId: SPOON_BOOK,
+      title: 'The guest with no name',
+      teller: 'Nahla',
+      first: 'names',
+      returnTo: 'The guest who took the spoon',
+      journey: names,
+      world: 'Camp',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('names-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Nahla');
+          await button('Read with Nahla').scrollIntoViewIfNeeded();
+          await snap('names-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextName(await state())) return;
+        await tap(/^Hang the slips/);
+        for (let w = nextName(await state()); w; w = nextName(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('names-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Hang the slips/);
+            assert.equal((await state()).initials, 1);
+            await tap('Meaning');
+            await tap('Ask Nahla');
+            await snap('names-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Hang the slips/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('names-initials-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).initials, w.cursor + 1);
+        }
+        await tap('Back to Nahla');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).initials, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the letters/);
+        await tap('Meaning');
+        await snap('names-list');
+        await tap('Back to Nahla');
+        await tap('Meaning');
+      },
+    });
+  if (inCrossing)
+    await playSerial({
+      id: CROSSING,
+      bookId: SHORTCUT_BOOK,
+      title: 'The long way to the sea',
+      teller: 'Murad',
+      first: 'crossing',
+      returnTo: 'A journey of one day that took a year',
+      journey: crossing,
+      world: 'Camp',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('crossing-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Murad');
+          await button('Read with Murad').scrollIntoViewIfNeeded();
+          await snap('crossing-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextGuest(await state())) return;
+        await tap(/^Follow the guests/);
+        for (let w = nextGuest(await state()); w; w = nextGuest(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('crossing-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Follow the guests/);
+            assert.equal((await state()).guests, 1);
+            await tap('Meaning');
+            await tap('Ask Murad');
+            await snap('crossing-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Follow the guests/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('crossing-guests-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).guests, w.cursor + 1);
+        }
+        await tap('Back to Murad');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).guests, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the guest book/);
+        await tap('Meaning');
+        await snap('crossing-list');
+        await tap('Back to Murad');
+        await tap('Meaning');
       },
     });
   if (inFence)

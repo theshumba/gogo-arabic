@@ -26,6 +26,8 @@ import {
   MILL,
   FLOWERS,
   FENCE,
+  CROSSING,
+  NAMES,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -90,6 +92,8 @@ const titles = {
   [MILL]: "The miller's silence",
   [FLOWERS]: 'The girl who talked to bees',
   [FENCE]: 'The fence',
+  [CROSSING]: 'The long way to the sea',
+  [NAMES]: 'The guest with no name',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',

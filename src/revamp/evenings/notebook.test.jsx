@@ -30,6 +30,10 @@ import {
   MILL,
   FLOWERS,
   FENCE,
+  CROSSING,
+  NAMES,
+  SPOON_BOOK,
+  SHORTCUT_BOOK,
   FIELDS_BOOK,
   ANT_BOOK,
   SACK_BOOK,
@@ -53,6 +57,8 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { names } from './tales/names/index.js';
+import { crossing } from './tales/crossing/index.js';
 import { fence } from './tales/fence/index.js';
 import { flowers } from './tales/flowers/index.js';
 import { mill } from './tales/mill/index.js';
@@ -93,6 +99,14 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/names.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The empty place' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/crossing.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The gate of two colours' }] }),
   scene: () => null,
 }));
 vi.mock('./art/fence.js', () => ({
@@ -733,6 +747,70 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The guest with no name', () => {
+  it('returns to the invitation between the two pages, with the wrong name corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: SPOON_BOOK, placeId: 'camp-arrival', onSection: section });
+    click('Next line');
+    click('Ask Nahla · The guest with no name');
+    expect(section).toHaveBeenLastCalledWith(NAMES);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = names[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[NAMES].corrections).toBe(1);
+    click('Your nights');
+    click('The guest who took the spoon');
+    expect(section).toHaveBeenLastCalledWith(SPOON_BOOK);
+    expect(loadLog().files[SPOON_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: NAMES });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[NAMES].step).toBe(2);
+    click('Where were we?');
+    for (const q of names[0].questions) click(q.answer);
+    click(names[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[NAMES]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The long way to the sea', () => {
+  it('returns to the invitation between the two pages, with the wrong greeting corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: SHORTCUT_BOOK, placeId: 'camp-arrival', onSection: section });
+    click('Next line');
+    click('Ask Murad · The long way to the sea');
+    expect(section).toHaveBeenLastCalledWith(CROSSING);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = crossing[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[CROSSING].corrections).toBe(1);
+    click('Your nights');
+    click('A journey of one day that took a year');
+    expect(section).toHaveBeenLastCalledWith(SHORTCUT_BOOK);
+    expect(loadLog().files[SHORTCUT_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: CROSSING });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[CROSSING].step).toBe(2);
+    click('Where were we?');
+    for (const q of crossing[0].questions) click(q.answer);
+    click(crossing[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[CROSSING]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The fence', () => {
