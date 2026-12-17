@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sink } from './pages.mjs';
+import { fileURLToPath } from 'node:url';
+import { countDrafts, sink } from './pages.mjs';
 import { canonical } from '../../../src/revamp/study/text.js';
 
 test('count a sentence on one shelf only, including a reply, a different case ending or a line later read aloud', () => {
@@ -17,4 +18,26 @@ test('count a sentence on one shelf only, including a reply, a different case en
   ]);
   assert.throws(() => a.read('English captions'));
   assert.throws(() => group('one'));
+});
+test('the postscripts add only one compatible exchange for each story', async () => {
+  const { mail } = await import('../../../src/revamp/episodes/lamp.js');
+  const root = fileURLToPath(new URL('../../../', import.meta.url));
+  const lines = [];
+  const sample = await countDrafts(root, (name, s, n) => {
+    if (name === 'By the lamp') lines.push([s, n]);
+  });
+  const chosen = [...mail.values()].flatMap((t) => [
+    t.echoes[0][0],
+    t.question[0],
+    t.options[0].offer[0],
+    t.options[0].after[0],
+  ]);
+  assert.deepEqual(
+    lines,
+    chosen.map((s) => [s, 0])
+  );
+  assert.equal(chosen.length, 56 * 4);
+  const [, count, model] = sample.find(([key]) => key === 'By the lamp');
+  assert(count > 0);
+  assert.equal(model, 0);
 });

@@ -4818,4 +4818,8 @@ A fourth year box at the blue door brings back a story about a bottle. Each new 
 
 The second Grade 6 book asks who gets paid to make the curtain. Follow a yellow invitation out of the kitchen and onto the stage across 140 passages. The short edition has 20 sittings of 240 to 250 words and twenty questions about the evidence. It adds 4,863 words and 25 glossary entries.
 
-Where the story stands, the local shelf has 93 books and 15 reading circles across 547 sittings with 282,122 draft Arabic story words. 11 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 626. One side of the envelope
+
+The fifty-six letters downstairs can remember 169 different answers. A single player cannot receive them all together. The harbour now follows one route through each district story and takes the reply to the first possible letter on that route. It leaves every recollection from a different telling and every alternative reply out.
+
+Where the story stands, By the lamp adds 1,571 Arabic reading words on that route after repeated sentences are taken out. It adds no new writing subjects or hours. The public word count stays with its own version until the next crossing.

@@ -68,12 +68,35 @@ export async function countDrafts(root, onText) {
   if (present('episodes/stories/index')) {
     const { stories } = await get('episodes/stories/index');
     const { read, model } = group('District stories');
+    const lamp = present('episodes/lamp') ? await get('episodes/lamp') : null;
+    const { turnFor } = lamp ? await get('episodes/text') : {};
+    const records = {};
     for (const story of stories) {
-      for (const turn of story.turns) {
+      const route = '0'.repeat(story.turns.length);
+      records[story.id] = { route, stage: 0 };
+      for (const [index, base] of story.turns.entries()) {
+        const turn = lamp ? turnFor(story, index, route) : base;
         if (turn.kind === 'line') model(turn.text[0]);
         else read(turn.text[0]);
       }
       if (story.coda) read(story.coda[0]);
+    }
+    if (lamp) {
+      // Pick a single valid path. A recall and an alternative ending
+      // must not count a second time even when the prose changes.
+      const { isEpisodes, empty } = await get('episodes/archive');
+      const journey = { ...empty(), records };
+      assert(isEpisodes(journey));
+      const post = group('By the lamp');
+      for (const { id } of stories) {
+        const letter = lamp.message(journey, id);
+        const answered = lamp.answer(journey, { facts: { boundManuscript: true } }, id, 0);
+        const reply = lamp.message(answered, id).response;
+        post.read(letter.heard[0]);
+        post.read(letter.question[0]);
+        post.read(reply.offer[0]);
+        post.read(reply.after[0]);
+      }
     }
   }
   if (present('hands/questions')) {
