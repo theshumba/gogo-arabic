@@ -46,11 +46,17 @@ import {
   MURAL,
   DEPUTY,
   ARBOUR,
+  COURTESY,
+  TONGUES,
+  RESERVED,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { reserved } from './reserved/index.js';
+import { tongues } from './tongues/index.js';
+import { courtesy } from './courtesy/index.js';
 import { arbour } from './arbour/index.js';
 import { deputy } from './deputy/index.js';
 import { mural } from './mural/index.js';
@@ -139,4 +145,7 @@ export const serials = Object.freeze({
   [MURAL]: mural,
   [DEPUTY]: deputy,
   [ARBOUR]: arbour,
+  [COURTESY]: courtesy,
+  [TONGUES]: tongues,
+  [RESERVED]: reserved,
 });

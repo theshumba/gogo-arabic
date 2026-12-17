@@ -1,0 +1,51 @@
+export const rail = `9|The first picture
+«لَمْ نَجِدْ فِي الْمَعْرِضِ إِلَّا صُورَةً وَاحِدَةً وَثَلَاثَةَ مَصَابِيحَ مُعَلَّقَةً مَكَانَ الصُّوَرِ الْبَاقِيَةِ. قَالَتْ أَمِينَةُ الْمَعْرِضِ: نُخْرِجُ كُلَّ يَوْمٍ صُورَةً مِنَ الصُّنْدُوقِ فَنُنَظِّفُهَا وَنُعَلِّقُهَا وَنَرُدُّ الْمِصْبَاحَ إِلَى الْمَخْزَنِ. هَذِهِ الْأُولَى، فَمَاذَا تُرِيدَانِ مِنْهَا؟»|“One picture in the gallery. Three lamps hung in place of the others. ‘Each day we clean and hang another picture from the chest and return the lamp to storage,’ said the keeper. ‘Here’s the first. What do you want with it?’”
+«سَأَلْتُهَا أَنْ تَأْذَنَ لَنَا بِالْوُقُوفِ خَلْفَ الْحَاجِزِ. فَلَمَّا فَتَحَتْ لَنَا مَمَرًّا ضَيِّقًا رَأَيْنَا الْعَمُودَ الْوَاحِدَ وَتَحْتَهُ عَلَى الْإِطَارِ سَطْرًا مِنَ الْكِتَابَةِ يَحْجُبُهُ الْحَاجِزُ عَمَّنْ وَقَفَ بَعِيدًا. قَرَأْتُ: حَضَرْتُ الْمَجْلِسَ فِي أَوَّلِ الشَّهْرِ وَمَعِي طَلَبٌ مَكْتُوبٌ.»|“I asked to stand behind the rail. Through the narrow opening she made us we saw the single column. Below it on the frame a line of writing hidden from anyone further back. ‘I attended council at the start of the month with a written request.’”
+«وَضَعْتُ الْبِطَاقَةَ الْأُولَى قُرْبَ الْإِطَارِ فَكَانَتِ الْفَتْحَةُ بِقَدْرِ مِسْمَارٍ فِي أَعْلَاهُ. قَالَتْ ثُرَيَّا: ضَعِيهَا تَحْتَهُ. فَعَلَّقْتُهَا عَلَيْهِ فَدَلَّتِ النُّقْطَةُ الزَّرْقَاءُ فِي ظَهْرِهَا عَلَى مَوْضِعِ حَفْرٍ خَفِيٍّ فِي الْخَشَبِ. وَفِيهِ كَلِمَةٌ وَاحِدَةٌ: حَضَرْتُ.»|“The cutout on the first card fitted a stud at the top of the frame. ‘Try underneath.’ I hooked the card on it. The blue dot on the back marked the spot of a faint engraving. One word. ‘I attended.’”
+كَمْ مِصْبَاحًا بَقِيَ؟|Lamps remaining?|ثَلَاثَةٌ|Three|أَرْبَعَةٌ|Four|One picture up.
+مِنْ أَيْنَ يُخْرِجُونَ الصُّوَرَ؟|Where did the pictures wait?|مِنَ الصُّنْدُوقِ|Chest|مِنَ الرَّفِّ|Shelf|One each day.
+مَا الَّذِي حَجَبَ السَّطْرَ؟|What hid the writing?|الْحَاجِزُ|Rail|الْمِصْبَاحُ|Lamp|A narrow opening.
+مَتَى حَضَرَ صَاحِبُ الطَّلَبِ؟|When did the petitioner attend?|أَوَّلَ الشَّهْرِ|Start of month|آخِرَهُ|End|On the frame.
+مَا الَّذِي وَافَقَ الْفَتْحَةَ؟|What fitted the cutout?|مِسْمَارٌ|Stud|قَلَمٌ|Pen|Above.
+كَمْ كَلِمَةً فِي الْحَفْرِ؟|Words engraved?|وَاحِدَةٌ|One|ثَلَاثٌ|Three|A single verb.
+أَمُرُّ خَلْفَ الْحَاجِزِ.|I’ll go behind the rail.|ظَهَرَ السَّطْرُ لَكَ.|You saw the line.
+أُحَدِّدُ مَوْضِعَ النُّقْطَةِ.|I’ll locate the dot.|بَلَغْتَ مَكَانَ الْحَفْرِ.|You found the engraving.
+
+10|Two lines of columns
+«فِي الْيَوْمِ الثَّانِي ذَهَبْنَا إِلَى الْمَعْرِضِ قَبْلَ أَنْ تَفْتَحَ الْأَمِينَةُ الصُّنْدُوقَ. فَسَاعَدْنَاهَا عَلَى رَفْعِ صُورَةِ الْعَمُودَيْنِ وَمَسَحْنَا الْغُبَارَ عَنْ إِطَارِهَا بِفُرْشَاةٍ نَاعِمَةٍ. وَفِي الْجَانِبِ الَّذِي يُوَاجِهُ الْجِدَارَ وَجَدْنَا تَارِيخًا يَعُودُ بِنَا إِلَى مَا قَبْلَ وِلَادَتِي بِسَبْعِ سَنَوَاتٍ.»|“On the second day we reached the gallery before the keeper opened the chest. We helped lift out the picture of two columns and dusted its frame with a soft brush. The side against the wall bore a date seven years before my birth.”
+«وَعَلَى وَجْهِ الْإِطَارِ: نَادَى الْكَاتِبُ بِاسْمِي فَقُمْتُ مِنْ مَكَانِي وَمَرَرْتُ بَيْنَ صَفَّيْنِ مِنَ الْأَعْمِدَةِ وَفِي يَدِي طَلَبِي. قُلْتُ لِثُرَيَّا: يَصِفُ الطَّرِيقَ إِلَى قَاعَةِ الْجُمْهُورِ. قَالَتْ: وَإِلَى قَاعَةِ الْمُشَاوَرَةِ أَيْضًا، فَقَدْ مَرَرْنَا بِمِثْلِ هَذَيْنِ الصَّفَّيْنِ فِي طَرِيقِنَا إِلَيْهَا.»|“On the front, ‘The clerk called my name. I stood up and walked between two rows of columns with my request in my hand.’ ‘That describes the approach to the audience hall,’ I said. ‘Also the consultation room,’ said Thurayya. ‘We passed just such rows going there.’”
+«عَلَّقْنَا الْبِطَاقَةَ الثَّانِيَةَ وَوَضَعْنَا ظُفْرًا تَحْتَ النُّقْطَةِ وَرَفَعْنَاهَا. وَعِنْدَ الظُّفْرِ قَرَأْنَا: قُمْتُ. قَالَتِ الْأَمِينَةُ: مَا هَذِهِ النُّقْطَةُ؟ فَأَرَيْنَاهَا الْبِطَاقَاتِ فَقَالَتْ: رَأَيْتُ مِثْلَهَا فِي يَدِ أَبِي، وَكَانَ قَيِّمًا عَلَى أَبْوَابِ الْقَاعَةِ الْكَبِيرَةِ.»|“We held a fingernail beneath the blue dot and lifted card two away. At the nail we read ‘I stood up.’ ‘What’s that dot?’ the keeper asked. We showed her our cards. ‘I’ve seen cards like that in Father’s hands. He tended the doors of the great hall.’”
+بِمَ أَزَالَتَا الْغُبَارَ؟|What removed the dust?|بِفُرْشَاةٍ|Brush|بِمَاءٍ|Water|Soft.
+أَيْنَ التَّارِيخُ؟|Where’s the date?|عَلَى الظَّهْرِ|On back|عَلَى الْوَجْهِ|On front|Facing wall.
+مَنْ نَادَى؟|Who called out?|الْكَاتِبُ|Clerk|الْحَارِسُ|Guard|The petitioner rose.
+كَمْ مَمَرًّا يُوَافِقُ الْوَصْفَ؟|How many matching approaches?|مَمَرَّانِ|Two|وَاحِدٌ|One|Think of both halls.
+مَاذَا وَضَعَتَا تَحْتَ النُّقْطَةِ؟|What marked the spot?|ظُفْرًا|Fingernail|خَيْطًا|Thread|Before lifting card.
+مَنْ عَرَفَتِ الْبِطَاقَاتِ؟|Who recognised the cards?|الْأَمِينَةُ|Keeper|النَّاسِخَةُ|Copyist|She remembers her father.
+أُدَوِّنُ التَّارِيخَ.|I’ll record the date.|سَبَقَ وِلَادَةَ رَشِيدَةَ.|It predates Rashida.
+أُقَارِنُ الْمَمَرَّيْنِ.|I’ll compare both approaches.|تَشَابَهَ الصَّفَّانِ هُنَا وَهُنَاكَ.|Similar rows here and there.
+
+11|Twelve eyes
+«أَخْبَرَتْنَا الْأَمِينَةُ فِي الصَّبَاحِ التَّالِي أَنَّهَا بَحَثَتْ فِي أَوْرَاقِ أَبِيهَا عَنِ الْبِطَاقَاتِ فَلَمْ تَجِدْ إِلَّا رُزْمَةً مِنْ وَرَقٍ مَقْصُوصٍ عَلَى قَدْرِهَا. قَالَتْ: وَكُلُّهُ أَبْيَضُ لَمْ يُكْتَبْ فِيهِ حَرْفٌ. وَأَخْرَجَتْ مِنْ كِيسِهَا وَاحِدَةً لِنَرَى أَنَّهَا لَا تَخْتَلِفُ عَنْ بِطَاقَاتِنَا إِلَّا فِي خُلُوِّهَا مِنَ الْكِتَابَةِ.»|“Next morning the keeper told us she’d searched her father’s papers. All she’d found was a bundle of slips cut to the same size. ‘Blank, every one.’ She took one from her bag. Apart from having no writing it was just like ours.”
+«فِي إِطَارِ الصُّورَةِ الثَّالِثَةِ كَانَ السَّطْرُ أَطْوَلَ مِنْ سَابِقَيْهِ: رَفَعْتُ رَأْسِي فَرَأَيْتُ اثْنَتَيْ عَشْرَةَ عَيْنًا تَنْظُرُ إِلَيَّ وَكَانَ فِي الْوَسَطِ مَكَانٌ خَالٍ. قَالَتْ ثُرَيَّا: لَا نَحْتَاجُ بَعْدَ الْيَوْمِ إِلَى الْبَحْثِ فِي قَاعَةِ الْمُشَاوَرَةِ، فَفِيهَا أَرْبَعَةُ مَقَاعِدَ فَقَطْ.»|“A longer line on the third frame. ‘I raised my head and saw twelve eyes looking at me. In the middle a vacant place.’ ‘We can stop searching the consultation room,’ said Thurayya. ‘Only four seats there.’”
+«قُلْتُ: وَلَعَلَّ بَعْضَهُمْ كَانَ وَاقِفًا. فَقَالَتِ الْأَمِينَةُ: كَانَ أَبِي يَشْتَرِطُ عَلَى مَنْ يَدْخُلُ الْقَاعَةَ الْكَبِيرَةَ فِي يَوْمِ الطَّلَبَاتِ أَنْ يَنْتَظِرَ حَتَّى يَجْلِسَ السِّتَّةُ فِي مَقَاعِدِهِمْ. وَرَفَعَتْ ثُرَيَّا الْبِطَاقَةَ الثَّالِثَةَ عَنِ الْحَفْرِ فَقَرَأْتُ: رَأَيْتُ.»|“‘Perhaps some were standing.’ ‘On petition days,’ said the keeper, ‘Father made anyone entering the great hall wait until all six had taken their seats.’ Thurayya lifted card three away from the engraving. ‘I saw.’”
+فِي أَيِّ أَوْرَاقٍ بَحَثَتْ؟|Whose papers did she search?|فِي أَوْرَاقِ أَبِيهَا|Her father’s|فِي أَوْرَاقِ غَسَّانَ|Ghassan’s|The door keeper.
+مَا الَّذِي نَقَصَ الْبِطَاقَةَ؟|What did the slip lack?|الْكِتَابَةُ|Writing|الْفَتْحَةُ|Cutout|A blank.
+أَيْنَ الْمَكَانُ الْخَالِي؟|Where’s the vacant spot?|فِي الْوَسَطِ|Middle|فِي الطَّرَفِ|End|Among watchers.
+كَمْ مَقْعَدًا فِي قَاعَةِ الْمُشَاوَرَةِ؟|Consultation room seats?|أَرْبَعَةٌ|Four|سِتَّةٌ|Six|Thurayya’s objection.
+مَتَى يَأْذَنُ الْأَبُ بِالدُّخُولِ؟|When did Father admit people?|بَعْدَ جُلُوسِ السِّتَّةِ|All six seated|قَبْلَ جُلُوسِهِمْ|Before they sat|Petition day.
+أَيُّ فِعْلٍ فِي الْحَفْرِ؟|Engraved verb?|رَأَيْتُ|I saw|جَلَسْتُ|I sat|Twelve eyes.
+أَطْوِي الْوَرَقَةَ الْبَيْضَاءَ.|I’ll fold the blank slip.|تَسَاوَى النِّصْفَانِ.|Both halves matched.
+أَعُدُّ الْمَقَاعِدَ.|I’ll count seats.|نَقَصَ مَقْعَدَانِ عَنِ السِّتَّةِ.|Two short of six.
+
+12|The fourth engraving
+«وَصَلْتُ فِي الْيَوْمِ الرَّابِعِ مُتَأَخِّرَةً فَوَجَدْتُ ثُرَيَّا وَحْدَهَا خَلْفَ الْحَاجِزِ وَقَدْ عُلِّقَتِ الصُّوَرُ الْأَرْبَعُ. قَالَتْ: اِقْرَئِي هَذَا السَّطْرَ بِصَوْتٍ عَالٍ وَقِفِي حَيْثُ تَنْتَهِي الْكَلِمَاتُ. فَقَرَأْتُ: فَتَحْتُ فَمِي لِأَقْرَأَ مَا فِي يَدِي فَلَمْ. وَوَقَفْتُ أَنْتَظِرُ أَنْ تَدُلَّنِي عَلَى الْبَقِيَّةِ.»|“I arrived late on day four. All four pictures were up. Thurayya was alone behind the rail. ‘Read this aloud and stop where the words end.’ ‘I opened my mouth to read the paper in my hand but did not…’ I waited for her to point out the rest.”
+«أَعْطَتْنِي الْبِطَاقَةَ الرَّابِعَةَ فَوَضَعْتُهَا عَلَى الْإِطَارِ وَتَتَبَّعْتُ مَوْضِعَ النُّقْطَةِ فَظَهَرَتْ كَلِمَةٌ قَصِيرَةٌ: سَكَتُّ. قُلْتُ: هَذِهِ لَا تَصِلُ مَا انْقَطَعَ مِنَ الْجُمْلَةِ. قَالَتْ: نَعَمْ، وَلَكِنَّهَا تُتِمُّ جُمْلَةً أُخْرَى. اِقْرَئِي مَا حُفِرَ فِي الْخَشَبِ دُونَ مَا كُتِبَ عَلَيْهِ.»|“She handed me the fourth card. I followed the dot on the frame. A short word. ‘I fell silent.’ ‘That doesn’t fit the broken sentence.’ ‘No. But it completes another. Read the engravings without the written lines.’”
+«قَرَأْتُ: حَضَرْتُ، قُمْتُ، رَأَيْتُ، سَكَتُّ. وَإِذَا بِأَمِينَةِ الْمَعْرِضِ تَقُولُ مِنْ وَرَائِي: ذَلِكَ مَا حَدَثَ لِي أَنَا يَوْمَ طَلَبْتُ هَذَا الْعَمَلَ. قُلْتُ: وَكَيْفَ حَصَلْتِ عَلَيْهِ؟ قَالَتْ: أَخَذَنِي أَبِي إِلَى غُرْفَةٍ صَغِيرَةٍ وَأَجْلَسَنِي عَلَى كُرْسِيٍّ أَخْضَرَ.»|“‘I attended. I stood up. I saw. I fell silent.’ Behind me the keeper said, ‘That’s exactly what happened to me when I applied for this job.’ ‘Then how did you get it?’ ‘Father took me into a little room and sat me in a green chair.’”
+مَنْ وَصَلَتْ مُتَأَخِّرَةً؟|Who arrived late?|رَشِيدَةُ|Rashida|ثُرَيَّا|Thurayya|She finds the other waiting.
+بِأَيِّ صَوْتٍ قَرَأَتْ؟|How did she read?|بِصَوْتٍ عَالٍ|Aloud|هَمْسًا|Whisper|As requested.
+هَلْ يَسْتَقِيمُ الْفِعْلُ بَعْدَ لَمْ هُنَا؟|Does this verb fit after lam here?|لَا.|No.|نَعَمْ.|Yes.|It’s past tense.
+مَاذَا تَقْرَأُ وَحْدَهُ؟|What should she read by itself?|الْحَفْرَ|Engravings|الْحِبْرَ|Ink|A separate sequence.
+عَنْ أَيِّ طَلَبٍ تَتَحَدَّثُ الْأَمِينَةُ؟|What had the keeper applied for?|عَمَلِهَا|Her job|كِتَابٍ|Book|A memory.
+مَا لَوْنُ الْكُرْسِيِّ فِي ذَاكِرَتِهَا؟|Chair colour in her memory?|أَخْضَرُ|Green|أَصْفَرُ|Yellow|A little room.
+أَقِفُ عِنْدَ آخِرِ كَلِمَةٍ.|I’ll stop at the last word.|بَقِيَ السَّطْرُ نَاقِصًا.|The line stayed unfinished.
+أَجْمَعُ الْأَفْعَالَ.|I’ll join the verbs.|تَتَابَعَتْ أَرْبَعُ لَحَظَاتٍ.|Four moments followed one another.`;

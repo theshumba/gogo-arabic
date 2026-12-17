@@ -1,5 +1,37 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const RESERVED = 'SER-PAL-6';
+export const MANUSCRIPT_CUP = 'EVE-PAL-20';
+export const reservedLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskRashida(_opening, log) {
+  return Boolean(log.series?.[RESERVED] || log.files?.[MANUSCRIPT_CUP]);
+}
+export const TONGUES = 'SER-PAL-5';
+export const PEN_BOOK = 'EVE-PAL-11';
+export const tonguesLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskJumana(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[TONGUES] ||
+    log.files?.[PEN_BOOK] ||
+    f?.palaceCouncilPassed ||
+    f?.royalMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const COURTESY = 'SER-PAL-4';
+export const SEAT_BOOK = 'EVE-PAL-14';
+export const courtesyLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskHilal(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[COURTESY] ||
+    log.files?.[SEAT_BOOK] ||
+    f?.palaceAudiencePassed ||
+    f?.royalMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const ARBOUR = 'SER-PAL-3';
 export const LEMON_BOOK = 'EVE-PAL-07';
 export const arbourLimit = (file) => 4 * Math.floor(file.marks.length / 4);
@@ -538,6 +570,9 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === RESERVED && k === 'findings') &&
+        !(id === TONGUES && k === 'versions') &&
+        !(id === COURTESY && k === 'honours') &&
         !(id === ARBOUR && k === 'plots') &&
         !(id === DEPUTY && k === 'rulings') &&
         !(id === MURAL && k === 'requests') &&
@@ -597,6 +632,17 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === RESERVED) {
+    if (Object.hasOwn(file, 'findings') && !indexed(file.findings, reservedLimit(file)))
+      return false;
+  }
+  if (id === TONGUES) {
+    if (Object.hasOwn(file, 'versions') && !indexed(file.versions, tonguesLimit(file)))
+      return false;
+  }
+  if (id === COURTESY) {
+    if (Object.hasOwn(file, 'honours') && !indexed(file.honours, courtesyLimit(file))) return false;
+  }
   if (id === ARBOUR) {
     if (Object.hasOwn(file, 'plots') && !indexed(file.plots, arbourLimit(file))) return false;
   }
@@ -848,6 +894,9 @@ export function validSeries(series) {
         MURAL,
         DEPUTY,
         ARBOUR,
+        COURTESY,
+        TONGUES,
+        RESERVED,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

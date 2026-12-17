@@ -51,6 +51,12 @@ import {
   MURAL,
   DEPUTY,
   ARBOUR,
+  COURTESY,
+  TONGUES,
+  RESERVED,
+  MANUSCRIPT_CUP,
+  PEN_BOOK,
+  SEAT_BOOK,
   LEMON_BOOK,
   LETTERHEAD_BOOK,
   STAIR_BOOK,
@@ -95,6 +101,9 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { reserved } from './tales/reserved/index.js';
+import { tongues } from './tales/tongues/index.js';
+import { courtesy } from './tales/courtesy/index.js';
 import { arbour } from './tales/arbour/index.js';
 import { deputy } from './tales/deputy/index.js';
 import { mural } from './tales/mural/index.js';
@@ -156,6 +165,18 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/reserved.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'A chair among the books' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/tongues.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The space between two letters' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/courtesy.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'An invitation to sit' }] }),
   scene: () => null,
 }));
 vi.mock('./art/arbour.js', () => ({
@@ -880,6 +901,102 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The empty chair', () => {
+  it('returns to the invitation between the two pages, with the wrong finding corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: MANUSCRIPT_CUP, placeId: 'audience-court', onSection: section });
+    click('Next line');
+    click('Ask Rashida · The empty chair');
+    expect(section).toHaveBeenLastCalledWith(RESERVED);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = reserved[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[RESERVED].corrections).toBe(1);
+    click('Your nights');
+    click('A cup in the manuscript room');
+    expect(section).toHaveBeenLastCalledWith(MANUSCRIPT_CUP);
+    expect(loadLog().files[MANUSCRIPT_CUP].page).toBe(1);
+    app.unmount();
+    show({ entry: RESERVED });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[RESERVED].step).toBe(2);
+    click('Where were we?');
+    for (const q of reserved[0].questions) click(q.answer);
+    click(reserved[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[RESERVED]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The interpreter', () => {
+  it('returns to the invitation between the two pages, with the wrong reading corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: PEN_BOOK, placeId: 'palace-gate', onSection: section });
+    click('Next line');
+    click('Ask Jumana · The interpreter');
+    expect(section).toHaveBeenLastCalledWith(TONGUES);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = tongues[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[TONGUES].corrections).toBe(1);
+    click('Your nights');
+    click('How Raif chooses a pen');
+    expect(section).toHaveBeenLastCalledWith(PEN_BOOK);
+    expect(loadLog().files[PEN_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: TONGUES });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[TONGUES].step).toBe(2);
+    click('Where were we?');
+    for (const q of tongues[0].questions) click(q.answer);
+    click(tongues[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[TONGUES]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('Two old friends and a chair', () => {
+  it('returns to the invitation between the two pages, with the wrong exchange corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: SEAT_BOOK, placeId: 'palace-gate', onSection: section });
+    click('Next line');
+    click('Ask Hilal · Two old friends and a chair');
+    expect(section).toHaveBeenLastCalledWith(COURTESY);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = courtesy[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[COURTESY].corrections).toBe(1);
+    click('Your nights');
+    click('The seat that Rafid will not take');
+    expect(section).toHaveBeenLastCalledWith(SEAT_BOOK);
+    expect(loadLog().files[SEAT_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: COURTESY });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[COURTESY].step).toBe(2);
+    click('Where were we?');
+    for (const q of courtesy[0].questions) click(q.answer);
+    click(courtesy[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[COURTESY]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The garden with a plan', () => {

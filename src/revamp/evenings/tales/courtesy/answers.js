@@ -1,0 +1,24 @@
+export const answers = `1|لِمَ لَمْ يَنْفَعْهُمَا الْعَدُّ هَذِهِ الْمَرَّةَ؟|Why did counting fail this time?|لَيْسَ هُنَاكَ إِلَّا كُرْسِيٌّ وَاحِدٌ.|There’s only one chair.|نَسِيَ هِلَالٌ الْعَدَدَ.|Hilal forgot the number.|Think of their old arrangement.
+2|هَلْ تَدُلُّ أَسْبَقِيَّةُ الْقَمِيصِ عَلَى السِّنِّ؟|Does an earlier shirt prove greater age?|لَا، صُنِعَ لَهُ قَبْلَ أَنْ يَلْبَسَهُ.|No, it was made before he wore it.|نَعَمْ، لَبِسَهُ قَبْلَ أَنْ يُولَدَ.|Yes, he wore it before birth.|One shirt waited in a drawer.
+3|مَا أُمْنِيَّةُ زِيَادٍ؟|What does Ziyad hope for?|عَامٌ آخَرُ مَعَ صَدِيقِهِ|Another year with his friend|بَيْعُ الشَّرِيطِ|To sell the ribbon|Each stripe stands for a year.
+4|كَيْفَ أَصْبَحَ هِلَالٌ ضَيْفًا؟|How did Hilal come to be called a guest?|جَلَسَ مَكَانَ صَاحِبَيِ الْكُرْسِيِّ.|He sat in the owners’ place.|دَعَوْهُ إِلَى بَيْتِهِمَا.|They invited him to their home.|The tray needs supporting.
+5|كَيْفَ سَبَقَ مَحْمُودٌ صَاحِبَهُ؟|How did Mahmoud get there first?|كَانَ يَسْقِي الْحَدِيقَةَ قَبْلَ قِسْمَةِ الْكَرَزَةِ.|He watered the garden before they split the cherry.|كَانَ أَكْبَرَ مِنْهُ.|He was older.|Ziyad goes back a year.
+6|لِمَ سَارَ الْكُرْسِيُّ فِي جِهَتَيْنِ؟|Why move the chair in two directions?|كُلٌّ مِنْهُمَا يَرْعَى رَاحَةَ الْآخَرِ.|Each is looking after the other’s comfort.|ضَاعَ الْكِتَابُ.|The book was lost.|Warm feet, shaded eyes.
+7|مَا الَّذِي يَجْعَلُ عَرْضَ زِيَادٍ مُتْعِبًا؟|Why might Ziyad regret his offer?|كَثْرَةُ مَا بَقِيَ مِنَ الزَّهْرِ|So many flowers to go|ثِقَلُ الْإِبْرِيقِ|Weight of the jug|One move per flower.
+8|لِمَ تَذَكَّرَ زِيَادٌ الشَّرِيطَ؟|What reminded Ziyad of the ribbon?|فُرْصَةُ عَمَلٍ جَدِيدٍ مَعَ صَاحِبِهِ|A new chance to work together|ضَيَاعُ الْكُرْسِيِّ|The missing chair|What does one more stripe mean?
+9|لِمَ أَخَّرَ زِيَادٌ يَدَهُ؟|What was Ziyad waiting for?|أَنْ يُمْسِكَ صَاحِبُهُ الْخَيْطَ|His friend getting hold of the thread|أَنْ يَخْرُجَ هِلَالٌ|Hilal going out|Three slips.
+10|مَاذَا يَخْشَى زِيَادٌ؟|What does Ziyad fear?|أَنْ يُفْهَمَ الْإِحْسَانُ تَكْلِيفًا|Kindness mistaken for an obligation|أَنْ يَنْكَسِرَ الْغِطَاءُ|Breaking the lid|He wants to spare his friend.
+11|فِيمَ اتَّفَقَ الصَّدِيقَانِ؟|What do both friends want?|رَاحَةُ الْآخَرِ|Rest for the other|بَيْعُ النَّوْلِ|Selling the loom|Each chooses a different teacher.
+12|مَنْ سَبَقَ إِلَى تَنْفِيذِ الْفِكْرَةِ؟|Who put the idea into practice first?|التِّلْمِيذَانِ|Pupils|الْمُعَلِّمَانِ|Teachers|One rests while the other works.
+13|مَا أَثَرُ سُؤَالِ الْكُمَّيْنِ؟|What would counting the sleeves do?|يَزِيدُ عَدَدَ أَفْضَالِ مَحْمُودٍ.|Increase Mahmoud’s credits.|يُنْقِصُ عَدَدَ الْأَزْرَارِ.|Reduce the button count.|Follow Ziyad’s logic.
+14|لِمَ ذَكَرَ زِيَادٌ الْفِرَاشَ؟|Why bring up the bed?|لِأَنَّهُ الْمُنْتَفِعُ بِالْإِصْلَاحِ|He benefited from the repair|لِيَبِيعَهُ|To sell it|Who sleeps there?
+15|لِمَ لَمْ يَحْتَجِ الْكَاتِبُ إِلَى حِبْرٍ؟|Why need no ink?|لَمْ يَذْكُرْ أَحَدٌ فَضْلَ نَفْسِهِ.|Neither spoke of his own kindness.|كَتَبَ بِالطَّبَاشِيرِ.|He wrote in chalk.|What silences them?
+16|مَاذَا أَضَافَ زِيَادٌ إِلَى سُؤَالِ صَاحِبِهِ؟|What did Ziyad add to his friend’s question?|مَكَانًا لِرَاكِبٍ|Space for a passenger|عَجَلَةً أُخْرَى|Another wheel|A chair with someone in it.
+17|كَيْفَ يَعْرِفَانِ عَرْضَ كُلِّ ظَهْرٍ؟|How can they tell the widths?|بِالْخُيُوطِ الْمَرْبُوطَةِ|By the tied threads|بِعَجَلَتَيِ الْعَرَبَةِ|By the cart wheels|One for each chair.
+18|لِمَ أَخْطَأَا الطَّرِيقَ؟|Why the wrong turn?|يَمِينُ هِلَالٍ صَارَتْ يَسَارَهُمَا.|Hilal’s right became their left.|غَيَّرَ الْبَائِعُ بَيْتَهُ.|The seller moved house.|Face the other way.
+19|كَمْ يَبْلُغُ نِصْفُ النِّصْفِ؟|How much is half of half?|رُبْعًا|A quarter|ثُلُثًا|A third|Halve twice.
+20|لِمَنْ سَيَعُودُ نَفْعُ الدَّرْسِ؟|Who else will benefit from the lesson?|لِمَنْ يَتَعَلَّمُ بَعْدَهُمَا|Later pupils|لِصَاحِبِ الْعَرَبَةِ وَحْدَهُ|Only the cart owner|Pass on the skill.
+21|كَيْفَ وَفَتِ الْفَتَاةُ بِشَرْطِ الْعَجُوزِ؟|How did the girl meet the seller’s condition?|عَلَّمَتْ أَخَاهَا فَوْرًا.|She taught her brother straight away.|دَفَعَتْ ثَمَنَ الْحَانُوتِ.|She paid for the shop.|Before the tea.
+22|فِيمَ شَابَهَ هِلَالٌ صَاحِبَيْهِ؟|How was Hilal like his friends?|تَخَيَّلَ خِلَافًا حَوْلَ الْفِنْجَانِ.|He imagined a dispute about the cup.|بَاعَ حَانُوتَهُ.|He sold his shop.|Her joke about the third friend.
+23|بِمَ يَسْتَعِينُ مَحْمُودٌ لِيُوَاصِلَ التَّعْلِيمَ؟|What will enable Mahmoud to keep teaching?|بِمُسَاعَدَةٍ فِي شَدِّ الْخُيُوطِ|Help tensioning the threads|بِمَقْعَدٍ أَطْوَلَ|A longer bench|An invitation to Ziyad.
+24|مَاذَا يَعْنِي الْخَطُّ الْجَدِيدُ؟|What does the new stripe mean?|سَنَةً أُخْرَى مِنَ الْعَمَلِ مَعًا|Another year working together|هَدِيَّةً لِصَاحِبِ الْعَرَبَةِ|A gift for the cart owner|Ziyad’s wish comes true.`;

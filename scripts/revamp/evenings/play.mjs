@@ -24,6 +24,9 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { reserved, nextFinding } from '../../../src/revamp/evenings/tales/reserved/index.js';
+import { tongues, nextVersion } from '../../../src/revamp/evenings/tales/tongues/index.js';
+import { courtesy, nextHonour } from '../../../src/revamp/evenings/tales/courtesy/index.js';
 import { arbour, nextPlot } from '../../../src/revamp/evenings/tales/arbour/index.js';
 import { deputy, nextRuling } from '../../../src/revamp/evenings/tales/deputy/index.js';
 import { mural, nextVisitor } from '../../../src/revamp/evenings/tales/mural/index.js';
@@ -104,6 +107,12 @@ import {
   MURAL,
   DEPUTY,
   ARBOUR,
+  COURTESY,
+  TONGUES,
+  RESERVED,
+  MANUSCRIPT_CUP,
+  PEN_BOOK,
+  SEAT_BOOK,
   LEMON_BOOK,
   LETTERHEAD_BOOK,
   STAIR_BOOK,
@@ -160,6 +169,9 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inReserved = mode.includes('reserved') || mode.includes('all');
+const inTongues = mode.includes('tongues') || mode.includes('all');
+const inCourtesy = mode.includes('courtesy') || mode.includes('all');
 const inArbour = mode.includes('arbour') || mode.includes('all');
 const inDeputy = mode.includes('deputy') || mode.includes('all');
 const inMural = mode.includes('mural') || mode.includes('all');
@@ -209,7 +221,8 @@ const inFarm = mode.includes('farm') || mode.includes('all');
 const inHome = mode.includes('home') || mode.includes('all');
 const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
-const needsPalace = inPalace || inDeputy || inArbour || inMural;
+const needsPalace =
+  inPalace || inDeputy || inArbour || inCourtesy || inTongues || inReserved || inMural;
 const needsCoast = inCoast || inShore || inDiver || inVoyages || inWitness || inIsland || inHelm;
 const inMountain = mode.includes('mountain') || mode.includes('all');
 const needsMountain =
@@ -2417,6 +2430,219 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inReserved)
+    await playSerial({
+      id: RESERVED,
+      bookId: MANUSCRIPT_CUP,
+      title: 'The empty chair',
+      teller: 'Rashida',
+      first: 'reserved',
+      returnTo: 'A cup in the manuscript room',
+      journey: reserved,
+      world: 'Palace',
+      streetEntry: true,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('reserved-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Rashida');
+          await button('Read with Rashida').scrollIntoViewIfNeeded();
+          await snap('reserved-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextFinding(await state())) return;
+        await tap(/^Follow the traces/);
+        for (let w = nextFinding(await state()); w; w = nextFinding(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('reserved-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Follow the traces/);
+            assert.equal((await state()).findings, 1);
+            await tap('Meaning');
+            await tap('Ask Rashida');
+            await snap('reserved-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Follow the traces/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('reserved-findings-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).findings, w.cursor + 1);
+        }
+        await tap('Back to Rashida');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).findings, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Open the record/);
+        await tap('Meaning');
+        await snap('reserved-list');
+        await tap('Back to Rashida');
+        await tap('Meaning');
+      },
+    });
+  if (inTongues)
+    await playSerial({
+      id: TONGUES,
+      bookId: PEN_BOOK,
+      title: 'The interpreter',
+      teller: 'Jumana',
+      first: 'tongues',
+      returnTo: 'How Raif chooses a pen',
+      journey: tongues,
+      world: 'Palace',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('tongues-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Jumana');
+          await button('Read with Jumana').scrollIntoViewIfNeeded();
+          await snap('tongues-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextVersion(await state())) return;
+        await tap(/^Read both ways/);
+        for (let w = nextVersion(await state()); w; w = nextVersion(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('tongues-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Read both ways/);
+            assert.equal((await state()).versions, 1);
+            await tap('Meaning');
+            await tap('Ask Jumana');
+            await snap('tongues-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Read both ways/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('tongues-versions-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).versions, w.cursor + 1);
+        }
+        await tap('Back to Jumana');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).versions, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Open both letters/);
+        await tap('Meaning');
+        await snap('tongues-list');
+        await tap('Back to Jumana');
+        await tap('Meaning');
+      },
+    });
+  if (inCourtesy)
+    await playSerial({
+      id: COURTESY,
+      bookId: SEAT_BOOK,
+      title: 'Two old friends and a chair',
+      teller: 'Hilal',
+      first: 'courtesy',
+      returnTo: 'The seat that Rafid will not take',
+      journey: courtesy,
+      world: 'Palace',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('courtesy-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Hilal');
+          await button('Read with Hilal').scrollIntoViewIfNeeded();
+          await snap('courtesy-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextHonour(await state())) return;
+        await tap(/^Balance the gifts/);
+        for (let w = nextHonour(await state()); w; w = nextHonour(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('courtesy-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Balance the gifts/);
+            assert.equal((await state()).honours, 1);
+            await tap('Meaning');
+            await tap('Ask Hilal');
+            await snap('courtesy-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Balance the gifts/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('courtesy-honours-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).honours, w.cursor + 1);
+        }
+        await tap('Back to Hilal');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).honours, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the ledger/);
+        await tap('Meaning');
+        await snap('courtesy-list');
+        await tap('Back to Hilal');
+        await tap('Meaning');
       },
     });
   if (inArbour)

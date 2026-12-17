@@ -1,0 +1,51 @@
+export const tea = `21|A cup without a saucer
+«قَبِلَا الشَّايَ عَلَى أَنْ يَفْرُغَا مِنَ الدَّرْسِ أَوَّلًا. فَشَدَّ مَحْمُودٌ أَوَّلَ خَيْطٍ بِالْخُطَّافِ وَعَلَّمَ زِيَادٌ الْفَتَاةَ كَيْفَ تُدْخِلُ خَيْطًا فِي خَيْطٍ حَتَّى يَتَمَاسَكَا. فَلَمَّا دَخَلَ أَخُوهَا بِقِطْعَتَيْنِ مِنَ الْخَشَبِ أَجْلَسَتْهُ مَكَانَهَا وَعَلَّمَتْهُ مَا تَعَلَّمَتْ.»|“They accepted tea on condition they finish the lesson first. Mahmoud tensioned the first thread with the hook. Ziyad showed the girl how to work one thread through another until they held together. Her brother came in carrying two pieces of wood. She sat him in her place and taught him what she’d learnt.”
+«حَمَلْنَا الْكُرْسِيَّ إِلَى قَاعَةِ الْقَصْرِ وَأَحْضَرَتِ الْعَجُوزُ فِنْجَانًا وَاحِدًا بِغَيْرِ صَحْنٍ فَوَضَعَتْهُ عَلَى مِنْضَدَةٍ مُنْخَفِضَةٍ. قُلْتُ لَهَا: أَتُرِيدِينَ أَنْ نَقْضِيَ اللَّيْلَ نَنْتَظِرُ أَيُّهُمَا يَشْرَبُ قَبْلَ صَاحِبِهِ؟ قَالَتْ: هَذَا لِي. اِذْهَبْ فَأْتِنِي بِصَحْنِهِ.»|“We carried the chair back to the palace hall. The old woman set a single cup without a saucer on a low table. ‘Want us to spend all night waiting to see which will drink first?’ I asked. ‘This one’s for me. Go and fetch its saucer.’”
+«رَأَيْتُ فِي الْمَطْبَخِ ثَلَاثَةَ فَنَاجِينَ وَأَرْبَعَةَ صُحُونٍ، فَأَخَذْتُ صَحْنًا وَوَضَعْتُهُ تَحْتَ فِنْجَانِهَا. قَالَتْ: وَكَمْ مَقْعَدًا وَجَدْتَ فِي الْمَطْبَخِ؟ قُلْتُ: مَا رَأَيْتُ شَيْئًا أَجْلِسُ عَلَيْهِ. قَالَتْ: فَارْجِعْ وَانْظُرْ مَاذَا يَصْنَعُ التِّلْمِيذَانِ عِنْدَ الْبَابِ.»|“In the kitchen I saw three cups and four saucers. I put a saucer under her cup. ‘How many seats did you see in the kitchen?’ ‘I saw nothing to sit on.’ ‘Go back and see what the pupils are doing by the door.’”
+مَتَى يَشْرَبَانِ؟|When will they drink?|بَعْدَ الدَّرْسِ|After the lesson|قَبْلَهُ|Before|A condition.
+مَنْ عَلَّمَ الْفَتَى؟|Who taught the boy?|أُخْتُهُ|His sister|هِلَالٌ|Hilal|His first lesson.
+لِمَنِ الْفِنْجَانُ؟|Who’s the cup for?|لِلْعَجُوزِ|Old woman|لِزِيَادٍ|Ziyad|Her answer to Hilal.
+مَاذَا طَلَبَتْ مِنْهُ؟|What did she ask him to get?|صَحْنًا|Saucer|سُكَّرًا|Sugar|Something missing.
+كَمْ فِنْجَانًا بَقِيَ فِي الْمَطْبَخِ؟|How many cups in the kitchen?|ثَلَاثَةٌ|Three|أَرْبَعَةٌ|Four|One fewer than saucers.
+أَيْنَ التِّلْمِيذَانِ؟|Where are the pupils?|عِنْدَ الْبَابِ|By the door|تَحْتَ الشَّجَرَةِ|Beneath the tree|Hilal should look again.
+أُحْضِرُ الصَّحْنَ.|I’ll fetch the saucer.|لَائَمَ الصَّحْنُ الْفِنْجَانَ.|The saucer matched the cup.
+أَعُودُ إِلَى الْمَطْبَخِ.|I’ll go back to the kitchen.|سَمِعْتَ حَفِيفَ الْحَصِيرِ.|You heard the mat rustle.
+
+22|The other half
+«رَأَيْتُ الْفَتَى يَلُفُّ الْحَصِيرَ حَوْلَ لَوْحٍ عَرِيضٍ وَقَدْ أَدْخَلَ فِي طَرَفَيْهِ قِطْعَتَيِ الْخَشَبِ اللَّتَيْنِ أَتَى بِهِمَا مِنْ عِنْدِ النَّجَّارِ. فَسَأَلْتُهُ عَنِ اللَّوْحِ فَقَالَ: هُوَ غِطَاءُ الصُّنْدُوقِ الَّذِي كَانَتْ أُخْتِي تَحْفَظُ فِيهِ ثِيَابَهَا قَبْلَ أَنْ يَنْكَسِرَ.»|“The boy was wrapping the mat round a wide board. He had slotted the two pieces from the carpenter into its ends. ‘The board? It’s the lid of the chest my sister used for her clothes until it broke.’”
+«قَالَتِ الْفَتَاةُ: هَذَا نِصْفِي مِنَ الْأُجْرَةِ. وَهَذَانِ شَرِيطَانِ أَرْبِطُ بِهِمَا الْحَصِيرَ مِنْ تَحْتُ. أَعِنِّي عَلَى قَلْبِ الْمَقْعَدِ يَا هِلَالُ. فَلَمَّا قَلَبْنَاهُ رَأَيْتُ أَنَّهُ يَتَّسِعُ لِرَجُلَيْنِ إِذَا جَلَسَا مُتَجَاوِرَيْنِ. وَسَأَلْتُهَا عَنْ سَبَبِ اخْتِيَارِهَا هَذَا الطُّولَ.»|“‘That’s my half of the fee,’ said the girl. ‘These two ribbons fasten the mat underneath. Help me turn the seat over, Hilal.’ There was room for two men side by side. I asked her how she’d chosen the length.”
+«قَالَتْ: لَمْ أَخْتَرْهُ. كَانَ هَذَا طُولَ الصُّنْدُوقِ. فَقُلْتُ: أَمَا تَخَافِينَ أَنْ يَخْتَلِفَا فِي الطَّرَفِ الَّذِي يَلِي الْفِنْجَانَ؟ فَحَمَلَتْ فِنْجَانًا ثَانِيًا إِلَى الْمِنْضَدَةِ وَقَالَتْ: بِمِثْلِ هَذَا التَّفْكِيرِ يَا هِلَالُ تَصْلُحُ أَنْ تَكُونَ صَاحِبَهُمَا الثَّالِثَ.»|“‘I didn’t. That’s how long the chest was.’ ‘Aren’t you afraid they’ll quarrel over the end nearest the cup?’ She carried a second cup to the table. ‘With that sort of thinking, Hilal, you’d make a fine third member of their party.’”
+مِمَّ كَانَ اللَّوْحُ؟|Where did the board come from?|مِنْ غِطَاءِ صُنْدُوقٍ|Chest lid|مِنْ بَابِ حَانُوتٍ|Shop door|His sister’s clothes.
+بِمَ لَفَّهُ؟|What did he wrap it in?|بِالْحَصِيرِ|Mat|بِالرِّدَاءِ|Cloak|From the cart owner.
+مِنْ أَيْنَ شَدَّتِ الشَّرِيطَيْنِ؟|Where did she tie the ribbons?|مِنْ تَحْتُ|Underneath|مِنْ فَوْقُ|On top|They turn it over.
+كَمْ رَجُلًا يَسَعُ؟|How many men can sit?|رَجُلَيْنِ|Two|ثَلَاثَةً|Three|Side by side.
+مَنْ حَدَّدَ الطُّولَ؟|What determined the length?|الصُّنْدُوقُ|Chest|الْكُرْسِيُّ|Chair|No deliberate choice.
+مَنْ يَصْلُحُ ثَالِثًا؟|Who could be the third?|هِلَالٌ|Hilal|الْفَتَى|Boy|He foresees a quarrel.
+أَشُدُّ الشَّرِيطَيْنِ.|I’ll tighten the ribbons.|ثَبَتَ الْحَصِيرُ.|The mat held firm.
+أَقِيسُ الْمَقْعَدَ.|I’ll measure the seat.|وَسِعَكَ مَعَ صَاحِبٍ.|It fitted you and a friend.
+
+23|A third member
+«دَخَلْتُ بِالْفِنْجَانِ الثَّالِثِ وَالْفَتَى يَحْمِلُ مَعَ أُخْتِهِ الْمَقْعَدَ. قَامَتِ الْعَجُوزُ فَأَخَذَتْ بِيَدِي وَأَجْلَسَتْنِي عَلَى الْكُرْسِيِّ قَبْلَ أَنْ أَضَعَ الْفِنْجَانَ. قُلْتُ: قَدْ جَلَسْتُ عَلَيْهِ فِي الصَّبَاحِ وَلَمْ أَشْرَبْ شَيْئًا. قَالَتْ: تَفَضَّلْ فَاشْرَبِ الْآنَ.»|“I came in with cup three. The boy and his sister carried the bench. The old woman rose, took my hand and sat me on the chair before I could set down the cup. ‘I sat here this morning and didn’t have a drop.’ ‘Drink up now then.’”
+«قَالَتْ لِصَاحِبَيَّ: هَذِهِ أُجْرَتُكُمَا. فَجَلَسَا عَلَى الْمَقْعَدِ وَجَعَلَ كُلٌّ مِنْهُمَا يَقْتَرِبُ مِنْ طَرَفِهِ لِيُوَسِّعَ لِصَاحِبِهِ حَتَّى كَادَا يَقَعَانِ. فَقَالَتِ الْفَتَاةُ: يَا هِلَالُ، هَلْ تَسْمَحُ لِي بِأَنْ أَجْلِسَ بَيْنَهُمَا؟ فَقُلْتُ: لَوْ قَبِلَا.»|“‘There’s your fee,’ she told my friends. They sat on the bench. Each shuffled towards his end to give the other more room, till they both nearly fell off. ‘Hilal, may I sit between them?’ asked the girl. ‘If they agree.’”
+«فَضَحِكَا وَاقْتَرَبَا مَرَّةً أُخْرَى حَتَّى تَلَاقَى كَتِفَاهُمَا. وَقَالَ مَحْمُودٌ لِزِيَادٍ: سَأَلَتْنِي هَذِهِ الْفَتَاةُ مَتَى نُتِمُّ الدَّرْسَ الثَّانِيَ. فَقُلْتُ لَهَا إِنِّي أَسْتَطِيعُ أَنْ أَحْضُرَ سَاعَةً كُلَّ أُسْبُوعٍ، إِنْ كَانَ لِي مَنْ يَشُدُّ الْخُيُوطَ. فَسَكَتَ زِيَادٌ.»|“They laughed and shuffled back together till their shoulders touched. ‘The girl asked me when we’ll finish the second lesson,’ Mahmoud told Ziyad. ‘I said I could come for an hour a week if I had someone to tension the threads.’ Ziyad went quiet.”
+أَيَّ فِنْجَانٍ حَمَلَ هِلَالٌ؟|Which cup did Hilal carry?|الثَّالِثَ|Third|الثَّانِيَ|Second|One for him.
+مَتَى جَلَسَ أَوَّلَ مَرَّةٍ؟|When did he first sit there?|فِي الصَّبَاحِ|Morning|فِي الْمَسَاءِ|Evening|Remember the tray.
+إِلَى أَيْنَ تَحَرَّكَا؟|Which way did they shuffle?|إِلَى الطَّرَفَيْنِ|To the ends|نَحْوَ الْوَسَطِ|To the centre|Making room.
+مَاذَا طَلَبَتِ الْفَتَاةُ؟|What did the girl ask for?|مَكَانًا بَيْنَهُمَا|Space between them|مَكَانَ هِلَالٍ|Hilal’s seat|An empty space.
+مَا الَّذِي تَلَاقَى؟|What touched?|كَتِفَاهُمَا|Shoulders|رُكْبَتَاهُمَا|Knees|Side by side.
+كَمْ يَحْضُرُ مَحْمُودٌ؟|How long can Mahmoud come?|سَاعَةً فِي الْأُسْبُوعِ|One hour weekly|سَاعَةً فِي الْيَوْمِ|One hour daily|Time to teach.
+أَشْرَبُ قَلِيلًا.|I’ll take a sip.|مَا زَالَ الشَّايُ سَاخِنًا.|Tea was still hot.
+أَجْلِسُ قُرْبَهُمَا.|I’ll sit near them.|فَتَحَ زِيَادٌ دَفْتَرَهُ.|Ziyad opened his ledger.
+
+24|One more stripe
+«ظَنَنْتُ أَنَّ زِيَادًا سَيُخْرِجُ الشَّرِيطَ مِنْ دَفْتَرِهِ، وَإِذَا بِهِ يُخْرِجُ خَيْطًا قَصِيرًا وَيُنَاوِلُهُ صَاحِبَهُ. قَالَ: أَتَذْكُرُ مَنْ عَلَّمَنِي شَدَّ الْخُيُوطِ؟ قَالَ: أَنَا. قَالَ: فَمَنْ يُعَلِّمُ هَذَيْنِ؟ فَنَظَرَ مَحْمُودٌ إِلَى التِّلْمِيذَيْنِ وَقَالَ: كِلَانَا، إِنْ شِئْتَ.»|“I thought Ziyad would bring out the ribbon. Instead he passed Mahmoud a short thread from the ledger. ‘Remember who taught me to tension threads?’ ‘I did.’ ‘So who’ll teach these two?’ Mahmoud looked at the pupils. ‘Both of us, if you like.’”
+«حَمَلَ الْفَتَى الْفِنْجَانَ الرَّابِعَ. وَأَخَذَتِ الْفَتَاةُ الْخُطَّافَ وَمَدَّ زِيَادٌ الشَّرِيطَ بَيْنَ يَدَيْهَا وَمَرَّرَ مَحْمُودٌ الْخَيْطَ فِي الْخُطَّافِ. فَأَضَافَتْ بِإِرْشَادِهِمَا خَطًّا وَاحِدًا إِلَى الْأَرْبَعِينَ. وَلَمَّا فَرَغَتْ عَلَّقَتِ الشَّرِيطَ فِي الْعُرْوَةِ الَّتِي صَنَعْتُهَا فِي الصَّبَاحِ عَلَى ظَهْرِ الْكُرْسِيِّ.»|“The boy brought cup four. The girl took the hook. Ziyad held out the ribbon and Mahmoud passed the thread through the hook. With their help she added one stripe to the forty. When she’d finished she hung the ribbon in the loop I’d made that morning on the chair back.”
+«تَرَكْتُ الْكُرْسِيَّ لِلْعَجُوزِ فَجَلَسَتْ وَقَالَتْ: فِي غَدٍ أَحْمِلُهُ إِلَى الْحَانُوتِ لِيَجْلِسَ عَلَيْهِ مَنْ يُعَلِّمُ غَيْرَهُ أَوَّلَ دَرْسٍ. وَأَشَارَتْ إِلَى الْفَتَاةِ. قُلْتُ لِصَاحِبَيَّ: أَيُّكُمَا يَشْرَبُ أَوَّلًا؟ فَقَالَا مَعًا: عُدَّ يَا هِلَالُ. فَعَدَدْتُ إِلَى ثَلَاثَةٍ.»|“I gave the old woman my seat. ‘Tomorrow I take it to the shop. Whoever gives their first lesson gets to sit in it.’ She pointed to the girl. ‘Which of you drinks first?’ I asked my friends. ‘Count, Hilal,’ they said together. I counted to three.”
+مَاذَا نَاوَلَهُ أَوَّلًا؟|What did he pass first?|خَيْطًا|Thread|شَرِيطًا|Ribbon|A surprise.
+مَنْ يُعَلِّمُ التِّلْمِيذَيْنِ؟|Who’ll teach the pupils?|كِلَاهُمَا|Both|مَحْمُودٌ وَحْدَهُ|Mahmoud alone|His reply.
+مَنْ أَضَافَ الْخَطَّ؟|Who added the stripe?|الْفَتَاةُ|Girl|زِيَادٌ|Ziyad|Both teachers help.
+أَيْنَ عَلَّقَتِ الشَّرِيطَ؟|Where did she hang it?|فِي الْعُرْوَةِ|In the loop|عَلَى الْبَابِ|On the door|Hilal’s work.
+لِمَنْ أَشَارَتِ الْعَجُوزُ؟|Who did the seller point to?|لِلْفَتَاةِ|Girl|لِلْفَتَى|Boy|Think of her first pupil.
+إِلَى كَمْ عَدَّ هِلَالٌ؟|How high did Hilal count?|إِلَى ثَلَاثَةٍ|To three|إِلَى أَرْبَعَةٍ|To four|Same as at the start.
+أَحْفَظُ الْخَطَّ الْأَخِيرَ.|I’ll remember the last stripe.|نَسَجَتْهُ أَوَّلُ مُعَلِّمَةٍ فِي الْحَانُوتِ الْجَدِيدِ.|The new shop’s first teacher wove it.
+أَعُدُّ مَعَ هِلَالٍ.|I’ll count with Hilal.|شَرِبَا مَعًا قَبْلَ أَنْ يَبْرُدَ الشَّايُ.|They drank together before the tea went cold.`;

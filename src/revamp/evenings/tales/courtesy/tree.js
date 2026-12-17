@@ -1,0 +1,51 @@
+export const tree = `5|The cherry stone
+«قُلْتُ لَهُمَا: أَشْكُرُكُمَا، وَلَكِنِّي أُحِبُّ أَنْ أَمْشِيَ عَلَى قَدَمَيَّ. وَحَمَلَا الْكُرْسِيَّ إِلَى الْحَدِيقَةِ وَسِرْتُ خَلْفَهُمَا بِالصِّينِيَّةِ. وَتَحْتَ شَجَرَةِ الْكَرَزِ وَضَعَاهُ وَاتَّفَقَا عَلَى أَنْ يَجْلِسَ عَلَيْهِ مَنْ كَانَ لَهُ أَوَّلُ فَضْلٍ عَلَى صَاحِبِهِ فِي صِغَرِهِمَا.»|“‘Thank you, but I like to walk on my own two feet.’ They carried the chair into the garden. I followed with the tray. Under a cherry tree they agreed the seat should go to whoever had first done the other a kindness as a child.”
+«قَالَ مَحْمُودٌ: أَوَّلُ مَا أَذْكُرُهُ أَنَّ زِيَادًا قَسَمَ لِي كَرَزَةً وَاحِدَةً كَانَ يَمْلِكُهَا وَأَعْطَانِي نِصْفَهَا الْأَكْبَرَ. فَقَالَ زِيَادٌ: صَحِيحٌ. وَلَكِنَّكَ أَخَذْتَ النَّوَاةَ فَغَرَسْتَهَا فِي حَدِيقَةِ أُمِّي. وَكُنْتَ تَجِيءُ فِي الصَّبَاحِ لِتَسْقِيَهَا قَبْلَ أَنْ أَسْتَيْقِظَ.»|“‘My first memory,’ said Mahmoud, ‘is Ziyad sharing the only cherry he had. He gave me the bigger half.’ ‘True. But you took the stone and planted it in Mother’s garden. You came each morning to water it before I woke.’”
+«قَالَ مَحْمُودٌ: يَا زِيَادُ، أَنْتَ السَّابِقُ بِالْكَرَزَةِ. قَالَ زِيَادٌ: بَلْ أَنْتَ السَّابِقُ بِالْمَاءِ، فَقَدْ كُنْتَ تَسْقِي حَدِيقَتَنَا مُنْذُ عَامٍ قَبْلَ أَنْ تَأْكُلَ مِنْ كَرَزِهَا. فَسَأَلْتُهُمَا: وَأَيْنَ تِلْكَ الشَّجَرَةُ الْآنَ؟ فَأَشَارَا مَعًا إِلَى الْمَكَانِ الَّذِي نَقِفُ تَحْتَهُ.»|“‘Ziyad, the cherry came first.’ ‘No, you were first with the water. You’d watered our garden for a year before tasting a cherry from it.’ ‘Where is that tree now?’ I asked. Both pointed above our heads.”
+مَاذَا فَضَّلَ هِلَالٌ؟|What did Hilal prefer?|الْمَشْيَ|Walking|الرُّكُوبَ|Riding|His own feet.
+لِمَنْ يَكُونُ الْكُرْسِيُّ؟|Who should have the chair?|لِصَاحِبِ الْفَضْلِ الْأَوَّلِ|The first to show kindness|لِلْأَطْوَلِ|The taller|A rule from childhood.
+مَنْ أَخَذَ النِّصْفَ الْأَكْبَرَ؟|Who took the larger half?|مَحْمُودٌ|Mahmoud|زِيَادٌ|Ziyad|The one remembering.
+مَاذَا غَرَسَ؟|What did he plant?|النَّوَاةَ|Stone|الْغُصْنَ|Branch|Inside the cherry.
+مَتَى بَدَأَ السَّقْيُ؟|When did the watering begin?|قَبْلَ أَكْلِ الْكَرَزِ|Before eating cherries|بَعْدَ الْقِسْمَةِ فَقَطْ|Only after the sharing|Ziyad remembers further back.
+أَيْنَ الشَّجَرَةُ؟|Where’s that tree?|فَوْقَ رُؤُوسِهِمْ|Over their heads|فِي بَلَدٍ بَعِيدٍ|Far away|They point up.
+أَلْمَسُ جِذْعَهَا.|I’ll touch the trunk.|وَجَدْتَ أَثَرَ حَبْلٍ قَدِيمٍ.|You found the trace of an old rope.
+أَسْقِي الشَّجَرَةَ.|I’ll water the tree.|أَخَذَ الصَّدِيقَانِ مَعَكَ دَلْوًا.|The friends picked up a bucket too.
+
+6|How far the tree had travelled
+«كَانَتْ حَدِيقَةُ الْأُمِّ بَعِيدَةً عَنِ الْقَصْرِ فَسَأَلْتُهُمَا كَيْفَ جَاءَتِ الشَّجَرَةُ إِلَيْنَا. قَالَ زِيَادٌ: حَمَلْنَاهَا حِينَ كَانَتْ فِي وِعَاءٍ صَغِيرٍ هَدِيَّةً لِمُعَلِّمِنَا وَهُوَ أَوَّلُ مَنْ غَرَسَ فِي هَذَا الْمَوْضِعِ. قَالَ مَحْمُودٌ: حَمَلْتَهَا أَنْتَ وَحْدَكَ.»|“His mother’s garden was far from the palace. How did that tree come here? ‘We brought it in a little pot for our teacher,’ said Ziyad. ‘He was the first to plant here.’ ‘You carried it all by yourself,’ Mahmoud objected.”
+«قَالَ زِيَادٌ: وَأَنْتَ حَمَلْتَنِي مَعَهَا حِينَ ابْتَلَّ الطَّرِيقُ وَانْقَطَعَ نَعْلِي. فَأَخَذَ مَحْمُودٌ الْكُرْسِيَّ وَنَقَلَهُ نَحْوَ الْغَرْبِ خُطْوَتَيْنِ. قُلْتُ: لِمَ تَنْقُلُهُ؟ قَالَ: لِيَجْلِسَ صَاحِبِي فِي الشَّمْسِ فَقَدْ بَرَدَ الْجَوُّ وَهُوَ يَشْكُو بَرْدَ قَدَمَيْهِ.»|“‘And you carried me, pot and all, when the road got wet and my sandal broke.’ Mahmoud moved the chair two steps west. ‘Why move it?’ ‘So my friend can sit in the sun. It’s turned cold and he tells me his feet are freezing.’”
+«حَمَلَ زِيَادٌ الْكُرْسِيَّ ثَلَاثَ خُطُوَاتٍ نَحْوَ الشَّرْقِ. قَالَ: تَضُرُّ الشَّمْسُ عَيْنَيْ صَاحِبِي إِذَا جَلَسَ يُطَالِعُ. وَأَخْرَجَ مِنْ جَيْبِهِ كِتَابًا صَغِيرًا وَوَضَعَهُ عَلَى الْكُرْسِيِّ. فَأَخَذَ مَحْمُودٌ الْكِتَابَ وَنَقَلَ الْكُرْسِيَّ وَأَخْرَجَ جَوْرَبَيْنِ مِنْ جَيْبِهِ.»|“Ziyad carried it three steps east. ‘Sun hurts my friend’s eyes when he sits reading.’ He set a little book from his pocket on the seat. Mahmoud took the book, moved the chair and drew a pair of socks from his pocket.”
+لِمَنْ كَانَتِ الشَّجَرَةُ هَدِيَّةً؟|Who received the tree?|لِلْمُعَلِّمِ|Teacher|لِلْحَارِسِ|Guard|Their old teacher.
+مَنْ حَمَلَ الْوِعَاءَ فِي يَدِهِ؟|Who held the pot?|زِيَادٌ|Ziyad|مَحْمُودٌ|Mahmoud|Mahmoud sets the record straight.
+مَاذَا انْقَطَعَ؟|What broke?|النَّعْلُ|Sandal|الْوِعَاءُ|Pot|On the wet road.
+كَمْ خُطْوَةً نَحْوَ الْغَرْبِ؟|Steps west?|خُطْوَتَيْنِ|Two|ثَلَاثًا|Three|Mahmoud moved first.
+لِمَ طَلَبَ زِيَادٌ الظِّلَّ؟|Why did Ziyad want shade?|لِلْقِرَاءَةِ|For reading|لِلنَّوْمِ|For sleeping|A gift in his pocket.
+مَاذَا أَخْرَجَ مَحْمُودٌ؟|What did Mahmoud produce?|جَوْرَبَيْنِ|A pair of socks|كِتَابًا|A book|Warmth for cold feet.
+أَفْتَحُ الْكِتَابَ.|I’ll open the book.|وَجَدْتَ وَرَقَةَ كَرَزٍ بَيْنَ صَفْحَتَيْنِ.|You found a cherry leaf between two pages.
+أَضَعُ الْجَوْرَبَيْنِ فِي الشَّمْسِ.|I’ll warm the socks in the sun.|شَكَرَكَ مَحْمُودٌ نِيَابَةً عَنْ صَاحِبِهِ.|Mahmoud thanked you on behalf of his friend.
+
+7|A chair walks the garden
+«مَا زِلْنَا نَسِيرُ وَرَاءَ الْكُرْسِيِّ مِنْ ظِلٍّ إِلَى شَمْسٍ وَمِنْ شَمْسٍ إِلَى ظِلٍّ حَتَّى مَرَرْنَا عَلَى نَعِيمَةَ وَهِيَ تَسْقِي الزَّهْرَ. فَسَأَلَتْنِي: أَهَذَا كُرْسِيٌّ لَهُ قَدَمَانِ؟ إِنِّي رَأَيْتُهُ فِي أَرْبَعَةِ أَمَاكِنَ مُنْذُ جِئْتُ بِالْمَاءِ.»|“On we went behind the chair, from shade to sun and back again. Naima was watering her flowers when we passed. ‘Has that chair got feet, Hilal? I’ve seen it in four places since I fetched the water.’”
+«وَقَبْلَ أَنْ أُجِيبَهَا نَقَلَهُ زِيَادٌ إِلَى جَانِبِهَا وَسَأَلَهَا أَنْ تَجْلِسَ. فَقَالَتْ: لَوْ أَذِنْتُمَا لِي نَقَلْتُهُ قَلِيلًا إِلَى الْأَمَامِ لِتَصِلَ يَدِي إِلَى الْأَزْهَارِ الْبَعِيدَةِ. فَقَالَ مَحْمُودٌ: خُذِيهِ إِلَى حَيْثُ شِئْتِ فَهُوَ الْآنَ فِي خِدْمَتِكِ.»|“Before I could answer, Ziyad moved it beside her and invited her to sit. ‘May I move it forward a bit so I can reach those far flowers?’ ‘Wherever you like,’ said Mahmoud. ‘The chair is at your service.’”
+«فَجَلَسَتْ نَعِيمَةُ وَمَدَّتْ يَدَهَا وَسَقَتْ زَهْرَةً وَاحِدَةً ثُمَّ قَامَتْ وَنَقَلَتِ الْكُرْسِيَّ إِلَى الزَّهْرَةِ الثَّانِيَةِ. وَعِنْدَ الثَّالِثَةِ قَالَ زِيَادٌ: نَحْنُ نَنْقُلُهُ لَكِ. فَأَجَابَتْ: وَمَاذَا تَصْنَعُونَ إِذَا بَلَغْتُ آخِرَ الصَّفِّ؟ إِنَّ لِي سَبْعَةَ صُفُوفٍ أُخْرَى!»|“Naima sat, reached out and watered one flower. Then she got up and moved the chair to the second. At flower three, Ziyad said, ‘We’ll move it for you.’ ‘What will you do when I reach the end of the row? I have seven more!’”
+مَاذَا كَانَتْ تَفْعَلُ نَعِيمَةُ؟|What was Naima doing?|تَسْقِي الزَّهْرَ|Watering flowers|تَغْرِسُ الْكَرَزَ|Planting cherries|With her water.
+فِي كَمْ مَكَانٍ رَأَتْهُ؟|In how many places had she seen it?|أَرْبَعَةٍ|Four|سَبْعَةٍ|Seven|The walking chair.
+إِلَى أَيْنَ تُرِيدُ نَقْلَهُ؟|Where would she move it?|إِلَى الْأَمَامِ|Forwards|إِلَى الْخَلْفِ|Backwards|To reach further.
+مَنْ أَذِنَ لَهَا؟|Who gave her leave?|مَحْمُودٌ|Mahmoud|هِلَالٌ|Hilal|She could take it anywhere.
+عِنْدَ أَيِّ زَهْرَةٍ عَرَضَ زِيَادٌ الْعَوْنَ؟|When did Ziyad offer help?|الثَّالِثَةِ|Third flower|الْأُولَى|First flower|After she moved it herself.
+كَمْ صَفًّا غَيْرَ هَذَا؟|How many other rows?|سَبْعَةٌ|Seven|ثَلَاثَةٌ|Three|Still to be watered.
+أَسْقِي الصَّفَّ الثَّانِيَ.|I’ll water row two.|قَالَتْ نَعِيمَةُ: بَقِيَتْ سِتَّةٌ.|“Six more,” said Naima.
+أَرْسُمُ طَرِيقَ الْكُرْسِيِّ.|I’ll draw the chair’s route.|لَمْ تَكْفِكَ وَرَقَةٌ وَاحِدَةٌ.|One sheet wasn’t enough.
+
+8|Four people and a chair
+«فِي آخِرِ الصَّفِّ جَاءَ صَبِيٌّ مِنْ غُرْفَةِ الْمَجْلِسِ يَقُولُ: أُرْسِلْتُ لِآخُذَ أَصْحَابَ الْكُرْسِيِّ. فَوَقَفْنَا أَرْبَعَةً أَمَامَهُ. قَالَ: أَحْتَاجُ إِلَى مَنْ دَفَعَ ثَمَنَهُ. فَجَلَسْنَا جَمِيعًا عَلَى حَافَّةِ الْحَوْضِ وَتَرَكْنَاهُ وَاقِفًا وَحْدَهُ مَعَ الْكُرْسِيِّ.»|“At the end of the row a boy arrived from the council chamber. ‘I’ve been sent for the chair’s owners.’ Four of us stood up. ‘I need whoever paid for it.’ We all sat down on the edge of the bed and left him standing alone with the chair.”
+«قَالَ: إِذَنْ مَنْ صَنَعَهُ؟ قَالَ مَحْمُودٌ: نَجَّارٌ. قَالَ: وَالْحَرِيرُ؟ قُلْتُ: هَذَانِ صَاحِبَاهُ. فَقَالَ لَهُمَا: أَتَأْتِيَانِ مَعِي إِلَى الْمَجْلِسِ؟ عِنْدَنَا ثَلَاثَةُ كَرَاسِيَّ نُرِيدُ أَنْ تَكْسُوَاهَا مِثْلَ هَذَا الْكُرْسِيِّ قَبْلَ اجْتِمَاعِ الْأُسْبُوعِ الْمُقْبِلِ. فَقَفَزَ زِيَادٌ مِنْ مَكَانِهِ.»|“‘Who made it then?’ ‘A carpenter,’ said Mahmoud. ‘And the silk?’ ‘These two,’ I said. ‘Would you come to the council with me? We have three chairs to cover like this one before next week’s meeting.’ Ziyad sprang up.”
+«رَأَيْتُ يَدَ زِيَادٍ تَمْتَدُّ إِلَى جَيْبِهِ حَيْثُ وَضَعَ الدَّفْتَرَ ذَا الشَّرِيطِ. أَمَّا مَحْمُودٌ فَقَدْ مَدَّ يَدَهُ إِلَى الْجَيْبِ نَفْسِهِ وَمَنَعَهُ مِنْ فَتْحِهِ. قَالَ لِلصَّبِيِّ: نَذْهَبُ مَعَكَ عَلَى أَنْ تَحْمِلَ أَنْتَ الْكُرْسِيَّ وَأَلَّا تَعِدَ أَحَدًا بِشَيْءٍ قَبْلَ أَنْ نَرَى الْكَرَاسِيَّ الثَّلَاثَةَ.»|“Ziyad reached for the pocket with the ledger and ribbon. Mahmoud reached for the very same pocket to keep him from opening it. ‘We’ll come if you carry the chair and don’t promise anyone anything until we see the three chairs.’”
+مِنْ أَيْنَ جَاءَ الصَّبِيُّ؟|Where did the boy come from?|غُرْفَةِ الْمَجْلِسِ|Council chamber|غُرْفَةِ الْبُذُورِ|Seed room|A meeting place.
+مَنْ بَقِيَ وَاقِفًا؟|Who stayed standing?|الصَّبِيُّ وَحْدَهُ|Boy alone|الْأَرْبَعَةُ|All four|After the question of payment.
+مَنْ صَنَعَ الْكُرْسِيَّ؟|Who made the chair?|نَجَّارٌ|A carpenter|نَسَّاجٌ|A weaver|The frame.
+مَتَى الِاجْتِمَاعُ؟|When is the meeting?|الْأُسْبُوعَ الْمُقْبِلَ|Next week|غَدًا|Tomorrow|Time to cover seats.
+مَا الَّذِي أَرَادَ زِيَادٌ فَتْحَهُ؟|What did Ziyad reach to open?|جَيْبَهُ|His pocket|الْبَابَ|The door|Where he kept something.
+مَنْ يَحْمِلُ الْكُرْسِيَّ الْآنَ؟|Who must carry the chair now?|الصَّبِيُّ|The boy|نَعِيمَةُ|Naima|One condition.
+أَمْشِي مَعَ الصَّبِيِّ.|I’ll walk with the boy.|نَصَحَهُ هِلَالٌ أَنْ يَسْتَرِيحَ.|Hilal told him to stop for a rest.
+أَعُدُّ الصُّفُوفَ.|I’ll count the rows.|وَصَلَتْ نَعِيمَةُ إِلَى الثَّامِنِ.|Naima reached the eighth.`;

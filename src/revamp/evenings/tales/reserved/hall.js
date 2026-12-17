@@ -1,0 +1,51 @@
+export const hall = `13|A place in the middle
+«أَرَدْتُ أَنْ أَسْأَلَ أَمِينَةَ الْمَعْرِضِ عَنِ الْغُرْفَةِ الصَّغِيرَةِ فَدَخَلَتْ جَمَاعَةٌ مِنَ التَّلَامِيذِ وَشَغَلُوهَا عَنَّا. وَفِي الْخَارِجِ لَقِينَا أَمِينَ الْخِزَانَةِ يَطْلُبُ مِنَّا أَنْ نُعِيرَهُ الْكُرْسِيَّ الْأَخْضَرَ إِلَى الْمَسَاءِ. قُلْتُ: لِمَنْ؟ قَالَ: لِلنَّجَّارِ الَّذِي يُصْلِحُ مَقَاعِدَ قَاعَةِ الْجُمْهُورِ.»|“I wanted to ask the gallery keeper about the little room. A class of children arrived and claimed her attention. Outside, the storekeeper asked to borrow the green chair till evening. ‘Who for?’ ‘The joiner repairing the seats in the audience hall.’”
+«حَمَلْنَاهُ إِلَى هُنَاكَ فَرَأَيْنَا ثَلَاثَةَ مَقَاعِدَ تَحْتَ ثَلَاثِ نَوَافِذَ عَنِ الْيَمِينِ وَمِثْلَهَا عَنِ الْيَسَارِ. وَفِي الْوَسَطِ مَا يَسَعُ مَقْعَدًا سَابِعًا. قُلْتُ: لِمَ لَا نَضَعُهُ فِي هَذَا الْفَرَاغِ؟ فَقَالَ النَّجَّارُ: لِأَنَّكِ إِنْ وَضَعْتِهِ هُنَا سَدَدْتِ الطَّرِيقَ. فَقُلْتُ: طَرِيقَ مَنْ؟»|“We carried it in. Three seats beneath three windows on the right. As many on the left. In the middle room for a seventh. ‘Why not put it in the gap?’ ‘Put it there and you block the way,’ said the joiner. ‘Whose way?’”
+«أَشَارَ إِلَى رُقْعَةٍ مِنَ الْبِسَاطِ أَشَدَّ سَوَادًا مِمَّا حَوْلَهَا وَقَالَ: طَرِيقَ مَنْ يَخْرُجُ مِنْ هُنَا. وَرَفَعَ السِّتْرَ الَّذِي خَلْفَ الْمَقَاعِدِ فَظَهَرَ بَابٌ صَغِيرٌ عَلَيْهِ رَسْمُ عَمُودٍ وَاحِدٍ. قَالَتْ ثُرَيَّا: غُرْفَةُ الْأَمِينَةِ! فَفَتَحْنَاهُ فَوَجَدْنَا دَرَجًا.»|“He indicated a patch of rug darker than the rest. ‘Whoever leaves by here.’ Behind a curtain there was a low door marked with one column. ‘The keeper’s little room!’ said Thurayya. We opened it and found stairs.”
+مَنْ شَغَلَ الْأَمِينَةَ؟|Who kept the keeper busy?|التَّلَامِيذُ|Pupils|النَّجَّارُ|Joiner|A visiting group.
+إِلَى مَتَى طَلَبَ الْكُرْسِيَّ؟|Loan until when?|إِلَى الْمَسَاءِ|Evening|إِلَى الْغَدِ|Tomorrow|Same day.
+كَمْ مَقْعَدًا عَنِ الْيَسَارِ؟|Seats on the left?|ثَلَاثَةٌ|Three|سِتَّةٌ|Six|Half the seats.
+مَاذَا يَسُدُّ الْكُرْسِيُّ؟|What would it block?|الطَّرِيقَ|Way|النَّافِذَةَ|Window|A reason to keep the gap.
+مَاذَا رُسِمَ عَلَى الْبَابِ؟|What marked the door?|عَمُودٌ وَاحِدٌ|One column|سِتَّةُ أَعْمِدَةٍ|Six columns|Behind the curtain.
+مَاذَا وَجَدَتَا خَلْفَهُ؟|What lay beyond?|دَرَجًا|Stairs|مَخْزَنًا|Store|Unexpected.
+أَعُدُّ النَّوَافِذَ.|I’ll count windows.|لِكُلِّ مَقْعَدٍ نَافِذَةٌ.|Each seat had a window.
+أَتَفَقَّدُ الْبِسَاطَ.|I’ll check the rug.|دَلَّكَ اللَّوْنُ عَلَى الْمَمَرِّ.|The colour pointed to the passage.
+
+14|Too wide for the steps
+«نَزَلْنَا سَبْعَ دَرَجَاتٍ وَانْعَطَفْنَا يَمِينًا فَوَجَدْنَا أَنْفُسَنَا فِي فِنَاءِ الْقَصْرِ عِنْدَ بَابِ غُرْفَةِ الْمَخْطُوطَاتِ. وَعَلَى الْجِدَارِ الْمُقَابِلِ لِلدَّرَجِ رَسْمُ عَمُودَيْنِ. قَالَتْ ثُرَيَّا: أَرَى أَنَّ صَاحِبَ الْبِطَاقَاتِ يَعْرِفُ الطَّرِيقَ جَيِّدًا. فَلْنَحْمِلِ الْكُرْسِيَّ مِنْ هُنَا عِنْدَ عَوْدَتِنَا.»|“Seven steps down and a right turn brought us out into the palace court by the manuscript room. Opposite the stairs a drawing of two columns. ‘Somebody with those cards knew the way,’ said Thurayya. ‘Let’s take the chair back this way.’”
+«أَخْرَجْتُ خَيْطَ الْقِيَاسِ مِنْ جَيْبِي وَمَدَدْتُهُ عَرْضًا عَلَى الدَّرَجِ فَزَادَ عَنْهُ مِقْدَارَ كَفٍّ. وَمَا كُنَّا لِنُدِيرَ الْكُرْسِيَّ عَلَى جَانِبِهِ فِي ذَلِكَ الْمَكَانِ الضَّيِّقِ. قُلْتُ: وَلَوْ حَمَلْنَاهُ حَمْلًا فَكَيْفَ يَتَّصِلُ خَطُّ الطَّبَاشِيرِ عَلَى هَذَا الدَّرَجِ؟»|“I stretched my measuring thread across the steps. A hand’s width to spare on the thread. There was no room to turn the chair sideways either. ‘And even if we carried it, how could a continuous chalk line run down these steps?’”
+«عُدْنَا إِلَى النَّجَّارِ نَسْأَلُهُ عَنِ الْأَرْجُلِ الْمَثْقُوبَةِ فَقَالَ: مَا أَرَدْتُ الْكُرْسِيَّ إِلَّا لِأَنْظُرَ فِي تِلْكَ الثُّقُوبِ. جَدِّي هُوَ الَّذِي صَنَعَهُ وَقَدْ تَرَكَ لِي رُسُومًا لَا أَفْهَمُهَا. وَفَتَحَ الدُّرْجَ فَإِذَا هُوَ فَارِغٌ فَقَالَ: أَيْنَ الْبِطَاقَاتُ؟»|“Back upstairs we asked about the holes. ‘The only reason I wanted this chair was to study those very holes,’ said the joiner. ‘Grandfather made it. He left drawings I can’t understand.’ He opened the empty drawer. ‘Where are the cards?’”
+كَمْ دَرَجَةً نَزَلَتَا؟|How many steps down?|سَبْعًا|Seven|سِتًّا|Six|Before the turn.
+أَيْنَ خَرَجَتَا؟|Where did they emerge?|فِي الْفِنَاءِ|Courtyard|فِي الْمَعْرِضِ|Gallery|Near the manuscripts.
+مَا الْأَطْوَلُ؟|Which is longer?|الْخَيْطُ|Thread|عَرْضُ الدَّرَجِ|Stair width|A hand’s width extra.
+هَلْ يُمْكِنُ تَدْوِيرُهُ؟|Could they turn it?|لَا.|No.|نَعَمْ.|Yes.|Too narrow.
+مَنْ صَنَعَ الْكُرْسِيَّ؟|Who made the chair?|جَدُّ النَّجَّارِ|Joiner’s grandfather|أَبُو الْأَمِينَةِ|Keeper’s father|He left drawings.
+عَمَّ سَأَلَ النَّجَّارُ؟|What did the joiner ask about?|عَنِ الْبِطَاقَاتِ|Cards|عَنِ الْخَيْطِ|Thread|An empty drawer.
+أَقِيسُ الدَّرَجَ.|I’ll measure the stairs.|ضَاقَ الدَّرَجُ عَنِ الْكُرْسِيِّ.|Stairs too narrow for the chair.
+أُرِيهِ الْبِطَاقَاتِ.|I’ll show him the cards.|تَعَرَّفَ خَطَّ جَدِّهِ.|He recognised his grandfather’s hand.
+
+15|The visitor
+«بَيْنَمَا كُنَّا نُرِي النَّجَّارَ مَا عَلَى ظُهُورِ الْبِطَاقَاتِ دَخَلَتِ الْقَاعَةَ فَتَاةٌ لَا يَزِيدُ عُمْرُهَا عَلَى خَمْسَ عَشْرَةَ سَنَةً وَفِي يَدِهَا دَفْتَرٌ رَقِيقٌ. رَأَتِ الْمَقَاعِدَ الْخَالِيَةَ فَتَنَفَّسَتْ طَوِيلًا وَقَالَتْ: هَلْ أَذِنُوا لِي بِأَنْ أَتَدَرَّبَ هُنَا قَبْلَ مَجْلِسِ الْغَدِ؟»|“While we showed the joiner the card backs, a girl of fifteen at most entered carrying a thin notebook. Seeing the empty seats she took a long breath. ‘Did they give me permission to practise here before tomorrow’s council?’”
+«قَالَ النَّجَّارُ: نَعَمْ يَا هِنْدُ، جَاءَنِي الْإِذْنُ صَبَاحًا. وَخَرَجْنَا جَمِيعًا إِلَى الْمَمَرِّ. فَسَمِعْنَاهَا تَقْرَأُ بِصَوْتٍ وَاضِحٍ طَلَبًا مِنْ أَطْفَالِ حَيِّهَا يَسْتَأْذِنُونَ فِيهِ بِاسْتِعَارَةِ كُتُبِ الْقَصْرِ عِنْدَمَا تُغْلَقُ مَكْتَبَتُهُمْ لِلْإِصْلَاحِ فِي الشَّهْرِ الْمُقْبِلِ. وَفِي آخِرِهِ سَبْعَةُ أَسْمَاءٍ.»|“‘Yes, Hind. Permission came this morning.’ We all stepped into the corridor. We heard her read clearly. The children of her neighbourhood wanted to borrow palace books while their library was closed for repairs next month. Seven names at the end.”
+«فَتَحْتُ الْبَابَ لِأَقُولَ لَهَا إِنِّي أَسْمَعُهَا مِنْ هُنَا فَإِذَا بِهَا تَطْوِي الدَّفْتَرَ وَتَسْكُتُ. فَأَغْلَقْتُ الْبَابَ وَعُدْتُ أَسْمَعُ قِرَاءَتَهَا. قَالَ النَّجَّارُ: هَذِهِ بِنْتُ أُخْتِي وَهِيَ تَقْرَأُ لِي كُلَّ لَيْلَةٍ. وَمَا سَمِعْتُهَا تَقْرَأُ وَفِي الْغُرْفَةِ غَرِيبٌ.»|“I opened the door to tell her I could hear. She folded the book shut and fell silent. I closed the door. She started reading again. ‘My niece,’ said the joiner. ‘She reads to me every evening. I’ve never heard her read with a stranger in the room.’”
+مَاذَا تَحْمِلُ الْفَتَاةُ؟|What does the girl carry?|دَفْتَرًا|Notebook|كِيسًا|Bag|Thin.
+مَتَى الْمَجْلِسُ؟|Council when?|غَدًا|Tomorrow|الْيَوْمَ|Today|Practise first.
+لِمَ تُغْلَقُ الْمَكْتَبَةُ؟|Why will the library close?|لِلْإِصْلَاحِ|Repairs|لِلْعُطْلَةِ|Holiday|Next month.
+كَمْ اسْمًا فِي الطَّلَبِ؟|Names on request?|سَبْعَةٌ|Seven|خَمْسَةٌ|Five|At the end.
+مَتَى سَكَتَتْ؟|When did she go silent?|عِنْدَ فَتْحِ الْبَابِ|Door opening|عِنْدَ إِغْلَاقِهِ|Door closing|Rashida looks in.
+مَا قَرَابَةُ النَّجَّارِ لَهَا؟|How is the joiner related?|خَالُهَا|Mother’s brother|عَمُّهَا|Father’s brother|His sister’s child.
+أَبْقَى فِي الْمَمَرِّ.|I’ll stay in the corridor.|وَصَلَكَ صَوْتُهَا وَاضِحًا.|You could hear her clearly.
+أَدَعُ الْبَابَ مُغْلَقًا.|I’ll leave the door shut.|أَتَمَّتْ قِرَاءَةَ الْأَسْمَاءِ.|She finished reading the names.
+
+16|The view from the seventh place
+«دَعَوْتُ هِنْدًا إِلَى أَنْ تَجْلِسَ عَلَى الْكُرْسِيِّ الْأَخْضَرِ وَتُجَرِّبَ الْقِرَاءَةَ مَرَّةً أُخْرَى إِنْ أَحَبَّتْ. فَقَالَتْ: لَا أُرِيدُ أَنْ أَجْلِسَ بَيْنَهُمْ. قُلْتُ: إِنَّهَا مَقَاعِدُ فَارِغَةٌ. قَالَتْ: أَعْلَمُ، وَلَكِنِّي إِذَا نَظَرْتُ إِلَيْهَا رَأَيْتُ أَصْحَابَهَا كَأَنَّهُمْ هُنَا.»|“I invited Hind to try reading again from the green chair if she liked. ‘I don’t want to sit among them.’ ‘The seats are empty.’ ‘I know. But when I look at them I see their owners as though they were here.’”
+«فَأَدَرْتُ الْكُرْسِيَّ حَتَّى صَارَ ظَهْرُهُ إِلَى الْمَقَاعِدِ وَوَجْهُهُ إِلَى الْبَابِ وَخَرَجْتُ. وَبَعْدَ قَلِيلٍ دَعَتْنِي هِنْدٌ إِلَى الدُّخُولِ عَلَى أَنْ أَقِفَ خَلْفَهَا. فَفَعَلْتُ. وَسَمِعْتُهَا تَقْرَأُ السَّطْرَ الْأَوَّلَ وَالثَّانِيَ ثُمَّ تَوَقَّفَتْ وَقَالَتْ: هَلْ أَنْتِ هُنَا بَعْدُ؟»|“I turned the chair to face the door with its back to the seats. I went out. Soon Hind asked me to come in on condition I stand behind her. I heard her read one line, then two. ‘Are you still here?’”
+«قُلْتُ: نَعَمْ. قَالَتْ: عِنْدِي مِنَ الْكَلَامِ أَكْثَرُ مِمَّا فِي هَذَا الدَّفْتَرِ. فَإِنْ جَلَسْتُ هَكَذَا غَدًا سَأَقُولُهُ كُلَّهُ. قُلْتُ: أَمْهِلِينِي إِلَى الصَّبَاحِ. وَخَرَجْتُ أَطْلُبُ النَّجَّارَ وَفِي نَفْسِي سُؤَالٌ وَاحِدٌ: أَيَتَّسِعُ الْوَقْتُ لِنَفْهَمَ رُسُومَ جَدِّهِ قَبْلَ الْمَجْلِسِ؟»|“‘Yes.’ ‘I have a lot more to say than what’s in this book. If I sit like this tomorrow I’ll say it all.’ ‘Give me till morning.’ I went looking for the joiner with just one question. Could we make sense of his grandfather’s drawings before council?”
+مَا لَوْنُ الْكُرْسِيِّ؟|Chair colour?|أَخْضَرُ|Green|أَبْيَضُ|White|From the manuscript room.
+مَا الَّذِي تَتَخَيَّلُهُ هِنْدٌ؟|What does Hind picture?|أَصْحَابَ الْمَقَاعِدِ|Seat owners|رُسُومَ الْأَعْمِدَةِ|Columns|Even in an empty hall.
+إِلَى أَيْنَ صَارَ وَجْهُ الْكُرْسِيِّ؟|Which way did the chair face?|إِلَى الْبَابِ|Door|إِلَى النَّوَافِذِ|Windows|Away from the seats.
+كَمْ سَطْرًا سَمِعَتْ؟|Lines heard?|سَطْرَيْنِ|Two|أَرْبَعَةً|Four|Then Hind asked a question.
+مَاذَا عِنْدَ هِنْدٍ؟|What else does Hind have?|كَلَامٌ لَمْ تَكْتُبْهُ|Unwritten words|طَلَبٌ آخَرُ مَكْتُوبٌ|Another written request|More than the notebook.
+مَنْ تَطْلُبُ رَشِيدَةُ؟|Who did Rashida seek?|النَّجَّارَ|Joiner|غَسَّانَ|Ghassan|Time to look at drawings.
+أَدُورُ مَعَ الْكُرْسِيِّ.|I’ll turn with the chair.|اخْتَفَتِ الْمَقَاعِدُ عَنْ نَظَرِكَ.|The seats disappeared from view.
+أُصْغِي خَلْفَ هِنْدٍ.|I’ll listen behind Hind.|سَمِعْتَ سَطْرَيْنِ.|You heard two lines.`;

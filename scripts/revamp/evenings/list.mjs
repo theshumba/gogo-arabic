@@ -47,6 +47,9 @@ import {
   MURAL,
   DEPUTY,
   ARBOUR,
+  COURTESY,
+  TONGUES,
+  RESERVED,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -93,6 +96,8 @@ const planned = entries.filter((row) => row[0].startsWith('EVE-')).length;
 console.log(books.length + ' of ' + planned + ' single-evening drafts present.');
 
 const plannedSerials = entries.filter((row) => row[0].startsWith('SER-')).length;
+const published = [...books.map((b) => b.id), ...Object.keys(serials)];
+assert.deepEqual(published.sort(), [...list.keys()].sort(), 'List 3 membership');
 const length = (rows) => rows.reduce((n, row) => n + row.ar.trim().split(/\s+/u).length, 0);
 const titles = {
   [DAY]: 'The missing day',
@@ -132,6 +137,9 @@ const titles = {
   [MURAL]: 'The door that was drawn on a wall',
   [DEPUTY]: 'Mistaken for somebody important',
   [ARBOUR]: 'The garden with a plan',
+  [COURTESY]: 'Two old friends and a chair',
+  [TONGUES]: 'The interpreter',
+  [RESERVED]: 'The empty chair',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',
@@ -150,7 +158,7 @@ for (const [id, nights] of Object.entries(serials)) {
   assert.equal(source.region, regions[id.split('-')[1]].name);
   assert.equal(
     source.kind,
-    [DOORSTEP, GATE, BARTER, FENCE, EMBERS, SOUP, ISLAND].includes(id) ? 'find' : 'comes'
+    [DOORSTEP, GATE, BARTER, FENCE, EMBERS, SOUP, ISLAND, RESERVED].includes(id) ? 'find' : 'comes'
   );
   assert.equal(source.units, nights.length);
   const lengths = nights.map((b) => length(b.pages));
@@ -170,6 +178,25 @@ for (const [id, nights] of Object.entries(serials)) {
       ' words, nine replies per night and four 70-word summaries.'
   );
 }
+const allNights = Object.values(serials).flat();
+const bodyIds = new Set(
+  allNights.map((night) =>
+    night.pages
+      .map((page) => page.ar)
+      .join(' ')
+      .normalize('NFC')
+      .replace(/[\p{M}\p{P}\sـ]/gu, '')
+  )
+);
+assert.equal(bodyIds.size, allNights.length, 'Two nights have the same unvowelled story.');
+console.log(
+  allNights.length +
+    ' serial nights, ' +
+    allNights.reduce((n, b) => n + length(b.pages), 0) +
+    ' Arabic words in their short readings, ' +
+    allNights.filter((b) => b.recap).length +
+    ' recaps counted separately.'
+);
 assert.equal(length(pilot.paragraphs), 1200);
 console.log(
   'The first night of the well story also has an extended reading of ' +

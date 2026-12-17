@@ -4976,4 +4976,10 @@ Yusra used to get her lessons in a coffee cup on the fourth stair. Her brother s
 
 The ninth and tenth shorter Grade Six books bring 9,704 draft Arabic words in forty sittings. The pass tells the traveller’s story in the second person and asks what they lost at each stop. A house for guests gives two girls the same night to remember. Together they add 326 passages, 81 glossary entries, forty restorations and forty evidence questions.
 
-Where the story stands, the local shelf has 104 books and 18 reading circles across 758 sittings with 364,589 draft Arabic story words. 19 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 659. The last chair at the Palace
+
+The short editions of all 48 serials now cover 1,152 distinct nights alongside 216 single evenings. Hilal follows two retired weavers, Jumana asks what each bank of the canal said and Rashida finds out who needs the empty chair.
+
+The three Palace stories add 648 replies, twelve separate recaps and 72 more matching tasks. Each of the 24 nights in each of the last three serials has a reading of 91 to 113 Arabic words. The whole run has 109,321 draft Arabic words in its short night readings, apart from the 192 recaps, the one extended reading and the standalone evenings. The entrance to the final story is at the manuscript room after the twentieth evening at the Palace.
+
+Where the story stands, the local shelf has 216 evenings and 48 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

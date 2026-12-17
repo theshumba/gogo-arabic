@@ -48,6 +48,9 @@ import {
   MURAL,
   DEPUTY,
   ARBOUR,
+  COURTESY,
+  TONGUES,
+  RESERVED,
   guessNights,
 } from './serialLog.js';
 // A stable order across restores. Give both sides four or five right answers
@@ -157,6 +160,21 @@ export function seriesEvent(log, event, series, id = WELL) {
   if (id === DOORSTEP && file.step === 1 && guessNights.includes(episode.number)) {
     if (type !== 'guess' || !Number.isInteger(value) || value < 0 || value > 4) return log;
     return amend({ step: 2, guesses: (file.guesses ?? '') + value });
+  }
+  if (id === RESERVED && file.step === 1) {
+    const { choices, answer } = episode.connect;
+    if (type !== 'identifyTrace' || !choices.some((line) => line.ar === value)) return log;
+    return answer.ar === value ? right() : retry();
+  }
+  if (id === TONGUES && file.step === 1) {
+    const { choices, answer } = episode.connect;
+    if (type !== 'interpretLine' || !choices.some((line) => line.ar === value)) return log;
+    return answer.ar === value ? right() : retry();
+  }
+  if (id === COURTESY && file.step === 1) {
+    const { choices, answer } = episode.connect;
+    if (type !== 'hearFriend' || !choices.some((line) => line.ar === value)) return log;
+    return answer.ar === value ? right() : retry();
   }
   if (id === ARBOUR && file.step === 1) {
     const { choices, answer } = episode.connect;

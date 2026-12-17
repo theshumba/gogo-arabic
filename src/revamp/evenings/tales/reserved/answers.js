@@ -1,0 +1,24 @@
+export const answers = `1|لِمَ رَجَعُوا إِلَى رَشِيدَةَ؟|Why turn to Rashida?|لِعِلْمِهَا بِمَكَانِ الدَّفْتَرِ|She knew where the book was|لِأَنَّهَا أَكْبَرُهُمْ|She was oldest|She rules out seniority.
+2|مَا الَّذِي يُضْعِفُ فَرْضَ السُّقُوطِ عَرَضًا؟|What argues against an accidental drop?|تَكَرُّرُ الْأَثَرِ فِي الْأَرْجُلِ|Same trace in the other legs|دُخُولُ الضَّوْءِ|Window light|Thurayya’s last remark.
+3|لِمَ لَمْ تَذْكُرْ مَرُورَ الْكُرْسِيِّ؟|Why might she not recall the chair passing?|الْأَثَرُ أَقْدَمُ مِنْ قُدُومِهَا.|The trace predates her arrival.|غَيَّرَتِ الْغُرْفَةَ أَمْسِ.|She moved rooms yesterday.|The rug covered the lines.
+4|لِمَ أَخْطَأَتْ رَشِيدَةُ الْجِهَةَ؟|Why did Rashida try the wrong side?|وَاجَهَتِ الْكُرْسِيَّ فَانْعَكَسَ الْجَانِبَانِ.|Facing the chair reversed the sides.|غَيَّرَ مَنْصُورٌ مَكَانَ الدُّرْجِ.|Mansour moved the drawer.|Look from behind.
+5|لِمَ تَرَدَّدَتْ فِي عَدِّهَا سُؤَالًا؟|Why hesitate to call it a question?|لَا عَلَامَةَ بَعْدَهَا.|No mark followed it.|لَا حُرُوفَ فِيهَا.|No letters.|Look at punctuation.
+6|مَاذَا غَيَّرَتِ الْحَرَكَتَانِ؟|What did the two marks change?|صَارَتْ أَدَاةَ نَفْيٍ.|It became a negative particle.|صَارَتِ اسْمًا.|It became a name.|Read both cards.
+7|فِيمَ يَخْتَلِفُ يُسْمَعْ عَنْ يَسْمَعْ؟|How does yusmaʿ differ from yasmaʿ?|الْأَوَّلُ مَبْنِيٌّ لِلْمَجْهُولِ.|The first is passive.|الْأَوَّلُ اسْمٌ.|The first is a noun.|Think of what is heard.
+8|مَا الَّذِي أَعَادَهَا إِلَى طُفُولَتِهَا؟|What brought childhood back?|رُسُومُ الْأَعْمِدَةِ|Column drawings|صَوْتُ مَنْصُورٍ|Mansour’s voice|Behind the rail.
+9|مَا وَظِيفَةُ النُّقْطَةِ؟|What’s the dot for?|تَعْيِينُ مَوْضِعِ كَلِمَةٍ|Locating a word|تَلْوِينُ الْعَمُودِ|Colouring the column|Match stud and cutout.
+10|لِمَ لَمْ يَكْفِ وَصْفُ الْأَعْمِدَةِ؟|Why weren’t the columns enough?|تَشَابَهَ مَمَرَّانِ.|Two approaches looked alike.|انْكَسَرَ الْإِطَارُ.|The frame broke.|More than one possible room.
+11|مَا الَّذِي رَجَّحَ الْقَاعَةَ الْكَبِيرَةَ؟|What points to the great hall?|عَدَدُ الْجَالِسِينَ يَوْمَ الطَّلَبَاتِ|Number seated on petition days|لَوْنُ الْبِطَاقَةِ|Card colour|Compare the testimony with twelve eyes.
+12|مَا وَجْهُ الشَّبَهِ بَيْنَ الْأَمِينَةِ وَصَاحِبِ الطَّلَبِ؟|What did the keeper have in common with the petitioner?|السُّكُوتُ عِنْدَ الْمُوَاجَهَةِ|Falling silent face to face|رَسْمُ الْأَعْمِدَةِ|Drawing columns|Her memory completes the sequence.
+13|مَاذَا يُثْبِتُ الْبَابُ؟|What does that door establish?|أَنَّ الْفَرَاغَ مَمَرٌّ|The gap is a passage|أَنَّ الْكُرْسِيَّ لِلنَّجَّارِ|Chair belongs to joiner|People must be able to pass.
+14|لِمَنْ يَصْلُحُ طَرِيقُ الدَّرَجِ؟|Who can take the stairs?|لِلْمَاشِي دُونَ الْكُرْسِيِّ|Someone walking without the chair|لِحَامِلِي الْكُرْسِيِّ|Chair carriers|Compare the widths.
+15|مَا الَّذِي قَطَعَ قِرَاءَةَ هِنْدٍ؟|What interrupted Hind’s reading?|رُؤْيَةُ غَرِيبَةٍ|Seeing a stranger|ضَيَاعُ الدَّفْتَرِ|Missing notebook|Her uncle explains.
+16|مَا السَّبَبُ الْجَدِيدُ لِلْعَجَلَةِ؟|Why the new urgency?|اقْتِرَابُ مَوْعِدِ هِنْدٍ|Hind’s appointment is near|بَيْعُ الْكُرْسِيِّ|Selling the chair|The inventory is due later.
+17|مَا الَّذِي يُضْعِفُ رَأْيَ اللَّوْحَةِ؟|What undermines the nameplate idea?|غِيَابُ ثُقُوبِ الْمَسَامِيرِ|No nail holes|ضِيقُ الدُّرْجِ|Narrow drawer|Look for means of attachment.
+18|مَا الَّذِي يَسْمَحُ بِدُخُولِ قِطْعَةٍ ثَابِتَةٍ؟|What lets a fixed piece fit?|انْفِتَاحُ الشَّقِّ مِنْ خَلْفٍ|Notch open at back|صِغَرُ الْوَرَقَةِ|Small paper|Slide the chair.
+19|مَا الَّذِي يَدْعَمُ صِلَةَ الرَّسْمِ بِالْكُرْسِيِّ؟|What connects drawing to chair?|مُوَافَقَةُ الْفَرْقِ لِلْمَسَافَةِ بَيْنَ الرِّجْلَيْنِ|Difference matches distance between legs|لَوْنُ الْخَشَبِ|Wood colour|Measure the lines.
+20|أَيْنَ يُرَجَّحُ أَنْ يَجِدُوا الْبُرُوزَ؟|Where is the projection likely to be?|فِي غُرْفَةِ الْمَخْطُوطَاتِ|Manuscript room|فِي دُكَّانِ مَنْصُورٍ|Mansour’s bookshop|Trace the former table.
+21|مَا الَّذِي يُوَفِّرُهُ الْمَوْضِعُ لِلْجَالِسِ؟|What does the position offer the sitter?|الْكَلَامُ دُونَ مُوَاجَهَةِ الْكَاتِبِ|Speaking without facing the clerk|رُؤْيَةُ وَجْهِ الْكَاتِبِ|Seeing the clerk’s face|Only a pen tip.
+22|لِمَ عُرِضَتِ الْبِطَاقَاتُ عَلَى الْأَمِينَةِ؟|Why show her those cards?|لِتَعْلَمَ أَنَّ غَيْرَهَا سَكَتَ مِثْلَهَا|So she knew others had fallen silent too|لِتَدْفَعَ ثَمَنَهَا|To pay for them|Other people have been there before.
+23|مَاذَا خَشِيَتْ أَنْ تَفْقِدَ هِنْدٌ؟|What was Hind afraid of losing?|تَبَادُلَ الْحِكَايَةِ مَعَ صَاحِبَتِهَا|Sharing a story with her friend|مِفْتَاحَ الْبَيْتِ|House key|Why add a meeting to the request?
+24|مَاذَا تَعَلَّمَتْ رَشِيدَةُ مِنْ هِنْدٍ؟|What did Rashida learn from Hind?|أَنْ تَتْرُكَ مَجَالًا لِلْكَلَامِ قَبْلَ تَسْجِيلِهِ|Leave room for speech before recording it|أَنْ تُعِيدَ الْكُرْسِيَّ إِلَى الْمَخْزَنِ|Return the chair to storage|She set down her pen.`;
