@@ -332,4 +332,10 @@ export const editions = [
     false,
     () => import('./stories/brass.js'),
   ],
+  [
+    'SHE-5-17|Library|A life of somebody who never existed|سِيرَةُ رَجُلٍ لَمْ يُوجَدْ قَطُّ|Rana|Pen|Two school essays. In one, Sabiq keeps every appointment. In the other his sister waits for him for forty years. Take the left margin. We need a third opinion.',
+    11154,
+    false,
+    () => import('./stories/sixLines.js'),
+  ],
 ];

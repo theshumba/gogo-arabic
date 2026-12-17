@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'SHE-5-17':
+    'Keep the exact words that bind Sabiq. What can Samiha show a reader that a printer would miss?',
   'CIR-20':
     'Keep a count of the keys brought in before opening day. Why does the last visitor want to go straight up to the roof?',
   'SHE-5-16':

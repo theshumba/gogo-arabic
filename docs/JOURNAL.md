@@ -5078,4 +5078,8 @@ Open the small book at Basim’s bookstall in the Library. A letter in the first
 
 The wide red book and the old copy keep their existing stories. Basim’s little blue volume starts at page three. A separate drawing appears above the saved account for a paper window or a drawer of invented beginnings.
 
-Where the story stands, the fourth investigation has 4,735 Arabic reading words and 452 in the 54 model answers. The reader solves six physical puzzles including the choice of which work belongs to the original author. Firefox completed the 150 turns and the two return visits to the small blue book. The draft needs teacher review.
+### 681. The third opinion
+
+A life of somebody who never existed gives the reader the third margin. Over twelve sittings each of the young biographers has to allow the other to write in their book. Grade Five adds 11,154 Arabic reading words.
+
+Where the story stands, the local shelf has 116 books and 20 reading circles across 1016 sittings with 449,667 draft Arabic story words. 28 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
