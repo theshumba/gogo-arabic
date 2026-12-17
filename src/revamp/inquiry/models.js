@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-35': [
+    {
+      title: 'The piece of blue cloth',
+      clue: both(
+        'اُسْتُرِ الْقَلَنْسُوَةَ وَالْكَلَامَ تَحْتَهَا مَعًا وَاتْرُكِ الْإِعْلَانَيْنِ ظَاهِرَيْنِ.',
+        'Hide the cap and the words underneath it together. Leave the two notices in sight.'
+      ),
+      action: 'How much of the board should Bilal cover?',
+      moves: ['Lower half', 'Whole middle', 'Upper half'],
+      captions: [
+        'A strip of sailcloth hides the words but leaves the cap in sight.',
+        'A wider piece covers the picture and its caption. The notices either side are clear.',
+        'The cloth hides the cap. The writing beneath it still shows.',
+      ],
+      start: 0,
+      answer: 1,
+      retry:
+        'Two things gave Nadim away, the picture and the words. The strip from the old sail is too narrow.',
+      found: both(
+        'بَقِيَتِ الْمَوَاعِيدُ ظَاهِرَةً لِمَنْ يَنْتَظِرُ السَّفَرَ.',
+        'The travellers can still see the sailing times.'
+      ),
+    },
+    {
+      title: 'The family by the window',
+      clue: both(
+        'ضَعْ عَلَى اللَّوْحِ عَلَامَةَ الْقَارِبِ الَّذِي يَحْمِلُ الْأُسْرَةَ إِلَى الْعَمَّةِ. عَلَى شِرَاعِهِ مُرَبَّعٌ.',
+        'Show the mark of the boat taking the family to their aunt. There is a square on its sail.'
+      ),
+      action: 'What will the little girl point to?',
+      moves: ['Triangle', 'Circle', 'Square'],
+      captions: [
+        'A green triangle matches the right sail.',
+        'A red circle matches the left sail.',
+        'A blue square matches the middle sail.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'Find the one with four sides. Compare the sign to the middle of the three sails.',
+      found: both(
+        'تَسْتَطِيعُ الصَّغِيرَةُ أَنْ تَدُلَّ أَبَاهَا عَلَى قَارِبِهِمْ.',
+        'The little girl can show her father their boat.'
+      ),
+    },
+  ],
   'HRG-34': [
     {
       title: 'The name under the cord',

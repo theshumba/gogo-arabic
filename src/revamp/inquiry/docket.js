@@ -248,6 +248,13 @@ export const docket = [
     'One letter. It is the same street.',
     () => import('./matters/HRG-34.js'),
   ],
+  [
+    'HRG-35',
+    'Palace',
+    'The joke on the sign',
+    'Everybody laughed except the person it was about.',
+    () => import('./matters/HRG-35.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

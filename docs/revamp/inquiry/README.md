@@ -167,3 +167,7 @@ A debt that nobody wrote down adds 1,333 draft Arabic reading words and 257 mode
 ## The potter’s mark and the boy under the balcony
 
 Two Palace hearings bring the total to 34. Across four sittings there are 2,540 Arabic reading words, 60 passages with evidence questions and 48 notes containing 492 words before repeated material is removed. Twelve painted arrangements can also be read as descriptions. After either ending, come back to the ledgers in the Marketplace or the jars at the pottery. These are original drafts for language review.
+
+## The cap at the travel office
+
+The 35th hearing has 1,291 draft Arabic reading words, 30 questions, 24 notes containing 230 words and six arrangements, with captions. Both endings appear at the Coast announcement board. None of the timings inside the story counts towards study time.

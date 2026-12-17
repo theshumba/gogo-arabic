@@ -4864,4 +4864,10 @@ Naima’s green pencil shows the difference between paying a potter and replacin
 
 Nobody asked takes the Palace circle through five sittings, 70 passages and 3,559 Arabic story words. Reassemble two damaged passages and compare what each speaker had a chance to notice.
 
-Where the story stands, the local shelf has 96 books and 16 reading circles across 604 sittings with 306,335 draft Arabic story words. 13 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 635. The cap at the travel office
+
+A drawing for a friend acquires a caption on a public notice. Find what the boy on the shore never heard. Match a family to a ferry by the shape on its sail.
+
+A game played by pointing explains a question asked over and over at the water’s edge. The boy keeps the original drawing, and the choice of what he tells his friends stays his.
+
+Where the story stands, the 35th hearing has 1,291 draft Arabic reading words, 30 questions, 24 notes containing 230 words and six arrangements, with captions. Both endings appear at the Coast announcement board. None of the timings inside the story counts towards study time.

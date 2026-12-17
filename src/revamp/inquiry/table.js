@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'travel-lane|announcement board',
+    [
+      'HRG-35',
+      'In the sand below the new notices a circle, a square and a triangle have survived the tide. The fourth mark is the print of a very small heel.',
+      'The bench under the window has a folded card tucked into a crack. The empty square is smooth from the touch of a small thumb.',
+      'On the Coast, look at the announcement board in the travel office lane.',
+    ],
+  ],
+  [
     'pottery|jars',
     [
       'HRG-34',
