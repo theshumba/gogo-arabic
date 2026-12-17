@@ -76,7 +76,8 @@ try {
     await settle();
     await p.screenshot({ path: join(out, name + '.png') });
   }
-  if (process.env.GOGO_THREE_MARKET || process.env.GOGO_THREE_OASIS) {
+  const school = process.env.GOGO_THREE_SCHOOL;
+  if (process.env.GOGO_THREE_MARKET || process.env.GOGO_THREE_OASIS || school) {
     const records = {};
     for (const [i, code] of [...(process.env.GOGO_THREE_MARKET || '')].entries()) {
       if (!/[012]/u.test(code)) continue;
@@ -85,6 +86,9 @@ try {
     for (const [i, code] of [...(process.env.GOGO_THREE_OASIS || '')].entries()) {
       if (/[01]/u.test(code)) records['OAS-' + (4 + i)] = { step: 1, pick: Number(code) };
     }
+    for (const [i, code] of [...(school || '')].entries())
+      if (/[01]/u.test(code))
+        records[['OAS-1', 'OAS-5', 'MTN-3', 'LIB-2'][i]] = { step: 1, pick: Number(code) };
     await p.addInitScript((records) => {
       localStorage.setItem('gogo-revamp:journal-v1', JSON.stringify({ version: 1, records }));
     }, records);
@@ -192,12 +196,25 @@ try {
       const job = errands[id][k];
       await tap('job');
       if (first && k === 0) await tap('proof');
-      if (job.kind === 'dispatch') {
+      if (job.kind === 'dispatch' || job.kind === 'relay') {
         await tap('tool', 0);
         await tap('undo');
       }
+      if (job.kind === 'relay') {
+        await tap('tool', 1 - job.target[0]);
+        for (const seq of job.target.slice(1)) await tap('tool', seq);
+        await tap('proof');
+        await pick('relay', 0).waitFor();
+      }
       if (job.kind === 'count') for (let n = 0; n < job.goal; n++) await tap('more');
       else for (const i of job.target) await tap('tool', i);
+      if (job.perspective) {
+        await tap('swap');
+        const shown = await pick('picked').innerText();
+        assert(shown.includes(job.options[job.target.at(-1)][0]));
+        assert(await pick('tool', 0).isDisabled());
+        await tap('swap');
+      }
       if (k === 0 || k === 2 || k === 4) await shot(id + '-station-' + k);
       await tap('proof');
       await tap('continue');
@@ -241,6 +258,7 @@ try {
     }
     for (const [i, q] of orders[id].rounds.entries()) {
       if (!i) {
+        if (orders[id].quiet) assert(!(await pick('roads', id).innerText()).includes(q.task));
         await tap('option', (q.right + 1) % q.choices.length);
         await shot(id + '-decision');
       }
@@ -257,6 +275,10 @@ try {
     if (id === 'ROA-TEA-1' && /^[01]{2}$/u.test(process.env.GOGO_THREE_OASIS || '')) {
       const [a, b] = [...process.env.GOGO_THREE_OASIS].map(Number);
       assert.equal(saved.records[id].witness, (a + 1) * 3 + b);
+    }
+    if (school && /^ROA-TEA-[234]$/u.test(id)) {
+      const [a, b, c, d] = [...school].map(Number);
+      assert.equal(saved.records[id].witness, [a, (b + 1) * 3 + c, d][Number(id.at(-1)) - 2]);
     }
     await shot(id + '-consequences');
     await tap('again');

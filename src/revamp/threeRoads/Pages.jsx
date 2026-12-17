@@ -118,6 +118,8 @@ function Line({ story, text, meaning, help, toggle }) {
 export function Moment({ p, go, help, toggle, review, next, back }) {
   const { story, part, n, kind, talk, job, order, prompt, k, r } = p;
   const [playing, start] = useState(false);
+  const [hint, setHint] = useState(false);
+  const alone = kind === 'final' && order.quiet;
   function read([text, meaning]) {
     return <Line {...{ story, text, meaning, toggle, help }} />;
   }
@@ -132,9 +134,24 @@ export function Moment({ p, go, help, toggle, review, next, back }) {
           {prompt.who}
           {rank(r.trail.length + 1, order.rounds.length)}
         </small>
-        {read([prompt.ar, prompt.en])}
-        <strong>{prompt.task}</strong>
-        <Choices question={prompt} help={help} answer={(i) => go('final', i)} final />
+        {alone ? (
+          <Line
+            story={story}
+            text={prompt.ar}
+            meaning={prompt.en}
+            help={hint}
+            toggle={() => setHint(!hint)}
+          />
+        ) : (
+          read([prompt.ar, prompt.en])
+        )}
+        {(!alone || hint) && <strong>{prompt.task}</strong>}
+        <Choices
+          question={prompt}
+          help={alone ? hint : help}
+          answer={(i) => go('final', i)}
+          final
+        />
       </>
     );
   return (

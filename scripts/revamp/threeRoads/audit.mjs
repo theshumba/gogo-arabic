@@ -66,6 +66,10 @@ for (const s of stories) {
   }
   for (const job of Object.values(errands[s.id])) {
     for (const pair of job.options || [job.left, job.right]) register(...pair);
+    if (job.kind === 'relay') {
+      assert.equal(job.steps.length, job.target.length);
+      for (const pair of job.steps) register(...pair);
+    }
   }
   const order = orders[s.id];
   for (const turn of order.rounds) {

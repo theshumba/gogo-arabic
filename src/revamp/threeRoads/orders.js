@@ -665,4 +665,295 @@ export const orders = {
       'In the morning brother and sister sat by the door. This time it was his sister laughing.',
     ],
   },
+  'ROA-TEA-2': {
+    name: 'No hands',
+    goal: 'Try it in Arabic alone. Each reply goes straight to the boy. You can step out of the lesson to check a meaning.',
+    quiet: true,
+    rounds: [
+      {
+        who: 'Dima’s brother',
+        ar: 'أَنَا أَمَامَ الصُّنْدُوقِ. مَا وَضَعَتْهُ أُخْتِي عَلَى الْمَائِدَةِ لَا أَرَاهُ إِلَّا إِذَا دُرْتُ حَوْلَ الصُّنْدُوقِ. فَأَيْنَ هُوَ؟',
+        en: 'I’m in front of the box. I can only see what my sister put on the table by going around the box. Where is it?',
+        task: 'Say where it is.',
+        choices: [
+          ['هُوَ فَوْقَ الصُّنْدُوقِ.', 'On the box.', 'He would see it from here.'],
+          ['هُوَ تَحْتَ الصُّنْدُوقِ.', 'Under the box.', 'He needn’t lift the box.'],
+          ['هُوَ خَلْفَ الصُّنْدُوقِ.', 'Behind the box.', 'He goes round and finds it.'],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Dima’s brother',
+        ar: 'صِرْتُ أَنَا وَمَا وَضَعَتْهُ أُخْتِي فِي جَانِبٍ وَاحِدٍ. أَرَاهُ بَيْنِي وَبَيْنَ الصُّنْدُوقِ. أَيْنَ الصُّنْدُوقُ الْآنَ؟',
+        en: 'I’m on the side with the thing my sister put down. It’s between me and the box. Where’s the box now?',
+        task: 'Look with his eyes.',
+        choices: [
+          ['الصُّنْدُوقُ خَلْفَهُ.', 'The box is behind it.', 'He stays on this side.'],
+          [
+            'الصُّنْدُوقُ أَمَامَهُ.',
+            'The box is in front of it.',
+            'That was true before he walked around.',
+          ],
+          ['الصُّنْدُوقُ تَحْتَهُ.', 'The box is under it.', 'Both are on the table.'],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Dima’s brother',
+        ar: 'عُدْتُ فَوَقَفْتُ أَمَامَ الصُّنْدُوقِ. أَخَذَتْ أُخْتِي مَا وَضَعَتْهُ. مِنْ أَيْنَ أَخَذَتْهُ؟',
+        en: 'I came back to stand in front of the box. My sister took back what she’d put there. Where from?',
+        task: 'Choose the ending that goes with min.',
+        choices: [
+          [
+            'مِنْ خَلْفَ الصُّنْدُوقِ.',
+            'From behind, ending with a.',
+            'The word before it changes the final vowel.',
+          ],
+          [
+            'مِنْ خَلْفِ الصُّنْدُوقِ.',
+            'From behind, ending with i.',
+            'He writes a short stroke below the final letter.',
+          ],
+          [
+            'مِنْ خَلْفُ الصُّنْدُوقِ.',
+            'From behind, ending with u.',
+            'The mark belongs under the letter.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'Dima’s brother',
+        ar: 'وَالْآنَ أُرِيدُ أَنْ أَصِفَ لِأَبِي مَكَانَ الْحَوْضِ إِذَا أَقْبَلَ مِنَ الْبَابِ الْخَشَبِيِّ وَرَأَى الْمَجْلِسَ أَوَّلًا. مَاذَا أَقُولُ؟',
+        en: 'What should I tell Dad about the pool if he comes through the wooden door and sees the room first?',
+        task: 'Remember the order, starting from the road.',
+        choices: [
+          [
+            'الْحَوْضُ خَلْفَ الْمَجْلِسِ.',
+            'The pool is behind the room.',
+            'He leaves a new line by the gate.',
+          ],
+          [
+            'الْمَجْلِسُ خَلْفَ الْحَوْضِ.',
+            'The room is behind the pool.',
+            'The room comes first.',
+          ],
+          [
+            'الْحَوْضُ خَلْفَ الْجِدَارِ.',
+            'The pool is behind the wall.',
+            'The water runs from the wall into the pool.',
+          ],
+        ],
+        right: 0,
+      },
+    ],
+    ending: [
+      'دَخَلَ أَبُوهُمَا وَفِي يَدَيْهِ كُوبَانِ. دَلَّهُمَا عَلَى مَكَانِهِ مِنْ غَيْرِ أَنْ يَرْفَعَ إِصْبَعًا.',
+      'Their father came in with two cups. He told them where to find him without lifting a finger.',
+    ],
+  },
+  'ROA-TEA-3': {
+    name: 'The story comes back',
+    goal: 'An audience member has mixed up the sea and the house. Pass the story between the two Laylas one last time.',
+    rounds: [
+      {
+        who: 'The fisher',
+        ar: 'وَجَدْتُ اِسْمِي عَلَى وَرَقَةٍ عِنْدَ الْمِصْبَاحِ. أَيُّ لَيْلَى تَقْصِدِينَ أَنْ تُخْبِرَ النَّاسَ عَنْ كَلَامِ الْأُمِّ؟',
+        en: 'I found my name on a slip by the lamp. Which Layla should give the mother’s words?',
+        task: 'Identify a woman by her place in the story.',
+        choices: [
+          [
+            'لَيْلَى الَّتِي قَرَأَتِ الدَّفْتَرَ.',
+            'Layla who read the book.',
+            'She brought the crossing.',
+          ],
+          [
+            'لَيْلَى الَّتِي سَمِعَتِ الْأُمَّ عِنْدَ الْبَابِ.',
+            'Layla who heard the mother at the door.',
+            'The fisher passes the ladle.',
+          ],
+          [
+            'لَيْلَى الَّتِي سَافَرَتْ مَعَ بِلَالٍ.',
+            'Layla who sailed with Bilal.',
+            'Neither woman made that crossing.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'The traveller',
+        ar: 'أُحِبُّ أَنْ أَبْدَأَ بِالْخَبَرِ الْأَخِيرِ. أَيُّ خَبَرٍ أَسْتَطِيعُ أَنْ أَقُولَ لِلنَّاسِ مِنْ غَيْرِ أَنْ أُخْلِفَ وَعْدِي لِلْأُمِّ؟',
+        en: 'I like to start at the end. Which news can I give without breaking my promise to the mother?',
+        task: 'Protect the answer and keep the line true.',
+        choices: [
+          [
+            'سَأَلَتْ عَنْ أُخْتِهَا قَبْلَ الْعَشَاءِ.',
+            'She asked about her sister before supper.',
+            'A question without its answer.',
+          ],
+          [
+            'أُخْبِرُكُمْ بِجَوَابِهِ عَنْ خَالَتِهِ.',
+            'I’ll give you his answer about his aunt.',
+            'They agreed to keep the answer at home.',
+          ],
+          [
+            'كَانَ أَوَّلُ سُؤَالٍ عَنِ الْكَسْرِ.',
+            'Her first question was about the break.',
+            'She didn’t ask about the break at all.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Zaki',
+        ar: 'قَالَتْ لِي الصَّيَّادَةُ إِنَّ طَبَقًا مِنَ الْأَرْبَعَةِ اِنْكَسَرَ. مَنْ تَعْرِفُ أَنَّ الْقَدِيمَ سَلِمَ وَمَا دَلِيلُهَا؟',
+        en: 'The fisher told me one of the four plates broke. Who knows the old one survived and what’s her evidence?',
+        task: 'Give him a witness and an observation.',
+        choices: [
+          [
+            'الصَّيَّادَةُ، لِأَنَّهَا قَرَأَتِ الْعَدَدَ.',
+            'The fisher, because she read the count.',
+            'The count identifies no plate.',
+          ],
+          [
+            'الصَّيَّادَةُ، لِأَنَّهَا تَنَاوَلَتِ الْعَشَاءَ هُنَاكَ.',
+            'The fisher. She ate there.',
+            'She knows the mother but wasn’t present.',
+          ],
+          [
+            'صَاحِبَةُ الطَّرِيقِ، لِأَنَّهَا رَأَتْ أَثَرَ النَّارِ.',
+            'The traveller. She saw the scorch.',
+            'Zaki turns both pieces over once more.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Safiya',
+        ar: 'اُنْظُرِي، لَقَدْ بَدَأَتِ الْحِكَايَةُ مِنْ جَدِيدٍ. إِنْ نَسِيَتِ الصَّيَّادَةُ آخِرَهَا عِنْدَ النَّافِذَةِ فَكَيْفَ تُعِينُهَا صَاحِبَتُهَا؟',
+        en: 'Look, the story has started again. If the fisher forgets the end at the window, how will her friend help?',
+        task: 'Use the lesson the traveller gave her.',
+        choices: [
+          [
+            'تَقْرَأُ لَهَا آخِرَ السَّطْرِ.',
+            'Read her the last line.',
+            'The traveller has just begun to learn letters.',
+          ],
+          [
+            'تُذَكِّرُهَا بِبَابِ الشَّاطِئِ.',
+            'Remind her of the beach door.',
+            'The fisher finishes without looking down.',
+          ],
+          [
+            'تَسْأَلُهَا عَنْ أَوَّلِ حَرْفٍ فِي اِسْمِهَا.',
+            'Ask the first letter of her name.',
+            'That was the other lesson.',
+          ],
+        ],
+        right: 1,
+      },
+    ],
+    ending: [
+      'رَجَعْتُ إِلَى الرَّصِيفِ أَطْلُبُ سَلَّتِي فَسَمِعْتُ لَيْلَى تَقُولُ لِلَيْلَى إِنَّ عِنْدَهَا لِلْغَدِ نِصْفَ حِكَايَةٍ أُخْرَى.',
+      'I came back for my basket and heard one Layla telling the other she had half another story for tomorrow.',
+    ],
+  },
+  'ROA-TEA-4': {
+    name: 'At the Archives gate',
+    goal: 'Farah’s lesson goes live. The clerk reads beautifully. He still needs an answer at the third circle.',
+    rounds: [
+      {
+        who: 'The new clerk',
+        ar: 'مَاذَا أَحْضِرُ لَكُمَا مِنَ الدَّارِ قَبْلَ الدَّرْسِ؟',
+        en: 'What should I bring you from the Archives before the lesson?',
+        task: 'Start with his actual work while protecting the applicant.',
+        choices: [
+          [
+            'اِئْتِنَا بِطَلَبٍ يَحْمِلُ اِسْمَ صَاحِبِهِ وَعُنْوَانَهُ.',
+            'Bring a request with the writer’s name and address.',
+            'Leave personal details out.',
+          ],
+          [
+            'هَاتِ مُعْجَمًا وَكِتَابَ النَّحْوِ.',
+            'Bring a dictionary and grammar book.',
+            'A sample of real work will tell you more.',
+          ],
+          [
+            'هَاتِ مِثَالًا لِطَلَبٍ بِلَا أَسْمَاءٍ.',
+            'Bring an example request without names.',
+            'He brings one about a delivery of cloth.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'The new clerk',
+        ar: 'وَصَلَ الْيَوْمَ، يَوْمَ السَّبْتِ. كُتِبَ يَوْمَ الْخَمِيسِ. مَطْلُوبٌ سِجِلُّ الْيَوْمِ الَّذِي سَبَقَ الْكِتَابَةَ بِيَوْمَيْنِ. أَطْلُبُ سِجِلَّ الْخَمِيسِ. أَصَبْتُ؟',
+        en: 'In today, Saturday. Written Thursday. They want two days before writing. Shall I ask for Thursday?',
+        task: 'Find the mistake before supplying an answer.',
+        choices: [
+          [
+            'مِنْ أَيِّ تَارِيخٍ بَدَأْتَ الْحِسَابَ؟',
+            'Which date did you count back from?',
+            'He says Saturday. Farah asks him to show the date of writing.',
+          ],
+          [
+            'اِطْلُبْ سِجِلَّ الثُّلَاثَاءِ فَوْرًا.',
+            'Fetch Tuesday’s book immediately.',
+            'Right book. He still needs to work out why.',
+          ],
+          [
+            'نَعَمْ، أَصَبْتَ.',
+            'Yes, that’s right.',
+            'Two days before he received it. Read the request again.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'The new clerk',
+        ar: 'إِذَنْ، الْخَمِيسُ يَوْمُ الْكِتَابَةِ. أَرْجِعُ يَوْمَيْنِ وَلَا أَعُدُّ الْخَمِيسَ. أَيُّ يَوْمَيْنِ أَعُدُّ؟',
+        en: 'Thursday is the writing day. Count back two without counting Thursday. Which days?',
+        task: 'Walk back with him.',
+        choices: [
+          ['الْجُمُعَةَ ثُمَّ الْخَمِيسَ.', 'Friday then Thursday.', 'That starts from arrival.'],
+          [
+            'الْأَرْبِعَاءَ ثُمَّ الثُّلَاثَاءَ.',
+            'Wednesday then Tuesday.',
+            'The clerk chooses Tuesday’s book.',
+          ],
+          [
+            'الْخَمِيسَ ثُمَّ الْأَرْبِعَاءَ.',
+            'Thursday then Wednesday.',
+            'Leave out Thursday itself.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'Farah',
+        ar: 'أَعْطَيْتُهُ طَلَبًا جَدِيدًا فَاخْتَارَ السِّجِلَّ الصَّحِيحَ وَحْدَهُ. فَمَا الَّذِي عَلَّمْتِنِيهِ وَأَنْتِ أَبْطَأُ مِنِّي فِي الْقِرَاءَةِ؟',
+        en: 'Another request. He chose the right book on his own. What did you teach me, slow reader that you are?',
+        task: 'Answer the question from the tea table.',
+        choices: [
+          [
+            'عَلَّمْتُكِ أَنْ تَقْرَئِي عَنْهُ كُلَّ طَلَبٍ.',
+            'To read every request in his place.',
+            'Tomorrow he’ll be alone at the gate.',
+          ],
+          ['عَلَّمْتُكِ الْحِسَابَ.', 'How to count.', 'She already knew.'],
+          [
+            'أَنْ تَرَيْ مَا يَفْعَلُهُ بِنَفْسِهِ ثُمَّ تُغَيِّرِي دَرْسَكِ.',
+            'To see what he does for himself and change your lesson.',
+            'Farah opens her exercise book for a second lesson.',
+          ],
+        ],
+        right: 2,
+      },
+    ],
+    ending: [
+      'كَتَبَتْ فَرَحٌ فِي أَعْلَى الصَّفْحَةِ الثَّانِيَةِ سُؤَالًا. مَا الَّذِي تَقْرَئِينَهُ فِي عَمَلِكِ يَا أَمَلُ؟',
+      'At the top of her second page Farah wrote a question. What do you read for work, Amal?',
+    ],
+  },
 };

@@ -4458,4 +4458,8 @@ At the trays of bread you can read about the loaf meant for someone else. Once y
 
 The public build a3e2cab1 carries the brass scales, the basket line, the trader’s six stops and the first classroom. Find the school chair by fitting two tickets together. Read the twelve witnesses in Spindle Lane or follow Layla to the book room. All 21 screens in the release tour open in the built copy. The first loaf can open two different stories. In town the player can take a job with no coins in the purse.
 
-Where the story stands, 45 of 64 milestones and 1,618 of 1,850 adaptations are on Pages. The new sample covers fourteen collections with 368,215 words to read and 32,624 words of model replies after counting each sentence once. None of those figures confirms the duration of any learner’s route.
+### 558. Before the tea goes cold
+
+Start at either end of Dima’s table and try explaining the lesson to her brother in Arabic. Tell one Layla what the other said. Then see if Farah can teach you something before the tea goes cold.
+
+Where the story stands, ten chapters of Three roads are ready here. The public game has seven. These new chapters bring the local count to 1,621 subjects. The Arabic is still in draft.

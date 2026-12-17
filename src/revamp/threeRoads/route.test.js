@@ -110,6 +110,14 @@ for (const story of stories)
             expect(job?.title).toBeTruthy();
             expect(step(s, 'read', null)).toBe(s);
             expect(step(s, 'read', [])).toBe(s);
+            if (job.kind === 'relay') {
+              expect(job.target.length).toBe(job.steps.length);
+              for (const i of job.target.keys()) {
+                const arr = [...job.target];
+                arr[i] = (arr[i] + 1) % job.options.length;
+                expect(step(s, 'read', arr)).toBe(s);
+              }
+            }
             if (job.kind === 'order') expect(step(s, 'read', [...job.target].reverse())).toBe(s);
             if (job.kind === 'dispatch' || job.kind === 'set')
               expect(step(s, 'read', [...job.target].reverse())).not.toBe(s);

@@ -5,9 +5,17 @@ const memories = {
     'You offered beginners the next session. Abeer put your name on the notice.',
     'You paired a reader with a listener. Afaf went first.',
   ],
+  'LIB-2': [
+    'You spoke to Nadim quietly about the two vowels.',
+    'You let Basil show Nadim the cover.',
+  ],
   'LIB-1': [
     'Mum sent back the camel book with both lending slips.',
     'You explained why you kept reading the camel book. Huda changed the entry.',
+  ],
+  'MTN-3': [
+    'You drew a book open at the last page on a mountain letter for Layla.',
+    'You left just the name on the mountain letter. Ruba wrote it carefully.',
   ],
   'MKT-1': [
     'Mazhar carried the jar and counted out the flour for every morning.',
@@ -21,6 +29,10 @@ const memories = {
   'MKT-3': [
     'You slipped four coins under Kamal’s bill. He bought you coffee.',
     'You asked for a recount at the counter. Kamal gave the four coins away in full view of the yard.',
+  ],
+  'OAS-1': [
+    'You stitched the bend in blue on Sami’s cloth.',
+    'You left Sami two stones. He slipped the little one into his pocket.',
   ],
   'OAS-4': [
     'You read Yahya’s first line with him by the water.',
@@ -42,17 +54,22 @@ const carried = {
   'ROA-TRD-5': ['MKT-3'],
   'ROA-TRD-6': ['MKT-3'],
   'ROA-TEA-1': ['OAS-4', 'OAS-5', 'LIB-1', 'PAL-1'],
-  'ROA-TEA-3': ['OAS-5'],
+  'ROA-TEA-2': ['OAS-1'],
+  'ROA-TEA-3': ['OAS-5', 'MTN-3'],
+  'ROA-TEA-4': ['LIB-2'],
   'ROA-TEA-6': ['OAS-4'],
   'ROA-TRV-1': ['OAS-7'],
   'ROA-TRV-3': ['OAS-7'],
   'ROA-TRV-5': ['OAS-7'],
 };
-// Each earlier yes/no encounter may also be absent. The two in
-// Upside down are kept independently as two base-three digits.
+// Each earlier yes/no encounter may also be absent. The first two
+// in these classrooms are kept independently as two base-three digits.
+const paired = (id) => id === 'ROA-TEA-1' || id === 'ROA-TEA-3';
 export function evidenceIndex(id, history) {
   const pick = (key) => history.find((e) => e.id === key)?.index ?? -1;
-  return id === 'ROA-TEA-1' ? (pick('OAS-4') + 1) * 3 + pick('OAS-5') : (history[0]?.index ?? -1);
+  return paired(id)
+    ? (pick(carried[id][0]) + 1) * 3 + pick(carried[id][1])
+    : (history[0]?.index ?? -1);
 }
 export function echoes(id, storage, record) {
   const { records } = loadJournal(storage);
@@ -60,9 +77,9 @@ export function echoes(id, storage, record) {
     const v = record?.witness;
     let index = records[k]?.pick;
     if (v != null) {
-      if (id !== 'ROA-TEA-1') index = v;
-      else if (k === 'OAS-4') index = Math.floor((v + 1) / 3) - 1;
-      else if (k === 'OAS-5') index = ((v + 1) % 3) - 1;
+      if (!paired(id)) index = v;
+      else if (k === carried[id][0]) index = Math.floor((v + 1) / 3) - 1;
+      else if (k === carried[id][1]) index = ((v + 1) % 3) - 1;
     }
     return index != null && memories[k][index] ? [{ id: k, index, text: memories[k][index] }] : [];
   });
@@ -193,6 +210,69 @@ export function afterword(s, id) {
       picks[23] === '1'
         ? 'A letter in a shaky new hand has appeared on the sheet.'
         : 'In the morning you will need to straighten the fringe again.',
+    ];
+  if (id === 'ROA-TEA-2')
+    return [
+      picks[3] === '1'
+        ? 'The spoon catches the light by the window again.'
+        : 'Dima remembers finding the spoon by the tree path.',
+      picks[7] === '1'
+        ? 'Rima tries viewing the world at cup height.'
+        : 'A listening game grows out of the milk cups.',
+      picks[11] === '1'
+        ? 'The seam around the blue ball stays closed until the end of the day.'
+        : 'Two red lines cross every time the ball turns.',
+      picks[15] === '1'
+        ? 'One stone beside one cup. The children ask how to say beside.'
+        : 'The boy holds up the paper for somebody else to see the crescent.',
+      picks[19] === '1'
+        ? 'Rima tries lifting one hill at a time, starting with the inkwell lid.'
+        : 'Dima takes a careful look at the blue spot on the empty cup.',
+      picks[23] === '1'
+        ? 'A small ball rolls out from behind the box.'
+        : 'Dima gives her brother the date on its little square of paper.',
+    ];
+  if (id === 'ROA-TEA-3')
+    return [
+      picks[3] === '1'
+        ? 'The shortest finger starts at the market.'
+        : 'One finger travels halfway from the house before meeting its friend.',
+      picks[7] === '1'
+        ? 'The paper strip leaves a fold at the page with Bilal’s name.'
+        : 'After the crossing a thread from your cloak still holds the page.',
+      picks[11] === '1'
+        ? 'When fire is mentioned, half a dozen little hands reach for the plate.'
+        : 'The children turn over the pieces and wonder what’s missing.',
+      picks[15] === '1'
+        ? 'An upside-down lid calls the windblown words back.'
+        : 'A white shell passes back and forth in the wind.',
+      picks[19] === '1'
+        ? 'On the road Layla traces a letter under her cup before she takes the first sip.'
+        : 'Every time she ties her bag, Layla finds her first letter.',
+      picks[23] === '1'
+        ? 'At home mother and son have a new game.'
+        : 'One blue line joins two halves when Bilal opens the cloth.',
+      s.records['ROA-TEA-1'].picks[11] === '1'
+        ? 'The chip in the boy’s bowl from your first class would fit here, Layla thinks.'
+        : 'A drawing in charcoal comes to the quay from the boy at the Palace door. Another dish to add to the story.',
+    ];
+  if (id === 'ROA-TEA-4')
+    return [
+      picks[3] === '1'
+        ? 'Farah wrote your first reading in the margin.'
+        : 'Farah started, you listened. The two cards are still in that order.',
+      picks[7] === '1'
+        ? 'Two tailors, linked with one stroke.'
+        : 'The red curl stands out even by lamplight.',
+      picks[15] === '1'
+        ? 'Huda has drawn a little circle on each sample request.'
+        : 'A pencil line holds each day of writing still.',
+      picks[19] === '1'
+        ? 'A reader coming in late thanks Hisham for the warm tea.'
+        : 'The second cup is full now. Farah decides you earned it.',
+      picks[23] === '1'
+        ? 'Two yellow copies travel to the market in your sleeve.'
+        : 'The square of paper in your sleeve still holds Farah’s first question.',
     ];
   return [];
 }

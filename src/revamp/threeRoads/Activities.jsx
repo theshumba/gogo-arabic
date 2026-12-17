@@ -120,10 +120,20 @@ function Quantity({ count, total, icon }) {
     </div>
   );
 }
+function Recalled({ row, help }) {
+  return (
+    <>
+      <Arabic text={row[0]} instant />
+      {help && <span className="mr-meaning">{row[1]}</span>}
+    </>
+  );
+}
 export function HandsOn({ job, finish, help, toggle }) {
   const counter = job.kind === 'count',
-    dispatch = job.kind === 'dispatch',
+    relay = job.kind === 'relay',
+    dispatch = job.kind === 'dispatch' || relay,
     order = job.kind === 'order';
+  const [other, reverse] = useState(false);
   const [picked, mark] = useState(counter ? 0 : []),
     [feedback, miss] = useState('');
   const n = counter ? picked : picked.length;
@@ -147,6 +157,7 @@ export function HandsOn({ job, finish, help, toggle }) {
     }
     mark([...picked, v]);
   }
+  const view = job.perspective && other ? [...picked].reverse() : picked;
   const options = job.options
     ? mix(
         job.options.map((_, i) => i),
@@ -160,7 +171,17 @@ export function HandsOn({ job, finish, help, toggle }) {
     tray.current.scrollIntoView({ block: 'nearest' });
   }, []);
   function check() {
+    if (relay && n !== job.target.length) {
+      miss('Give each line a turn first.');
+      return;
+    }
     if (!match(job, picked)) {
+      if (relay) {
+        const at = job.target.findIndex((v, i) => v !== picked[i]);
+        mark(picked.slice(0, at));
+        miss('Check turn ' + (at + 1) + '. ' + job.miss);
+        return;
+      }
       miss(job.miss);
       return;
     }
@@ -187,10 +208,34 @@ export function HandsOn({ job, finish, help, toggle }) {
         <>
           {dispatch && (
             <div className="mr-strip" data-load>
-              <b>
-                {job.target.length - n} {job.unit} left
-              </b>
-              <p>Tap a destination once for each load.</p>
+              {relay ? (
+                <div aria-live="polite" data-relay={n}>
+                  <strong>
+                    {n === job.target.length
+                      ? 'Ready to check'
+                      : 'Turn ' + (n + 1) + ' of ' + job.target.length}
+                  </strong>
+                  {job.steps[n] && <Pair row={job.steps[n]} help={help} />}
+                  {n > 0 && (
+                    <details>
+                      <summary>{n} turns given</summary>
+                      {picked.map((v, i) => (
+                        <div key={i}>
+                          <Recalled row={job.steps[i]} help={help} />
+                          <Recalled row={job.options[v]} help={help} />
+                        </div>
+                      ))}
+                    </details>
+                  )}
+                </div>
+              ) : (
+                <>
+                  <b>
+                    {job.target.length - n} {job.unit} left
+                  </b>
+                  <p>Tap a destination once for each load.</p>
+                </>
+              )}
               <Action
                 data-undo
                 disabled={!n}
@@ -203,10 +248,25 @@ export function HandsOn({ job, finish, help, toggle }) {
               </Action>
             </div>
           )}
+          {job.perspective && (
+            <div className="mr-row">
+              <Action data-swap aria-pressed={other} onClick={() => reverse(!other)}>
+                {other ? 'Return to the start' : 'See from the far end'}
+              </Action>
+              <small>
+                {other
+                  ? 'Checking from the far side. Your row is still in place.'
+                  : 'Choose from nearest to farthest. Tap a choice again to take it out.'}
+              </small>
+            </div>
+          )}
           {order && (
             <div className="tr-notice" data-picked dir="rtl">
               {n > 0 ? (
-                <Arabic text={picked.map((i) => job.options[i][0]).join(' ')} instant />
+                <Arabic
+                  text={view.map((i) => job.options[i][0]).join(job.perspective ? '  ·  ' : ' ')}
+                  instant
+                />
               ) : (
                 '…'
               )}
@@ -219,10 +279,11 @@ export function HandsOn({ job, finish, help, toggle }) {
                 data-tool={i}
                 first={j === 0}
                 aria-pressed={dispatch ? undefined : picked.includes(i)}
+                disabled={(job.perspective && other) || (relay && n === job.target.length)}
                 onClick={() => change(i)}
               >
                 <Pair row={job.options[i]} help={help} />
-                {dispatch && (
+                {dispatch && !relay && (
                   <b>
                     {picked.filter((x) => x === i).length} × {job.per} {job.goods}
                   </b>
@@ -254,6 +315,7 @@ export function HandsOn({ job, finish, help, toggle }) {
           onClick={() => {
             miss('');
             mark(counter ? 0 : []);
+            reverse(false);
           }}
         >
           Start again

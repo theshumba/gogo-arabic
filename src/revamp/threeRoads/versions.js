@@ -54,6 +54,107 @@ const grateful = [
   'Three free loaves lie on the travellers’ platter. Each bears a circle. Someone has tied Rida’s little spoon beside them.',
 ];
 export const versions = {
+  'ROA-TEA-4': {
+    0: {
+      replace: {
+        3: {
+          ...orders['ROA-TEA-4'].rounds[3],
+          ar: 'كَلَّمْتِ نَدِيمًا عَنِ الْحَرَكَةِ فِي مَكَانٍ هَادِئٍ. جَرَّبْتُ مِثْلَ ذٰلِكَ مَعَ الْكَاتِبِ. أَعْطَيْتُهُ طَلَبًا آخَرَ فَأَصَابَ وَحْدَهُ. مَا دَرْسِي عِنْدَكِ؟',
+          en: 'You spoke to Nadim about the vowel in private. I tried the same with the clerk. He got another request right. What was my lesson?',
+        },
+      },
+      ending: [
+        'جَلَسَتْ فَرَحٌ مَعِي فِي الرُّكْنِ الْهَادِئِ. أَخْرَجَتْ بِطَاقَةً عَلَيْهَا حَرَكَةٌ وَاحِدَةٌ تَحْتَاجُ إِلَى نَظَرٍ.',
+        'Farah sat with me in the quiet corner. She took out a card. There was one vowel we ought to look at.',
+      ],
+    },
+    1: {
+      replace: {
+        3: {
+          ...orders['ROA-TEA-4'].rounds[3],
+          ar: 'تَرَكْتِ لِبَاسِلٍ أَنْ يَدُلَّ نَدِيمًا عَلَى الْغِلَافِ. تَرَكْتُ لِلْكَاتِبِ أَنْ يُرِيَنِي الْخَطَأَ فَأَصَابَ فِي الطَّلَبِ التَّالِي. مَا الَّذِي تَعَلَّمْتُهُ مِنْكِ؟',
+          en: 'You let Basil show Nadim the cover. I let the clerk show me his mistake. He got the next one right. What did I learn from you?',
+        },
+      },
+      ending: [
+        'وَجَدْتُ فِي صَدْرِ الْمَجْلِسِ مَكَانًا لِلْكَاتِبِ الْجَدِيدِ. سَيَعْرِضُ الْمِثَالَ الْأَوَّلَ غَدًا.',
+        'Farah had saved the front place for the new clerk. He’d be giving the first example tomorrow.',
+      ],
+    },
+  },
+  'ROA-TEA-3': Object.fromEntries(
+    Array.from({ length: 8 }, (_, i) => {
+      const oasis = Math.floor((i + 1) / 3) - 1,
+        mountain = ((i + 1) % 3) - 1;
+      const replace = {},
+        ending = [];
+      if (mountain !== -1) {
+        const [ar, en, end, enEnd] = [
+          [
+            'دَلَّنِي رَسْمُ الْكِتَابِ الْمَفْتُوحِ عَلَى آخِرِ صَفْحَةٍ عَلَى صَاحِبَةِ الرِّسَالَةِ الَّتِي بَعَثْتِ بِهَا مِنَ الْجَبَلِ. صِفِي لِي الْآنَ لَيْلَى الَّتِي تَذْكُرُ كَلَامَ الْأُمِّ.',
+            'That open book at the last page showed me who your mountain letter was for. Now describe the Layla who can give the mother’s words.',
+            'رَسَمَتِ الصَّيَّادَةُ كِتَابًا مَفْتُوحًا عَلَى غِلَافِ رِسَالَتِهَا إِلَى صَاحِبَتِهَا.',
+            'The fisher drew an open book on her next letter to her friend.',
+          ],
+          [
+            'بَلَغَتْنِي رِسَالَتُكِ مِنَ الْجَبَلِ وَعَلَيْهَا اِسْمِي وَحْدَهُ فَقَرَأْتُهَا مَرَّتَيْنِ. أَيُّ لَيْلَى تَقْصِدِينَ الْيَوْمَ لِرِوَايَةِ كَلَامِ الْأُمِّ؟',
+            'Your mountain letter came with just my name. I read it twice. Which Layla do you mean today to tell the mother’s words?',
+            'كَتَبَتِ الصَّيَّادَةُ عَلَى رِسَالَتِهَا الْجَدِيدَةِ إِلَى لَيْلَى الَّتِي تَعْرِفُ آخِرَ الْحِكَايَةِ.',
+            'The fisher addressed her next letter to Layla who knows the end of the story.',
+          ],
+        ][mountain];
+        replace[0] = { ...orders['ROA-TEA-3'].rounds[0], ar, en };
+        ending.push([end, enEnd]);
+      }
+      if (oasis !== -1) {
+        const [ar, en, end, enEnd] = [
+          [
+            'طَلَبْتِ مِنِّي يَوْمَ الْوَاحَةِ أَنْ أَبْدَأَ بِالْبِدَايَةِ. أُرِيدُ الْيَوْمَ أَنْ أَبْدَأَ مِنَ الْبَيْتِ. مَا الَّذِي يَجُوزُ لِي أَنْ أَقُولَهُ عَنِ الْأُمِّ؟',
+            'You asked for the beginning that day in the Oasis. Today I want to start with the house. What can I say about the mother?',
+            'قَالَتْ صَاحِبَةُ الطَّرِيقِ إِنَّهَا تَعْرِفُ الْبِدَايَةَ أَيْضًا.',
+            'The traveller said she knew the beginning too.',
+          ],
+          [
+            'حِينَ قَلَبْتِ كِتَابَكِ فِي الْوَاحَةِ حَفِظْتِ لِي سِرِّي. أُرِيدُ أَنْ أَحْفَظَ لِلْمَرْأَةِ سِرَّهَا. مَا الَّذِي أَقُولُهُ عِنْدَ الْبَابِ؟',
+            'When you turned your book in the Oasis you kept my secret. I want to keep the woman’s. What can I say at the door?',
+            'قَلَبَتْ صَاحِبَةُ الطَّرِيقِ وَرَقَةً عَلَى ظَهْرِهَا وَكَتَبَتْ حَرْفَهَا فِي مَكَانٍ لَا يَرَاهُ سِوَاهُمَا.',
+            'The traveller turned a sheet over and wrote her letter where only the pair could see.',
+          ],
+        ][oasis];
+        replace[1] = { ...orders['ROA-TEA-3'].rounds[1], ar, en };
+        ending.push([end, enEnd]);
+      }
+      return [i, { replace, ending: [0, 1].map((k) => ending.map((v) => v[k]).join(' ')) }];
+    })
+  ),
+  'ROA-TEA-2': {
+    0: {
+      replace: {
+        3: {
+          ...orders['ROA-TEA-2'].rounds[3],
+          ar: 'سَمِعْتُ أَنَّكِ رَسَمْتِ لِسَامٍ طَرِيقَ الْمَاءِ عَلَى قِطْعَةٍ مِنَ الْقُمَاشِ. إِذَا دَخَلَ أَبِي مِنَ الْبَابِ الْخَشَبِيِّ فَرَأَى الْمَجْلِسَ أَوَّلًا فَكَيْفَ أَدُلُّهُ عَلَى الْحَوْضِ بِغَيْرِ رَسْمٍ؟',
+          en: 'I heard you drew Sami the way to water on a cloth. How do I guide Dad to the pool without drawing if he comes through the wooden door and sees the room first?',
+        },
+      },
+      ending: [
+        'خَاطَ الصَّبِيُّ الْحَوْضَ بِخَيْطٍ أَزْرَقَ عَلَى قِطْعَةِ قُمَاشٍ وَبَعَثَ بِهَا إِلَى سَامٍ.',
+        'The boy embroidered the pool in blue thread on a scrap of cloth and sent it to Sami.',
+      ],
+    },
+    1: {
+      replace: {
+        3: {
+          ...orders['ROA-TEA-2'].rounds[3],
+          ar: 'تَرَكْتِ لِسَامٍ حَجَرَيْنِ. لَيْسَ عِنْدِي حَجَرٌ وَاحِدٌ. مَاذَا أَقُولُ لِأَبِي عَنِ الْحَوْضِ إِذَا دَخَلَ مِنَ الْبَابِ الْخَشَبِيِّ وَرَأَى الْمَجْلِسَ أَوَّلًا؟',
+          en: 'You left Sami two stones. I haven’t one. What shall I say about the pool if Dad comes through the wooden door and sees the room first?',
+        },
+      },
+      ending: [
+        'عَادَ أَبُوهُمَا بِحَجَرَيْنِ مَلْسَاوَيْنِ. وَضَعَ الصَّبِيُّ أَحَدَهُمَا خَلْفَ الْآخَرِ فِي كَفِّ أَبِيهِ.',
+        'Their father returned with two smooth stones. The boy set one behind the other in his father’s palm.',
+      ],
+    },
+  },
   'ROA-TEA-1': Object.fromEntries(
     Array.from({ length: 8 }, (_, i) => {
       const y = Math.floor((i + 1) / 3) - 1,

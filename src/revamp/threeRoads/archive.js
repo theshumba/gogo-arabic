@@ -2,6 +2,9 @@
 // keepsake. Each string records a choice index, never typed text.
 export const key = 'gogo-revamp:three-roads-v1';
 const alternatives = {
+  'ROA-TEA-4': [3, 7, 11, 15, 19, 23],
+  'ROA-TEA-3': [3, 7, 11, 15, 19, 23],
+  'ROA-TEA-2': [3, 7, 11, 15, 19, 23],
   'ROA-TEA-1': [3, 7, 11, 19, 23],
   'ROA-TRD-6': [3, 15, 18, 22],
   'ROA-TRD-5': [0, 7, 15, 23],
@@ -12,6 +15,9 @@ const alternatives = {
 };
 // Number of real alternatives in the source journal. -1 means no evidence.
 export const witnesses = {
+  'ROA-TEA-4': 2,
+  'ROA-TEA-3': 8,
+  'ROA-TEA-2': 2,
   'ROA-TEA-1': 8,
   'ROA-TRD-6': 2,
   'ROA-TRD-5': 2,
@@ -19,6 +25,9 @@ export const witnesses = {
   'ROA-TRD-3': 3,
 };
 const endings = {
+  'ROA-TEA-4': [2, 0, 1, 2],
+  'ROA-TEA-3': [1, 0, 2, 1],
+  'ROA-TEA-2': [2, 0, 1, 0],
   'ROA-TEA-1': [1, 0, 2, 1],
   'ROA-TRD-6': [1, 2, 0, 1],
   'ROA-TRD-5': [1, 0, 2, 0],

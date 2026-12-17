@@ -42,6 +42,7 @@ export function match(job, items) {
         items.length === job.target.length &&
         job.target.every((i) => items.includes(i))
       );
+    case 'relay':
     case 'order':
       return (
         Array.isArray(items) &&

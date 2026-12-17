@@ -1,12 +1,12 @@
 {
-  "stamp": "2026-12-17T06:47:36Z",
+  "stamp": "2026-12-17T06:58:10Z",
   "release": "a3e2cab1",
   "next": ["2026-12-17T08:30:00Z", "2026-12-17T10:00:00Z"],
-  "note": "Rana needs a packet for the oven. Put the right word on it, balance the pans and give her the change. At the other end of town, a basket carries two parcels over the valley.",
+  "note": "Start at either end of Dima’s table and try explaining the lesson to her brother in Arabic. Tell one Layla what the other said. Then see if Farah can teach you something before the tea goes cold.",
   "recent": "Try Brass scales in Town square’s market and Basket line in Expeditions. Once the manuscript is bound, take Three roads from the menu or look at the bread in the bakery. There are 18 Palace hearings and 18 shorter serials.",
-  "headline": "Two new ways to earn a living",
+  "headline": "Before the tea goes cold",
   "writing": [
-    ["Story scenes", 117, 117, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons and 7 chapters of Three roads."],
+    ["Story scenes", 117, 120, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons and 10 chapters of Three roads."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 234, 234, 264, "216 single evenings and 18 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
@@ -17,13 +17,13 @@
     ["Inquiries", 139, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T06:47:36Z", "a3e2cab1", "Two new ways to earn a living", "Rana needs a packet for the oven. Put the right word on it, balance the pans and give her the change. At the other end of town, a basket carries two parcels over the valley.", 45, 1618, 1618],
     ["2026-12-17T06:41:37Z", "ec646e87", "Two reasons to visit the bakery", "There is still a missing loaf to investigate. Once you bind the manuscript the bread also offers a place behind the counter. At the other three shared stops you can choose either story too.", 45, 1618, 1601],
     ["2026-12-17T06:34:11Z", "ec646e87", "Two tickets for one place", "Nura and Zayd have both bought seat twelve on the island ship. Each wants the other to take it. The ship sets off with a leather case in the seat. Fit the paper together at Sadiqa’s table and open the ticket chest.", 45, 1618, 1601],
     ["2026-12-17T06:28:10Z", "ec646e87", "A cushion beside the door", "The final bread hearing takes you into the Palace. Open the teaching road and put a cushion at the door for a child who is still deciding whether to come inside. Look at the book again. Who has turned it upside down?", 45, 1617, 1601],
     ["2026-12-17T06:27:16Z", "ec646e87", "A girl who has never seen the sea", "Rasha has written a beautiful account of the sea. Her little sister Layla knows she has never seen it. At the Palace, two retired doctors have a piece of the explanation each.", 45, 1615, 1601],
     ["2026-12-17T06:19:18Z", "ec646e87", "An hour to spare", "Razan has an hour to spare. Pass it round the night market, then go the other way and find out what happened to six circles of favours.", 45, 1613, 1601],
-    ["2026-12-17T06:11:16Z", "ec646e87", "The brass scales", "Rana brings a packet and asks what you sift before kneading. Match the Arabic label, balance the pans and count out her change. Return at dusk to see what your lane did with the money.", 45, 1612, 1601],
-    ["2026-12-17T05:59:49Z", "ec646e87", "The mark on the bread", "Take the trader’s road through Mountain Village, the farm and the quay. Rida’s earlier choices follow the bread. Even a trade made without hearing his story has its own version.", 44, 1612, 1601]
+    ["2026-12-17T06:11:16Z", "ec646e87", "The brass scales", "Rana brings a packet and asks what you sift before kneading. Match the Arabic label, balance the pans and count out her change. Return at dusk to see what your lane did with the money.", 45, 1612, 1601]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["a3e2cab1",["Mum’s road",38216,3142],["Three roads",10527,487],["Handwriting",348,0],["Cases",13024,6219],["Evenings",63267,0],["Long letters",6045,2577],["Long shelf",172296,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6823],["Patterns",15292,5177],["Inquiries",26552,4457],["Basket line",169,182],["Brass scales",876,0]],

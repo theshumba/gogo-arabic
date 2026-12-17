@@ -36,11 +36,11 @@ for (const [id, total] of Object.entries(witnesses))
       const record = s.records[id];
       const history = echoes(id, { getItem: () => null }, record);
       expect(evidenceIndex(id, history)).toBe(i);
-      if (id === 'ROA-TEA-1') expect(history.length).toBe(Number(i >= 2) + Number((i + 1) % 3 > 0));
+      if (total === 8) expect(history.length).toBe(Number(i >= 2) + Number((i + 1) % 3 > 0));
       else expect(history.length).toBe(i === -1 ? 0 : 1);
       if (i === -1) expect(page(s).order).toEqual(unpicked);
       else {
-        if (id !== 'ROA-TEA-1') expect(history[0].index).toEqual(i);
+        if (total !== 8) expect(history[0].index).toEqual(i);
         expect(page(s).order.ending).not.toEqual(unpicked.ending);
       }
       expect(record.witness).toBe(i);
