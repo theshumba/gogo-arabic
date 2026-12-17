@@ -4,12 +4,14 @@ import { canonical, hash } from '../study/text.js';
 // the writer's other marked words as can fit without touching that answer.
 // The quotations may span more than one word but never join separate bits.
 const needsMore = new Set(
-  'إلى في من على عن مع ثم أو حتى قد لن لا لم لكن بل حيث بين بعد قبل فوق تحت أن إن إذا هو هي الذي التي هذا هذه عند كان كانت كل ما دون حين كما كي إذ بأن حول أمام وراء أثناء إني إننا إنه إنها أنني ليس ليست خلف غير لما ذلك تلك بعض متى كيف يوم وقت اسم يمين يسار جانب وسط طرف آخر أول موضع رأس داخل خارج'.split(
-    ' '
-  )
+  canonical(
+    'إِلَى فِي مِنْ عَلَى عَنْ مَعَ ثُمَّ أَوْ حَتَّى قَدْ لَنْ لَا لَمْ لَكِنْ بَلْ حَيْثُ بَيْنَ بَعْدَ قَبْلَ فَوْقَ تَحْتَ أَنْ إِنَّ إِذَا هُوَ هِيَ الَّذِي الَّتِي هٰذَا هٰذِهِ عِنْدَ كَانَ كَانَتْ كُلُّ مَا دُونَ حِينَ كَمَا كَيْ إِذْ بِأَنَّ حَوْلَ أَمَامَ وَرَاءَ أَثْنَاءَ إِنِّي إِنَّنَا إِنَّهُ إِنَّهَا أَنَّنِي لَيْسَ لَيْسَتْ خَلْفَ غَيْرَ لَمَّا ذٰلِكَ تِلْكَ بَعْضُ مَتَى كَيْفَ يَوْمُ وَقْتُ اسْمُ يَمِينُ يَسَارُ جَانِبُ وَسَطُ طَرَفُ آخِرُ أَوَّلُ مَوْضِعُ رَأْسُ دَاخِلَ خَارِجَ',
+    false
+  ).split(' ')
 );
 const lengthOf = (s) => s.replaceAll(' ', '').length;
 const joiner = /^(?:وَ|فَ)/u;
+const article = /^ال/u;
 const openEnded = (s) => needsMore.has(s) || (/^[وف]/u.test(s) && needsMore.has(s.slice(1)));
 
 export function excerpts(ar, [answer, left, right]) {
@@ -39,8 +41,8 @@ export function excerpts(ar, [answer, left, right]) {
     if (width > 1 && joiner.test(last[0])) score -= 11;
     if (
       width > 1 &&
-      !words[i + width - 1].startsWith('ال') &&
-      words[i + width]?.startsWith('ال') &&
+      !article.test(words[i + width - 1]) &&
+      article.test(words[i + width] || '') &&
       /[ُِ]$/u.test(last[0])
     )
       score -= 6;
