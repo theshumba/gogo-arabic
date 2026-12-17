@@ -276,6 +276,17 @@ export function Scene({ p, dispatch, help, change, review, swap, exchange, probl
   const flip = (id === 'STO-OAS-1' && (at === 1 || at === 2)) || (id === 'MAS-OAS' && at === 4);
   const spots = targets(id, at, sceneState(story, route, at, p.stage, swap), action);
   const taskHint = {
+    'STO-PAL-1': pending
+      ? 'The new sheet lies in the middle. Husam stands on your left.'
+      : 'Husam is beside the left edge of the mat.',
+    'STO-PAL-2': 'The signboards above the desk show stones, a mender’s bench and the pass.',
+    'STO-PAL-3': 'Your right is the door copy. Husayn’s is on your left.',
+    'STO-PAL-4': pending
+      ? at === 2
+        ? 'Count the three rims from left to right or touch them in any order.'
+        : 'Use the bright fruit, the cup beside the basket and the pale mark above the arch.'
+      : 'Tap the dark opening under the mark or choose a reply below.',
+    'STO-PAL-5': 'Afaf is on your left. Sadiqa is on your right.',
     'STO-MKT-1': 'Mazhar is on the left. Rida stands below you. Munawar is to your right.',
     'STO-MKT-2': 'Bashir keeps the red stall. The green one belongs to Harun.',
     'STO-MKT-3': 'Left to right · Salma, Idris, Huda.',
@@ -329,7 +340,7 @@ export function Scene({ p, dispatch, help, change, review, swap, exchange, probl
       ) : (
         <>
           <Caption
-            key={pending && action.instead ? 'intro' : 'message'}
+            key={pending && action.instead ? 'intro-' + p.stage : 'message'}
             story={story}
             pair={pending && action.instead && !review ? action.instead : turn.text}
             help={help}

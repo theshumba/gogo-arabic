@@ -11,7 +11,8 @@ import { paint as farm } from './art/farm.js';
 import { paint as camp } from './art/camp.js';
 import { paint as mountain } from './art/mountain.js';
 import { paint as coast } from './art/coast.js';
-const render = [oasis, library, market, farm, camp, mountain, coast];
+import { paint as palace } from './art/palace.js';
+const render = [oasis, library, market, farm, camp, mountain, coast, palace];
 function getKit() {
   try {
     const p = readCharacter();

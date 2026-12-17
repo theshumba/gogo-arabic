@@ -123,3 +123,19 @@ The ropes, patchwork and tides belong to story models. Nobody needs to predict r
 | MAS-CST | Coastal scholar room | Reassemble the rug for Maryam and give an account of the road with Layla as its subject. |
 
 At least 1,937 draft Arabic words in captions, 358 on paper, 76 replies and 43 words to write. Written scenes, no hours claimed.
+
+## Palace
+
+| Story | Where to find it | What changes |
+| --- | --- | --- |
+| STO-PAL-1 | Palace gate | Rebuild a four-word request. Husam remembers his share at the canal and nods for each part. Received and granted stay separate. |
+| STO-PAL-2 | Chancery | Match three namesakes to their work, send questions while the letter stays sealed, find the fold and complete the address. |
+| STO-PAL-3 | Gallery | Trace the two case marks. Give out towels and try the same story in the passive. The children’s story uses a woman baker so the verb agrees with either subject. |
+| STO-PAL-4 | Gardens | Count the three rims and choose whether to ask, follow, leave the matter alone or speak to Zuhair. Trace the mark on the stone. Only two buckets came from the channel. |
+| STO-PAL-5 | Council | Give each idea back to its speaker, try the seating plans and record an actual disagreement. Let Layla choose where to sit. |
+| STO-PAL-6 | Audience | Fill eight places on the table, correct a real overclaim from the roof if present, protect a confidence and finish Hilal’s story. A fuller telling of the same subject already in the Palace road. |
+| MAS-PAL | Manuscript hall | Take the empty basket down to Faris. Find your place after the interruption. He remembers whether you led with Mum or the basket and who you asked to finish. He reads your own first morning back at the window. |
+
+The first delivery in the opening game takes precedence over a later telling at the Oasis. On an older save with no record of that delivery, Faris can follow the earlier District story or accept a new answer. Practice keeps the first telling intact. This story page and its seal leave the real Palace trial, knot and binding to the main journey.
+
+At least 2,053 draft Arabic words in captions, 358 on paper, 76 replies and 51 words to write. All new language is for review. These are written scenes with no added recordings or time claims.

@@ -138,6 +138,12 @@ for (const s of stories) {
   write += wrote;
   replies += turns;
 }
+const { accounts } = await import('../../../src/revamp/episodes/reports.js');
+assert.equal(accounts.length, 8);
+for (const [id, n, options, fallback] of accounts) {
+  assert.equal(options.length, Number(choices[id][n]));
+  for (const pair of [...options, fallback]) texts.push({ id, text: pair[0] });
+}
 const all = [...new Map(texts.map((e) => [e.text, e])).values()];
 assert.deepEqual(checkMechanical(all), []);
 for (const [field, list] of Object.entries(checkHarakat(all))) assert.deepEqual(list, [], field);

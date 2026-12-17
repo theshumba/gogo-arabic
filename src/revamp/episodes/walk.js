@@ -4,6 +4,7 @@ import { key, blank, empty, ready, done, ids, isEpisodes } from './archive.js';
 import { site } from './locations.js';
 import { taskFor, placeItem, interpret } from './actions.js';
 import { shoreView } from './coast.js';
+import { palaceView } from './palace.js';
 import { fireside } from './camp.js';
 import { turnFor } from './text.js';
 import { books } from './stories/index.js';
@@ -48,7 +49,7 @@ export function write(s, storage) {
     return false;
   }
 }
-export function page(s, review = null, journey = null, practice = false) {
+export function page(s, review = null, journey = null, practice = false, facts = {}) {
   const id = s.active,
     story = books[id],
     record = s.records[id] ?? blank(),
@@ -71,11 +72,12 @@ export function page(s, review = null, journey = null, practice = false) {
     return interpret(id, at, route, stage, i, a);
   });
   const p = { id, story, at, turn, stage, route, action, answers };
+  if (id.includes('-PAL')) return palaceView(s, p, facts, practice);
   return id.includes('-CST') ? shoreView(s, at, p, journey, practice) : p;
 }
 export function step(s, op, value, o, journey = null, practice = false) {
   if (op === 'go') return available(o, s, value) ? { ...s, active: value } : s;
-  const { id, turn, stage, route, action, answers } = page(s, null, journey, practice);
+  const { id, turn, stage, route, action, answers } = page(s, null, journey, practice, o?.facts);
   if (!turn) return s;
   const record = (r) => ({ ...s, records: { ...s.records, [id]: r } });
   if (op === 'item') {

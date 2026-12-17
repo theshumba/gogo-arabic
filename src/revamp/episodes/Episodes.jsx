@@ -149,7 +149,7 @@ function Room({ opening: o, entry, onSection, onClose }) {
   const shell = useRef(null),
     paper = useRef(null);
   const [journey] = useState(() => loadJournal());
-  const p = page(s, review, journey, second),
+  const p = page(s, review, journey, second, o?.facts),
     { id, story, route, at } = p;
 
   const history = [firstJourney(s, journey), ...memories(s, o)].filter(Boolean);

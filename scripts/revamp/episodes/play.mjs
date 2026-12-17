@@ -26,6 +26,16 @@ const picks = (process.env.GOGO_DISTRICT_PICKS || '')
   .filter(Boolean)
   .map((e) => e.split('.'));
 const chapter = Number(process.env.GOGO_STORY ?? 0);
+const loaf =
+  chapter === 7 ? (second ? (middle ? 'loafShared' : 'loafLayla') : 'loafHome') : 'loafLayla';
+const facts = {
+  errand: true,
+  bread: true,
+  delivered: true,
+  boundManuscript: true,
+  [loaf]: true,
+  ...(second || chapter !== 7 ? { cup: true } : {}),
+};
 const idsHere = ids.slice(chapter * 7, (chapter + 1) * 7);
 const url = new URL(process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153');
 assert(['127.0.0.1', 'localhost'].includes(url.hostname));
@@ -110,6 +120,16 @@ try {
       timeout: 105000,
     });
     await p.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 65000 });
+    // Select the bread route before the trial fixture completes the delivery.
+    if (!ready && chapter === 7) {
+      const chosen = await p.evaluate(async (route) => {
+        const { setOpeningFact } = await import('/src/store/slices/openingSlice.js');
+        const { store } = window.__gogoRevamp;
+        for (const fact of ['errand', 'bread', route]) store.dispatch(setOpeningFact(fact));
+        return !!store.getState().opening.facts[route];
+      }, loaf);
+      assert(chosen, loaf);
+    }
     if (!ready && !delivery) {
       assert.deepEqual(
         await passTrials(p, [
@@ -123,14 +143,13 @@ try {
       ready = true;
     }
     await p.evaluate(
-      async ({ key, seed }) => {
+      async ({ key, seed, facts }) => {
         const { setOpeningFact } = await import('/src/store/slices/openingSlice.js');
         const store = window.__gogoRevamp.store;
-        for (const fact of ['errand', 'bread', 'loafLayla', 'delivered', 'boundManuscript', 'cup'])
-          store.dispatch(setOpeningFact(fact));
+        for (const fact of Object.keys(facts)) store.dispatch(setOpeningFact(fact));
         if (seed) localStorage.setItem(key, JSON.stringify(seed));
       },
-      { key, seed }
+      { key, seed, facts }
     );
     await p.locator('.menu-btn:visible,.ep-panel:visible').first().waitFor({ timeout: 45000 });
     if (!(await p.locator('.ep-panel').count())) {
@@ -151,6 +170,25 @@ try {
     await p.setViewportSize(desktop);
     if (first) {
       const r = { ...empty(), active: id };
+      if (second && chapter === 7) {
+        for (const [past, turn, a] of [
+          ['STO-OAS-2', 10, 1],
+          ['STO-MKT-3', 10, 1],
+          ['STO-LIB-5', 8, 1],
+          ['STO-LIB-6', 8, 2],
+          ['STO-FRM-2', 10, 1],
+          ['STO-MTN-6', 7, 2],
+          ['STO-MTN-5', 11, 1],
+          ['STO-CST-5', 9, 1],
+          ['MAS-CST', 4, 2],
+          ['STO-CST-6', 3, 2],
+        ]) {
+          const route = Array.from(choices[past], (_, j) => (j === turn ? String(a) : '0')).join(
+            ''
+          );
+          r.records[past] = { route, stage: 0 };
+        }
+      }
       if (second && chapter === 6) {
         for (const [past, turn, a] of [
           ['STO-OAS-5', 4, 2],
@@ -215,13 +253,22 @@ try {
     while (!done(await save(), id)) {
       assert(++steps < 60);
       const s = await save();
-      const view = page(s);
+      const view = page(s, null, null, false, facts);
       const { story, at, turn, action, answers, stage, route } = view;
       await pick('at', at).waitFor();
       await p.setViewportSize([desktop, phone, small, desktop, phone, phone, desktop][at % 7]);
       const pending = action && !action.ready;
       const spots = targets(id, at, sceneState(story, route, at, stage), action);
       const intro = first && at === 0;
+      if (id === 'STO-PAL-3' && at === 7) await shot(id + '-work-copies');
+      if (id === 'STO-PAL-4' && at === 8) await shot(id + '-work-oven');
+      if (id === 'STO-PAL-6' && at === 12) await shot(id + '-work-all');
+      if (id === 'MAS-PAL' && at === 13) await shot(id + '-work-window');
+      if (id === 'MAS-PAL' && at === 15) {
+        assert.equal(route[9], String(['loafHome', 'loafShared', 'loafLayla'].indexOf(loaf)));
+        assert.equal(route[8], facts.cup ? '1' : '0');
+        await shot(id + '-work-faris');
+      }
       if (id === 'STO-CST-1' && at === 0)
         assert.equal(
           await p.locator('.ep-art canvas').getAttribute('data-guest'),
@@ -260,6 +307,10 @@ try {
         await tap(spots[correct] && !second ? 'spot' : 'item', correct);
         if (
           (action.mask && (stage === 3 || (stage === 1 && id === 'STO-MKT-4'))) ||
+          (id === 'STO-PAL-4' && at === 2 && stage === 1) ||
+          (id === 'STO-PAL-5' && at === 9 && stage === 1) ||
+          (id === 'STO-PAL-6' && at === 5 && stage === 0) ||
+          (id === 'MAS-PAL' && at === 11 && stage === 1) ||
           (id === 'STO-CST-2' && at === 8 && stage === 1) ||
           (id === 'STO-CST-5' && at === 8 && stage === 1) ||
           (id === 'MAS-CST' && at === 12 && stage === 0) ||

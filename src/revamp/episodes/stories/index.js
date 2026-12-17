@@ -47,6 +47,13 @@ import { names } from './names.js';
 import { checked } from './checked.js';
 import { voyage } from './voyage.js';
 import { two } from './two.js';
+import { receipt } from './receipt.js';
+import { nabil } from './nabil.js';
+import { fell } from './fell.js';
+import { lemon } from './lemon.js';
+import { circle } from './circle.js';
+import { audience } from './audience.js';
+import { morning } from './morning.js';
 export const stories = [
   basket,
   dates,
@@ -97,5 +104,12 @@ export const stories = [
   checked,
   voyage,
   two,
+  receipt,
+  nabil,
+  fell,
+  lemon,
+  circle,
+  audience,
+  morning,
 ];
 export const books = Object.fromEntries(stories.map((s) => [s.id, s]));

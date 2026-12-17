@@ -374,6 +374,63 @@ export function memories(s, o) {
           ? 'You last saw Layla practise a letter where the sea would come and take it away.'
           : '',
       ].filter(Boolean);
+    case 'STO-PAL-1':
+      return [
+        route('STO-FRM-2')[10] === '1'
+          ? 'You left the board unchanged at the canal. Husam has brought a line to add.'
+          : '',
+        route('STO-FRM-2')[10] === '0'
+          ? 'You asked for a little from each share. Husam wants it confirmed for another year.'
+          : '',
+        route('STO-MTN-6')[7] ? 'Husam of the trees. There was another Husam on the mountain.' : '',
+      ].filter(Boolean);
+    case 'STO-PAL-2':
+      return [
+        route('STO-MKT-3')[10] ? 'Nabil’s three repairs left their mark on the makers’ court.' : '',
+        route('STO-MTN-5')[11]
+          ? 'A cup was waiting on a hook behind a curtain. Remember who knocked?'
+          : '',
+      ].filter(Boolean);
+    case 'STO-PAL-3':
+      return [
+        route('STO-LIB-6')[8]
+          ? 'Remember the flood report and the soap. The scholar has heard both.'
+          : '',
+        route('STO-CST-2')[5]
+          ? 'At the boatyard you learnt to describe a broken plank without having to name a culprit.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-PAL-4':
+      return [
+        route('STO-OAS-2')[11]
+          ? 'At the storehouse you counted once and went back for the basket nobody counted.'
+          : '',
+        route('STO-CST-5')[12] ? 'A cup knocks against the inside of your basket.' : '',
+      ].filter(Boolean);
+    case 'STO-PAL-5':
+      return [
+        route('STO-LIB-3')[8] === '1'
+          ? 'You spoke about a borrower in front of the other readers. Somebody at the door remembers.'
+          : '',
+        route('STO-PAL-2')[11]
+          ? 'The man who mended the curtain has been asked to mend a cushion.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-PAL-6':
+      return [
+        route('STO-LIB-5')[8] === '1'
+          ? 'Ghassan has the register you signed for the whole night.'
+          : '',
+        route('MAS-CST')[4] === '2' ? 'There were things you kept between you and Layla.' : '',
+        route('STO-PAL-5')[10] ? 'A cushion by the door has come up to the audience hall.' : '',
+      ].filter(Boolean);
+    case 'MAS-PAL':
+      return [
+        route('STO-PAL-6')[12] === '1' ? 'You promised Hilal a place at the door.' : '',
+        route('STO-PAL-4')[8]
+          ? 'An ear of wheat in the stone. You could follow its shape with your eyes shut.'
+          : '',
+      ].filter(Boolean);
     default:
       return [];
   }

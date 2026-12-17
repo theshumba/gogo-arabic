@@ -176,6 +176,48 @@ const road = {
     'You started with the written notice.',
     'You went first. Layla kept interrupting.',
   ],
+  'STO-PAL-1': [
+    'PAL-2',
+    'Nuri read each line back to Husam.',
+    'Husam moved your finger to the last channel.',
+    'Lina read the request in one breath.',
+  ],
+  'STO-PAL-2': [
+    'PAL-5',
+    'You wrote back asking for one more detail.',
+    'You sent a copy to all three.',
+    'Raif filed it in the Nabil drawer.',
+  ],
+  'STO-PAL-3': [
+    'CST-5',
+    'You wrote what happened without naming a culprit.',
+    'You left the account to Yasir.',
+    'Marwan gave his account of the boat.',
+  ],
+  'STO-PAL-4': [
+    'PAL-4',
+    'You waited by the hedge for a visitor with a bowl.',
+    'You asked Zuhair where the smoke went.',
+    'Zuhair discovered a good place to sit.',
+  ],
+  'STO-PAL-5': [
+    'PAL-1',
+    'You offered the next session to beginners.',
+    'You paired a reader with a listener.',
+    'Leen saved you a cushion.',
+  ],
+  'STO-PAL-6': [
+    'PAL-3',
+    'An ear of wheat was your mark in the clay.',
+    'You made a loop with a thread.',
+    'Zakiyya left a blank corner.',
+  ],
+  'MAS-PAL': [
+    'PAL-3',
+    'Your ear of wheat turns the other way when printed.',
+    'A loop of thread was enough for Layla.',
+    'A small corner of clay is waiting for a mark.',
+  ],
 };
 export function original(s, j) {
   const info = road[s.active];
@@ -985,6 +1027,273 @@ export const letters = [
       [
         'قَالَ مَظْهَرٌ إِنَّهُ سَمِعَ الصَّبَاحَ مَرَّةً وَاحِدَةً. كَانَ يَسْتَمِعُ إِلَيْكِ جَيِّدًا.',
         'Mazhar said he heard morning only once. He was listening very carefully to you.',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-1',
+    1,
+    'STO-FRM-2',
+    10,
+    'Husam · inside the fold',
+    [
+      [
+        'قُلْتِ قَلِيلًا مِنْ كُلِّ نَصِيبٍ. اِحْفَظِي لِي هَذِهِ الْكَلِمَةَ لِلسَّنَةِ الْقَادِمَةِ.',
+        'You said a little from each share. Keep that word safe for me next year.',
+      ],
+      [
+        'لَمْ نُغَيِّرِ اللَّوْحَ. تَرَكْتُ مَكَانًا لِلْأَشْجَارِ فِي أَسْفَلِ الْوَرَقَةِ.',
+        'We left the board as it was. I left room for the trees at the foot of this paper.',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-1',
+    8,
+    'STO-MTN-6',
+    7,
+    'A second Husam · different hands',
+    [
+      [
+        'ذَكَرْتُ مَا فَهِمْتُهُ قَبْلَ أَنْ أَسِيرَ. سَلِيهَا مَاذَا كَتَبَتْ قَبْلَ أَنْ تَخْرُجَ.',
+        'I said what I’d understood before setting off. Ask what she wrote before you leave.',
+      ],
+      [
+        'أَوْمَأْتُ وَحْدِي فَوَصَلْتُ مُتَأَخِّرًا. اُنْظُرْ مَا وَرَاءَ الْخَتْمِ.',
+        'All I did was nod. I arrived late. Look past the stamp.',
+      ],
+      [
+        'أَشَرْتُ إِلَى الطَّرِيقِ عَلَى النَّمُوذَجِ. أَشِرْ إِلَى شَجَرَتِكَ.',
+        'I pointed to the road on the model. Point to your tree.',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-2',
+    3,
+    'STO-MKT-3',
+    10,
+    'The repair desk · something to hold',
+    [
+      [
+        'كَانَ الْمِسْمَارُ مِنْ طِينٍ وَمَعَ ذَلِكَ أَخَذْتِهِ. إِنَّ لِلصُّنَّاعِ ذَاكِرَةً.',
+        'You took the nail even though it was clay. Makers remember.',
+      ],
+      [
+        'كُنَّا نَرَى الْمِسْمَارَ عَلَى الرَّفِّ. تَرَكْتِهِ هُنَاكَ.',
+        'We could see the nail on the shelf. You left it there.',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-2',
+    11,
+    'STO-MTN-5',
+    11,
+    'Layla · at the shelter',
+    [
+      [
+        'قُلْتِ إِنَّكِ تَعْرِفِينَنِي إِذَا طَرَقْتُ. أَتَعْرِفِينَ مَنْ أَصْلَحَ السِّتَارَةَ؟',
+        'You said you’d know me at the door. Do you know who mended the curtain?',
+      ],
+      [
+        'حَفِظْتُ الْحِكَايَةَ لَكِ وَهَا هِيَ تَحْتَ قِطْعَةِ قُمَاشٍ.',
+        'I kept the story for you. Here it is under a piece of cloth.',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-3',
+    1,
+    'STO-LIB-6',
+    8,
+    'The Library · which was it?',
+    [
+      [
+        'كُنْتِ فِي الْبَسَاتِينِ. مَنْ حَدَّثَكِ بِمَا وَقَعَ فِي السُّوقِ؟',
+        'You were in the groves. Who told you what happened at market?',
+      ],
+      [
+        'نَقَلْتِ إِلَيْنَا حَدِيثَ صَاحِبَةِ الصَّابُونِ. هَلْ سَمِعْتِ حَدِيثَ الْخَبَّازَةِ؟',
+        'You brought us the soap seller’s report. Did you hear the baker’s?',
+      ],
+      [
+        'فِي السِّجِلِّ تَصْحِيحٌ بِخَطِّكِ. قُلْتِ إِنَّكِ رَأَيْتِ السَّيْلَ ثُمَّ سَحَبْتِ كَلَامَكِ.',
+        'The record has a correction in your hand. You said you saw the flood and took it back.',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-4',
+    2,
+    'STO-OAS-2',
+    10,
+    'Salim · from the storehouse',
+    [
+      [
+        'رَبَطْتُ السَّلَّةَ بِالْخَيْطِ كَمَا اِتَّفَقْنَا. عُدِّي مَا تَرَيْنَ مَرَّتَيْنِ.',
+        'I tied the basket with the thread as agreed. Count what you see twice.',
+      ],
+      [
+        'عَلَّقْتُ الْكِيسَ بِالْخَيْطِ قُرْبَ الْقَلَمِ. هَلْ فَاتَنَا شَيْءٌ آخَرُ؟',
+        'I hung the bag near the pen with the thread. Did we miss something else?',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-4',
+    9,
+    'STO-CST-5',
+    9,
+    'Hani · the folded cloth',
+    [
+      [
+        'سَأَلْتِ عَنِ الْقُمَاشِ. اُنْظُرِي تَحْتَهُ مَرَّةً أُخْرَى.',
+        'You asked about the cloth. Look under it again.',
+      ],
+      [
+        'قُلْتِ إِنَّ أُمَّكِ تَصْنَعُ مِثْلَ ذَلِكَ. أَرِيهَا الْكُوبَ.',
+        'You said Mum does that too. Show her the cup.',
+      ],
+      [
+        'أَخَذْتِ الْكُوبَ. هَلْ بَقِيَ الْقُمَاشُ فِي مَكَانِهِ؟',
+        'You took the cup. Did the cloth stay in place?',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-5',
+    0,
+    'STO-PAL-2',
+    5,
+    'Raif · on the chair',
+    [
+      [
+        'وَصَلَ جَوَابٌ آخَرُ لِمَنْ سَأَلَ عَنْ نَبِيلٍ.',
+        'Another reply for whoever asked about Nabil.',
+      ],
+      [
+        'وَعَدَنِي الثَّلَاثَةُ بِالْحُضُورِ. أَيْنَ أَجِدُ لَهُمْ ثَلَاثَ وَسَائِدَ؟',
+        'All three promised to come. Where do I find three cushions for them?',
+      ],
+      [
+        'أَصَبْتِ فِي اخْتِيَارِكِ. هَلْ تَعْرِفِينَ مَنْ يَرْقَعُ وِسَادَتِي؟',
+        'You chose well. Do you know who’ll mend my cushion?',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-5',
+    7,
+    'MAS-CST',
+    4,
+    'Layla · lower your voice',
+    [
+      [
+        'دَعَوْتِ مَرْيَمَ لِتَسْأَلَنِي. هَلْ تَدْعِينَ عَبِيرَ أَنْ تَسْأَلَنِي الْيَوْمَ؟',
+        'You asked Maryam to ask me. Will you give Abeer the same idea?',
+      ],
+      [
+        'يَوْمَئِذٍ لَمْ أُرِدْ أَنْ أُوَقِّعَ. وَالْيَوْمَ لِي رَأْيٌ آخَرُ.',
+        'That day I didn’t want to sign. Today I’ve a different idea.',
+      ],
+      [
+        'مَا قُلْتُهُ لَكِ بَقِيَ بَيْنَنَا. شُكْرًا لَكِ.',
+        'What I said stayed between us. Thank you.',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-6',
+    3,
+    'STO-LIB-5',
+    8,
+    'Ghassan · below the heading',
+    [
+      [
+        'اِقْتَصَرْتِ عَلَى مَا رَأَيْتِهِ. هَلْ نَقْرَأُ مَا كَتَبْتِ؟',
+        'You limited your entry to what you saw. Shall we read it?',
+      ],
+      [
+        'وَقَّعْتِ عَنِ اللَّيْلَةِ كُلِّهَا. وَالْخَانَةُ الْخَالِيَةُ بَعْدُ خَالِيَةٌ.',
+        'You signed for the whole night. The blank space is still blank.',
+      ],
+      [
+        'ذَكَرْتِ لَنَا السَّاعَةَ الَّتِي نِمْتِ فِيهَا. مَا زِلْتُ أَحْفَظُ كَلَامَكِ.',
+        'You mentioned the hour when you slept. I remember your words.',
+      ],
+    ],
+  ],
+  [
+    'STO-PAL-6',
+    7,
+    'STO-PAL-5',
+    10,
+    'Abeer · on the way in',
+    [
+      [
+        'جَلَسَتْ عَلَيْهَا الْيَوْمَ قَارِئَةٌ تُرِيدُ أَنْ تَسْتَمِعَ فَقَطْ.',
+        'Today a reader sat on it. She just wanted to listen.',
+      ],
+      ['وِسَادَتُكِ عِنْدَ الْبَابِ فِي اِنْتِظَارِكِ.', 'Your cushion waits for you by the door.'],
+    ],
+  ],
+  [
+    'STO-PAL-6',
+    10,
+    'STO-CST-6',
+    3,
+    'Zaki · from the quay',
+    [
+      [
+        'حَفِظْتِ سِرِّي. الْقَارِبُ مَا زَالَ فِي مَكَانِهِ.',
+        'You kept my secret. The boat is where you left it.',
+      ],
+      [
+        'طَلَبْتِ لِي وَقْتًا. مَا أَسْرَعَ مَا مَضَى!',
+        'You asked for time for me. How quickly it went!',
+      ],
+      [
+        'سَأَلْتِ عَنِ الرِّحْلَاتِ السَّبْعِ. مَا رَأْيُكِ فِي رِحْلَتِي الْأَخِيرَةِ؟',
+        'You asked about seven journeys. What do you think of my latest?',
+      ],
+      [
+        'سَأَلْتِ عَنِ الْخَوْفِ. تَعَالَيْ لِتَرَيْنِي فِي الْقَارِبِ.',
+        'You asked about fear. Come and see me in the little boat.',
+      ],
+    ],
+  ],
+  [
+    'MAS-PAL',
+    1,
+    'STO-PAL-6',
+    12,
+    'Hilal · somewhere under the window',
+    [
+      [
+        'قَرَأْتُ نُسْخَتِي حَتَّى آخِرِ سَطْرٍ. مَاذَا بَعْدَ ذَلِكَ؟',
+        'I read my copy to the last line. What happens after that?',
+      ],
+      [
+        'أَنَا عِنْدَ الْبَابِ كَمَا اِتَّفَقْنَا. هَاتِي بَقِيَّةَ الْحِكَايَةِ.',
+        'I’m at the door as agreed. Let me have the rest.',
+      ],
+    ],
+  ],
+  [
+    'MAS-PAL',
+    16,
+    'STO-PAL-4',
+    9,
+    'Hazim · in a corner',
+    [
+      [
+        'قُلْتِ إِنَّكِ تَنْتَظِرِينَ كَلَامَهَا. شَجَرَةُ اللَّيْمُونِ تَنْتَظِرُ أَيْضًا.',
+        'You said you’d wait for her to speak. The lemon tree is waiting too.',
+      ],
+      [
+        'سَأَلْتِ نَفْسَكِ مَا تَحْمِلِينَ. هَلْ وَجَدْتِ الْجَوَابَ؟',
+        'You asked yourself what to bring. Have you found the answer?',
       ],
     ],
   ],

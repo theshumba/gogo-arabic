@@ -132,6 +132,44 @@ const worlds = [
       ['coastal-scholar-room', 'door', 'Tell it for her', 'Tell Layla’s side with Maryam'],
     ],
   ],
+  [
+    'PAL',
+    'Palace',
+    [
+      [
+        'palace-gate',
+        'the petition register',
+        'The man with the trees',
+        'Stand beside Husam of the trees',
+      ],
+      ['chancery-court', 'the address desk', 'Which Nabil?', 'Look for the name under the fold'],
+      [
+        'gallery-court',
+        'the comparison room',
+        'Who fell in?',
+        'Read both accounts of the fountain',
+      ],
+      [
+        'palace-gardens',
+        'the west channel',
+        'Two buckets and a third',
+        'Follow the wet prints behind the hedge',
+      ],
+      [
+        'consultation-court',
+        'the small council room',
+        'One circle or two',
+        'Hear both reading circles',
+      ],
+      [
+        'audience-court',
+        'the palace',
+        'Nothing you did not do',
+        'Tell Rafid about the stops you made',
+      ],
+      ['manuscript-hall', 'door', 'How did it begin?', 'Take an empty basket to Faris'],
+    ],
+  ],
 ];
 export const locations = worlds.flatMap(([code, world, rows], chapter) =>
   rows.map(([place, object, title, label], i) => ({

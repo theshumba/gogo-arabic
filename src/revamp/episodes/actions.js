@@ -29,7 +29,9 @@ import * as farm from './farm.js';
 import * as camp from './camp.js';
 import * as mountain from './mountain.js';
 import * as coast from './coast.js';
+import * as palace from './palace.js';
 export function taskFor(id, n, route, stage) {
+  if (id.includes('-PAL')) return palace.taskFor(id, n, route, stage);
   if (id.includes('-CST')) return coast.taskFor(id, n, route, stage);
   if (id.includes('-MTN')) return mountain.taskFor(id, n, route, stage);
   if (id.includes('-CMP')) return camp.taskFor(id, n, route, stage);
@@ -143,6 +145,7 @@ export function placeItem(task, stage, i) {
 export function sceneState(story, route, at, stage, swapped = false) {
   const { id, i } = story;
   const s = { id, i, at };
+  if (id.includes('-PAL')) return palace.scene(s, route, stage);
   if (id.includes('-CST')) return coast.scene(s, route, stage);
   if (id.includes('-MTN')) return mountain.scene(s, route, stage);
   if (id.includes('-CMP')) return camp.scene(s, route, stage);
@@ -179,6 +182,7 @@ export function sceneState(story, route, at, stage, swapped = false) {
 const rect = (x, y, w = 52, h = 48) => [x - w / 2, y - h / 2, w, h];
 const trays = (x, dx, y) => [rect(x, y, 70, 49), rect(x + dx, y, 70, 49)];
 export function targets(id, at, s, task) {
+  if (id.includes('-PAL')) return palace.targets(s, task, rect);
   if (id.includes('-CST')) return coast.targets(s, task, rect);
   if (id.includes('-MTN')) return mountain.targets(s, task, rect);
   if (id.includes('-CMP')) return camp.targets(s, task, rect);
@@ -206,6 +210,7 @@ export function targets(id, at, s, task) {
   return [];
 }
 export function interpret(id, n, route, stage, index, answer) {
+  if (id.includes('-PAL')) return palace.interpret(id, n, route, index, answer);
   if (id.includes('-CST')) return coast.interpret(id, n, route, index, answer);
   if (id.includes('-MTN')) return mountain.interpret(id, n, route, index, answer);
   if (id.includes('-CMP')) return camp.interpret(id, n, route, index, answer);

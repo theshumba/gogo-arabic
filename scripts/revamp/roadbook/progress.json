@@ -1,12 +1,12 @@
 {
-  "stamp": "2026-12-17T18:22:15Z",
+  "stamp": "2026-12-17T18:29:29Z",
   "release": "766ce7fc",
   "next": ["2026-12-17T18:30:00Z", "2026-12-17T19:15:00Z"],
-  "note": "A woman can call a whole family to supper with three words. In the Palace reading circle, take turns reading nine years of tiny letters from one envelope.",
+  "note": "All 56 district stories are now here. In the Palace, compare two children’s accounts, reply to a letter with three possible meanings and ask Faris what he remembers about your trip for bread.",
   "recent": "Open The borrowed ladder in The reading room, choose a note and tap Read in steps. In District stories try Farmland’s shuttered garden or tell an old story at the Camp fire. There are four new serials at Camp and two more long readings.",
-  "headline": "The place to change voices",
+  "headline": "Faris remembers your first morning",
   "writing": [
-    ["Story scenes", 162, 176, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 49 district scenes. Sentences also has a district retelling and counts once."],
+    ["Story scenes", 162, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 246, 251, 264, "216 single evenings and 35 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
@@ -17,13 +17,13 @@
     ["Inquiries", 139, 143, 192, "120 language patterns, 22 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T18:22:15Z", "766ce7fc", "The place to change voices", "A woman can call a whole family to supper with three words. In the Palace reading circle, take turns reading nine years of tiny letters from one envelope.", 52, 1710, 1683],
     ["2026-12-17T18:17:31Z", "766ce7fc", "Twenty-six drafts are packed for the crossing", "The ferry carries seven district stories each for Mountain and Coast, five more serials, three new shelf readings and four Palace hearings. Parcel rounds and Witness book will open beside each other at the long table.", 52, 1709, 1683],
     ["2026-12-17T18:17:06Z", "766ce7fc", "Anwar listens and Imad remembers", "An apprentice listens for what each visitor wants or declines. On the bridge, keep track of who made each promise. Twenty-three pairs of neighbours lead back to the very first promise.", 52, 1709, 1683],
     ["2026-12-17T18:12:27Z", "766ce7fc", "The ferry has a departure board", "Look under the countdown to see what is waiting here. There are fourteen new district stories, three more serials, three new shelf readings and four more Palace hearings. The separate reading paths are ready for both the first morning and the eighth world.", 52, 1707, 1683],
     ["2026-12-17T18:08:38Z", "766ce7fc", "The seat by the wall", "A child knows her grandfather by the red thread on a stool in an empty room. Work out what was agreed to, cover a private exercise and give a new drawing the number of days its makers promised.", 52, 1707, 1683],
     ["2026-12-17T18:04:55Z", "766ce7fc", "The window for the sea", "Letters to a healer is on the long shelf. Pin Dawud’s questions as you go. Each new letter reveals something his sister must have said about sending a window to the sea.", 52, 1706, 1683],
-    ["2026-12-17T18:00:21Z", "766ce7fc", "The second knock and the first crossing", "Two Palace hearings are ready here. Recover the part of a warning that Nabil missed. Then look at the clock on the quay, work out why the ferry left on time and decide what the village should do tomorrow.", 52, 1705, 1683],
-    ["2026-12-17T17:59:13Z", "766ce7fc", "Five stories for the same jar", "Seven Coast stories have landed. Husam’s nod changes the arrival. Four patches mend a real sail. A jar at the quay can have five different histories, depending on what happened at the stall.", 52, 1703, 1683]
+    ["2026-12-17T18:00:21Z", "766ce7fc", "The second knock and the first crossing", "Two Palace hearings are ready here. Recover the part of a warning that Nabil missed. Then look at the clock on the quay, work out why the ferry left on time and decide what the village should do tomorrow.", 52, 1705, 1683]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "boat": {"base":"766ce7fc","stage":1,"counts":[176,160,251,180,103,256,248,192,143],"features":["Give early and advanced learners separate paths through every world"]},
@@ -36,7 +36,7 @@
       "P Reach all eight worlds and their 56 trials",
       "P Bind eight illustrated pages and take the book home",
       "P Follow 50 promises across the journey",
-      "W Give all 182 story subjects their full scenes",
+      "B Give all 182 story subjects their full scenes",
       "W Carry the endings through later roads and home visits"
     ]],
     ["Learning Arabic", [
