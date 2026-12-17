@@ -4178,4 +4178,8 @@ At Safiya’s tent, stay for The evening before the caravan and ask about the pa
 
 Dates on the doorstep has 24 short nights, 216 replies, four recaps and 24 notes to sort by evidence. Safiya waits until the last night to tell her part of the story.
 
-Where the story stands, all 216 individual evenings and the first six short serials have draft adaptations.
+### 504. The house of unfinished books
+
+One account of the sea passes through twelve writers. Each has a sitting to change it. The first Grade 5 novel runs to 241 captioned pages and 11,045 words of draft Arabic. It opens again at the page where you left it.
+
+Where the story stands, there are 73 books and two reading circles on the local shelves, with 258 sittings in all. Six books and one circle are short editions.

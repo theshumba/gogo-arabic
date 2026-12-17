@@ -80,4 +80,10 @@ export const editions = [
     false,
     () => import('./stories/two.js'),
   ],
+  [
+    'SHE-5-01|Library|The house of unfinished books|دَارُ الْكُتُبِ الَّتِي لَمْ تَتِمَّ|Nasima|Book|There is a sea at the door of a village a month’s journey from the coast. Twelve people had a hand in putting it there. The first thing I threw into it came back dry.',
+    11045,
+    false,
+    () => import('./stories/unfinished.js'),
+  ],
 ];
