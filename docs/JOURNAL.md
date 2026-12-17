@@ -4126,4 +4126,10 @@ Mum’s account has reached the Library. Help the porter carry lunch, decide whi
 
 The first twelve stories have 8,060 words in the uninterrupted Arabic and 583 words in the notebook. They keep the same six lines per evening. Open Mum’s road when the manuscript is bound. The grove also played all 150 steps again from the nearer tree. Its six models opened for a second time without changing the record.
 
-Where the story stands, twelve evenings with Mum are ready locally. The six from the Library will travel after the current release.
+### 494. The roadbook reaches the grove
+
+The public release is d71c8b89 from 94befd1d. The small court, the crooked row of palms and Mum’s first six evenings are in it. Try four twenty-four-night serials in Evening stories, find Nasiba at Camp and earn all 192 projects in Writing room. On the first path through ten collections there are 174,179 reading words and 26,162 words in model replies after removing repeated sentences. The count gives no hours or evidence of language proficiency.
+
+All 823 checks of the frozen game passed. The nineteen stops opened locally and on Pages. The offline bundle held 1,762 assets and the 543 V4 recordings. Starting again offline reached Continue, the desk and the Palace. A damaged bundle did not replace a working one. Clearing the offline copy left the save in place. The harbour shows 1,462 published writing subjects and six more built here.
+
+Where the story stands, all 36 completed milestones can be played from the public game. Neither the short editions nor the number of subjects establish a 2,200-hour route. The next batch starts with the six Library evenings at home.

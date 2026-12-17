@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=b7854f2f). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=b7854f2f&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=d71c8b89). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=d71c8b89&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -43,6 +43,16 @@ After meeting Tasnim in the Script court, inspect the lesson board. Sit with Tas
 In Evening stories, visit Jaddah’s well over twenty-four nights. Try the longer reading on the first night. Find the ribbon, leave the room, then come back to that page. On the sixth night put the story back together from your choices.
 
 After you bind the manuscript and hear Mum’s account at home, look for The door she came home to in Writing room. Find a memory from one of the eight places and use a few of Mum’s words in your own paragraph. Keep a copy before you leave. The journey file remembers choices and leaves private writing behind.
+
+## The tree and the two classrooms
+
+Look closely at a date palm in the grove after Mum gives you the first errand. Choose **Follow the crooked row**. Try placing the fifth tree. Keep a finding after each of the six visits. Return to a palm to see who used your work.
+
+Help Lina with both petitions at the Palace. Step inside the small council room at the Consultation court and look at Sadiqa’s table. In **The handshake**, change the time of day to see when a reading table is free. Take a paper boat along a map and choose where to hold the next lesson. The kept file has a clue to where that decision will show up.
+
+## Six evenings at home
+
+After the manuscript, choose **Sit with Mum** at the downstairs table. Return to an earlier question and ask the other one. In the notebook you can rebuild a line, draw something you remember and download a private copy. Try **The seven doors of Husna’s aunt** in Evening stories for another family’s week. Following the key takes twenty-four nights.
 
 ## A day in Farmland
 
