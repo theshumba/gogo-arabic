@@ -1,0 +1,51 @@
+export const square = `9|The first onion
+«قَلَّبْتُ دَفْتَرَ عَمِّي فِي تِلْكَ اللَّيْلَةِ. فِي أَوَّلِ صَفْحَةٍ بَصَلَةٌ وَتَحْتَهَا سُؤَالٌ عَنِ الثَّمَنِ. فِي آخِرِ صَفْحَةٍ أَرْبَعُونَ دَائِرَةً صَغِيرَةً. وَبَيْنَهُمَا صَفَحَاتٌ بَيْضَاءُ لَمْ يَكْتُبْ عَلَيْهَا أَحَدٌ حَرْفًا وَاحِدًا.»|“I went through Uncle’s notebook that night. An onion on the first page, a question below about the price. Forty little circles on the last page. In between lay blank pages without a single letter.”
+«فِي الْيَوْمِ الرَّابِعَ عَشَرَ أَخَذْتُهُ إِلَى سَاحَةِ الْخُضَرِ. جَاءَ فَرِيدٌ لِيَشْتَرِيَ بَصَلًا مِنْ بَسْطَتِي. سَأَلْتُهُ: مَا ثَمَنُ الْبَصَلَةِ؟ قَالَ: سَلْ صَاحِبَ الْبَسْطَةِ. قُلْتُ: أَنَا صَاحِبُهَا. قَالَ: وَأَنَا زَبُونُكَ الْمِسْكِينُ.»|“On day fourteen I took it to the vegetable square. Farid came to my stall to buy onions. ‘What does an onion cost?’ I asked. ‘Ask the man who runs the stall.’ ‘That’s me.’ ‘And I’m your poor customer.’”
+«أَخَذَ فَرِيدٌ بَصَلَتَيْنِ إِحْدَاهُمَا فِي حَجْمِ بَيْضَةٍ وَالْأُخْرَى فِي حَجْمِ قَبْضَةِ يَدِهِ. قَالَ: أَيَّتَهُمَا تَعْنِي؟ أَخَذْتُ الْقَلَمَ وَرَسَمْتُ بَصَلَةً ثَانِيَةً أَصْغَرَ مِنَ الْأُولَى. وَكَتَبْتُ سُؤَالَ فَرِيدٍ تَحْتَ سُؤَالِ عَمِّي فِي الصَّفْحَةِ الْأُولَى.»|“Farid picked up two onions. One as big as an egg, the other as big as his fist. ‘Which do you mean?’ I drew a second, smaller onion. On the first page, under Uncle’s question I wrote Farid’s.”
+أَيْنَ رَأَى بَشِيرٌ الدَّوَائِرَ؟|Where did Bashir see circles?|فِي آخِرِ صَفْحَةٍ|On the last page|فِي أَوَّلِ صَفْحَةٍ|On the first|Look past the empty pages.
+كَمْ دَائِرَةً رَأَى؟|How many circles were there?|أَرْبَعِينَ|Forty|أَرْبَعًا|Four|As many as the days of this story.
+مَنْ يَبِيعُ الْبَصَلَ؟|Who sells the onions?|بَشِيرٌ|Bashir|فَرِيدٌ|Farid|The person asking what they cost.
+إِلَى أَيْنَ أَخَذَ الدَّفْتَرَ؟|Where did he take the notebook?|إِلَى سَاحَةِ الْخُضَرِ|To the vegetable square|إِلَى الْمِطْحَنَةِ|To the mill|Follow the vegetables.
+مَا وَجْهُ الِاخْتِلَافِ بَيْنَ الْبَصَلَتَيْنِ؟|How did the onions differ?|الْحَجْمُ|Size|اللَّوْنُ|Colour|An egg and a fist.
+مَاذَا كَتَبَ فِي الدَّفْتَرِ؟|What went into the book?|سُؤَالَ فَرِيدٍ|Farid’s question|ثَمَنَ الْبَيْضِ|The price of eggs|One question under another.
+أَرْسُمُ بَيْضَةً لِلْمُقَارَنَةِ.|I’ll draw an egg for comparison.|قَارَنَ فَرِيدٌ بَيْضَتَكَ بِالْبَصَلَةِ.|Farid compared your egg with the onion.
+أَقِيسُ الْبَصَلَةَ بِيَدِي.|I’ll measure the onion with my hand.|كَانَتْ قَبْضَةُ فَرِيدٍ أَكْبَرَ مِنْ قَبْضَتِكَ.|Farid’s fist was bigger than yours.
+
+10|Three colours for one pot
+«فِي الْيَوْمِ التَّالِي رَتَّبْتُ الطَّمَاطِمَ فِي ثَلَاثِ سَلَّاتٍ. جَعَلْتُ الْحَمْرَاءَ عَنْ يَسَارِي وَالْخَضْرَاءَ عَنْ يَمِينِي وَبَيْنَهُمَا مَا بَدَأَ يَحْمَرُّ. كَتَبْتُ ثَمَنًا وَاحِدًا لِلسَّلَّاتِ الثَّلَاثِ وَجَلَسْتُ أَكْتُبُ رِسَالَةً لِأُمِّي.»|“The next day I sorted the tomatoes into three baskets. Red on my left, green on my right and the ones just turning in between. I set one price for all three baskets and sat down to write to Mother.”
+«سَأَلَتْنِي زَيْنَبُ: أَيَّهَا آخُذُ؟ فَأَشَرْتُ إِلَى الْحَمْرَاءِ. قَالَتْ: أَتُطْبَخُ كُلُّ الطَّمَاطِمِ فِي يَوْمٍ وَاحِدٍ؟ قُلْتُ: أَلَيْسَتْ هَذِهِ لِقِدْرِكِ؟ قَالَتْ: بَلَى. وَلَكِنَّ قِدْرِي تَخْرُجُ إِلَى النَّارِ كُلَّ صَبَاحٍ وَأَنَا لَا أَخْرُجُ إِلَى السُّوقِ كُلَّ صَبَاحٍ.»|“‘Which should I take?’ asked Zaynab. I pointed to the red ones. ‘Will all the tomatoes be cooked on one day?’ ‘Aren’t these for your pot?’ ‘Yes, but my pot goes on the fire every morning. I don’t go to market every morning.’”
+«فَأَخَذَتْ مِنْ كُلِّ سَلَّةٍ حَبَّتَيْنِ وَقَالَتْ: سَتَنْضَجُ هَذِهِ حِينَ تَنْفَدُ تِلْكَ. عُدْتُ إِلَى رِسَالَتِي. كُنْتُ قَدْ كَتَبْتُ لِأُمِّي: أُرْسِلُ إِلَيْكِ غَدًا سَلَّةً مِنَ الطَّمَاطِمِ الْحَمْرَاءِ. فَمَحَوْتُ الْكَلِمَةَ الْأَخِيرَةَ.»|“She took two from each basket. ‘These will ripen when those run out.’ I went back to my letter. I’d written, ‘Tomorrow I’ll send you a basket of red tomatoes.’ I rubbed out the last word.”
+كَمْ سَلَّةً رَتَّبَ بَشِيرٌ؟|How many baskets did Bashir arrange?|ثَلَاثًا|Three|سِتًّا|Six|One for each stage.
+لِمَنْ كَتَبَ رِسَالَةً؟|Who was his letter for?|لِأُمِّهِ|His mother|لِزَيْنَبَ|Zaynab|She was to get a basket.
+مَاذَا اِقْتَرَحَ عَلَى زَيْنَبَ أَوَّلًا؟|Which did he suggest first?|الطَّمَاطِمَ الْحَمْرَاءَ|Red tomatoes|الطَّمَاطِمَ الْخَضْرَاءَ|Green tomatoes|He pointed to the ripe ones.
+مَاذَا تَفْعَلُ زَيْنَبُ كُلَّ صَبَاحٍ؟|What does Zaynab do every morning?|تَطْبُخُ|She cooks|تَذْهَبُ إِلَى السُّوقِ|She goes shopping|The pot goes out more often.
+كَمْ حَبَّةً أَخَذَتْ مِنْ كُلِّ سَلَّةٍ؟|How many did she take from each basket?|حَبَّتَيْنِ|Two|حَبَّةً|One|Six in total.
+أَيَّ كَلِمَةٍ مَحَا بَشِيرٌ؟|Which word did Bashir rub out?|الْحَمْرَاءِ|Red|غَدًا|Tomorrow|It described the colour.
+أُرَتِّبُ الطَّمَاطِمَ حَسَبَ اللَّوْنِ.|I’ll sort the tomatoes by colour.|وَضَعَتْ أُمُّ بَشِيرٍ الْحَمْرَاءَ فِي قِدْرِهَا أَوَّلًا.|Bashir’s mother cooked the red ones first.
+أَكْتُبُ لِأُمِّهِ مَا قَالَتْهُ زَيْنَبُ.|I’ll tell his mother what Zaynab said.|كَتَبَتْ أُمُّهُ: «سَلِّمْ عَلَى زَيْنَبَ.»|His mother wrote back, “Give Zaynab my regards.”
+
+11|What the shade costs
+«فِي الْيَوْمِ السَّابِعَ عَشَرَ وَقَفَ عِنْدِي طَاهِرٌ وَهُوَ يَحْمِلُ سَلَّةً مِنَ النَّعْنَاعِ. قَالَ: أَتَبِيعُنِي شَيْئًا مِنَ الظِّلِّ؟ قُلْتُ: خُذْ مِنْهُ مَا شِئْتَ. فَأَدْخَلَ السَّلَّةَ تَحْتَ الْمِظَلَّةِ وَجَلَسَ إِلَى جَانِبِهَا عَلَى صُنْدُوقٍ خَشَبِيٍّ.»|“On day seventeen Tahir stopped at my stall carrying a basket of mint. ‘Would you sell me a little shade?’ ‘Take all you want.’ He put his basket under the awning and sat beside it on a wooden crate.”
+«قَالَ: بِكَمْ تَبِيعُ حُزْمَةَ النَّعْنَاعِ؟ قُلْتُ: بِدِرْهَمٍ. قَالَ: أُرِيدُ حُزْمَةً. أَخَذْتُ مِنْ بَسْطَتِي حُزْمَةً فَوَجَدْتُ أَوْرَاقَهَا قَدْ ذَبُلَتْ. وَفَتَحَ طَاهِرٌ سَلَّتَهُ فَفَاحَتْ مِنْهَا رَائِحَةُ النَّعْنَاعِ الطَّرِيِّ.»|“‘What’s a bunch of mint?’ ‘One dirham.’ ‘I’d like a bunch.’ I picked one from the stall and found the leaves wilted. Tahir opened his basket and the smell of fresh mint poured out.”
+«قُلْتُ: لِمَ تَشْتَرِي مِنِّي وَعِنْدَكَ هَذَا كُلُّهُ؟ قَالَ: هَذِهِ أَمَانَةٌ لِجَارِي وَأَنَا أُرِيدُ حُزْمَةً لِبَيْتِي. نَقَلْتُ النَّعْنَاعَ إِلَى الظِّلِّ وَقُلْتُ لَهُ: عُدْ غَدًا فِي أَوَّلِ النَّهَارِ. قَالَ: بِكَمْ؟ قُلْتُ: بِدِرْهَمٍ وَالظِّلُّ مَجَّانًا.»|“‘Why buy from me when you’ve got all this?’ ‘These are in my care for my neighbour. I need some for home.’ I moved the mint into the shade. ‘Come back first thing tomorrow.’ ‘What price?’ ‘One dirham. The shade is free.’”
+مَاذَا طَلَبَ طَاهِرٌ قَبْلَ النَّعْنَاعِ؟|What did Tahir ask for before mint?|شَيْئًا مِنَ الظِّلِّ|A little shade|سَلَّةً|A basket|A strange request.
+أَيْنَ جَلَسَ؟|Where did he sit?|إِلَى جَانِبِ سَلَّتِهِ|Beside his basket|فِي الشَّمْسِ|In the sun|Under the awning.
+مَاذَا أَصَابَ أَوْرَاقَ نَعْنَاعِ بَشِيرٍ؟|What happened to Bashir’s mint leaves?|ذَبُلَتْ|They wilted|نَمَتْ|They grew|They had been in the sun.
+مِنْ أَيْنَ فَاحَتِ الرَّائِحَةُ؟|Where did the smell come from?|مِنْ سَلَّةِ طَاهِرٍ|Tahir’s basket|مِنَ الْمِظَلَّةِ|The canopy|He had just opened it.
+لِمَنْ كَانَ النَّعْنَاعُ الطَّرِيُّ؟|Whose was the fresh mint?|لِجَارِ طَاهِرٍ|Tahir’s neighbour’s|لِبَشِيرٍ|Bashir’s|Tahir couldn’t use it.
+كَمْ يَأْخُذُ بَشِيرٌ لِلظِّلِّ؟|How much does Bashir charge for shade?|لَا يَأْخُذُ شَيْئًا|Nothing|دِرْهَمًا|A dirham|The price is for mint.
+أَتْرُكُ مَكَانًا لِسَلَّةِ طَاهِرٍ.|I’ll leave space for Tahir’s basket.|عَادَ طَاهِرٌ بِالسَّلَّةِ فَارِغَةً.|Tahir brought the basket back empty.
+أَنْقُلُ مَقْعَدِي إِلَى الشَّمْسِ.|I’ll move my seat into the sun.|وَسِعَ الظِّلُّ النَّعْنَاعَ كُلَّهُ.|There was shade for all the mint.
+
+12|A receipt for a seed
+«وَفِي الْيَوْمِ الثَّامِنَ عَشَرَ جَاءَتْ عَائِشَةُ تَشْتَرِي بَطِّيخَةً كَبِيرَةً. دَفَعَتِ الثَّمَنَ وَسَأَلَتْنِي: هَلْ بَقِيَ لِي عِنْدَكَ شَيْءٌ؟ رَاجَعْتُ حِسَابِي مَرَّتَيْنِ وَقُلْتُ: لَمْ يَبْقَ لَكِ عِنْدِي شَيْءٌ يَا خَالَتِي.»|“On day eighteen Aisha bought a large watermelon. She paid. ‘Have you anything left for me?’ I did the sums twice. ‘There’s nothing owing, Auntie.’”
+«أَشَارَتْ إِلَى الدَّفْتَرِ الَّذِي فِي يَدِي. قَالَتْ: اِفْتَحِ الْغِلَافَ مِنَ الدَّاخِلِ. تَحْتَ الْقُمَاشِ جَيْبٌ صَغِيرٌ. فَتَحْتُهُ فَوَجَدْتُ بَذْرَةَ بَطِّيخٍ مَلْفُوفَةً فِي وَرَقَةٍ عَلَيْهَا خَطُّ عَمِّي. كَتَبَ عَلَيْهَا: حَفَظْتُهَا لِعَائِشَةَ.»|“She pointed at the book in my hand. ‘Open the inside cover. Under the cloth is a pocket.’ I found a watermelon seed wrapped in a slip in Uncle’s handwriting. ‘I’ve kept this for Aisha.’”
+«ضَحِكَتْ وَقَالَتْ: كُنْتُ صَغِيرَةً حِينَ أَعْطَيْتُهُ إِيَّاهَا. كُنَّا نَتَعَشَّى هُنَا فِي آخِرِ الصَّيْفِ. قُلْتُ: وَمَا هَذِهِ الدَّوَائِرُ؟ قَالَتْ: كُلُّ دَائِرَةٍ طَبَقٌ. فَأَخَذْتُ مِنْهَا الْبَطِّيخَةَ بِإِذْنِهَا وَحَمَلْتُهَا مَعَهَا إِلَى الْمَطْبَخِ الْقَدِيمِ عِنْدَ آخِرِ السُّوقِ.»|“She laughed. ‘I was little when I gave it to him. We used to have supper here at the end of summer.’ ‘What are these circles?’ ‘Each is a plate.’ With her permission I took her watermelon and carried it with her to the old kitchen at the end of the market.”
+مَاذَا اِشْتَرَتْ عَائِشَةُ؟|What did Aisha buy?|بَطِّيخَةً|A watermelon|دَفْتَرًا|A notebook|It was large.
+كَمْ مَرَّةً رَاجَعَ حِسَابَهُ؟|How often did Bashir check his sums?|مَرَّتَيْنِ|Twice|عَشْرَ مَرَّاتٍ|Ten times|He found no debt.
+أَيْنَ الْجَيْبُ؟|Where’s the pocket?|تَحْتَ قُمَاشِ الْغِلَافِ|Beneath the cover cloth|فِي ثَوْبِ عَائِشَةَ|In Aisha’s dress|Look in the notebook.
+مَنْ كَتَبَ عَلَى الْوَرَقَةِ؟|Whose writing was on the slip?|عَمُّ بَشِيرٍ|Bashir’s uncle|رُبَى|Ruba|He’d kept his word.
+مَا مَعْنَى الدَّائِرَةِ؟|What does each circle mean?|طَبَقٌ|A plate|دِرْهَمٌ|A dirham|An old supper.
+إِلَى أَيْنَ حَمَلَ الْبَطِّيخَةَ؟|Where did Bashir take the fruit?|إِلَى الْمَطْبَخِ|To the kitchen|إِلَى الْمِطْحَنَةِ|To the mill|He went with Aisha.
+أَرُدُّ الْبَذْرَةَ إِلَى عَائِشَةَ.|I’ll return the seed to Aisha.|أَرَتْ عَائِشَةُ الْبَذْرَةَ لِحَفِيدَتِهَا.|Aisha showed her granddaughter the seed.
+أَرْسُمُ بَذْرَةً فِي الدَّفْتَرِ.|I’ll draw a seed in the book.|اِخْتَارَتْ عَائِشَةُ الدَّائِرَةَ الَّتِي فِيهَا بَذْرَتُكَ.|Aisha picked the circle containing your seed.`;

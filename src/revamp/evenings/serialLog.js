@@ -1,5 +1,77 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const COUNTER = 'SER-MKT-2';
+export const HALA_BOOK = 'EVE-MKT-06';
+export const counterLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskBashir(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[COUNTER] ||
+    log.files?.[HALA_BOOK] ||
+    f?.provisionsPassed ||
+    f?.marketMasterPassed ||
+    f?.boundManuscript
+  );
+}
+// The four choices on each hook are indexed as presented. A partial row
+// may need an undo. No item can be used twice within the same round.
+export const spareChoices = [
+  ['03', '02', '1', '3'],
+  ['12', '1', '02', '03'],
+  ['01', '0', '13', '23'],
+  ['23', '01', '2', '1'],
+  ['02', '23', '0', '13'],
+  ['03', '02', '1', '2'],
+];
+function validOrders(file) {
+  if (
+    Object.hasOwn(file, 'basket') &&
+    (file.step !== 1 ||
+      typeof file.basket !== 'string' ||
+      !/^[0-3]{1,2}$/.test(file.basket) ||
+      file.basket[0] === file.basket[1])
+  )
+    return false;
+  if (!Object.hasOwn(file, 'orders')) return true;
+  const { orders } = file;
+  return (
+    typeof orders === 'string' &&
+    orders.length <= counterLimit(file) &&
+    /^[0-3]*$/.test(orders) &&
+    [...orders].every(
+      (g, i) =>
+        spareChoices[Math.floor(i / 4)][i % 4].includes(g) &&
+        !orders.slice(i - (i % 4), i).includes(g)
+    )
+  );
+}
+export const RECEIPTS = 'SER-MKT-1';
+export const FIG_BOOK = 'EVE-MKT-09';
+export const receiptLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskSabir(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[RECEIPTS] ||
+    log.files?.[FIG_BOOK] ||
+    f?.councilReady ||
+    f?.councilPassed ||
+    f?.marketMasterPassed ||
+    f?.boundManuscript
+  );
+}
+// The amount in each purse is the only per-night constraint needed
+// for transferring a partly counted slip without loading the manuscripts.
+export const purses = [3, 3, 1, 2, 3, 4, 5, 5, 6, 2, 1, 6, 8, 4, 3, 7, 6, 8, 1, 1, 5, 2, 6, 10];
+export const GATE = 'SER-LIB-6';
+export const SALT_BOOK = 'EVE-LIB-18';
+export const gateLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskLatif(opening, log) {
+  return Boolean(
+    log.series?.[GATE] ||
+    log.files?.[SALT_BOOK] ||
+    (log.files?.['EVE-LIB-15'] && log.files?.['EVE-LIB-16'])
+  );
+}
 export const READERS = 'SER-LIB-5';
 export const BASIM_BOOK = 'EVE-LIB-21';
 export const readerLimit = (file) => Math.floor(file.marks.length / 4) * 4;
@@ -96,6 +168,9 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === COUNTER && ['basket', 'orders'].includes(k)) &&
+        !(id === RECEIPTS && ['settled', 'share'].includes(k)) &&
+        !(id === GATE && ['tray', 'restored'].includes(k)) &&
         !(id === READERS && ['dots', 'located'].includes(k)) &&
         !(id === LETTERS && ['scheduled', 'joined'].includes(k)) &&
         !(id === VILLAGE && ['senses', 'filed'].includes(k)) &&
@@ -121,6 +196,17 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === COUNTER && !validOrders(file)) return false;
+  if (id === RECEIPTS) {
+    if (Object.hasOwn(file, 'settled') && !indexed(file.settled, receiptLimit(file) * 2))
+      return false;
+    if (Object.hasOwn(file, 'share') && (step !== 1 || !indexed(file.share, purses[marks.length])))
+      return false;
+  }
+  if (id === GATE) {
+    if (Object.hasOwn(file, 'restored') && !indexed(file.restored, gateLimit(file))) return false;
+    if (Object.hasOwn(file, 'tray') && (step !== 1 || !indexed(file.tray, 30))) return false;
+  }
   if (id === READERS) {
     if (Object.hasOwn(file, 'located') && !indexed(file.located, readerLimit(file))) return false;
     const expected = marks.length + Number(step >= 2);
@@ -219,6 +305,9 @@ export function validSeries(series) {
         VILLAGE,
         LETTERS,
         READERS,
+        GATE,
+        RECEIPTS,
+        COUNTER,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

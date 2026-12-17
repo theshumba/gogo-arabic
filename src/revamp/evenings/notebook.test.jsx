@@ -14,6 +14,12 @@ import {
   DAY,
   READERS,
   BASIM_BOOK,
+  GATE,
+  SALT_BOOK,
+  RECEIPTS,
+  FIG_BOOK,
+  COUNTER,
+  HALA_BOOK,
   LETTERS,
   HANI_BOOK,
   VILLAGE,
@@ -27,6 +33,9 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { counter } from './tales/counter/index.js';
+import { receipts } from './tales/receipts/index.js';
+import { gate } from './tales/gate/index.js';
 import { readers } from './tales/readers/index.js';
 import { missingDay } from './tales/missingDay/index.js';
 import { nextLine as nextDayLine } from './tales/missingDay/timeline.js';
@@ -54,6 +63,18 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/counter.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The key' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/receipts.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The brass balance' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/gate.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'West gate' }] }),
   scene: () => null,
 }));
 vi.mock('./art/readers.js', () => ({
@@ -644,6 +665,113 @@ describe('an observatory letter', () => {
     expect(status().long).toBe(23);
   });
 });
+describe('Forty days a shopkeeper', () => {
+  it('serves Hala and keeps the short story on the same line', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: HALA_BOOK, placeId: 'grocer', onSection: section });
+    click('Next line');
+    click('Ask Bashir · Forty days a shopkeeper');
+    expect(section).toHaveBeenLastCalledWith(COUNTER);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click(/^1 · On shelf/);
+    click(/^3 · On shelf/);
+    click('Hand over the basket');
+    expect(loadLog().series[COUNTER].corrections).toBe(1);
+    click(/^3 · In basket/);
+    expect(loadLog().series[COUNTER].basket).toBe('0');
+    click('Your nights');
+    click('Thirty years at one counter');
+    expect(section).toHaveBeenLastCalledWith(HALA_BOOK);
+    expect(loadLog().files[HALA_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: COUNTER });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(/^2 · On shelf/);
+    click('Hand over the basket');
+    expect(loadLog().series[COUNTER]).not.toHaveProperty('basket');
+    click('Where were we?');
+    for (const q of counter[0].questions) click(q.answer);
+    click(counter[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[COUNTER]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The honest thief', () => {
+  it('keeps the earlier payment separate, remembers undelivered coins and returns to the fig', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: FIG_BOOK, placeId: 'council-court', onSection: section });
+    click('Next line');
+    click('Ask Sabir · The honest thief');
+    expect(section).toHaveBeenLastCalledWith(RECEIPTS);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click('3');
+    click('Pay 3 and return 0');
+    expect(loadLog().series[RECEIPTS].corrections).toBe(1);
+    click('2');
+    expect(loadLog().series[RECEIPTS].share).toBe(2);
+    click('Your nights');
+    click('A debt of one fig');
+    expect(section).toHaveBeenLastCalledWith(FIG_BOOK);
+    expect(loadLog().files[FIG_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: RECEIPTS });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click('Pay 2 and return 1');
+    expect(loadLog().series[RECEIPTS]).not.toHaveProperty('share');
+    click('Where were we?');
+    for (const q of receipts[0].questions) click(q.answer);
+    click(receipts[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[RECEIPTS]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('two accounts of the caravan', () => {
+  it('restores the pebbles and leaves the salt story open', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: SALT_BOOK, placeId: 'library-welcome', onSection: section });
+    click('Next line');
+    click('Ask Latif · The argument with the camels in it');
+    expect(section).toHaveBeenLastCalledWith(GATE);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click('Add 5');
+    click('Remove 1');
+    expect(loadLog().series[GATE].tray).toBe(4);
+    click('Your nights');
+    click('A question nobody could look up');
+    expect(section).toHaveBeenLastCalledWith(SALT_BOOK);
+    expect(loadLog().files[SALT_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: GATE });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click('Record 4');
+    expect(loadLog().series[GATE].corrections).toBe(1);
+    click('Remove 1');
+    click('Record 3');
+    click('Where were we?');
+    for (const q of gate[0].questions) click(q.answer);
+    click(gate[0].keepsakes[0].ar);
+    click('Start night 2');
+    click('Next page');
+    click('Unknown');
+    expect(loadLog().series[GATE]).toMatchObject({ step: 2, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+
 describe('the bookkeeper’s private index', () => {
   it('preserves a marked page through a return to the bookstall', async () => {
     fixture({ long: 18 });

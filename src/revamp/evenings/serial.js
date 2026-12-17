@@ -14,6 +14,9 @@ import {
   VILLAGE,
   LETTERS,
   READERS,
+  GATE,
+  RECEIPTS,
+  COUNTER,
   guessNights,
 } from './serialLog.js';
 // A stable order across restores. Give both sides four or five right answers
@@ -123,6 +126,44 @@ export function seriesEvent(log, event, series, id = WELL) {
   if (id === DOORSTEP && file.step === 1 && guessNights.includes(episode.number)) {
     if (type !== 'guess' || !Number.isInteger(value) || value < 0 || value > 4) return log;
     return amend({ step: 2, guesses: (file.guesses ?? '') + value });
+  }
+  if (id === COUNTER && file.step === 1) {
+    const { basket = '', ...position } = file;
+    if (type === 'pack' && Number.isInteger(value) && value >= 0 && value < episode.goods.length) {
+      const slot = String(value);
+      if (basket.includes(slot)) {
+        const rest = basket.replace(slot, '');
+        return rest ? amend({ basket: rest }) : amend({}, position);
+      }
+      return basket.length < 2 ? amend({ basket: basket + slot }) : log;
+    }
+    if (type !== 'serve' || value !== basket || basket.length !== 2) return log;
+    return [...basket].every((i) => episode.goods[i].wanted)
+      ? amend({ step: 2 }, position)
+      : retry();
+  }
+  if (id === RECEIPTS && file.step === 1) {
+    const { share = 0, ...position } = file;
+    if (
+      type === 'share' &&
+      Number.isInteger(value) &&
+      value >= 0 &&
+      value <= episode.purse &&
+      share !== value
+    )
+      return value === 0 ? amend({}, position) : amend({ share: value });
+    if (type !== 'pay' || share !== value) return log;
+    return share === episode.pay ? amend({ step: 2 }, position) : retry();
+  }
+  if (id === GATE && file.step === 1) {
+    const { tray = 0, ...position } = file;
+    if (type === 'stone' && [-5, -1, 0, 1, 5].includes(value)) {
+      const to = value === 0 ? 0 : tray + value;
+      if (to < 0 || to > 30 || to === tray) return log;
+      return to === 0 ? amend({}, position) : amend({ tray: to });
+    }
+    if (type !== 'count' || (value !== -1 && value !== tray)) return log;
+    return value === episode.target ? amend({ step: 2 }, position) : retry();
   }
   if (id === READERS && file.step === 1) {
     if (type !== 'flag' || (value !== 0 && value !== 1)) return log;

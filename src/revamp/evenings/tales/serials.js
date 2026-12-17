@@ -12,11 +12,17 @@ import {
   VILLAGE,
   LETTERS,
   READERS,
+  GATE,
+  RECEIPTS,
+  COUNTER,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { counter } from './counter/index.js';
+import { receipts } from './receipts/index.js';
+import { gate } from './gate/index.js';
 import { readers } from './readers/index.js';
 import { village } from './village/index.js';
 import { missingDay } from './missingDay/index.js';
@@ -37,4 +43,7 @@ export const serials = Object.freeze({
   [VILLAGE]: village,
   [LETTERS]: letters,
   [READERS]: readers,
+  [GATE]: gate,
+  [RECEIPTS]: receipts,
+  [COUNTER]: counter,
 });

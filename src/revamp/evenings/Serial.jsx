@@ -442,7 +442,7 @@ function Overview({ tale, file, open, meaning, label, review }) {
   return (
     <>
       <div className="ev-kicker">
-        {tale.nights[0].teller} · {n} of 24 nights retold
+        {tale.hosts ?? tale.nights[0].teller} · {n} of 24 nights retold
       </div>
       {book ? (
         <>
@@ -550,6 +550,9 @@ export default function Serial({ tale, title, log, commit, onClose, leave, leave
         file.filed ??
         file.scheduled ??
         file.located ??
+        file.restored ??
+        file.settled ??
+        file.orders?.length ??
         0)
       : view === 'long'
         ? file.long

@@ -1,0 +1,51 @@
+export const kitchen = `13|The plate with a crack
+«فِي الْيَوْمِ الْعِشْرِينَ دَعَانِي مُرَادٌ إِلَى الْمَطْبَخِ. وَكَانَ يَشْتَرِي مِنِّي الْعَدَسَ لِطَعَامِ الْعُمَّالِ. أَرَيْتُهُ صَفْحَةَ الْأَطْبَاقِ وَسَأَلْتُهُ: مَا رَأْيُكَ فِي عَشَاءٍ لِأَرْبَعِينَ شَخْصًا مِثْلَ عَشَاءِ عَمِّي فِي آخِرِ الصَّيْفِ؟»|“On day twenty Murad invited me to the kitchen. He used to buy my lentils for the workers’ meals. I showed him the page of plates. ‘How about supper for forty like Uncle’s at the end of summer?’”
+«فَتَحَ خِزَانَةً فِيهَا أَرْبَعَةُ رُفُوفٍ. عَلَى كُلِّ رَفٍّ عَشَرَةُ أَطْبَاقٍ. أَخَذَ طَبَقًا مِنَ الرَّفِّ الْأَعْلَى وَقَالَ: هَذَا طَبَقِي. فِي وَسَطِهِ شَقٌّ طَوِيلٌ يَمْتَدُّ مِنْ طَرَفِهِ إِلَى طَرَفِهِ. قُلْتُ: نَشْتَرِي غَيْرَهُ.»|“He opened a cupboard with four shelves, ten plates on each. He lifted one from the top. ‘This one was mine.’ A long crack ran right across it. ‘We’ll buy another.’”
+«قَالَ: بَلْ نَشْتَرِي طَبَقَيْنِ. قُلْتُ: أَفِي الْخِزَانَةِ طَبَقٌ آخَرُ مَشْقُوقٌ؟ قَالَ: لَا. عَدَدْتُ مَنْ دَعَوْتَهُمْ فَكَانُوا أَرْبَعِينَ. أَيْنَ طَبَقُكَ يَا بَشِيرُ؟ أَعَدْتُ النَّظَرَ فِي الصَّفْحَةِ وَرَسَمْتُ دَائِرَةً فِي الْهَامِشِ بِقَلَمٍ أَحْمَرَ.»|“‘Make it two.’ ‘Is another plate cracked?’ ‘No. I counted the guests on your list. Forty. Where’s your plate, Bashir?’ I looked at the page again and drew a red circle in the margin.”
+مَاذَا يَشْتَرِي مُرَادٌ لِلْعُمَّالِ؟|What does Murad buy for the workers?|الْعَدَسَ|Lentils|السَّمَكَ|Fish|Murad is Bashir’s customer.
+مَتَى كَانَ عَشَاءُ الْعَمِّ؟|When was Uncle’s supper?|فِي آخِرِ الصَّيْفِ|At summer’s end|فِي أَوَّلِ الشِّتَاءِ|In early winter|Remember Aisha’s account.
+كَمْ رَفًّا فِي الْخِزَانَةِ؟|How many shelves in the cupboard?|أَرْبَعَةٌ|Four|عَشَرَةٌ|Ten|Each holds ten plates.
+أَيُّ طَبَقٍ كَانَ مَشْقُوقًا؟|Which plate had a crack?|طَبَقُ مُرَادٍ|Murad’s|طَبَقُ عَائِشَةَ|Aisha’s|He took it from the top.
+مَنْ نَسِيَ بَشِيرٌ أَنْ يَعُدَّهُ؟|Who did Bashir forget to count?|نَفْسَهُ|Himself|مُرَادًا|Murad|A host has to eat.
+أَيْنَ رَسَمَ دَائِرَتَهُ؟|Where did he draw his own circle?|فِي الْهَامِشِ|In the margin|عَلَى الْخِزَانَةِ|On the cupboard|On the page with forty others.
+أَطْلُبُ طَبَقَيْنِ مِنْ سَلْمَى.|I’ll order two plates from Salma.|سَأَلَتْكَ سَلْمَى عَنْ لَوْنِ الْأَطْبَاقِ الْقَدِيمَةِ.|Salma asked you what colour the old plates were.
+أَسْتَعِيرُ طَبَقَيْنِ مِنْ هَالَةَ.|I’ll borrow two plates from Hala.|رَبَطَتْ هَالَةُ طَبَقَيْهَا بِمِنْشَفَةٍ بَيْضَاءَ.|Hala tied her plates in a white towel.
+
+14|A spoon for tasting
+«وَفِي الْغَدِ جَاءَتْ نَجْوَى تَطْلُبُ مِنِّي مِلْحًا لِلْمَطْبَخِ. سَأَلْتُهَا: كَمْ مِلْعَقَةً مِنَ الْمِلْحِ نَحْتَاجُ إِلَيْهَا لِعَشَائِنَا؟ قَالَتْ: لَا أَدْرِي. هَلْ ذُقْتَ حَسَاءَ مُرَادٍ؟ قُلْتُ: لَا. قَالَتْ: فَكَيْفَ تَعْرِفُ أَنَّهُ يَحْتَاجُ إِلَى مِلْحٍ؟»|“Next day Najwa came to buy salt for the kitchen. ‘How many spoonfuls of salt do we need for our supper?’ ‘I don’t know. Have you tasted Murad’s soup?’ ‘No.’ ‘How do you know it needs salt?’”
+«ذَهَبْنَا مَعًا إِلَى الْمَطْبَخِ الْقَدِيمِ. كَانَ مُرَادٌ يُعِدُّ طَعَامَ الظُّهْرِ. أَخَذَتْ نَجْوَى قَلِيلًا مِنَ الْحَسَاءِ فِي صَحْنٍ صَغِيرٍ وَتَرَكَتْهُ يَبْرُدُ. قَرَّبَتْهُ مِنِّي فَذُقْتُهُ وَقُلْتُ: مَا أَمْلَحَهُ! قَالَتْ: ذَاكَ مِنَ الزَّيْتُونِ.»|“We went to the old kitchen. Murad was making lunch. Najwa put a little soup in a small dish and let it cool. She passed it to me. ‘How salty!’ ‘That’s the olives.’”
+«قُلْتُ: وَالْمِلْحُ الَّذِي اِشْتَرَيْتِهِ؟ قَالَتْ: هَذَا لِلْخُبْزِ. وَفِي يَوْمِ الْعَشَاءِ أُرِيدُ مِنْكَ مِلْعَقَةً صَغِيرَةً أَذُوقُ بِهَا طَعَامِي. فَكَتَبْتُ: أَرْبَعُونَ مِلْعَقَةً لِلضُّيُوفِ وَوَاحِدَةٌ لِي وَوَاحِدَةٌ لِنَجْوَى تَذُوقُ بِهَا الْحَسَاءَ.»|“‘And the salt you bought?’ ‘For bread. On the day of the supper, I want a little spoon for tasting.’ I wrote, ‘Forty spoons for guests, one for me and one for Najwa to taste the soup.’”
+مَاذَا تَطْلُبُ نَجْوَى لِلْمَطْبَخِ؟|What does Najwa ask to buy?|مِلْحًا|Salt|سُكَّرًا|Sugar|Bashir imagines adding spoonfuls to soup.
+مَاذَا كَانَ عَلَيْهِ أَنْ يَفْعَلَ أَوَّلًا؟|What should he do first?|أَنْ يَذُوقَ الْحَسَاءَ|Taste the soup|أَنْ يَزِيدَ الْمِلْحَ|Add salt|Find out if it needs any.
+أَيَّ طَعَامٍ كَانَ مُرَادٌ يُعِدُّهُ؟|Which meal was cooking?|طَعَامَ الظُّهْرِ|Lunch|طَعَامَ الْعَشَاءِ|Supper|They arrived during the day.
+مِنْ أَيْنَ جَاءَتِ الْمُلُوحَةُ؟|What made the soup salty?|مِنَ الزَّيْتُونِ|Olives|مِنَ الْمَاءِ|Water|Najwa names the ingredient.
+لِأَيِّ شَيْءٍ كَانَ الْمِلْحُ؟|What was the salt for?|لِلْخُبْزِ|Bread|لِلْحَسَاءِ|Soup|It wasn’t going into the pot.
+لِمَنْ كَتَبَ مِلْعَقَةَ الذَّوْقِ؟|Who gets the tasting spoon?|لِنَجْوَى|Najwa|لِبَشِيرٍ|Bashir|A separate little spoon.
+أَضَعُ مِلْحَ الْخُبْزِ عِنْدَ الدَّقِيقِ.|I’ll put the bread salt by the flour.|وَجَدَ الْخَبَّازُ مَا طَلَبَ فِي سَلَّةٍ وَاحِدَةٍ.|The baker found everything in one basket.
+أَحْفَظُ مِلْعَقَةَ نَجْوَى فِي دُرْجٍ.|I’ll keep Najwa’s spoon in a drawer.|عَرَفَتْ نَجْوَى دُرْجَهَا مِنْ رَسْمِ الْمِلْعَقَةِ.|Najwa knew the drawer by a drawing of a spoon.
+
+15|The empty sack speaks
+«بَعْدَ يَوْمَيْنِ جَاءَ سَلِيمٌ يَشْتَرِي أَرُزًّا. قُلْتُ: لَدَيَّ سِتَّةُ أَكْيَاسٍ فِي الْمَطْبَخِ الْقَدِيمِ. كَمْ كِيسًا تُرِيدُ؟ قَالَ: كِيسَيْنِ. وَمَشَيْنَا مَعًا إِلَى الْمَطْبَخِ فَأَشَرْتُ إِلَى الْأَكْيَاسِ الْبَيْضَاءِ عِنْدَ الْجِدَارِ وَقُلْتُ: اِخْتَرْ.»|“Two days later Salim came to buy rice. ‘I have six sacks in the old kitchen. How many would you like?’ ‘Two.’ We went to the kitchen. I pointed to the white sacks against the wall. ‘Pick any.’”
+«أَمْسَكَ سَلِيمٌ بِأَحَدِ الْأَكْيَاسِ وَرَفَعَهُ بِإِصْبَعٍ وَاحِدَةٍ. كَانَ مَمْلُوءًا بِأَكْيَاسٍ فَارِغَةٍ. وَكَانَ فِي الْكِيسِ الثَّانِي عَدَسٌ وَفِي الثَّالِثِ قَمْحٌ. أَمَّا الثَّلَاثَةُ الْبَاقِيَةُ فَكَانَتْ أَكْيَاسَ أَرُزٍّ. قَالَ: أَتَبِيعُنِي كِيسَيْنِ مِنْهَا؟»|“Salim lifted one with a single finger. It was full of empty sacks. The second held lentils. The third held wheat. The other three held rice. ‘Will you sell me two of those?’”
+«قُلْتُ: وَعَدْتُ مُرَادًا بِكِيسَيْنِ لِلْعَشَاءِ. قَالَ: أَشْتَرِي مِنْكَ وَاحِدًا وَأَشْتَرِي الثَّانِي مِنْ جَارِكَ. وَلَمَّا خَرَجَ كَتَبْتُ عَلَى الْكِيسِ الْخَفِيفِ: أَنَا كِيسٌ فِيهِ أَكْيَاسٌ. وَعَلَى كِيسَيِ الْأَرُزِّ الْبَاقِيَيْنِ: هَذَانِ لِمُرَادٍ وَلَيْسَا لِلْبَيْعِ.»|“‘I promised Murad two for the supper.’ ‘I’ll buy one from you and one from your neighbour.’ When he left I wrote on the light sack, ‘I’m a sack of sacks.’ On the two remaining rice sacks, ‘For Murad. Reserved.’”
+كَمْ كِيسًا ظَنَّ بَشِيرٌ أَنَّ فِيهِ أَرُزًّا؟|How many sacks did Bashir think held rice?|سِتَّةَ أَكْيَاسٍ|Six|كِيسَيْنِ|Two|Count the white sacks.
+أَيْنَ كَانَتِ الْأَكْيَاسُ؟|Where were the sacks?|عِنْدَ الْجِدَارِ|By the wall|فَوْقَ الْمَائِدَةِ|On the table|Bashir pointed them out.
+بِمَاذَا رَفَعَ سَلِيمٌ الْكِيسَ؟|How did Salim lift the sack?|بِإِصْبَعٍ وَاحِدَةٍ|With one finger|بِيَدَيْهِ|With both hands|It was very light.
+مَاذَا وَجَدَ فِي الْكِيسِ الثَّالِثِ؟|What was in sack three?|قَمْحًا|Wheat|عَدَسًا|Lentils|The one after the lentils.
+مِنْ أَيْنَ اِشْتَرَى سَلِيمٌ كِيسَهُ الثَّانِيَ؟|Where was Salim to buy the second sack?|مِنْ جَارِ بَشِيرٍ|From Bashir’s neighbour|مِنْ مُرَادٍ|From Murad|The remaining stock was reserved.
+لِمَنْ حُجِزَ الْأَرُزُّ الْبَاقِي؟|Who has the remaining rice reserved?|لِمُرَادٍ|Murad|لِسَلِيمٍ|Salim|Remember the supper.
+أَفْصِلُ أَكْيَاسَ الْعَشَاءِ.|I’ll put the supper sacks apart.|حَمَلَ مُرَادٌ كِيسَيْهِ إِلَى الْخِزَانَةِ.|Murad carried both his sacks to the cupboard.
+أُرَاجِعُ قَائِمَةَ الْبَضَائِعِ.|I’ll check the stock list.|اِكْتَشَفْتَ أَنَّكَ لَمْ تَعُدَّ الْعَدَسَ.|You found you hadn’t counted the lentils.
+
+16|One bowl by the door
+«فِي الْيَوْمِ الْخَامِسِ وَالْعِشْرِينَ دَخَلَتْ عَلَيَّ عَامِلَةُ الْفُرْنِ تُرِيدُ زَيْتًا. قُلْتُ: يَا نُورُ، لَكِ عِنْدَنَا مَكَانٌ لَيْلَةَ الْعَشَاءِ. اِخْتَارِي طَبَقَكِ. قَلَّبَتِ الدَّفْتَرَ وَسَأَلَتْ: أَيُّ دَائِرَةٍ مِنْ هَذِهِ أَقْرَبُ إِلَى الْبَابِ؟»|“On day twenty-five the oven worker came in for oil. ‘Nur, there’s a place for you at our supper. Choose your plate.’ She looked through the notebook. ‘Which of these circles is nearest the door?’”
+«قُلْتُ: أَتُحِبِّينَ الْهَوَاءَ الْبَارِدَ؟ قَالَتْ: لَا. وَلَكِنِّي أَبِيعُ الْخُبْزَ لِلنَّاسِ حَتَّى يُغْلِقَ أَصْحَابُ الدَّكَاكِينِ دَكَاكِينَهُمْ. وَعِنْدَمَا أَصِلُ إِلَيْكُمْ أَجِدُكُمْ قَدْ فَرَغْتُمْ مِنَ الطَّعَامِ. أَخَافُ أَنْ أُوقِظَ الصِّغَارَ وَأَنَا أَبْحَثُ عَنْ مَكَانِي.»|“‘Do you like the cool air?’ ‘No. I sell bread until the last shops close. By the time I get to you, you’ll have finished eating. I don’t want to wake the little ones looking for my place.’”
+«رَسَمْتُ بَابًا صَغِيرًا بِجَانِبِ الدَّائِرَةِ الْحَمْرَاءِ. قُلْتُ: أَجْلِسُ عِنْدَ الْبَابِ وَأَنْتَظِرُكِ مَعَ مُرَادٍ. قَالَتْ: وَمَنْ يَبْقَى عِنْدَ الْفُرْنِ إِذَا خَرَجْتُ؟ قُلْتُ: أَتَذْهَبِينَ وَتَتْرُكِينَ أَحَدًا هُنَاكَ؟ قَالَتْ: أَبِي. يَغْسِلُ الْأَوَانِيَ وَحْدَهُ.»|“I drew a little door by the red circle. ‘Murad and I will wait for you there.’ ‘And who stays at the oven when I leave?’ ‘You leave someone there?’ ‘My father. He does the washing up by himself.’”
+أَيْنَ تَعْمَلُ نُورٌ؟|Where does Nur work?|فِي الْفُرْنِ|At the bakery|فِي الْمِطْحَنَةِ|At the mill|She sells bread.
+أَيَّ مَكَانٍ طَلَبَتْ؟|Which seat did she ask for?|أَقْرَبَ مَكَانٍ إِلَى الْبَابِ|Nearest the door|وَسَطَ الْمَائِدَةِ|Middle of the table|She looked at the circles.
+مَتَى تَنْتَهِي مِنَ الْبَيْعِ؟|When does she stop selling?|عِنْدَ إِغْلَاقِ الدَّكَاكِينِ|When the shops close|قَبْلَ الظُّهْرِ|Before midday|She’ll arrive late.
+مَنْ تَخَافُ أَنْ تُوقِظَهُمْ؟|Who might she wake up?|الصِّغَارَ|The children|أَصْحَابَ الدَّكَاكِينِ|The shopkeepers|They may be sleeping by then.
+مَاذَا أَضَافَ بَشِيرٌ إِلَى الرَّسْمِ؟|What did Bashir add to the drawing?|بَابًا|A door|فُرْنًا|An oven|Beside his own circle.
+مَاذَا يَبْقَى الْأَبُ لِيَفْعَلَ؟|What does her father stay to do?|لِيَغْسِلَ الْأَوَانِيَ|Wash up|لِيَبِيعَ الْخُبْزَ|Sell bread|The selling is over.
+أُعِدُّ وِعَاءً لِلْأَبِ.|I’ll get a bowl ready for her father.|وَضَعَتْ نُورٌ غِطَاءً عَلَى وِعَائِكَ.|Nur put a lid on your bowl.
+أَسْأَلُ عَنْ وَقْتِ الْغَسْلِ.|I’ll ask about washing up time.|أَرَتْكَ نُورٌ كَمْ يَبْقَى مِنَ الْأَوَانِي فِي اللَّيْلِ.|Nur showed you how much washing up there is at night.`;

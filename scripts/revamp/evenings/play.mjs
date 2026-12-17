@@ -21,6 +21,9 @@ import { nextSlip } from '../../../src/revamp/evenings/tales/doorstep/notes.js';
 import { letters as skyLetters } from '../../../src/revamp/evenings/tales/letters/index.js';
 import { nextJob as nextRoofJob } from '../../../src/revamp/evenings/tales/letters/days.js';
 import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/index.js';
+import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
+import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
+import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
 import { village } from '../../../src/revamp/evenings/tales/village/index.js';
 import { nextEntry } from '../../../src/revamp/evenings/tales/village/filing.js';
 import { missingDay } from '../../../src/revamp/evenings/tales/missingDay/index.js';
@@ -33,6 +36,12 @@ import { nextDuty } from '../../../src/revamp/evenings/tales/hours/timetable.js'
 import {
   DAY,
   VILLAGE,
+  GATE,
+  SALT_BOOK,
+  RECEIPTS,
+  FIG_BOOK,
+  COUNTER,
+  HALA_BOOK,
   READERS,
   BASIM_BOOK,
   LETTERS,
@@ -58,6 +67,9 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inCounter = mode.includes('counter') || mode.includes('all');
+const inReceipts = mode.includes('receipts') || mode.includes('all');
+const inGate = mode.includes('gate') || mode.includes('all');
 const inVillage = mode.includes('village') || mode.includes('all');
 const inDay = mode.includes('missingDay') || mode.includes('all');
 const inCarts = mode.includes('carts') || mode.includes('all');
@@ -117,9 +129,9 @@ try {
           ]
         : inFarm
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
-          : inMarket
+          : inMarket || inReceipts || inCounter
             ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
-            : inLibrary || inCarts || inDay || inReaders || inLetters || inVillage
+            : inLibrary || inCarts || inDay || inGate || inReaders || inLetters || inVillage
               ? OASIS_AND_LIBRARY
               : OASIS_AND_LIBRARY.slice(0, 7)
     ),
@@ -2043,6 +2055,7 @@ try {
     first,
     returnTo,
     streetEntry = false,
+    world = 'Library',
     journey,
     exercise,
     afterExercise,
@@ -2057,7 +2070,7 @@ try {
       await open();
       if (await button('Stories').count()) await tap('Stories');
       await tap('Choose a story');
-      await tap(/^Library ·/);
+      await tap(new RegExp('^' + world + ' ·'));
     };
     const visit = async () => {
       await shelf();
@@ -2266,6 +2279,240 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inCounter)
+    await playLibraryBook({
+      id: COUNTER,
+      bookId: HALA_BOOK,
+      title: 'Forty days a shopkeeper',
+      teller: 'Bashir',
+      first: 'counter',
+      returnTo: 'Thirty years at one counter',
+      journey: counter,
+      world: 'Marketplace',
+      exercise: async ({ b, n, state, visit }) => {
+        const goods = [0, 1, 2, 3].filter((i) => b.goods[i].wanted);
+        const pick = (i) => tap(new RegExp('^' + (i + 1) + ' · (On shelf|In basket)'));
+        await pick(goods[0]);
+        if (n === 1) {
+          await pick(2);
+          await tap('Hand over the basket');
+          await pick(2);
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).basket, '0');
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('What to pack');
+          await button('What to pack').scrollIntoViewIfNeeded();
+          await snap('counter-basket-small');
+          await tap('Meaning');
+        }
+        await pick(goods[1]);
+        if (n === 18) await snap('counter-basket');
+        await tap('Hand over the basket');
+        assert.equal((await state()).basket, undefined);
+      },
+      atDesk: async ({ state, visit }) => {
+        await tap(/^Run the second shift/);
+        for (let w = nextParcel(await state()); w; w = nextParcel(await state())) {
+          const item = w.goods[w.answer[w.slot]];
+          if (w.cursor === 0) {
+            await tap(w.goods[1].ar);
+            await tap(w.goods[3].ar);
+            await snap('counter-blocked');
+            await tap('Close');
+            await visit();
+            await tap(/^Run the second shift/);
+            assert.equal((await state()).orders, '3');
+            await tap('Undo last parcel');
+            await tap('Meaning');
+            await tap('Plan this round');
+            await snap('counter-shift');
+            await tap('Meaning');
+          }
+          if (w.cursor === 5) {
+            await page.setViewportSize(phone);
+            await button(item.ar).scrollIntoViewIfNeeded();
+            await snap('counter-parcel-phone');
+            await page.setViewportSize(wide);
+          }
+          await tap(item.ar);
+          assert.equal((await state()).orders.length, w.cursor + 1);
+        }
+        await tap('Back to Bashir');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).orders.length, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Review the rounds/);
+        await tap('Round 1');
+        await tap('Meaning');
+        await snap('counter-first');
+        await tap('Back to Bashir');
+        await tap('Meaning');
+      },
+    });
+  if (inReceipts)
+    await playLibraryBook({
+      id: RECEIPTS,
+      bookId: FIG_BOOK,
+      title: 'The honest thief',
+      teller: 'Sabir',
+      first: 'receipts',
+      returnTo: 'A debt of one fig',
+      journey: receipts,
+      world: 'Marketplace',
+      exercise: async ({ b, n, state, visit }) => {
+        if (n === 1) {
+          await tap('3');
+          await tap('Pay 3 and return 0');
+          await tap('2');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).share, 2);
+        }
+        await tap(String(b.pay));
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Work it out');
+          await button('Work it out').scrollIntoViewIfNeeded();
+          await snap('receipts-count-small');
+          await tap('Meaning');
+        }
+        if (n === 24) await snap('receipts-count');
+        await tap('Pay ' + b.pay + ' and return ' + b.returned);
+        assert.equal((await state()).share, undefined);
+      },
+      atDesk: async ({ state, visit }) => {
+        await tap(/^Check a wage slip/);
+        for (let w = nextReceipt(await state()); w; w = nextReceipt(await state())) {
+          if (w.cursor === 0) {
+            await tap(w.options.find((c) => c !== w.answer).ar);
+            await tap('Meaning');
+            await tap('Check the ledger');
+            await snap('receipts-worker');
+            await tap('Meaning');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Check a wage slip/);
+            assert.equal((await state()).settled, 1);
+          }
+          if (w.cursor === 9) {
+            await page.setViewportSize(phone);
+            await button(w.answer.ar).scrollIntoViewIfNeeded();
+            await snap('receipts-wage-phone');
+            await page.setViewportSize(wide);
+          }
+          await tap(w.answer.ar);
+          assert.equal((await state()).settled, w.cursor + 1);
+        }
+        await tap('Back to Sabir');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).settled, 48);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Inspect the board/);
+        await tap('5 · Grinding wheat');
+        await tap('Meaning');
+        await snap('receipts-still-due');
+        await tap('Back to Sabir');
+        await tap('Meaning');
+      },
+    });
+  if (inGate)
+    await playLibraryBook({
+      id: GATE,
+      bookId: SALT_BOOK,
+      title: 'The argument with the camels in it',
+      teller: 'Latif',
+      first: 'gate',
+      returnTo: 'A question nobody could look up',
+      journey: gateNights,
+      streetEntry: true,
+      exercise: async ({ b, n, state, visit }) => {
+        if (n === 1) {
+          await tap('Record 0');
+          await tap('Add 5');
+          await tap('Remove 1');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).tray, 4);
+          await tap('Clear');
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Show working');
+          await button('Unknown').scrollIntoViewIfNeeded();
+          await snap('gate-count-small');
+          await tap('Meaning');
+        }
+        if (b.target < 0) await tap('Unknown');
+        else {
+          for (let i = 0; i < Math.floor(b.target / 5); i++) await tap('Add 5');
+          for (let i = 0; i < b.target % 5; i++) await tap('Add 1');
+          if (n === 12) {
+            await button('Record ' + b.target).scrollIntoViewIfNeeded();
+            await snap('gate-count');
+          }
+          await tap('Record ' + b.target);
+        }
+        assert.equal((await state()).tray, undefined);
+      },
+      onReply: async ({ n, i, cards, pick }) => {
+        if (n === 8 && i === 5) {
+          await cards.nth((pick + 1) % 3).tap();
+          await tap('Meaning');
+          await snap('gate-retry');
+          await tap('Meaning');
+        }
+      },
+      atDesk: async ({ state, visit }) => {
+        await tap(/^Mend a torn page/);
+        for (let w = nextGap(await state()); w; w = nextGap(await state())) {
+          if (w.cursor === 0) {
+            await tap(w.options.find((b) => b !== w.page).quote.ar);
+            await tap('Meaning');
+            await tap('See the original');
+            await snap('gate-original');
+            await tap('Meaning');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Mend a torn page/);
+            assert.equal((await state()).restored, 1);
+          }
+          if (w.cursor === 7) {
+            await page.setViewportSize(phone);
+            await button(w.page.quote.ar).scrollIntoViewIfNeeded();
+            await snap('gate-mend-phone');
+            await page.setViewportSize(wide);
+          }
+          await tap(w.page.quote.ar);
+          assert.equal((await state()).restored, w.cursor + 1);
+        }
+        await tap('Back to the gate');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).restored, 24);
+        assert.equal((await state()).corrections, 2);
+        await tap(/^Read the restored pages/);
+        await tap('24 · Ilyas');
+        await tap('Meaning');
+        await page.setViewportSize(small);
+        await button('Back to the gate').last().scrollIntoViewIfNeeded();
+        await snap('gate-restored-small');
+        await page.setViewportSize(wide);
+        await tap('Back to the gate');
+        await tap('Meaning');
       },
     });
   assert(isEvenings(await log()));

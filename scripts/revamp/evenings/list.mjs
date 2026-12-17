@@ -13,6 +13,9 @@ import {
   DAY,
   VILLAGE,
   READERS,
+  GATE,
+  RECEIPTS,
+  COUNTER,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -64,6 +67,9 @@ const titles = {
   [DAY]: 'The missing day',
   [VILLAGE]: 'A dictionary of my village',
   [READERS]: 'The book that its readers wrote',
+  [GATE]: 'The argument with the camels in it',
+  [RECEIPTS]: 'The honest thief',
+  [COUNTER]: 'Forty days a shopkeeper',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',
@@ -80,7 +86,7 @@ for (const [id, nights] of Object.entries(serials)) {
   const source = list.get(id);
   assert.equal(source.title, titles[id]);
   assert.equal(source.region, regions[id.split('-')[1]].name);
-  assert.equal(source.kind, id === DOORSTEP ? 'find' : 'comes');
+  assert.equal(source.kind, id === DOORSTEP || id === GATE ? 'find' : 'comes');
   assert.equal(source.units, nights.length);
   const lengths = nights.map((b) => length(b.pages));
   assert.deepEqual(

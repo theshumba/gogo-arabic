@@ -1,0 +1,51 @@
+export const mill = `5|The teeth of the mill
+«فِي الْيَوْمِ السَّابِعِ طَلَبَتْ مِنِّي سَمِيرَةُ قَمْحًا لِلْحَسَاءِ. كَانَتْ أُمِّي تَطْحَنُ الْقَمْحَ لِلْخُبْزِ فَظَنَنْتُ أَنَّ كُلَّ قَمْحٍ يُطْحَنُ. وَضَعْتُ الْقَمْحَ فِي كِيسٍ وَحَمَلْتُهُ إِلَى صَاحِبِ الْمِطْحَنَةِ وَمَشَتْ سَمِيرَةُ مَعِي.»|“On the seventh day Samira asked for wheat for soup. Mother used to grind wheat for bread. I thought all wheat was ground. I put it in a sack and took it to the miller. Samira came along.”
+«سَأَلَنِي الرَّجُلُ: كَيْفَ تُرِيدُهُ؟ قُلْتُ: دَقِيقًا نَاعِمًا مِثْلَ مَا تَأْخُذُ أُمِّي. فَقَالَتْ سَمِيرَةُ: وَهَلْ تَأْكُلُ أُمُّكَ حَسَائِي؟ أَنَا أُرِيدُ أَنْ أَجِدَ فِي كُلِّ مِلْعَقَةٍ شَيْئًا تَعْمَلُ فِيهِ أَسْنَانِي.»|“‘How do you want it?’ he asked. ‘Fine flour, the way Mother takes it.’ ‘Is your mother eating my soup?’ said Samira. ‘I want my teeth to have something to work on in every spoonful.’”
+«أَخَذَ الرَّجُلُ حَفْنَةً صَغِيرَةً وَكَسَرَ الْحَبَّ كَسْرًا خَفِيفًا. نَظَرَتْ إِلَيْهِ سَمِيرَةُ وَقَالَتْ: هَكَذَا. ثُمَّ أَشَارَتْ إِلَى أَسْنَانِ الْعَجَلَةِ وَقَالَتْ: لَا تَتْرُكْ لِهَذِهِ الْأَسْنَانِ عَمَلَ أَسْنَانِي كُلَّهُ. ضَحِكَ الطَّحَّانُ وَجَرَشَ لَهَا مَا فِي الْكِيسِ.»|“The man took a small handful and cracked the grains lightly. Samira looked. ‘Just like that.’ She pointed at the teeth of the wheel. ‘Don’t give those teeth all the work my teeth should do.’ The miller laughed and cracked the rest of her wheat.”
+لِأَيِّ طَعَامٍ طَلَبَتْ سَمِيرَةُ الْقَمْحَ؟|What was Samira making?|لِلْحَسَاءِ|Soup|لِلْخُبْزِ|Bread|She’d use a spoon.
+مَنْ حَمَلَ الْكِيسَ؟|Who carried the sack?|بَشِيرٌ|Bashir|الطَّحَّانُ|The miller|The customer walked alongside.
+مَاذَا طَلَبَ بَشِيرٌ أَوَّلًا؟|What did Bashir ask for first?|دَقِيقًا نَاعِمًا|Fine flour|حَبًّا كَامِلًا|Whole grain|He remembered his mother.
+مَاذَا أَرَادَتْ سَمِيرَةُ فِي كُلِّ مِلْعَقَةٍ؟|What did Samira want in every spoonful?|شَيْئًا تَمْضَغُهُ|Something to chew|مَاءً فَقَطْ|Water alone|Her teeth needed work.
+مَا مِقْدَارُ مَا كَسَرَهُ الطَّحَّانُ أَوَّلَ مَرَّةٍ؟|How much did the miller try first?|حَفْنَةٌ|A handful|كِيسٌ|A sack|Samira needed a sample.
+إِلَى مَاذَا أَشَارَتْ سَمِيرَةُ؟|What did she point at?|إِلَى أَسْنَانِ الْعَجَلَةِ|The teeth of the wheel|إِلَى بَابِ الْمِطْحَنَةِ|The mill door|She compared their work to her own.
+أَسْأَلُ الزَّبُونَ عَنِ الطَّعَامِ.|I’ll ask the customer about the dish.|وَصَفَ لَكَ الطَّبَّاخُ قِدْرَهُ قَبْلَ أَنْ يَطْلُبَ قَمْحًا.|The cook described his pot to you before asking for wheat.
+أَطْلُبُ حَفْنَةً لِلْعَرْضِ.|I’ll ask for a handful for display.|أَرْسَلَ الطَّحَّانُ حَفْنَةً مَعَ سَمِيرَةَ.|The miller sent you a handful with Samira.
+
+6|The sack on the right
+«فِي الْيَوْمِ التَّاسِعِ جَاءَ رَجُلٌ اِسْمُهُ خَلِيلٌ يَطْلُبُ كِيسًا مِنَ الشَّعِيرِ. كُنْتُ عِنْدَ الطَّحَّانِ أَكْتُبُ أَسْمَاءَ الْحُبُوبِ عَلَى أَكْيَاسِي بِقَلَمٍ عَرِيضٍ أَخَذْتُهُ مِنْ هَالَةَ. وَقَفَ خَلِيلٌ أَمَامِي وَقَالَ: أَعْطِنِي الْكِيسَ الَّذِي عَلَى الْيَمِينِ.»|“On day nine Khalil came for a sack of barley. I was at the mill writing the names of grains on my sacks with a broad pen borrowed from Hala. He stood facing me. ‘Give me the sack on the right.’”
+«وَضَعْتُ يَدِي عَلَى كِيسِ الْقَمْحِ فَوَضَعَ خَلِيلٌ يَدَهُ عَلَى كِيسِ الشَّعِيرِ. قُلْتُ: هَذَا عَلَى الْيَسَارِ. رَفَعَ يَدَهُ وَقَالَ: أَتَرَى الْخَاتَمَ؟ أَلْبَسُهُ فِي يَدِي الْيُمْنَى مُنْذُ عِشْرِينَ سَنَةً.»|“I put my hand on the wheat and Khalil put his on the barley. ‘That’s on the left,’ I said. He held up his hand. ‘See the ring? I’ve worn it on my right hand for twenty years.’”
+«دَارَ حَوْلَ الْأَكْيَاسِ وَوَقَفَ إِلَى جَانِبِي ثُمَّ قَالَ: صَدَقْتَ. سَأَلْتُهُ: أَحْمِلُ لَكَ الْكِيسَ الَّذِي عَلَى الْيَسَارِ؟ قَالَ: أَحْبَبْتُ أَنْ أَقُولَ نَعَمْ وَلَكِنَّنِي سَأَقُولُ لَكَ هَذِهِ الْمَرَّةَ: اِحْمِلْ لِي كِيسَ الشَّعِيرِ.»|“He walked round to stand beside me. ‘You’re right.’ ‘Shall I carry the sack on the left for you?’ ‘I’d love to say yes. But this time I’ll say, carry the sack of barley.’”
+مَاذَا كَانَ بَشِيرٌ يَكْتُبُ؟|What was Bashir writing?|أَسْمَاءَ الْحُبُوبِ|Grain names|أَسْمَاءَ الزَّبَائِنِ|Customer names|On the sacks.
+أَيْنَ وَقَفَ خَلِيلٌ أَوَّلًا؟|Where did Khalil stand at first?|أَمَامَ بَشِيرٍ|Facing Bashir|خَلْفَ بَشِيرٍ|Behind Bashir|They saw different things to the right.
+أَيَّ كِيسٍ لَمَسَ بَشِيرٌ؟|Which sack did Bashir touch?|كِيسَ الْقَمْحِ|The wheat|كِيسَ الشَّعِيرِ|The barley|It was the wrong one.
+فِي أَيِّ يَدٍ يَلْبَسُ خَلِيلٌ خَاتَمَهُ؟|Which hand wears the ring?|فِي الْيُمْنَى|His right|فِي الْيُسْرَى|His left|For twenty years.
+مَتَى قَالَ خَلِيلٌ إِنَّ بَشِيرًا صَادِقٌ؟|When did Khalil agree with Bashir?|حِينَ وَقَفَ إِلَى جَانِبِهِ|Standing beside him|عِنْدَمَا دَخَلَ|On entering|Now they faced the same way.
+كَيْفَ حَدَّدَ خَلِيلٌ الْكِيسَ أَخِيرًا؟|How did Khalil identify the sack finally?|بِاسْمِ الْحَبِّ|By the grain name|بِالثَّمَنِ|By price|He didn’t need directions.
+أُدِيرُ الْكِيسَ نَحْوَ الطَّرِيقِ.|I’ll turn the sack to face the road.|قَرَأَ الْمَارَّةُ اِسْمَ الشَّعِيرِ.|Passersby read the word for barley.
+أَكْتُبُ الِاسْمَ عَلَى الْوَجْهَيْنِ.|I’ll write on both sides.|قَرَأْتَ مَا قَرَأَهُ خَلِيلٌ فِي الْوَقْتِ نَفْسِهِ.|You and Khalil read it at the same time.
+
+7|A quarter kilo of air
+«بَعْدَ يَوْمَيْنِ جَاءَتْنِي مَرْيَمُ بِوِعَاءٍ مِنَ النُّحَاسِ وَقَالَتْ: أُرِيدُ كِيلُوغْرَامًا مِنَ الْعَدَسِ. فَوَضَعْتُ الْوِعَاءَ عَلَى الْمِيزَانِ وَأَخَذْتُ أَصُبُّ فِيهِ الْعَدَسَ بِبُطْءٍ. وَكَانَ الطَّحَّانُ عِنْدَ الْبَابِ يَنْفُضُ عَنْ ثَوْبِهِ غُبَارَ الدَّقِيقِ.»|“Two days later Maryam brought me a copper bowl. ‘I’d like a kilogram of lentils.’ I set her bowl on the scales and began slowly pouring lentils. The miller was at the door shaking flour dust off his clothes.”
+«قَالَتْ: قِفْ قَلِيلًا يَا بَشِيرُ. سَأَشْتَرِي مِنْكَ الْهَوَاءَ الْيَوْمَ. أَفْرَغَتِ الْوِعَاءَ عَلَى قِطْعَةِ قُمَاشٍ وَوَضَعَتْهُ فَارِغًا عَلَى الْمِيزَانِ. قَالَتْ: مَا وَزْنُ الْهَوَاءِ؟ قُلْتُ: رُبْعُ كِيلُوغْرَامٍ. ثُمَّ فَهِمْتُ مَا تَعْنِي.»|“‘Just a moment, Bashir. I’ll buy air today.’ She tipped the lentils onto a cloth and put the empty bowl back. ‘What does air weigh?’ ‘A quarter of a kilogram.’ Then I understood.”
+«رَفَعْتُ الْوِعَاءَ وَوَزَنْتُ الْعَدَسَ وَحْدَهُ ثُمَّ صَبَبْتُهُ فِي وِعَائِهَا. قَالَتْ: فِي الْبَيْتِ وِعَاءٌ آخَرُ مِنَ الْخَشَبِ. فَهَلْ آتِيكَ بِهِ غَدًا؟ قُلْتُ: هَاتِي مَا شِئْتِ. عِنْدِي مِنَ الْهَوَاءِ مَا يَكْفِي السُّوقَ كُلَّهَا.»|“I took off the bowl, weighed the lentils alone and poured them in. ‘I have a wooden bowl at home. Shall I bring that tomorrow?’ ‘Bring whatever you like. I have enough air for the whole market.’”
+مِمَّ صُنِعَ وِعَاءُ مَرْيَمَ الْأَوَّلُ؟|What was the first bowl made of?|مِنَ النُّحَاسِ|Copper|مِنَ الْخَشَبِ|Wood|The one she brought.
+مَاذَا طَلَبَتْ مَرْيَمُ؟|What did Maryam ask for first?|عَدَسًا|Lentils|دَقِيقًا|Flour|It went into her bowl.
+أَيْنَ أَفْرَغَتْ مَرْيَمُ الْوِعَاءَ؟|Where did she empty the bowl?|عَلَى قِطْعَةِ قُمَاشٍ|Onto a cloth|عَلَى الْأَرْضِ|Onto the ground|She’d still need those lentils.
+مَا الَّذِي كَانَ يَزِنُ رُبْعَ كِيلُوغْرَامٍ؟|What really weighed a quarter of a kilogram?|الْوِعَاءُ|The bowl|الْهَوَاءُ|The air|Maryam joked.
+كَيْفَ وَزَنَ بَشِيرٌ الْعَدَسَ فِي النِّهَايَةِ؟|How did Bashir weigh the lentils in the end?|وَحْدَهُ|By themselves|مَعَ الْوِعَاءِ|With the bowl|The bowl had affected the reading.
+أَيْنَ وِعَاءُ الْخَشَبِ؟|Where’s the wooden bowl?|فِي بَيْتِ مَرْيَمَ|At Maryam’s house|عِنْدَ الطَّحَّانِ|At the miller’s|She could bring it tomorrow.
+أَكْتُبُ وَزْنَ الْوِعَاءِ.|I’ll write the weight of the bowl.|عَلَّقَتْ مَرْيَمُ الْوَرَقَةَ فِي مَطْبَخِهَا.|Maryam hung the note in her kitchen.
+أُرَاجِعُ وَزْنَ الْعَدَسِ.|I’ll check the weight of the lentils.|وَجَدَتْ مَرْيَمُ الْكِيلُوغْرَامَ كَامِلًا.|Maryam found a full kilogram.
+
+8|No more than half
+«وَفِي الْيَوْمِ الثَّانِيَ عَشَرَ جَاءَتْ طِفْلَةٌ تَحْمِلُ كِيسًا صَغِيرًا مِنَ الْقُطْنِ وَفِي يَدِهَا وَرَقَةٌ. قَرَأْتُهَا: لِرُبَى نِصْفُ كُوبٍ مِنَ الدَّقِيقِ. قُلْتُ: هَلْ أَخْطَأَتْ أُمُّكِ؟ نِصْفُ كُوبٍ لَا يَكْفِي لِرَغِيفٍ وَاحِدٍ.»|“On day twelve a girl brought a little cotton bag and a note. I read it. ‘Half a cup of flour for Ruba.’ ‘Has your mother made a mistake? Half a cup won’t make a single loaf.’”
+«قَالَتْ رُبَى: كَتَبْتُ الْوَرَقَةَ بِيَدِي. أَعْطَيْتُهَا كُوبًا كَامِلًا وَأَخَذْتُ مِنْهَا ثَمَنَ النِّصْفِ. فَرَدَّتْ إِلَيَّ نِصْفَ الدَّقِيقِ وَقَالَتْ: حَسَبْتُ مَا أَحْتَاجُ إِلَيْهِ. وَإِنْ شِئْتَ أَرَيْتُكَ أَيْنَ يَذْهَبُ كُلُّ ذَلِكَ الدَّقِيقِ.»|“‘I wrote the note myself.’ I gave her a whole cup and charged for half. She gave half the flour back. ‘I worked out what I needed. I can show you exactly where it all goes.’”
+«عَادَتْ فِي الْمَسَاءِ مَعَ أُمِّهَا وَفِي يَدِهَا كِتَابٌ قَدِيمٌ أَلْصَقَتْ أَوْرَاقَهُ بِخَلِيطٍ مِنَ الدَّقِيقِ وَالْمَاءِ. كَانَ دَفْتَرَ عَمِّي الَّذِي ظَنَنْتُ أَنِّي فَقَدْتُهُ. قَالَتْ: أَمَّا الْغِلَافُ فَأَنَا أَصْنَعُهُ إِذَا دَفَعْتَ لِي أُجْرَتِي.»|“She returned in the evening with her mother and an old book. She’d stuck its pages down with flour and water. It was my uncle’s missing notebook. ‘I can make a cover too if you’ll pay my fee.’”
+مَاذَا حَمَلَتْ رُبَى مَعَ الْوَرَقَةِ؟|What did Ruba bring with her note?|كِيسًا|A bag|رَغِيفًا|A loaf|Something for her purchase.
+مَا الْمِقْدَارُ الْمَكْتُوبُ؟|How much did the note ask for?|نِصْفُ كُوبٍ|Half a cup|كُوبٌ كَامِلٌ|One cup|Bashir thought it too little.
+مَنْ كَتَبَ الْوَرَقَةَ؟|Who wrote the order?|رُبَى|Ruba|أُمُّهَا|Her mother|She corrected Bashir.
+كَمْ رَدَّتْ إِلَيْهِ؟|How much did she give back?|نِصْفَ الدَّقِيقِ|Half the flour|الدَّقِيقَ كُلَّهُ|All the flour|She kept what she paid for.
+مَاذَا أَضَافَتْ إِلَى الدَّقِيقِ؟|What did she add to the flour?|الْمَاءَ|Water|الزَّيْتَ|Oil|She needed paste.
+لِمَنْ كَانَ الدَّفْتَرُ؟|Whose notebook was it?|لِعَمِّ بَشِيرٍ|Bashir’s uncle’s|لِلطَّحَّانِ|The miller’s|Bashir thought it lost.
+أَسْأَلُ رُبَى عَنْ أُجْرَتِهَا.|I’ll ask Ruba her fee.|حَسَبَتْ رُبَى ثَمَنَ الْقُمَاشِ وَأُجْرَةَ يَدِهَا.|Ruba added the cost of cloth to the cost of her work.
+أَفْتَحُ الدَّفْتَرَ مَعَ أُمِّهَا.|I’ll open the book with her mother.|وَجَدَتْ أُمُّهَا رَسْمَ بَصَلَةٍ فِي الدَّفْتَرِ.|Her mother found an onion drawn in the book.`;

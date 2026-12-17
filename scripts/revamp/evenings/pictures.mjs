@@ -8,6 +8,51 @@ const route = process.env.GOGO_STUDY || 'oasis';
 const out = '/tmp/gogo-evenings' + (route === 'oasis' ? '' : '/' + route);
 fs.mkdirSync(out, { recursive: true });
 const studies = {
+  receipts: [
+    ['council-court', 'souk-bakery', 'palm-groves', 'textile-room', 'order-desk', 'contract-room'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  counter: [
+    ['grocer', 'grain-store', 'provision-square', 'shared-kitchen', 'market-arrival', 'grocer'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  pledge: [
+    [
+      'contract-room',
+      'market-arrival',
+      'textile-room',
+      'cargo-store',
+      'weigh-house',
+      'council-court',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  kiln: [
+    ['pottery', 'makers-court', 'order-desk', 'market-arrival', 'shared-kitchen', 'pottery'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  inn: [
+    [
+      'market-arrival',
+      'travellers-inn',
+      'shared-kitchen',
+      'order-desk',
+      'caravan-road',
+      'travellers-inn',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  barter: [
+    [
+      'story-room',
+      'council-court',
+      'market-arrival',
+      'provision-square',
+      'makers-court',
+      'story-room',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
   letters: [
     [
       'observatory-roof',
@@ -21,6 +66,10 @@ const studies = {
   ],
   readers: [
     ['bookstall', 'timber-shop', 'harbour-quay', 'weavers-court', 'tea-room', 'binding-workshop'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  gate: [
+    ['archive-hall', 'archive-gate', 'caravan-road', 'chart-tent', 'pass-gate', 'scholar-house'],
     [1, 5, 9, 13, 17, 24],
   ],
   village: [
@@ -160,45 +209,59 @@ try {
       const base = await import('/src/revamp/evenings/art/twilight.js');
       const { castArt, paint } = base;
       const { composition, scene } =
-        route === 'letters'
-          ? await import('/src/revamp/evenings/art/letters.js')
-          : route === 'readers'
-            ? await import('/src/revamp/evenings/art/readers.js')
-            : route === 'village'
-              ? await import('/src/revamp/evenings/art/village.js')
-              : route === 'missingDay'
-                ? await import('/src/revamp/evenings/art/missingDay.js')
-                : route === 'carts'
-                  ? await import('/src/revamp/evenings/art/carts.js')
-                  : route === 'doorstep'
-                    ? await import('/src/revamp/evenings/art/doorstep.js')
-                    : route === 'hours'
-                      ? await import('/src/revamp/evenings/art/hours.js')
-                      : route === 'doors'
-                        ? await import('/src/revamp/evenings/art/doors.js')
-                        : route === 'slate'
-                          ? await import('/src/revamp/evenings/art/slate.js')
-                          : route === 'caravan'
-                            ? await import('/src/revamp/evenings/art/caravan.js')
-                            : route === 'well'
-                              ? await import('/src/revamp/evenings/art/well.js')
-                              : route === 'home'
-                                ? await import('/src/revamp/evenings/art/return.js')
-                                : route === 'palace'
-                                  ? await import('/src/revamp/evenings/art/court.js')
-                                  : route === 'coast'
-                                    ? await import('/src/revamp/evenings/art/harbour.js')
-                                    : route === 'mountain'
-                                      ? await import('/src/revamp/evenings/art/peaks.js')
-                                      : route === 'camp'
-                                        ? await import('/src/revamp/evenings/art/canvas.js')
-                                        : route === 'farm'
-                                          ? await import('/src/revamp/evenings/art/green.js')
-                                          : route === 'market'
-                                            ? await import('/src/revamp/evenings/art/yard.js')
-                                            : route === 'library'
-                                              ? await import('/src/revamp/evenings/art/gallery.js')
-                                              : base;
+        route === 'receipts'
+          ? await import('/src/revamp/evenings/art/receipts.js')
+          : route === 'counter'
+            ? await import('/src/revamp/evenings/art/counter.js')
+            : route === 'pledge'
+              ? await import('/src/revamp/evenings/art/pledge.js')
+              : route === 'kiln'
+                ? await import('/src/revamp/evenings/art/kiln.js')
+                : route === 'inn'
+                  ? await import('/src/revamp/evenings/art/inn.js')
+                  : route === 'barter'
+                    ? await import('/src/revamp/evenings/art/barter.js')
+                    : route === 'letters'
+                      ? await import('/src/revamp/evenings/art/letters.js')
+                      : route === 'readers'
+                        ? await import('/src/revamp/evenings/art/readers.js')
+                        : route === 'gate'
+                          ? await import('/src/revamp/evenings/art/gate.js')
+                          : route === 'village'
+                            ? await import('/src/revamp/evenings/art/village.js')
+                            : route === 'missingDay'
+                              ? await import('/src/revamp/evenings/art/missingDay.js')
+                              : route === 'carts'
+                                ? await import('/src/revamp/evenings/art/carts.js')
+                                : route === 'doorstep'
+                                  ? await import('/src/revamp/evenings/art/doorstep.js')
+                                  : route === 'hours'
+                                    ? await import('/src/revamp/evenings/art/hours.js')
+                                    : route === 'doors'
+                                      ? await import('/src/revamp/evenings/art/doors.js')
+                                      : route === 'slate'
+                                        ? await import('/src/revamp/evenings/art/slate.js')
+                                        : route === 'caravan'
+                                          ? await import('/src/revamp/evenings/art/caravan.js')
+                                          : route === 'well'
+                                            ? await import('/src/revamp/evenings/art/well.js')
+                                            : route === 'home'
+                                              ? await import('/src/revamp/evenings/art/return.js')
+                                              : route === 'palace'
+                                                ? await import('/src/revamp/evenings/art/court.js')
+                                                : route === 'coast'
+                                                  ? await import('/src/revamp/evenings/art/harbour.js')
+                                                  : route === 'mountain'
+                                                    ? await import('/src/revamp/evenings/art/peaks.js')
+                                                    : route === 'camp'
+                                                      ? await import('/src/revamp/evenings/art/canvas.js')
+                                                      : route === 'farm'
+                                                        ? await import('/src/revamp/evenings/art/green.js')
+                                                        : route === 'market'
+                                                          ? await import('/src/revamp/evenings/art/yard.js')
+                                                          : route === 'library'
+                                                            ? await import('/src/revamp/evenings/art/gallery.js')
+                                                            : base;
       const people = await castArt(),
         screens = {},
         images = {};

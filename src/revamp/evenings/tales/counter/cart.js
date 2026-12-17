@@ -1,0 +1,51 @@
+export const cart = `17|Our first delivery
+«فِي الْيَوْمِ السَّابِعِ وَالْعِشْرِينَ جَاءَ حَسَنٌ الْخَبَّازُ يَطْلُبُ دَقِيقًا. قُلْتُ: يَا أَبَا نُورٍ، نَحْمِلُ إِلَيْكَ عَشَاءَكَ. فَهَلْ عِنْدَكَ عَرَبَةٌ؟ قَالَ: نَعَمْ. وَهَلْ لِي أَنْ أَطْلُبَ مِنْكَ أَنْ تَحْمِلَ إِلَيَّ الدَّقِيقَ الْيَوْمَ فِي عَرَبَتِي؟»|“On day twenty-seven Hasan the baker came for flour. ‘Nur’s father, we’ll bring your supper to you. Have you got a cart?’ ‘Yes. And would you mind bringing me my flour today in my cart?’”
+«أَخَذْتُ الْعَرَبَةَ مِنْ سَاحَةِ السُّوقِ. وَضَعْتُ كِيسَ الدَّقِيقِ عِنْدَ طَرَفِهَا الْقَرِيبِ مِنِّي. مَا إِنْ رَفَعْتُ طَرَفَهَا حَتَّى عَرَفْتُ لِمَاذَا كَانَ حَسَنٌ يَبْحَثُ عَمَّنْ يَحْمِلُ لَهُ الدَّقِيقَ. فَوَضَعْتُهَا عَلَى الْأَرْضِ.»|“I fetched the cart from the market square, setting the flour sack at the end nearest me. The moment I lifted that end I understood why Hasan wanted somebody else to take his flour. I put the cart down.”
+«حَرَّكَ حَسَنٌ الْكِيسَ نَحْوَ الْوَسَطِ حَتَّى صَارَ بَيْنَ الْعَجَلَتَيْنِ. قَالَ: جَرِّبِ الْآنَ. رَفَعْتُ الْعَرَبَةَ فَخَفَّتْ فِي يَدَيَّ. صِحْتُ: أَيْنَ الدَّقِيقُ؟ قَالَ: لَقَدْ أَخَذَتِ الْعَجَلَتَانِ نَصِيبَهُمَا مِنَ الْعَمَلِ. بَقِيَ لَكَ نَصِيبُكَ.»|“Hasan moved the sack to the middle between the wheels. ‘Try now.’ It felt light in my hands. ‘Where’s the flour gone?’ ‘The wheels have taken their share of the work. You still have yours.’”
+مَا صِلَةُ حَسَنٍ بِنُورٍ؟|How is Hasan related to Nur?|هُوَ أَبُوهَا|Her father|هُوَ أَخُوهَا|Her brother|Bashir calls him by her name.
+مَاذَا يَحْمِلُ بَشِيرٌ الْيَوْمَ؟|What’s Bashir taking today?|الدَّقِيقَ|Flour|الْعَشَاءَ|Supper|Supper is still days away.
+مِنْ أَيْنَ أَخَذَ الْعَرَبَةَ؟|Where did he fetch the cart?|مِنْ سَاحَةِ السُّوقِ|The market square|مِنْ بَيْتِهِ|His house|It was Hasan’s.
+أَيْنَ وَضَعَ الْكِيسَ أَوَّلًا؟|Where did he first put the sack?|عِنْدَ الطَّرَفِ|Near the end|فِي الْوَسَطِ|In the middle|Close to his hands.
+مَنْ نَقَلَ الْكِيسَ إِلَى الْوَسَطِ؟|Who shifted the sack to the middle?|حَسَنٌ|Hasan|نُورٌ|Nur|He knew his cart.
+مَاذَا خَفَّفَ الْحِمْلَ؟|What made the load feel lighter?|تَغْيِيرُ مَكَانِ الْكِيسِ|Moving the sack|إِفْرَاغُ الْكِيسِ|Emptying it|All the flour remained.
+أُسَاعِدُ بَشِيرًا فِي الدَّفْعِ.|I’ll help Bashir push.|عَرَفَ بَشِيرٌ مَا بَقِيَ لَكَ مِنَ الْعَمَلِ.|Bashir knew how much of the work you had left.
+أَفْتَحُ بَابَ الْفُرْنِ.|I’ll open the bakery door.|مَرَّتِ الْعَرَبَةُ مِنَ الْبَابِ الَّذِي فَتَحْتَهُ.|The cart went through the door you opened.
+
+18|The two blue doors
+«فِي الْيَوْمِ الثَّامِنِ وَالْعِشْرِينَ طَلَبَتْ مِنِّي لَيْلَى بَصَلًا وَقَالَتْ: ضَعْهُ عِنْدَ الْبَابِ الْأَزْرَقِ فِي زُقَاقِ الْفَخَّارِينَ. كَتَبْتُ كَلَامَهَا بِحُرُوفٍ كَبِيرَةٍ وَعَلَّقْتُ الْوَرَقَةَ عَلَى خُطَّافٍ فِي الدُّكَّانِ وَذَهَبْتُ أَبْحَثُ عَنِ الْعَرَبَةِ.»|“On day twenty-eight Layla ordered onions. ‘Leave them at the blue door in Potters’ Alley.’ I wrote down her words in large letters, hung the order on a hook in the shop and went to find the cart.”
+«وَجَدْتُ فِي الزُّقَاقِ بَابَيْنِ أَزْرَقَيْنِ. بَيْنَهُمَا شَجَرَةُ تِينٍ وَتَحْتَهَا رَجُلٌ يَصْنَعُ جَرَّةً. سَأَلْتُهُ: أَيْنَ بَيْتُ لَيْلَى؟ قَالَ: أَتَعْنِي لَيْلَى أُخْتِي أَمْ لَيْلَى اِبْنَتِي؟ قُلْتُ: أَعْنِي الَّتِي تُحِبُّ الْبَصَلَ. فَضَحِكَ وَقَالَ: كِلْتَاهُمَا.»|“I found two blue doors. Between them stood a fig tree and under it a man making a jar. ‘Where does Layla live?’ ‘My sister Layla or my daughter Layla?’ ‘The one who likes onions.’ He laughed. ‘Both.’”
+«عُدْتُ بِالْبَصَلِ إِلَى الدُّكَّانِ فَوَجَدْتُ لَيْلَى تَنْتَظِرُنِي. قَالَتْ: نَسِيتُ أَنْ أَقُولَ لَكَ: بَابِي تَحْتَ الشَّجَرَةِ. قُلْتُ: أَرْجُوكِ يَا لَيْلَى، مَا الَّذِي فَوْقَ بَابِكِ غَيْرُ التِّينِ؟ قَالَتْ: جَرَّةٌ مَكْسُورَةٌ فِيهَا رَيْحَانٌ.»|“I took the onions back and found Layla waiting at the shop. ‘I forgot to tell you. My door’s under the tree.’ ‘Please, Layla, what’s over your door besides figs?’ ‘A broken jar with basil in it.’”
+فِي أَيِّ زُقَاقٍ تَسْكُنُ لَيْلَى؟|Which alley does Layla live in?|فِي زُقَاقِ الْفَخَّارِينَ|Potters’ Alley|فِي زُقَاقِ الْخَبَّازِينَ|Bakers’ Alley|Someone there makes jars.
+أَيْنَ عَلَّقَ الطَّلَبَ؟|Where did Bashir put the order?|عَلَى خُطَّافٍ|On a hook|عَلَى الْعَرَبَةِ|On the cart|Saeed’s work came in useful.
+كَمْ بَابًا أَزْرَقَ وَجَدَ؟|How many blue doors did he find?|بَابَيْنِ|Two|بَابًا وَاحِدًا|One|One on each side of a tree.
+مَا اِسْمُ أُخْتِ الرَّجُلِ؟|What is the man’s sister called?|لَيْلَى|Layla|نُورٌ|Nur|His daughter has the same name.
+إِلَى أَيْنَ رَدَّ الْبَصَلَ؟|Where did Bashir take the onions back to?|إِلَى الدُّكَّانِ|His shop|إِلَى الْفُرْنِ|The bakery|Layla was there.
+مَاذَا يَنْبُتُ فِي الْجَرَّةِ؟|What grows in the jar?|رَيْحَانٌ|Basil|تِينٌ|Figs|Look above her door.
+أَرْسُمُ جَرَّةً فِيهَا رَيْحَانٌ.|I’ll draw a jar of basil.|عَرَفَ الْفَخَّارُ جَرَّتَهُ فِي رَسْمِكَ.|The potter recognised his jar in your drawing.
+أَسْأَلُ عَنْ صَاحِبَةِ الْجَرَّةِ.|I’ll ask who owns the jar.|كَانَتِ الْجَرَّةُ لِلَيْلَى أُخْتِ الْفَخَّارِ.|The jar belonged to Layla, the potter’s sister.
+
+19|The day the cart stayed home
+«فِي الْيَوْمِ الثَّلَاثِينَ أَخَذْتُ أَكْتُبُ أَسْمَاءَ الزَّبَائِنِ الَّذِينَ سَأَمُرُّ بِبُيُوتِهِمْ فِي الْمَسَاءِ عَلَى لَوْحٍ كَبِيرٍ عِنْدَ بَابِ الدُّكَّانِ. وَكَتَبْتُ إِلَى جَانِبِ كُلِّ اِسْمٍ مَا طَلَبَ صَاحِبُهُ وَالْوَقْتَ الَّذِي يَعُودُ فِيهِ إِلَى بَيْتِهِ.»|“On day thirty I started listing the customers I’d visit that evening on a large board by the shop door. Beside each name I put what they’d ordered and when they would be home.”
+«تَقَدَّمَ مِنِّي صَبِيٌّ اِسْمُهُ عِمَادٌ يُرِيدُ تَمْرًا. قَالَ: هَلْ تُحِبُّ أَنْ أَكْتُبَ عَلَى هَذَا اللَّوْحِ مَتَى يَخْلُو بَيْتُكَ مِنَ النَّاسِ؟ قُلْتُ: لَا. قَالَ: فَمَا بَالُكَ تَكْتُبُ لِلنَّاسِ مَتَى تَعُودُ أُمِّي إِلَى بَيْتِنَا؟»|“A boy called Imad came up for dates. ‘Would you like me to write on that board when your house is empty?’ ‘No.’ ‘Then why tell everybody what time my mother comes home?’”
+«مَحَوْتُ الْأَسْمَاءَ وَالْأَوْقَاتَ وَالطَّلَبَاتِ. نَقَلْتُهَا قَبْلَ ذَلِكَ إِلَى دَفْتَرِي. وَجَلَسْتُ أَنْتَظِرُ أَصْحَابَهَا حَتَّى اِسْتَأْذَنْتُ كُلَّ وَاحِدٍ مِنْهُمْ فِي حِفْظِ طَلَبِهِ. وَفِي ذَلِكَ الْمَسَاءِ جَاءَ كُلُّ وَاحِدٍ يَحْمِلُ طَلَبَهُ بِنَفْسِهِ.»|“I erased the names, times and orders, having first copied them into my notebook. I waited until I could ask each customer for permission to keep their order on file. That evening everyone came and took their own order home.”
+أَيْنَ كَانَ اللَّوْحُ الْكَبِيرُ؟|Where was the big board?|عِنْدَ بَابِ الدُّكَّانِ|By the shop door|فِي الدُّرْجِ|In the drawer|Anybody could read it.
+مَتَى كَانَ يَنْوِي الْمُرُورَ بِالْبُيُوتِ؟|When did Bashir plan to visit?|فِي الْمَسَاءِ|That evening|فِي الْفَجْرِ|At dawn|At the end of the day.
+مَاذَا يُرِيدُ عِمَادٌ؟|What has Imad come to buy?|تَمْرًا|Dates|بَصَلًا|Onions|A sweet fruit.
+اِسْمَ مَنْ وَجَدَ عِمَادٌ عَلَى اللَّوْحِ؟|Whose name did Imad see?|أُمِّهِ|His mother’s|أُخْتِهِ|His sister’s|Read his last question.
+مَاذَا فَعَلَ قَبْلَ الْمَحْوِ؟|What did Bashir do before erasing the board?|نَقَلَ مَا عَلَيْهِ|Copied its contents|أَرْسَلَ الْعَرَبَةَ|Sent the cart|He still needed to fill those orders.
+مَنْ حَمَلَ الطَّلَبَاتِ؟|Who carried the orders home?|أَصْحَابُهَا|The customers themselves|عِمَادٌ وَحْدَهُ|Imad alone|There was no cart round.
+أُعَلِّقُ أَوْقَاتَ فَتْحِ الدُّكَّانِ.|I’ll post opening hours.|قَرَأَ عِمَادٌ وَقْتَ الْفَتْحِ لِأُمِّهِ.|Imad read out the opening time to his mother.
+أُرِي عِمَادًا الْأَسْمَاءَ الْمَمْحُوَّةَ.|I’ll show Imad the names are gone.|مَرَّرَ عِمَادٌ يَدَهُ عَلَى اللَّوْحِ الْفَارِغِ.|Imad ran his hand over the empty board.
+
+20|The shorter road
+«فِي الْيَوْمِ الثَّانِي وَالثَّلَاثِينَ طَلَبَتْ جَمِيلَةُ وَهِيَ صَاحِبَةُ الْحَمَّامِ عَشْرَ قِطَعٍ مِنَ الصَّابُونِ. قَالَتْ: هَلْ تَحْمِلُهَا لِي فِي الْعَرَبَةِ مَعَ أَكْيَاسِ الدَّقِيقِ؟ قُلْتُ: أَجْعَلُ لِلصَّابُونِ صُنْدُوقًا مُغْلَقًا وَأَفْصِلُهُ عَنِ الطَّعَامِ.»|“On day thirty-two Jamila, who ran the baths, wanted ten bars of soap. ‘Can you bring them in the cart with the flour sacks?’ ‘I’ll give the soap a closed box of its own and keep it separate from the food.’”
+«رَسَمْتُ خَطًّا قَصِيرًا مِنَ الدُّكَّانِ إِلَى الْحَمَّامِ ثُمَّ خَطًّا طَوِيلًا يَدُورُ حَوْلَ السُّوقِ وَيَنْتَهِي عِنْدَ الْفُرْنِ. نَظَرَتْ إِلَى الرَّسْمِ وَقَالَتْ: أَتَعْرِفُ أَيْنَ كُنْتُ أَلْعَبُ وَأَنَا صَغِيرَةٌ؟ قُلْتُ: لَا. قَالَتْ: هُنَا.»|“I drew a short line from my shop to the baths and a long one round the market ending at the bakery. Jamila studied my map. ‘Know where I played as a little girl?’ ‘No.’ ‘Here.’”
+«وَضَعَتْ إِصْبَعَهَا عَلَى الْخَطِّ الْقَصِيرِ. كُنَّا نَعُدُّ دَرَجَاتِ السُّلَّمِ كُلَّ يَوْمٍ فَنَجِدُهَا تِسْعًا. قُلْتُ: وَكَيْفَ تَصْعَدُ عَرَبَتِي؟ قَالَتْ: سَلْ عَجَلَتَيْهَا. فَأَدَرْتُ الرَّسْمَ وَبَدَأْتُ بِالْفُرْنِ ثُمَّ سِرْتُ مِنْهُ إِلَى الْحَمَّامِ فِي الطَّرِيقِ الْوَاسِعِ.»|“She put her finger on the short line. ‘We counted the steps every day. Always nine.’ ‘How will my cart climb them?’ ‘Ask the wheels.’ I turned the map round, started at the bakery and took the wide road to the baths.”
+مَاذَا تَمْلِكُ جَمِيلَةُ؟|What does Jamila own?|الْحَمَّامَ|The baths|الْفُرْنَ|The bakery|Her customers use soap.
+أَيْنَ يَضَعُ بَشِيرٌ الصَّابُونَ؟|Where will Bashir put the soap?|فِي صُنْدُوقٍ مُغْلَقٍ|In a closed box|فِي كِيسِ الدَّقِيقِ|In a flour sack|Separate from the food.
+إِلَى أَيْنَ يَصِلُ الْخَطُّ الْقَصِيرُ؟|Where does the short line lead?|إِلَى الْحَمَّامِ|To the baths|إِلَى الْفُرْنِ|To the bakery|Straight from the shop.
+عَنْ أَيِّ وَقْتٍ سَأَلَتْهُ جَمِيلَةُ؟|What time in her life did Jamila ask him about?|عَنْ طُفُولَتِهَا|Childhood|عَنْ صَبَاحِ الْيَوْمِ|This morning|She remembered playing.
+كَمْ دَرَجَةً فِي السُّلَّمِ؟|How many steps?|تِسْعٌ|Nine|عَشْرٌ|Ten|The children counted every day.
+أَيَّ مَكَانٍ زَارَ أَوَّلًا؟|Where did Bashir stop first?|الْفُرْنَ|The bakery|الْحَمَّامَ|The baths|He changed the order.
+أَرْسُمُ الدَّرَجَاتِ التِّسْعَ.|I’ll draw the nine steps.|عَدَّتْهَا جَمِيلَةُ عَلَى رَسْمِكَ مَرَّتَيْنِ.|Jamila counted them twice on your map.
+أَلَوِّنُ طَرِيقَ الْعَرَبَةِ.|I’ll colour in the cart route.|عَرَفَ حَسَنٌ طَرِيقَ الدَّقِيقِ مِنْ لَوْنِهِ.|Hasan knew the flour route by its colour.`;

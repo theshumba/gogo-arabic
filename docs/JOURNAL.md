@@ -4358,4 +4358,10 @@ Mum says she wrote now and then. Sakina has filled two drawers. At the Coast the
 
 All six last witnesses have follow-ups at the table. The file called A few letters now has a corrected vowelled verb. The six files opened in quiet Firefox and the 158 checks of the road passed.
 
-Where the story stands, all 48 of Mum’s evenings and her 24 witnesses are here. The witnesses together have 6,653 words of draft Arabic and 722 to copy. The public update will also bring all sixteen hearings.
+### 538. Forty days a shopkeeper
+
+The second shift has five parcels and two customers. Follow Bashir’s shop for forty days, help Sabir settle a wage or look for a missing number on a torn page.
+
+The Marketplace rooms have new counters, a kiln, a kitchen at the inn and a place to compare the original with a torn sheet. The three new serials each have 216 replies and four longer summaries. In the shop, a first choice matters when the next customer arrives.
+
+Where the story stands, the local shelf has 216 evenings and 14 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

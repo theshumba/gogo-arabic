@@ -109,9 +109,33 @@ Basim says that one writer deliberately lied. Each night decide whether to mark 
 
 Every four nights, complete part of the new index. Look inside any of the four accounts and choose which one backs up the entry. Each has three other choices. Your marks and correct references travel in the optional `dots` and `located` fields.
 
+## The argument with the camels in it
+
+Open **A question nobody could look up** at the entrance to the Library. The black bookmark lies in the salt book on the welcome room bookshelf. Both shorter camel accounts together also give access from the Library shelf.
+
+Latif and Ilyas take turns. What can they print about a caravan when the gatekeeper’s report differs from a note in the margin? Each night a separate example on the counting board asks you to measure exactly what you know. Zero is a possible answer. Choose **Unknown** when the evidence falls short. **Show working** gives a reason and the Arabic answer.
+
+Every four retellings let you restore four pages by matching torn strips of Arabic. **See the original** brings up the page again. Revisit the completed pages to see each calculation. The optional `tray` count follows an unfinished tally and `restored` tracks correctly mended pages.
+
+## The honest thief
+
+Open **A debt of one fig** in the Marketplace or reach Sabir’s council. A porter removes notices in plain sight. Follow him through the bakery and the weavers’ yard to find out who taught him to read the amounts, and whose permission he needs before a slip can come down.
+
+Each night gives you a practice purse. Read the agreed wage and subtract whatever the worker has already received. Pay that much if you can and return the rest. **Work it out** shows the figures and a sentence to use. The practice money stays inside the story.
+
+Every four nights, follow the words for “owed to” and “owed by” to find the worker on four new slips. Decide which slips must stay on the board until paid. **Inspect the board** shows the amount returned and the amount outstanding for each one. The optional `share` field saves an unfinished payment and `settled` counts board decisions.
+
+## Forty days a shopkeeper
+
+Open **Thirty years at one counter** or finish the Provision Lanes. In twenty-four customer visits, Bashir tries to put a price on an onion. Look for a notebook, a baker who stays late and a girl turning a coin over three times.
+
+Read the practice request on each visit. Take two things from the shelf. Pick a packed item again to put it back. **What to pack** explains the quantity or the distinction and shows one correct basket. The guest’s story runs separately from the practice order.
+
+**Run the second shift** after any four visits. You have a single item of each kind. Four customers arrive with different needs. Look ahead for who cannot accept a substitute. Undo a parcel if someone later would have to go without. Each completed round goes into the review book. The optional `basket` and `orders` fields save a purchase and a shift in progress.
+
 ## Scope
 
-These are compact, original reading drafts for EVE-OAS-01 through EVE-OAS-24, EVE-LIB-01 through EVE-LIB-24, EVE-MKT-01 through EVE-MKT-24, EVE-FRM-01 through EVE-FRM-24, EVE-CMP-01 through EVE-CMP-24, EVE-MTN-01 through EVE-MTN-24, EVE-CST-01 through EVE-CST-24, EVE-PAL-01 through EVE-PAL-24 and EVE-HOM-01 through EVE-HOM-24 in List 3. This covers the 216 single evenings. The 24 short nights in SER-OAS-1 run from 92 to 104 Arabic words each. Only its first night has a 1,200-word edition. Both editions count as one night. SER-OAS-2 has 24 short nights of 90 to 96 Arabic words each. SER-OAS-3 has 24 short nights of 90 to 94 Arabic words each. SER-OAS-4 has 24 short nights of 90 to 96 Arabic words each. SER-OAS-5 has 24 short nights of 90 to 96 Arabic words each. SER-OAS-6 has 24 short nights of 90 to 96 Arabic words each. SER-LIB-1 has 24 short nights of 90 to 94 Arabic words each. SER-LIB-2 has 24 short nights of 90 to 91 Arabic words each. SER-LIB-3 has 24 short nights of 90 Arabic words each. SER-LIB-4 has 24 short nights of 90 to 91 Arabic words each. SER-LIB-5 has 24 short nights of 90 to 91 Arabic words each. The other 37 serials remain to be written. A qualified Arabic teacher should review the vowel marks, language level, meanings and accepted responses. No new recordings, live conversations, elapsed study time or estimated hours are credited.
+These are compact, original reading drafts for EVE-OAS-01 through EVE-OAS-24, EVE-LIB-01 through EVE-LIB-24, EVE-MKT-01 through EVE-MKT-24, EVE-FRM-01 through EVE-FRM-24, EVE-CMP-01 through EVE-CMP-24, EVE-MTN-01 through EVE-MTN-24, EVE-CST-01 through EVE-CST-24, EVE-PAL-01 through EVE-PAL-24 and EVE-HOM-01 through EVE-HOM-24 in List 3. This covers the 216 single evenings. The 24 short nights in SER-OAS-1 run from 92 to 104 Arabic words each. Only its first night has a 1,200-word edition. Both editions count as one night. SER-OAS-2 has 24 short nights of 90 to 96 Arabic words each. SER-OAS-3 has 24 short nights of 90 to 94 Arabic words each. SER-OAS-4 has 24 short nights of 90 to 96 Arabic words each. SER-OAS-5 has 24 short nights of 90 to 96 Arabic words each. SER-OAS-6 has 24 short nights of 90 to 96 Arabic words each. SER-LIB-1 has 24 short nights of 90 to 94 Arabic words each. SER-LIB-2 has 24 short nights of 90 to 91 Arabic words each. SER-LIB-3 has 24 short nights of 90 Arabic words each. SER-LIB-4 has 24 short nights of 90 to 91 Arabic words each. SER-LIB-5 has 24 short nights of 90 to 91 Arabic words each. SER-LIB-6 has 24 short nights of 90 to 95 Arabic words each. SER-MKT-1 has 24 short nights of 90 to 96 Arabic words each. SER-MKT-2 has 24 short nights of 90 to 94 Arabic words each. The other 34 serials remain to be written. A qualified Arabic teacher should review the vowel marks, language level, meanings and accepted responses. No new recordings, live conversations, elapsed study time or estimated hours are credited.
 
 In the Oasis, six story files supply the core scenes, glossary, listener tasks, misplaced pieces and closing choices. The two pauses files expand the scenes while preserving page numbers. Questions supplies each listener’s side. Neighbours links the twelve pairs in each world. Each Library manuscript contains the eight scenes, six exchanges, a quotation and two final choices. Notes adds the Arabic question and interpretation. The paired stories exchange news in Links, Rounds, Visits, Echoes, Hills, Returns, Postscript and Visitors. The Marketplace reports include both the correction and an explanation of each false account. Cards holds the ordered field notes. Fire gives each telling three perspectives, with the source of each and a hint. Relay gives each house two versions to choose from. Register holds the quay slips and directs each one to a page in the original account. Copy holds the three changed lines per Palace account, the original wording to restore and two alternatives for each. Implications links a second reading to the details behind each of three lines at Home. The route file adds five descriptions to existing painted furniture at the Mountain and eight to the Oasis when the manuscript is bound. It loads independently of the readings. Native paintings use the shared cast sheet and the traveller’s chosen look.
 
@@ -145,12 +169,19 @@ GOGO_STUDY=doorstep nice -n 15 node scripts/revamp/evenings/pictures.mjs
 GOGO_STUDY=carts nice -n 15 node scripts/revamp/evenings/pictures.mjs
 GOGO_STUDY=village nice -n 15 node scripts/revamp/evenings/pictures.mjs
 GOGO_STUDY=letters nice -n 15 node scripts/revamp/evenings/pictures.mjs
+GOGO_STUDY=receipts nice -n 15 node scripts/revamp/evenings/pictures.mjs
+GOGO_STUDY=counter nice -n 15 node scripts/revamp/evenings/pictures.mjs
+GOGO_STUDY=pledge nice -n 15 node scripts/revamp/evenings/pictures.mjs
+GOGO_STUDY=kiln nice -n 15 node scripts/revamp/evenings/pictures.mjs
+GOGO_STUDY=inn nice -n 15 node scripts/revamp/evenings/pictures.mjs
+GOGO_STUDY=barter nice -n 15 node scripts/revamp/evenings/pictures.mjs
+GOGO_STUDY=gate nice -n 15 node scripts/revamp/evenings/pictures.mjs
 GOGO_STUDY=readers nice -n 15 node scripts/revamp/evenings/pictures.mjs
 GOGO_STUDY=missingDay nice -n 15 node scripts/revamp/evenings/pictures.mjs
-nice -n 15 node scripts/revamp/evenings/play.mjs well caravan slate doors hours doorstep carts missingDay village letters readers
+nice -n 15 node scripts/revamp/evenings/play.mjs well caravan slate doors hours doorstep carts missingDay village letters readers gate receipts counter
 nice -n 15 node scripts/revamp/evenings/play.mjs all
 ```
 
-Pictures and object coordinates land in `/tmp/gogo-evenings`. The play script uses a disposable profile with simulated prior trials and room entry. It walks to the actual objects, opens each invitation, and uses the real controls for a complete roof story, both accounts of the camels, the night driver, the private weighing, the scarecrow, the well, the missing hen, four Camp accounts, four Mountain calls, four Coast registers, five Palace copies, five Home evenings, eleven 24-night serials, the baggage table, the price book, the writing desk, the house book, the paper clock, the morning timetable, the six guesses, sorted notes, forty carts, both rounds of the dispatch book, date changes, Huda’s record, Tasnim’s word shelf, the practice notes, six days of roof jobs, Warda’s sheet and the index to the rope book. Tests cover the full set of 216, both directions of each pair and journal recovery.
+Pictures and object coordinates land in `/tmp/gogo-evenings`. The play script uses a disposable profile with simulated prior trials and room entry. It walks to the actual objects, opens each invitation, and uses the real controls for a complete roof story, both accounts of the camels, the night driver, the private weighing, the scarecrow, the well, the missing hen, four Camp accounts, four Mountain calls, four Coast registers, five Palace copies, five Home evenings, fourteen 24-night serials, the baggage table, the price book, the writing desk, the house book, the paper clock, the morning timetable, the six guesses, sorted notes, forty carts, both rounds of the dispatch book, date changes, Huda’s record, Tasnim’s word shelf, the practice notes, six days of roof jobs, Warda’s sheet, the index to the rope book, the counting board, the torn pages, Hamid’s wage board and six second shifts. Tests cover the full set of 216, both directions of each pair and journal recovery.
 
 To compare story IDs, titles, invitations and main reading lengths with List 3, give `scripts/revamp/evenings/list.mjs` the path to the local TSV. Reading lengths count whitespace-separated tokens on the story pages. The first night’s longer edition and summaries are measured separately. They exclude prompts, choices, notebook material, practice and menus. The proposed 900-word and 18-turn evening is much longer than these drafts.
