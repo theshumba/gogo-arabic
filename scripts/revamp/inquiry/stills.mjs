@@ -12,6 +12,7 @@ import { paintDawnLoom } from '../../../src/revamp/inquiry/dawnLoom.js';
 import { paintPan } from '../../../src/revamp/inquiry/pan.js';
 import { paintPole } from '../../../src/revamp/inquiry/pole.js';
 import { paintFare } from '../../../src/revamp/inquiry/fare.js';
+import { paintThreshold } from '../../../src/revamp/inquiry/threshold.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -202,6 +203,14 @@ for (let j = 0; j < 2; j++)
       'Two tickets for one place',
       ...size,
       (plot, _paste, _actor, take) => paintFare(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'step-' + j + '-' + pos,
+      'The height of the step',
+      ...size,
+      (plot, _paste, _actor, take) => paintThreshold(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

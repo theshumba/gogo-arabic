@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-19': [
+    {
+      title: 'Sahar’s rule',
+      clue: both(
+        'ضَعِ الْمِسْطَرَةَ عِنْدَ الدَّرَجَةِ الَّتِي تَزِيدُ عَلَى الْعَلَامَةِ الْحَمْرَاءِ بِعَرْضِ إِصْبَعَيْنِ.',
+        'Set the rule beside the rise that goes two fingers past the red mark.'
+      ),
+      action: 'Each division is one finger. Which rise is higher than the other two?',
+      moves: ['The first step', 'The middle step', 'The top step'],
+      captions: [
+        'The rule rests on the ground. Four divisions reach the first step, exactly at the red line.',
+        'The foot of the rule sits on the first stone. The middle step meets the line at four.',
+        'The foot of the rule sits on the middle stone. The top edge meets the sixth division.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Start at the foot of the rule. Count the two short blue marks above the red line.',
+      found: both(
+        'تَسَاوَتِ الدَّرَجَتَانِ الْأُولَى وَالثَّانِيَةُ وَزَادَتِ الثَّالِثَةُ عَلَيْهِمَا بِعَرْضِ إِصْبَعَيْنِ.',
+        'The first two rises are equal. The third is two fingers higher.'
+      ),
+    },
+    {
+      title: 'The gate pass',
+      clue: both(
+        'حَرِّكِ الْمِقْبَضَيْنِ حَتَّى تَظْهَرَ الْوَرَقَةُ فَوْقَ الْمِسْمَارِ.',
+        'Move the handles until the paper shows above the pin.'
+      ),
+      action:
+        'Can you put the blue paper higher than the pin while the maker’s mark remains visible?',
+      moves: ['Spread them wide', 'Lift the ends', 'Fold them in'],
+      captions: [
+        'The handles point out to the sides. Three lines of writing show level with the pin.',
+        'Both ends tilt up. The square of paper sits above the pin. The copper ring and the drop are visible.',
+        'The ends come in towards the painted ring. The ring and drop show. The note is underneath.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Look for the round gold pin on the right and the lowest line on the pass.',
+      found: both(
+        'ظَهَرَتِ الْوَرَقَةُ فَوْقَ الْمِسْمَارِ حِينَ رَفَعْنَا طَرَفَيِ الْمِقْبَضَيْنِ.',
+        'The paper appeared above the pin when we raised the ends of the handles.'
+      ),
+    },
+  ],
   'HRG-18': [
     {
       title: 'The little ship',

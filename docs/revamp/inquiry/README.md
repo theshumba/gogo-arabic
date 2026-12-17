@@ -123,3 +123,7 @@ The seventeenth Palace hearing includes two visits and 56 decisions. Turn the li
 ## Two tickets for one place
 
 The eighteenth Palace hearing follows two fares, a squeaking chair and a little boy who knows how to measure things with wool. Read six accounts over two sittings. There are 30 extracts and 24 written lines. Return to the gangway on the departure quay after the final decision. These are draft captions with no new speech.
+
+## Two fingers higher
+
+The nineteenth hearing takes place between the Palace and the Observatory. It adds 1,128 draft Arabic words to read and 248 to rebuild. After the second decision, inspect the instrument workshop from the courtyard. The model now carries something the size of a bean, or it shows the mark of two wet fingers.

@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'observatory-court|the instrument workshop',
+    [
+      'HRG-19',
+      'On the little model from the gate, a box the size of a bean rests on the top step. You can carry it between two fingertips. There is a blue mark on the lid.',
+      'One drop of water has dried on the model of the old steps. On the new stone beside it are two damp circles, just the width of fingers.',
+      'In the Library, look at the instrument workshop across the Observatory courtyard.',
+    ],
+  ],
+  [
     'departure-quay|gangway',
     [
       'HRG-18',

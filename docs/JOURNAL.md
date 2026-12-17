@@ -4690,4 +4690,10 @@ The first window is open in the bedroom. From the long table a new reader can me
 
 The 112 visits and 16 deliveries ran to the Palace in a quiet disposable Firefox journey. First came the bedroom, a deliberate miss, help, an interrupted phone delivery and a return to the same direction. Only then did the fixture supply the main road trials and the final book. Every balcony action used the visible controls. The phone now puts the current task just below the picture and landscape keeps the writing beside it. The first study tile follows the left edge, so the marker no longer tells the reader what to pack.
 
-Where the story stands, 52 of 64 checkpoints are playable on this Mac. The public game is still 766ce7fc. The 269 marked forms on the short road have word hints. Optional readings and practice are separate. This is draft material with no claim of human approval, measured fluency or a new hour total.
+### 602. Two fingers higher
+
+The carpenter has seen Hind’s name every Thursday. Does that mean she has been here before? Compare the three rises, turn the handles and see what became of her blue pass.
+
+The first sitting follows the damage to a copper ring. The second follows a transferred ink mark through a folded book and the position of the gate pass under Hind’s hand. Both endings at the workshop door, all 56 turns and the measuring and carrying pictures ran in a quiet copy. The timings remain open.
+
+Where the story stands, The nineteenth hearing takes place between the Palace and the Observatory. It adds 1,128 draft Arabic words to read and 248 to rebuild. After the second decision, inspect the instrument workshop from the courtyard. The model now carries something the size of a bean, or it shows the mark of two wet fingers.

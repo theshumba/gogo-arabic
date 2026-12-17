@@ -136,6 +136,13 @@ export const docket = [
     'The ship has sailed, so there is time to think.',
     () => import('./matters/HRG-18.js'),
   ],
+  [
+    'HRG-19',
+    'Palace',
+    'The warning that was not given',
+    'He knew about the step. He thought that everybody did.',
+    () => import('./matters/HRG-19.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({
