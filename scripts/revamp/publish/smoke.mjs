@@ -606,6 +606,12 @@ try {
         await btn('Paddock');
         await page.waitForTimeout(450);
         await shot('paddock');
+        await btn(/^Night round$/);
+        await btn(/^Bring feed$/);
+        await btn(/^Show meaning$/);
+        await page.waitForTimeout(1320);
+        await shot('evening-paddock');
+        await btn(/^Back to paddock$/);
         await btn(/^Yard$/);
         await page.waitForTimeout(480);
         await shot('stable');

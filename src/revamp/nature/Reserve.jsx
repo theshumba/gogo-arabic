@@ -40,6 +40,7 @@ export default function Reserve({ onClose, sound, entry, onSection, onActivity }
         index: 'Fish',
         fish: 'Shore',
         paddocks: 'Paddock',
+        shelter: 'Paddock',
         trail: 'Trails',
         sanctuary: 'Sanctuary',
         museum: 'Museum',
@@ -106,15 +107,17 @@ export default function Reserve({ onClose, sound, entry, onSection, onActivity }
     <section className="fg" role="dialog" aria-modal="true" aria-label="Field guide">
       <div
         className={
-          tab === 'Museum' && destination === 'cabinets'
-            ? 'fg-book fg-curator'
-            : tab === 'League' || tab === 'Gallery'
-              ? 'fg-book fg-circuit'
-              : tab === 'Trails'
-                ? 'fg-book fg-wide'
-                : tab === 'Yard' || tab === 'Trials'
-                  ? 'fg-book fg-yard'
-                  : 'fg-book'
+          tab === 'Paddock' && destination === 'shelter'
+            ? 'fg-book fg-shelter'
+            : tab === 'Museum' && destination === 'cabinets'
+              ? 'fg-book fg-curator'
+              : tab === 'League' || tab === 'Gallery'
+                ? 'fg-book fg-circuit'
+                : tab === 'Trails'
+                  ? 'fg-book fg-wide'
+                  : tab === 'Yard' || tab === 'Trials'
+                    ? 'fg-book fg-yard'
+                    : 'fg-book'
         }
         ref={container}
       >

@@ -5,6 +5,7 @@ import { breeds, assignmentRule, chores } from '../herd.js';
 import { keep, changeZone, zone, updateCare } from '../wildlife.js';
 import { places, path, directions, vectors, distance, stepOf } from './places.js';
 import { assignment, chapters, sign, watchName } from './journey.js';
+import { tomorrowBonus } from '../shelter/habits.js';
 const good = (n, limit = 99999) => Number.isInteger(n) && n >= 0 && n <= limit;
 const count = (n, limit) => (good(n, limit) ? n : 0);
 const clamp = (v, low, high) => Math.min(high, Math.max(low, v));
@@ -204,6 +205,7 @@ export function staff(s, kind, member, day) {
       (a.trait === 0 ? 2 : 0) +
       Number(birth) * 3 +
       Number(trained) * 2 +
+      tomorrowBonus(p, a) +
       book.rank +
       Number(signals[0]) * 2 +
       Math.floor(Math.min(30, a.trust) / 10),

@@ -1,3 +1,5 @@
+import House from './shelter/House.jsx';
+import { manage } from './shelter/beds.js';
 import { Family } from './circuit/Lesson.jsx';
 import { penOn } from './calendar.js';
 import { toDate } from '../town/town.js';
@@ -218,7 +220,7 @@ function Pasture({ p, kind, select, focus }) {
   );
 }
 
-export default function Ranch({ state: s, save, house, go, advanceDay }) {
+export default function Ranch({ state: s, save, house, go, advanceDay, destination, remember }) {
   const [kind, change] = useState(s.pastureKind ?? 0);
   const [focus, select] = useState(0);
   const [f, setF] = useState(0),
@@ -288,6 +290,18 @@ export default function Ranch({ state: s, save, house, go, advanceDay }) {
       </label>
     );
   }
+  if (destination === 'shelter' && status)
+    return (
+      <House
+        {...{ p, kind, commit, day }}
+        seasonTask={task}
+        back={(id) => {
+          select(id);
+          remember('paddocks');
+          say('');
+        }}
+      />
+    );
   return (
     <div className="ranch">
       <div className="fg-row">
@@ -318,6 +332,20 @@ export default function Ranch({ state: s, save, house, go, advanceDay }) {
         </strong>
       </div>
       <Pasture p={p} kind={kind} focus={focus} select={select} />
+      {status && remember && (
+        <div className="fg-row">
+          <button
+            className="fg-gold"
+            onClick={() => {
+              commit(manage(p, kind, { type: 'focus', id: focus }));
+              remember('shelter');
+            }}
+          >
+            Night round
+          </button>
+          <small>Settle each animal, choose a bed and open the morning book.</small>
+        </div>
+      )}
       {house && (
         <div className="fg-row">
           <small>

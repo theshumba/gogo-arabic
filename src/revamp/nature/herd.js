@@ -44,7 +44,7 @@ export const breeds = [
     adult: 'Camel',
     coats: ['Sandy', 'Brown', 'Cream'],
     home: 'Caravan yard',
-    care: ['Fill trough', 'Brush coats', 'Check shade'],
+    care: ['Fill trough and bring hay', 'Brush coats', 'Check shade'],
   },
   {
     names: ['Buttercup', 'Clover', 'Birch', 'Barley', 'Daisy', 'Nutmeg', 'Ginger', 'Peach'],
@@ -165,7 +165,7 @@ export function advance(p) {
     });
     expecting = null;
   }
-  return { day, herd, expecting, prepared: false };
+  return { day, herd, expecting, prepared: false, ...(p.loft ? { loft: p.loft } : {}) };
 }
 
 export const prompts = ['maraa', 'maa', 'malja', 'riaya', 'qati'];

@@ -67,6 +67,7 @@ const places=[
  ['cast-rod','Before the tide turns','In Field guide choose Shore and Fish with a rod. Move the marker upstream of the drift. Calm mode gives you time to read at each movement.'],
  ['wildlife','Three signs in the grass','Follow a real animal’s tracks. Keep a picture or help a ranger on the trail.'],
  ['paddock','The reed house','Under Field guide, choose Paddock. Refresh the pool and feed the ducks.'],
+ ['evening-paddock','Same view as Mum','Choose Night round. Read the note to find Puddle’s favourite place. A youngster will want to sleep opposite its mother.'],
  ['stable','An errand for the keepers','At the yard, read the slip, collect what it asks for and meet the keeper. Follow tomorrow’s news for another job.'],
  ['keeper','An outing for two','In Field guide, choose League. Ask Moss to wait by the sign before carrying on.'],
  ['brush','The stone tray','In Field guide choose Museum, then Fossils. Brush a square and count across and down. Turn the four pieces of the rubbing to take it to its window.'],

@@ -4304,4 +4304,12 @@ Release 25ce0a9a takes Mum as far as the Coast. There are 1,524 playable writing
 
 The static copy came from 5bf46863 with 933 passing checks. The alphabet in Tasnim’s dictionary had held up the first pass. On the public run the server briefly lost one sheep picture. The picture came back. A fresh visit opened all nineteen screens. Firefox then kept the 1,790 files, switched the network off, resumed the journey and reached the Palace. Removing the download left the journey in place.
 
-Where the story stands, the ten selected collections on the public route have 270,094 words of Arabic reading and 29,791 words of model replies after removing repeated sentences. They are drafts, many shorter than planned. No 2,200-hour route has been verified. All 48 evenings with Mum bring the local count to 1,530 subjects.
+### 528. Dawn sleeps opposite her mother
+
+Puddle likes the last view of the water as the sun goes down. Two mornings later a duckling arrived. There was an empty space directly across the aisle. Dawn took it, and the two family marks in her book both turned out to be water bowls. Her mat belongs to the house. Her preferences will travel with her.
+
+There are seven homes behind the paddock door. Each has eight spaces, four views, woven mats, a choice of light, its own care routine and four morning stories. A good night together gives the animal a little more time on the next league walk. Away from the game nothing runs down.
+
+The first family reached the lamp control but its name included the list of settings. The control has its own name now. The next visit kept the new colours, a correct and an incorrect move, the answer to the morning story, the family and the individual beds. A single missing animal picture now gets a second try without taking down the rest of the field guide. All 83 checks for the guide and the saved journey passed.
+
+Where the story stands, the harbour has moved to 41 of 64 milestones here, 40 published. Open Field guide, Paddock, Night round. The 28 mornings are original draft readings outside the 1,530 returned subjects. The public game remains at 25ce0a9a.

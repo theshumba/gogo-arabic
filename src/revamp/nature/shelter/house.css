@@ -1,0 +1,215 @@
+.fg .fg-book.fg-shelter {
+  width: min(1072px, 100%);
+  height: min(894px, 100%);
+}
+.fg .sl-house {
+  margin: 10px 0 14px;
+}
+.fg .sl-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.46fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 18px;
+}
+.fg .sl-line,
+.fg .sl-actions,
+.fg .sl-styles,
+.fg .sl-chips,
+.fg .sl-inherit {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 8px 0 11px;
+}
+.fg .sl-house > .sl-line,
+.fg .sl-inherit {
+  justify-content: space-between;
+}
+.fg .sl-body small,
+.fg .sl-section small {
+  font-size: max(13px, 0.86em);
+}
+.fg .sl-house .sl-line label,
+.fg .sl-styles label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+}
+.fg .sl-body button,
+.fg .sl-line button {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.fg .sl-body button small {
+  color: inherit;
+}
+.fg .sl-scene {
+  position: relative;
+  isolation: isolate;
+  outline: 2px solid var(--surface-frame);
+  margin: 4px auto 10px;
+}
+.fg .sl-scene canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  image-rendering: pixelated;
+}
+.fg .sl-scene button,
+.fg .sl-scene button:is(:hover, :active, [aria-pressed='true'], :disabled) {
+  position: absolute;
+  display: block;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  min-height: 0;
+  min-width: 0;
+  transform: none;
+}
+.fg .sl-scene button:is(:hover, :focus-visible):enabled {
+  outline: 2px solid var(--surface-panel-light);
+  outline-offset: -2px;
+}
+.fg .sl-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  margin: 6px 0 10px;
+}
+.fg .sl-grid button {
+  font-size: clamp(13px, 1.2vw, 16px);
+  padding: 6px 4px 9px;
+}
+.fg .sl-grid button:disabled {
+  opacity: 0.78;
+}
+.fg .sl-grid button[aria-pressed='true'] {
+  opacity: 1;
+}
+.fg .sl-notes,
+.fg .sl-section {
+  padding: 11px 13px;
+  border: 2px solid var(--accent-dark);
+  background: var(--surface-panel-light);
+  overflow-wrap: anywhere;
+}
+.fg .sl-notes:focus {
+  outline: 0;
+}
+.fg .sl-notes h3,
+.fg .sl-notes h4,
+.fg .sl-card h4 {
+  margin: 10px 0 6px;
+}
+.fg .sl-notes .sl-line:first-child {
+  margin-top: 0;
+}
+.fg .sl-body :is(.sl-text, .sl-choices button) .kt-ar {
+  display: block;
+  font: normal clamp(23px, 2.08vw, 29px)/1.75 var(--font-ar);
+  text-align: right;
+  white-space: normal;
+}
+.fg .sl-text {
+  background: var(--surface-panel);
+  border-inline-end: 4px solid var(--accent-dark);
+  padding: 6px 12px;
+}
+.fg .sl-choices button {
+  margin: 4px 0;
+  width: 100%;
+  padding: 6px 11px 8px;
+}
+.fg .sl-choices .kt-ar {
+  color: inherit;
+}
+.fg .sl-actions button {
+  flex: 1 0 44%;
+}
+.fg .sl-notes :is(.sl-prompt, .sl-move) {
+  font-weight: bold;
+}
+.fg .sl-notes p[role='status']:empty {
+  display: none;
+}
+.fg .sl-notes p[role='status']:not(:empty) {
+  padding: 8px 0;
+  border-top: 1px solid var(--accent-dark);
+}
+.fg .sl-notes .sl-free {
+  display: block;
+  margin-top: 10px;
+}
+.fg .sl-notes .sl-done {
+  margin: 6px 0;
+}
+.fg .sl-section {
+  margin-top: 13px;
+  padding: 0 12px;
+}
+.fg .sl-section summary {
+  cursor: pointer;
+  padding: 13px 0;
+}
+.fg .sl-card,
+.fg .sl-styles {
+  margin: 6px 0 13px;
+}
+.fg .sl-section > small {
+  margin-bottom: 12px;
+}
+.fg .sl-chips span {
+  border: 2px solid var(--accent-dark);
+  padding: 4px 7px;
+}
+.fg .sl-chips [data-won='true'] {
+  color: var(--ink-on-dark);
+  background: var(--surface-frame);
+}
+@media (max-width: 870px) {
+  .fg .sl-body {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .fg .sl-scene {
+    max-width: 552px;
+  }
+  .fg .sl-house .sl-line button {
+    font-size: 14px;
+  }
+  .fg .sl-notes {
+    padding: 9px;
+  }
+  .fg .sl-grid button {
+    padding: 5px 3px 8px;
+  }
+}
+@media (max-width: 470px) {
+  .fg .sl-house > .sl-line > strong {
+    order: -1;
+    flex-basis: 100%;
+  }
+  .fg .sl-house .sl-line {
+    margin: 5px 0 9px;
+    gap: 5px;
+  }
+  .fg .sl-house .sl-line button {
+    font-size: 13px;
+    padding: 5px 7px 8px;
+  }
+  .fg .sl-row-list .sl-grid button small {
+    font-size: 12px;
+  }
+}
+@media (max-width: 377px) {
+  .fg .sl-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fg .sl-scene button {
+    cursor: default;
+  }
+}

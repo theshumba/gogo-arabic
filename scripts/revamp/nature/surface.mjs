@@ -24,11 +24,19 @@ export function surface(width, height) {
       for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) write(x + i, y + j, ink);
     },
     drawImage(img, ...args) {
-      const [sx, sy, w, h, x, y] =
+      const [sx, sy, w, h, x, y, dw = w, dh = h] =
         args.length === 2 ? [0, 0, img.width, img.height, ...args] : args;
-      for (let b = 0; b < h; b++)
-        for (let a = 0; a < w; a++)
-          write(x + a, y + b, img.data, ((b + sy) * img.width + sx + a) * 4);
+      for (let b = 0; b < dh; b++)
+        for (let a = 0; a < dw; a++)
+          write(
+            x + a,
+            y + b,
+            img.data,
+            ((Math.floor(((b + 0.5) * h) / dh) + sy) * img.width +
+              sx +
+              Math.floor(((a + 0.5) * w) / dw)) *
+              4
+          );
     },
   };
   return { png, ctx };

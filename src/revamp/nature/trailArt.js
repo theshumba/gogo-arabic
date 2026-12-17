@@ -61,24 +61,45 @@ const floorSchemes = [
   ['moss', 'marsh', 'grass'],
   ['dust', 'sand', 'honey'],
 ];
-let cache;
-export function artwork() {
-  if (!cache)
-    cache = Promise.all(
-      Object.entries(atlas).map(async ([name, path]) => {
-        const img = new Image();
-        img.src = import.meta.env.BASE_URL + path;
-        await img.decode();
-        return [name, img];
-      })
-    )
-      .then((rows) => Object.fromEntries(rows))
-      .catch((error) => {
-        cache = null;
-        throw error;
-      });
-  return cache;
+async function decodeSheet(path) {
+  const img = new Image();
+  img.src = import.meta.env.BASE_URL + path;
+  await img.decode();
+  return img;
 }
+
+function blankSheet() {
+  const sheet = document.createElement('canvas');
+  sheet.width = sheet.height = 1;
+  return sheet;
+}
+
+// Share successful sheets between the trail, the museum and the paddocks. A
+// broken image gets a second request, then its own transparent stand-in.
+// Leave it uncached so the next visit can recover without a page reload.
+export function createFieldArt(sheets, decode = decodeSheet, blank = blankSheet) {
+  const loaded = new Map();
+  const sheet = (path) => {
+    if (!loaded.has(path)) {
+      const image = Promise.resolve()
+        .then(() => decode(path))
+        .catch(() => decode(path))
+        .catch(() => {
+          loaded.delete(path);
+          return blank();
+        });
+      loaded.set(path, image);
+    }
+    return loaded.get(path);
+  };
+  return async function artwork() {
+    const rows = await Promise.all(
+      Object.entries(sheets).map(async ([name, path]) => [name, await sheet(path)])
+    );
+    return Object.fromEntries(rows);
+  };
+}
+export const artwork = createFieldArt(atlas);
 // Native 16 px tiles, including the 16x24 walker and the player's chosen clothing.
 export function paintTrail(canvas, art, view, frame = 0, walker = null) {
   const c = canvas.getContext('2d');
