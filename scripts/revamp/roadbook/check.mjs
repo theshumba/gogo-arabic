@@ -42,6 +42,13 @@ try {
     const built = states.filter((t) => t[0] !== 'W').length;
     assert.equal(await p.locator('#art').getAttribute('aria-valuenow'), String(built));
     assert.equal(await p.locator('details').count(), 8);
+    if (state.batch) {
+      const [name, n, total, step] = state.batch;
+      assert.equal(await p.locator('#batch').getAttribute('aria-label'), name);
+      assert.equal(await p.locator('#batch').getAttribute('aria-valuenow'), String(n));
+      assert.equal(await p.locator('#lanterns i').count(), total / step);
+      assert.equal(await p.locator('#lanterns .lit').count(), Math.floor(n / step));
+    }
     await p.waitForTimeout(target === 'standalone' ? 2850 : 60);
     const shot = async (name) => {
       assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));

@@ -1,0 +1,224 @@
+.op .last-fault:focus {
+  outline: none;
+}
+.op .ff-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(326px, 1fr);
+  grid-template-areas: 'scene controls' 'note controls';
+  gap: clamp(10px, 1vw, 16px);
+  align-items: start;
+  grid-template-rows: min-content 1fr;
+}
+.op .ff-scene {
+  grid-area: scene;
+  box-shadow: 0 0 0 2px var(--surface-frame-soft);
+}
+.op .ff-picture {
+  display: block;
+  width: 100%;
+  aspect-ratio: 320/176;
+  image-rendering: pixelated;
+}
+.op .ff-captions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2px;
+  text-align: center;
+  background: var(--surface-frame-soft);
+}
+.op .ff-captions > span {
+  background: var(--surface-frame-deep);
+  padding: 6px 2px;
+  font-variant-numeric: tabular-nums;
+}
+.op .ff-captions b {
+  display: block;
+  font-size: 0.94em;
+  font-weight: 500;
+}
+.op .ff-captions strong {
+  font-size: 1.08em;
+}
+.op .ff-main {
+  grid-area: controls;
+  min-width: 0;
+  background: var(--surface-frame-deep);
+  padding: clamp(9px, 1.2vw, 20px);
+  border: 2px solid var(--surface-frame-soft);
+}
+.op .ff-header {
+  gap: 6px;
+  margin: 6px 0 12px;
+}
+.op .ff-header small {
+  color: var(--ink-on-dark);
+  font-weight: 400;
+}
+.op .ff-note {
+  grid-area: note;
+  min-width: 0;
+  padding: 0 3px 10px;
+}
+.op .ff-note p {
+  margin: 4px 0;
+}
+.op .ff-note small {
+  display: block;
+  max-width: 58ch;
+  opacity: 0.89;
+}
+.op .ff-ar {
+  font: clamp(25px, 2.3vw, 34px)/1.65 var(--font-ar);
+  color: var(--accent-light);
+  text-wrap: balance;
+}
+.op .ff-ar span {
+  animation-duration: 0.22s;
+  animation-fill-mode: both;
+}
+@keyframes ff-word {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.op .ff-cue p {
+  margin: 6px 0 0;
+}
+.op button.ff-text {
+  color: var(--accent-light);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  text-decoration: underline;
+  text-underline-offset: 0.23em;
+  padding: 2px 5px;
+  font-size: 0.9em;
+  margin-bottom: 6px;
+}
+.op .ff-buttons,
+.op .ff-selects,
+.op .ff-catalogue {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.op .last-fault :is(button, select) {
+  min-height: 44px;
+}
+.op .ff-buttons button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 7px;
+  line-height: 1.24;
+  padding: 6px;
+}
+.op .ff-buttons button:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.op .ff-buttons kbd {
+  flex-shrink: 0;
+  display: grid;
+  place-content: center;
+  width: 21px;
+  height: 24px;
+  background: var(--surface-frame-soft);
+  color: var(--ink-on-dark);
+  border-radius: 3px;
+  font: inherit;
+}
+.op .ff-preview {
+  font-size: 0.95em;
+  color: var(--accent-light);
+  font-variant-numeric: tabular-nums;
+  min-height: 3.7em;
+  padding: 9px 0 5px;
+}
+.op .ff-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.op .ff-options button {
+  flex: 1 1 auto;
+}
+.op .ff-main .ff-options button {
+  padding: 5px 8px;
+}
+.op .ff-main .ff-tally {
+  font-size: 0.94em;
+  text-align: center;
+  margin: 10px 0;
+}
+.op .ff-selects select {
+  display: block;
+  width: 100%;
+  margin: 4px 0;
+}
+.op .ff-catalogue {
+  grid-template-columns: repeat(auto-fit, minmax(min(248px, 100%), 1fr));
+  margin: 12px 0;
+  gap: 12px;
+}
+.op .ff-catalogue button {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 11px 13px;
+}
+.op .ff-catalogue span:first-of-type {
+  font-size: 0.92em;
+  line-height: 1.8;
+  opacity: 0.87;
+}
+.op .ff-result p {
+  margin-bottom: 18px;
+}
+@media (max-width: 860px) {
+  .op .ff-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'scene' 'controls' 'note';
+    grid-template-rows: auto auto auto;
+  }
+  .op .ff-main {
+    padding: 10px;
+  }
+  .op .ff-ar {
+    font-size: clamp(23px, 5vw, 29px);
+  }
+  .op .ff-preview {
+    min-height: 3.1em;
+  }
+  .op .ff-buttons button {
+    min-height: 48px;
+  }
+  .op .ff-main .ff-tally {
+    text-align: left;
+  }
+}
+@media (max-width: 510px) {
+  .op .ff-selects {
+    grid-template-columns: 1fr;
+  }
+  .op .ff-header .ff-options {
+    width: 100%;
+  }
+  .op .ff-captions b {
+    font-size: 0.89em;
+  }
+  .op .ff-buttons kbd {
+    display: none;
+  }
+  .op .ff-buttons button {
+    justify-content: center;
+    text-align: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .op .ff-ar span {
+    animation: none !important;
+  }
+}

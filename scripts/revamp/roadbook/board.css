@@ -727,3 +727,55 @@ th {
   color: var(--gold);
   white-space: nowrap;
 }
+#batch {
+  max-width: 320px;
+  margin-top: 16px;
+  color: var(--gold-lite);
+  font: 13px/1.5 var(--pix);
+}
+#lanterns {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  height: 31px;
+  border-top: 2px solid var(--edge);
+}
+#lanterns i {
+  --glass: var(--soft);
+  --trim: var(--edge);
+  --centre: var(--plum);
+  position: relative;
+  margin-top: 6px;
+  box-sizing: content-box;
+  width: 8px;
+  height: 10px;
+  background: var(--glass);
+  border: 2px solid var(--trim);
+  box-shadow: 0 2px 0 var(--shadow);
+}
+#lanterns i::before,
+#lanterns i::after {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: calc(50% - 1px);
+  width: 2px;
+  height: 6px;
+  background: var(--trim);
+  box-shadow: 0 19px 0 var(--trim);
+}
+#lanterns i::after {
+  top: 1px;
+  height: 7px;
+  background: var(--centre);
+  box-shadow: none;
+}
+#lanterns i.lit {
+  --glass: var(--gold);
+  --trim: var(--brass);
+  --centre: var(--text);
+  box-shadow: 0 0 11px var(--brass);
+}
+#lanterns i.wick {
+  --centre: var(--gold-lite);
+}

@@ -1,4 +1,6 @@
 import { useState, useEffect, useMemo, useRef } from 'react';
+import LastFault from './faults/LastFault.jsx';
+import { adjust, byId, faults } from './faults/cabinet.js';
 import { neighbours } from '../town/town.js';
 import { Roster } from './MachineRoom.jsx';
 import {
@@ -102,7 +104,7 @@ function Common({ c, edit }) {
     </>
   );
 }
-function Plans({ s, begin, edit, turn, study }) {
+function Plans({ s, begin, edit, turn, study, fault }) {
   const d = s.headworks,
     c = s.config;
   const [shapeId, filter] = useState(-1);
@@ -227,6 +229,20 @@ function Plans({ s, begin, edit, turn, study }) {
         <button className="op-primary" onClick={() => begin(c)}>
           Begin repair
         </button>
+        {byId[c.machine] && (
+          <div className="op-line">
+            <button onClick={() => fault(c.machine)}>Open last fault</button>
+            <small>
+              {d.faults.gold[c.machine]
+                ? 'Gold repair'
+                : d.faults.best[c.machine]
+                  ? 'Fixed · faster recovery'
+                  : d.faults.work[c.machine]?.tape
+                    ? 'Resume your puzzle'
+                    : 'A puzzle for one'}
+            </small>
+          </div>
+        )}
         <div className="op-line">
           <button onClick={() => turn('Shifts')}>Assign shifts</button>
           <button onClick={() => turn('Workshop')}>Equip kit</button>
@@ -538,7 +554,7 @@ function Archive({ s, edit, back }) {
     </div>
   );
 }
-function Finish({ s, save, begin, turn, study }) {
+function Finish({ s, save, begin, turn, study, fault }) {
   const r = s.headworks.active,
     c = r.config,
     award = r.receipt;
@@ -640,6 +656,11 @@ function Finish({ s, save, begin, turn, study }) {
           </>
         )}
         <div className="op-line">
+          {award && !award.short && award.claimed != null && byId[c.machine] && (
+            <button className="op-primary" onClick={() => fault(c.machine)}>
+              {s.headworks.faults.best[c.machine] ? 'Revisit last fault' : 'Solve the last fault'}
+            </button>
+          )}
           <button onClick={() => done('Headworks')}>Return to board</button>
           <button onClick={() => done('Workshop')}>Workshop</button>
         </div>
@@ -653,28 +674,46 @@ function Finish({ s, save, begin, turn, study }) {
 export default function Headworks({ s, save, turn, edit, resumed, close, onStart }) {
   const r = s.headworks.active;
   const [tab, view] = useState(
-    r?.config.fair
-      ? 'Fair route'
-      : r?.config.cupRun
-        ? 'Championships'
-        : r?.config.event
-          ? 'District watch'
-          : 'Repairs'
+    !r && s.headworks.faults.open != null
+      ? 'Last fault'
+      : r?.config.fair
+        ? 'Fair route'
+        : r?.config.cupRun
+          ? 'Championships'
+          : r?.config.event
+            ? 'District watch'
+            : 'Repairs'
   );
   const [week, setWeek] = useState(r?.config.fair?.week ?? null);
   const [id, select] = useState(r?.config.cupRun?.id ?? 0);
   const nav = useRef(null);
   useEffect(() => {
     const node = nav.current?.closest('.cis');
-    if (node) node.scrollTop = 0;
+    if (node && tab !== 'Last fault') node.scrollTop = 0;
   }, [tab]);
   const study = (source, index, card = null) => {
     save(assign(source, index, card));
     view('Bench');
   };
+  const fault = (machine) => {
+    save(adjust(release(s), machine, 'visit'));
+    view('Last fault');
+  };
+  const active = s.headworks.faults.open;
   const openTab = (k) => {
-    if (k === 'Bench' && !s.headworks.school.bench) study(s, s.config.machine % 10);
-    else view(k);
+    if (k === 'Last fault')
+      return fault(active ?? (byId[s.config.machine] ? s.config.machine : faults[0].id));
+    const base = active == null ? s : adjust(s, active, 'close');
+    if (k === 'Bench' && !base.headworks.school.bench) study(base, base.config.machine % 10);
+    else {
+      if (base !== s) save(base);
+      view(k);
+    }
+  };
+  const board = () => {
+    const base = adjust(s, active, 'close');
+    save({ ...base, config: { ...base.config, machine: active ?? s.config.machine } });
+    view('Repairs');
   };
   const begin = (c) => {
     onStart();
@@ -682,23 +721,31 @@ export default function Headworks({ s, save, turn, edit, resumed, close, onStart
   };
   if (r)
     return r.done ? (
-      <Finish {...{ s, save, begin, turn, study }} />
+      <Finish {...{ s, save, begin, turn, study, fault }} />
     ) : (
       <ControlFloor {...{ s, save, resumed, close }} />
     );
   return (
     <>
       <div className="op-line hw-nav" ref={nav}>
-        {['Repairs', 'Bench', 'District watch', 'Fair route', 'Championships', 'Archive'].map(
-          (key) => (
-            <button key={key} aria-pressed={key === tab} onClick={() => openTab(key)}>
-              {key}
-            </button>
-          )
-        )}
+        {[
+          'Repairs',
+          'Last fault',
+          'Bench',
+          'District watch',
+          'Fair route',
+          'Championships',
+          'Archive',
+        ].map((key) => (
+          <button key={key} aria-pressed={key === tab} onClick={() => openTab(key)}>
+            {key}
+          </button>
+        ))}
       </div>
       {tab === 'Repairs' ? (
-        <Plans {...{ s, begin, edit, turn, study }} />
+        <Plans {...{ s, begin, edit, turn, study, fault }} />
+      ) : tab === 'Last fault' ? (
+        <LastFault {...{ s, save, board, enter: fault }} />
       ) : tab === 'Bench' ? (
         <Bench
           {...{ s, save }}

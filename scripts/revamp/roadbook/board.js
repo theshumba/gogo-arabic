@@ -406,6 +406,40 @@
   }
   look.onclick = () => roll($('harbour').hidden);
   $('rollUp').onclick = () => roll(false);
+  function lights(batch) {
+    const box = $('batch');
+    box.hidden = true;
+    if (!Array.isArray(batch)) return;
+    const [title, done, total, step] = batch;
+    if (
+      !title ||
+      ![done, total, step].every(Number.isSafeInteger) ||
+      step < 1 ||
+      total < 1 ||
+      done < 0 ||
+      done > total ||
+      total % step ||
+      total / step > 20
+    )
+      return;
+    const text = title + ' · ' + fmt(done) + ' of ' + fmt(total) + ' built';
+    box.setAttribute('role', 'progressbar');
+    box.setAttribute('aria-label', title);
+    box.setAttribute('aria-valuemin', 0);
+    box.setAttribute('aria-valuemax', total);
+    box.setAttribute('aria-valuenow', done);
+    box.setAttribute('aria-valuetext', text);
+    const rope = $('lanterns');
+    rope.replaceChildren();
+    for (let i = 0; i < total; i += step) {
+      const lamp = document.createElement('i');
+      if (done >= i + step) lamp.className = 'lit';
+      else if (done > i) lamp.className = 'wick';
+      rope.appendChild(lamp);
+    }
+    insert('batchLine', text);
+    box.hidden = false;
+  }
   function present(d, manual = false) {
     if (
       !d?.stamp ||
@@ -419,6 +453,7 @@
       insert('now', d.headline);
       insert('note', d.note);
       insert('recent', d.recent);
+      lights(d.batch);
       arrivals(d);
       beyond(d);
       insert('version', 'Published · ' + d.release);

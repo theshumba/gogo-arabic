@@ -1,0 +1,25 @@
+# The last fault
+
+Open Cisterns from the pause menu and choose Headworks. Open the last fault at a governor’s board, before assigning a crew or after the crew has collected its reward. The book of repairs also opens from the Last fault tab. Early access lets someone rehearse a solo repair before taking ten, twenty or forty people into the court.
+
+Read the instruction from the workshop. The English folds away. Three instruments show the present reading and a gold mark for the target. Press a control by name or use the numbers. Point to a control or focus it to see what it will change. H offers a shortest next move from the current position. U takes back a turn. If there is no way forward, follow the undo count. A reset only affects the active attempt.
+
+A first repair delivers one workshop bolt. The corresponding crew’s role recovers one beat sooner on future runs, up to two with training. No reward is needed to open another instrument. Gold takes the fewest possible moves without help or undo. Visit a workshop again to try for gold. A crew job and its private repair count as a pair in the book.
+
+## How the mechanisms differ
+
+Each existing dispatch keeps its governor, district, fault report and shared three phases. Its own mechanism has an independent state, controls, stop conditions, physical drawing, written request and outcome. Changing shift size, difficulty, artwork, text, crew or district never makes another mechanism. Each family of sixteen jobs appears in the order of the existing dispatches. The book lets you find crew jobs still missing the private part.
+
+The solver walks all valid readings from the initial setting of the current machine. It traces backwards from the target, including positions that can no longer be rescued without undo. A jam cannot accept new inputs. Work is kept separately for each machine using a short list of button numbers. A solved record must replay to exactly the target to unlock the benefit. Charts and solutions stay out of the save. Old saves start with an empty book.
+
+The Arabic instructions are draft requests. The word card comes from the game’s dictionary. These puzzles do not claim any recorded speech or add to the measured learning time.
+
+## Rehearsal
+
+The tests in `src/revamp/vault/faults` compare all reachable transitions from the starting state even after reordering buttons and renaming states. They follow the advice at every reachable position, replay a winning route on each job, check the workshop balance after retries and exercise the old and new save formats.
+
+Run `scripts/revamp/vault/faults/play.mjs` locally with Node for the silent Firefox route. It uses a disposable profile, opens the errand menu, finishes two workshop puzzles, completes a crew shift, returns to the repair book and plays one fault from each family. Still studies are available from `scripts/revamp/vault/faults/study.mjs`.
+
+## Instruments
+
+The meter drum serves the mill, the dyer and fourteen other businesses. At the date press the spindle warms in alternating steps. At the orchard the outlet leaks until it is sealed. At the ferry steps a late wave can undo an earlier pumping stroke.

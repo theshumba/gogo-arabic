@@ -1,3 +1,4 @@
+import { fresh, readCabinet } from './faults/cabinet.js';
 import { blankSchool, topicOf, training, report, readSchool } from './coach.js';
 import { stagesFor, readWeeks, finishDay, fairSupport, fairValid } from './fairRuns.js';
 import { preferred } from './teamwork.js';
@@ -12,6 +13,7 @@ import { startJob, beat, traceJob } from './service.js';
 
 export const ledger = () => ({
   active: null,
+  faults: fresh(),
   school: blankSchool(),
   leagues: {},
   weeks: {},
@@ -78,6 +80,7 @@ export function readLedger(s) {
   const raw = s.headworks;
   const d = ledger();
   if (!raw || typeof raw !== 'object') return d;
+  d.faults = readCabinet(raw.faults);
   d.leagues = readLeagues(raw.leagues);
   d.weeks = readWeeks(raw.weeks);
   d.school = readSchool(raw.school);
@@ -127,7 +130,10 @@ export function benefits(d, c) {
   return {
     ...region,
     veterans,
-    trained: training(topicOf(d, c.machine % 10)),
+    trained: Math.min(
+      2,
+      training(topicOf(d, c.machine % 10)) + Number(!!d.faults?.best[c.machine])
+    ),
     bonus: fairSupport(d, c),
     certified: !!d.stamps[c.machine],
     online: !!d.sites[c.course],
@@ -146,7 +152,14 @@ export function enlist(s, config = s.config) {
     !fairValid(d, config)
   )
     return s;
-  return { ...s, headworks: { ...d, active: startJob(config, benefits(d, config)) } };
+  return {
+    ...s,
+    headworks: {
+      ...d,
+      faults: { ...d.faults, open: null },
+      active: startJob(config, benefits(d, config)),
+    },
+  };
 }
 export function release(s) {
   if (!s.headworks?.active) return s;

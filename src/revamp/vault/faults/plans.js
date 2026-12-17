@@ -1,0 +1,27 @@
+// From the west side to the east side of the machine. Each fitting
+// corresponds to a real input or an output described on its work slip.
+const sets = [
+  [
+    'wheat mill sack',
+    'water water dye',
+    'mill hot water',
+    'dial rack wheel',
+    'rack rack cart',
+    'wheel dye water',
+    'cart rack dial',
+    'rack water wheel',
+    'dial water pump',
+    'rack pump water',
+    'cart flame rack',
+    'dial glass rack',
+    'wheel wheel pump',
+    'wheel pump dial',
+    'water pump rack',
+    'dial glass cart',
+  ],
+];
+export function fittings(id) {
+  const key = sets[id % 10]?.[Math.floor(id / 10)];
+  if (!key) throw Error('No drawing for machine ' + id);
+  return key.split(' ');
+}

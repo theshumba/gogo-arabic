@@ -67,6 +67,19 @@ for (const [i, [key, live, done, total]] of state.writing.entries()) {
       key + ' is ahead of the local catalogue'
     );
 }
+if (state.batch) {
+  const [name, done, total, step] = state.batch;
+  assert(name && [done, total, step].every(Number.isSafeInteger));
+  assert(
+    done >= 0 && done <= total && step > 0 && total > 0 && total % step === 0 && total / step <= 20
+  );
+  if (name === 'Headworks faults') {
+    const { faults } = await import('../../../src/revamp/vault/faults/cabinet.js');
+    const { diagram } = await import('../../../src/revamp/vault/faults/instrument.js');
+    assert(done <= faults.length && new Set(faults.map((p) => p.id)).size === faults.length);
+    assert(faults.slice(0, done).every((p) => diagram(p).par.length >= 4));
+  }
+}
 let lastStamp = Date.parse(state.stamp);
 for (const [stamp, rev, title, note, score, drafts, live] of state.trail) {
   assert(Date.parse(stamp) < lastStamp && /^[0-9a-f]{8}$/.test(rev) && title && note);

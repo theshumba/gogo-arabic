@@ -4466,4 +4466,10 @@ Start at either end of Dima’s table and try explaining the lesson to her broth
 
 A cold return to the published a3e2cab1 copy let the player ask for the menu while the bedroom was still coming over the wire. “this.walker is undefined” stopped the menu from opening. Show the buttons once the room has a traveller. Keep an early Escape until the room is ready, giving an interrupted trial or reading priority. A door now lets go of the previous traveller before loading the next one.
 
-Where the story stands, the public copy still has the cold return fault. The release tour now withholds a room, requests the menu, opens the room and checks that one Escape closes that menu again.
+### 560. The first light on the workbench
+
+At Headworks choose Last fault. The mill’s first sack needs four scoops, but the stone only takes two at a time. The jug in the dye house holds five when the dyer needs four. These and fourteen other governors now have a private repair after the crew shift. You can try them early. The machine remembers each turn and its best finish. You can seek help, undo a jam or start over for gold. Pair a repair with a crew job to see it in the book.
+
+The harbour now has a string of lamps for work within a milestone. The first shines for all sixteen meter faults. The bar still counts the 45 finished milestones once each. See docs/revamp/vault/last-fault.md for how the advice and scores work.
+
+Where the story stands, the first workshop is local. A small public correction for the menu is in preparation from 25b101e0.

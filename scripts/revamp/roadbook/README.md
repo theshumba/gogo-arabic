@@ -10,11 +10,15 @@ The second view counts distinct adapted subjects in the nine writing lists. The 
 
 Open What’s left under the full game estimate to see each remaining milestone. Work in progress stays visible here until it is playable. The overall percentage counts checkpoints and cannot predict a finish date.
 
+The lamps under the news show how far the current job has come. A lit lamp represents one complete group. A single lit wick means that a group has started. A lamp does not move the overall milestone count.
+
 Open the harbour log under the latest news to read the last eight checkpoints. Each line compares its tally with the one below. The oldest shows its totals. None of this needs a visitor or a save to stay open.
 
 ## Updating the record
 
 Keep up to seven preceding checkpoints in the trail array, newest first. Each entry contains time, release, title, report, milestone count, playable draft count and published draft count. Update the UTC date, next release window, details and confirmed counts in progress.json at a checkpoint. Choose a future window only when a release is in preparation. Use null between releases. Writing rows hold published, playable including published, then proposed counts. Keep the published counts at the exact snapshot used to build the Pages copy.
+
+An optional batch row holds the job name, built count, total and units per lamp. For the Headworks, ten lamps each represent sixteen different faults. Remove the row between jobs.
 
 Run `node scripts/revamp/roadbook/build.mjs` from the project. It checks the record against the available catalogues, then embeds the art, game font, traveller and current data in a single file. A window left open reads the new record within 45 seconds while visible. The Desktop page checks its own file and works without the development server.
 
