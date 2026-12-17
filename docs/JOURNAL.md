@@ -4484,4 +4484,10 @@ The new public copy bea22212 waits for the walker. The release route held the be
 
 As you focus the lens, two scratches appear where the inspector thought there was one. At the school fountain, work out who gets the permit next. The third lamp is lit for the coupled wheels.
 
-Where the story stands, 48 machines have a personal repair. Each of the first three workshops has a separate book page, accessible in quiet play.
+### 564. The year the river moved
+
+Plot a route for Shafi on one side of the river. Turn the map and guide Hanan on the other. At the farm a family joke about a donkey has left twenty-four days of jobs to divide between the cousins.
+
+The two shorter Farmland books each keep a separate place for the extra activity and the story. The river offers three legs of a route per night. At the farm try asking for a favour, then take the other speaker’s place.
+
+Where the story stands, the local shelf has 216 evenings and 20 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

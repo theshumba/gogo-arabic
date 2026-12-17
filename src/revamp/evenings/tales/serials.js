@@ -19,11 +19,15 @@ import {
   KILN,
   INN,
   BARTER,
+  RIVER,
+  STABLE,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { stable } from './stable/index.js';
+import { river } from './river/index.js';
 import { barter } from './barter/index.js';
 import { inn } from './inn/index.js';
 import { kiln } from './kiln/index.js';
@@ -58,4 +62,6 @@ export const serials = Object.freeze({
   [KILN]: kiln,
   [INN]: inn,
   [BARTER]: barter,
+  [RIVER]: river,
+  [STABLE]: stable,
 });

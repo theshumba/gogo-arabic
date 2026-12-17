@@ -1,14 +1,14 @@
 {
-  "stamp": "2026-12-17T07:13:01Z",
+  "stamp": "2026-12-17T07:16:39Z",
   "release": "bea22212",
   "next": ["2026-12-17T08:30:00Z", "2026-12-17T10:00:00Z"],
-  "note": "As you focus the lens, two scratches appear where the inspector thought there was one. At the school fountain, work out who gets the permit next. The third lamp is lit for the coupled wheels.",
+  "note": "Plot a route for Shafi on one side of the river. Turn the map and guide Hanan on the other. At the farm a family joke about a donkey has left twenty-four days of jobs to divide between the cousins.",
   "recent": "A slow room now waits for the traveller before opening the menu. After binding the book, choose Three roads for six visits with the trader and four in the school. Try the brass scales at the market or the basket line in Expeditions.",
-  "headline": "A scratch on the small wheel",
+  "headline": "The year the river moved",
   "writing": [
     ["Story scenes", 120, 120, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons and 10 chapters of Three roads."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 234, 234, 264, "216 single evenings and 18 shorter serials of 24 nights. Each complete serial counts once."],
+    ["Evenings", 234, 236, 264, "216 single evenings and 20 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
     ["Books and circles", 92, 92, 176, "84 books, including 9 shorter editions. 8 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
@@ -17,13 +17,13 @@
     ["Inquiries", 139, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T07:13:01Z", "bea22212", "A scratch on the small wheel", "As you focus the lens, two scratches appear where the inspector thought there was one. At the school fountain, work out who gets the permit next. The third lamp is lit for the coupled wheels.", 45, 1621, 1621],
     ["2026-12-17T07:09:40Z", "bea22212", "Four lessons in the Palace", "The new public copy carries Dima’s lesson, two pupils named Layla and Farah’s tea. There are 1,621 playable writing subjects. In the workshop here, 32 private repairs are ready for the next update.", 45, 1621, 1621],
     ["2026-12-17T07:07:58Z", "a3e2cab1", "The last boat through", "Five mail boats must pass an inner gate at dawn. Borrow space from the outer gate to let them through. Upstairs, one handle works both the water gate and the market awning. Can you give the queue enough shade and still fill their jugs?", 45, 1621, 1618],
     ["2026-12-17T07:04:10Z", "a3e2cab1", "The first lamp in the repair shop", "The wheat hopper empties as the flour sack fills. At the dye house, pour exactly four measures for the dyer. Each lamp below stands for sixteen new puzzles. Find the first group here in Cisterns, then Headworks and Last fault.", 45, 1621, 1618],
     ["2026-12-17T06:58:10Z", "a3e2cab1", "Before the tea goes cold", "Start at either end of Dima’s table and try explaining the lesson to her brother in Arabic. Tell one Layla what the other said. Then see if Farah can teach you something before the tea goes cold.", 45, 1621, 1618],
     ["2026-12-17T06:47:36Z", "a3e2cab1", "Two new ways to earn a living", "Rana needs a packet for the oven. Put the right word on it, balance the pans and give her the change. At the other end of town, a basket carries two parcels over the valley.", 45, 1618, 1618],
-    ["2026-12-17T06:41:37Z", "ec646e87", "Two reasons to visit the bakery", "There is still a missing loaf to investigate. Once you bind the manuscript the bread also offers a place behind the counter. At the other three shared stops you can choose either story too.", 45, 1618, 1601],
-    ["2026-12-17T06:34:11Z", "ec646e87", "Two tickets for one place", "Nura and Zayd have both bought seat twelve on the island ship. Each wants the other to take it. The ship sets off with a leather case in the seat. Fit the paper together at Sadiqa’s table and open the ticket chest.", 45, 1618, 1601]
+    ["2026-12-17T06:41:37Z", "ec646e87", "Two reasons to visit the bakery", "There is still a missing loaf to investigate. Once you bind the manuscript the bread also offers a place behind the counter. At the other three shared stops you can choose either story too.", 45, 1618, 1601]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "batch": ["Headworks faults",48,160,16],

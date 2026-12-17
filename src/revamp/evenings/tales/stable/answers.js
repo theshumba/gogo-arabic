@@ -1,0 +1,24 @@
+export const answers = `1|مَا الْغَرِيبُ فِي التَّحِيَّةِ؟|What makes the greeting unusual?|وَجَّهُوهَا إِلَى حِمَارٍ|It was addressed to a donkey|قَالُوهَا فِي الْمَسَاءِ|They said it in the evening|Dawud told you not to answer.
+2|كَيْفَ أَثْبَتَ دَاوُدُ أَنَّ الْخَبَرَ مِزْحَةٌ؟|How did Dawud show it was a joke?|أَشَارَ إِلَى جَدِّهِ|He pointed out Grandfather|أَخْفَى الْبِطَاقَةَ|He hid the card|Look under the tree.
+3|مَا أَصْلُ السُّؤَالِ عَنِ الشُّكْرِ؟|Why was there a question about thanks?|كَانَ السُّؤَالُ لِجَمِيلٍ|It was intended for Jamil|كَانَ الْجَدُّ يَأْكُلُ|Grandfather was eating|Think about the old card.
+4|مَا الْعَمَلُ الَّذِي تَكَرَّرَ؟|What task was duplicated?|غَسْلُ الْمِعْلَفِ|Washing the manger|كِتَابَةُ الرِّسَالَةِ|Writing the letter|Two people spoke up.
+5|لِمَاذَا يُجَرِّبُ كُلٌّ مِنْهُمْ خُطَّةً؟|Why does each cousin get to try a plan?|لِيَخْتَارَ الْجَدُّ أَحَدَهُمْ|So Grandfather can choose someone|لِيَبِيعُوا الْمَزْرَعَةَ|So they can sell the farm|A job for the week.
+6|مَا الْكَلِمَةُ النَّاقِصَةُ فِي كُلِّ بِطَاقَةٍ؟|What was missing from each label?|اِسْمُ صَاحِبِ السَّرْجِ|The owner’s name|اِسْمُ الْحِمَارِ|The donkey’s name|They knew who the saddles were for.
+7|مَا الَّذِي رَبَطَ الْقُمَاشَ بِالسَّرْجِ؟|What tied the cloth to the saddle?|رُقْعَتَانِ مُتَشَابِهَتَانِ|Two similar patches|لَوْنُ الْقُمَاشِ وَحْدَهُ|Just the cloth’s colour|They turned the saddles over.
+8|أَيُّ أَمْرٍ تَغَيَّرَ مُنْذُ أُخِذَتِ الصُّورَةُ؟|What changed since the photo?|صَارَتْ لَهُمْ عَرَبَةٌ|They got a cart|تَغَيَّرَ اِسْمُ وَرْدٍ|Ward’s name changed|How did Grandfather use to travel?
+9|فِيمَ نَفَعَ سُؤَالُ زَيْنَبَ؟|How did Zaynab’s question help?|عَرَفَتْ مَا يَحْتَاجُ إِلَيْهِ النَّاسُ|She found out what people needed|عَرَفَتْ لَوْنَ السَّرْجِ|She learnt the saddle colour|Dawud asked for a repair.
+10|مَا سَبَبُ فَرَاغِ وَرَقَةِ زَيْنَبَ؟|Why was Zaynab’s sheet blank?|أَرَادَتْ رَأْيَ الرُّكَّابِ|She wanted the passengers’ views|نَسِيَتِ الْأَسْمَاءَ|She forgot their names|Would someone volunteer?
+11|مَا الَّذِي جَمَعَ بَيْنَ الْجَوَابَيْنِ الْأَوَّلَيْنِ؟|What did the first two answers share?|حُبُّ الصُّحْبَةِ|Enjoying company|حُبُّ السَّفَرِ وَحِيدًا|Liking to travel alone|Both mentioned their friends.
+12|لِمَاذَا لَمْ يَحْتَاجُوا إِلَى مَقْعَدٍ آخَرَ؟|Why wasn’t another seat needed?|لِأَنَّ الْجَارَ هُوَ السَّائِقُ|The neighbour was the driver|لِأَنَّ صَدِيقًا بَقِيَ فِي بَيْتِهِ|A friend stayed home|Four passenger seats plus one.
+13|مَا الَّذِي نَقَصَ الطَّبَّاخَ؟|What was the cook missing?|الطَّعَامُ|Food|الْمِلْعَقَةُ|His spoon|Check his hand.
+14|كَيْفَ اِعْتَذَرَ فَرِيدٌ عَمَلِيًّا؟|How did Farid put his apology into practice?|طَلَبَ بِأَدَبٍ|He asked politely|تَرَكَ الْبَابَ مَفْتُوحًا|He left the door open|Listen to his second request.
+15|لِمَاذَا نَجَحَ التَّبَادُلُ؟|Why could they swap?|لِأَنَّ فَرِيدًا يُحِبُّ مَا يَكْرَهُهُ جَمِيلٌ|Farid likes what Jamil dislikes|لِأَنَّهُمَا يَكْرَهَانِ الْحِسَابَ|Both dislike accounts|Remember the jobs named at breakfast.
+16|هَلْ رَفَضَتْ أَمَلُ الْعَمَلَ كُلَّهُ؟|Did Amal turn down all work?|لَا، رَفَضَتْ وَقْتًا مُعَيَّنًا|No, only a particular time|نَعَمْ، تَرَكَتْهُ لِإِخْوَتِهَا|Yes, she left it to the others|She accepted a later duty.
+17|لِمَاذَا تَرَكَتْ أَمَلُ رُسُومًا فِي الدَّفْتَرِ؟|Why did Amal draw in the book?|لِيَقْسِمُوا الْعَمَلَ|To share out the work|لِيَشْتَرُوا أَدَوَاتٍ|To buy tools|The names go beside the drawings.
+18|مَا الَّذِي مَنَعَ تَكْرَارَ الْعَمَلِ؟|What stopped them repeating a task?|قِرَاءَةُ الْبِطَاقَةِ|Reading the card|فَتْحُ الْخِزَانَةِ|Opening the cupboard|Think of the wet bucket.
+19|أَيُّ عَدَدٍ وَافَقَ مَا فِي الْمَخْزَنِ؟|Which count matched the store?|عَدَدُ الْأَكْيَاسِ الْمَنْقُولَةِ|Sacks delivered|عَدَدُ الْأَكْيَاسِ الْمُشْتَرَاةِ|Sacks purchased|Compare the two lines.
+20|كَيْفَ حَفِظَتْ أَمَلُ سِرَّ الْجَارَةِ؟|How did Amal respect the neighbour’s privacy?|تَرَكَتِ الِاسْمَ|She left the name out|مَحَتِ الْحِسَابَ|She erased the account|They still had to account for five sacks.
+21|أَيُّ سُؤَالٍ نَسِيَهُ جَمِيلٌ؟|Which question did Jamil forget?|هَلْ يُنَاسِبُكَ الْوَقْتُ؟|Does this time suit you?|مَا لَوْنُ الْقُمَاشِ؟|What colour is the cloth?|They took Dawud’s help for granted.
+22|مَا فَائِدَةُ الْجُلُوسِ فِي الظِّلِّ؟|What use is sitting in the shade?|مُلَاحَظَةُ مَوْعِدِ الْعَوْدَةِ|Noticing the time of return|تَأْخِيرُ الدَّرْسِ|Delaying class|Keep an eye on the pasture.
+23|مَا دَلِيلُ نَجَاحِ خُطَّةِ أَمَلَ؟|What showed Amal’s plan worked?|تَمَّ الْعَمَلُ وَهِيَ غَائِبَةٌ|The work got done while she was away|عَمِلَتْ وَحْدَهَا|She did it all herself|Grandfather wanted to come back to the same thing.
+24|كَيْفَ تَغَيَّرَ مَعْنَى الْمِزْحَةِ؟|How did the joke change?|صَارَ الْمَقْصُودُ ظِلَّ الشَّجَرَةِ|It was now the tree’s shade|صَارَ الْمَقْصُودُ عَرَبَةَ الْجَارِ|It was now the cart|Ward stood in Grandfather’s favourite place.`;

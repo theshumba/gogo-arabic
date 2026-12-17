@@ -1,5 +1,31 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const STABLE = 'SER-FRM-2';
+export const MEADOW_BOOK = 'EVE-FRM-09';
+export const stableLimit = (file) => Math.floor(file.marks.length / 4) * 8;
+export function canAskDawud(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[STABLE] ||
+    log.files?.[MEADOW_BOOK] ||
+    f?.animalCarePassed ||
+    f?.farmlandMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const RIVER = 'SER-FRM-1';
+export const SLUICE_BOOK = 'EVE-FRM-06';
+export const riverLimit = (file) => Math.floor(file.marks.length / 4) * 12;
+export function canAskShafi(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[RIVER] ||
+    log.files?.[SLUICE_BOOK] ||
+    f?.canalPassed ||
+    f?.farmlandMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const BARTER = 'SER-MKT-6';
 export const CUSHION_BOOK = 'EVE-MKT-17';
 export const barterLimit = (file) => Math.floor(file.marks.length / 4) * 4;
@@ -213,6 +239,8 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === STABLE && ['asked', 'assigned'].includes(k)) &&
+        !(id === RIVER && ['pivot', 'traced'].includes(k)) &&
         !(id === BARTER && ['flipped', 'linked'].includes(k)) &&
         !(id === INN && ['plate', 'served'].includes(k)) &&
         !(id === KILN && ['turned', 'called'].includes(k)) &&
@@ -245,6 +273,14 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === STABLE) {
+    if (Object.hasOwn(file, 'asked') && (step !== 1 || file.asked !== true)) return false;
+    if (Object.hasOwn(file, 'assigned') && !indexed(file.assigned, stableLimit(file))) return false;
+  }
+  if (id === RIVER) {
+    if (Object.hasOwn(file, 'pivot') && (step !== 1 || file.pivot !== true)) return false;
+    if (Object.hasOwn(file, 'traced') && !indexed(file.traced, riverLimit(file))) return false;
+  }
   if (id === BARTER) {
     if (Object.hasOwn(file, 'flipped') && (step !== 1 || file.flipped !== true)) return false;
     if (Object.hasOwn(file, 'linked') && !indexed(file.linked, barterLimit(file))) return false;
@@ -379,6 +415,8 @@ export function validSeries(series) {
         KILN,
         INN,
         BARTER,
+        RIVER,
+        STABLE,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

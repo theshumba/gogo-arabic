@@ -24,6 +24,10 @@ import {
   KILN,
   INN,
   BARTER,
+  RIVER,
+  STABLE,
+  MEADOW_BOOK,
+  SLUICE_BOOK,
   CUSHION_BOOK,
   YARD_BOOK,
   CUP_BOOK,
@@ -41,6 +45,8 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { stable } from './tales/stable/index.js';
+import { river } from './tales/river/index.js';
 import { barter } from './tales/barter/index.js';
 import { inn } from './tales/inn/index.js';
 import { kiln } from './tales/kiln/index.js';
@@ -75,6 +81,14 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/stable.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Dawud’s yard' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/river.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Riverside' }] }),
   scene: () => null,
 }));
 vi.mock('./art/barter.js', () => ({
@@ -691,6 +705,74 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The donkey who inherited a farm', () => {
+  it('returns to Sumayya between the polite request and the offer', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: MEADOW_BOOK, placeId: 'keepers-yard', onSection: section });
+    click('Next line');
+    click('Ask Dawud · The donkey who inherited a farm');
+    expect(section).toHaveBeenLastCalledWith(STABLE);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click(stable[0].pick.choices.find((c) => c !== stable[0].pick.answer).ar);
+    expect(loadLog().series[STABLE].corrections).toBe(1);
+    click(stable[0].pick.answer.ar);
+    expect(loadLog().series[STABLE].asked).toBe(true);
+    expect(document.activeElement).toBe(get(stable[0].offer.choices[0].ar));
+    click('Your nights');
+    click('Sheep in the wrong meadow');
+    expect(section).toHaveBeenLastCalledWith(MEADOW_BOOK);
+    expect(loadLog().files[MEADOW_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: STABLE });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(stable[0].offer.answer.ar);
+    expect(loadLog().series[STABLE]).not.toHaveProperty('asked');
+    click('Where were we?');
+    for (const q of stable[0].questions) click(q.answer);
+    click(stable[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[STABLE]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The year the river moved', () => {
+  it('returns to Lubna between Shafi’s direction and Hanan’s turn', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: SLUICE_BOOK, placeId: 'sluice-house', onSection: section });
+    click('Next line');
+    click('Ask Shafi and Hanan · The year the river moved');
+    expect(section).toHaveBeenLastCalledWith(RIVER);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click(river[0].front.choices.find((c) => c !== river[0].front.answer).ar);
+    expect(loadLog().series[RIVER].corrections).toBe(1);
+    click(river[0].front.answer.ar);
+    expect(loadLog().series[RIVER].pivot).toBe(true);
+    expect(document.activeElement).toBe(get(river[0].back.choices[0].ar));
+    click('Your nights');
+    click('The night the sluice stuck');
+    expect(section).toHaveBeenLastCalledWith(SLUICE_BOOK);
+    expect(loadLog().files[SLUICE_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: RIVER });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(river[0].back.answer.ar);
+    expect(loadLog().series[RIVER]).not.toHaveProperty('pivot');
+    click('Where were we?');
+    for (const q of river[0].questions) click(q.answer);
+    click(river[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[RIVER]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The night market', () => {

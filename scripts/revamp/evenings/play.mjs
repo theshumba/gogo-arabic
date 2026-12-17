@@ -24,6 +24,8 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { stable, nextShift } from '../../../src/revamp/evenings/tales/stable/index.js';
+import { river, nextLeg } from '../../../src/revamp/evenings/tales/river/index.js';
 import { barter, nextExchange } from '../../../src/revamp/evenings/tales/barter/index.js';
 import { inn, nextPlace } from '../../../src/revamp/evenings/tales/inn/index.js';
 import { kiln, nextCall } from '../../../src/revamp/evenings/tales/kiln/index.js';
@@ -50,6 +52,10 @@ import {
   KILN,
   INN,
   BARTER,
+  RIVER,
+  STABLE,
+  MEADOW_BOOK,
+  SLUICE_BOOK,
   CUSHION_BOOK,
   YARD_BOOK,
   CUP_BOOK,
@@ -79,6 +85,8 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inStable = mode.includes('stable') || mode.includes('all');
+const inRiver = mode.includes('river') || mode.includes('all');
 const inBarter = mode.includes('barter') || mode.includes('all');
 const inInn = mode.includes('inn') || mode.includes('all');
 const inKiln = mode.includes('kiln') || mode.includes('all');
@@ -143,7 +151,7 @@ try {
             ...(inCoast || inPalace || inHome ? WORLDS.coast.trials : []),
             ...(inPalace || inHome ? WORLDS.palace.trials : []),
           ]
-        : inFarm
+        : inFarm || inRiver || inStable
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
           : inMarket || inReceipts || inCounter || inPledge || inKiln || inInn || inBarter
             ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
@@ -2295,6 +2303,156 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inStable)
+    await playSerial({
+      id: STABLE,
+      bookId: MEADOW_BOOK,
+      title: 'The donkey who inherited a farm',
+      teller: 'Dawud',
+      first: 'stable',
+      returnTo: 'Sheep in the wrong meadow',
+      journey: stable,
+      world: 'Farmland',
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.pick.choices.find((c) => c !== b.pick.answer).ar);
+          await snap('stable-place');
+        }
+        await cards.nth(b.pick.choices.indexOf(b.pick.answer)).tap();
+        if (n === 1) {
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).asked, true);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Ask Dawud');
+          await button('Ask Dawud').scrollIntoViewIfNeeded();
+          await snap('stable-turn-small');
+          await tap('Meaning');
+        }
+        if (n === 22) await snap('stable-turn');
+        await cards.nth(b.offer.choices.indexOf(b.offer.answer)).tap();
+        assert.equal((await state()).asked, undefined);
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        await tap(/^Fill the rota/);
+        for (let w = nextShift(await state()); w; w = nextShift(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('stable-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Fill the rota/);
+            assert.equal((await state()).assigned, 1);
+            await tap('Meaning');
+            await tap('Ask Dawud');
+            await snap('stable-change');
+            await tap('Meaning');
+          }
+          if (w.cursor === 17) {
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('stable-rota-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).assigned, w.cursor + 1);
+        }
+        await tap('Back to the stable');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).assigned, 48);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the rota/);
+        await tap('Previous day');
+        await tap('Meaning');
+        await snap('stable-four');
+        await tap('Back to the stable');
+        await tap('Meaning');
+      },
+    });
+  if (inRiver)
+    await playSerial({
+      id: RIVER,
+      bookId: SLUICE_BOOK,
+      title: 'The year the river moved',
+      teller: 'Shafi and Hanan',
+      first: 'river',
+      returnTo: 'The night the sluice stuck',
+      journey: river,
+      world: 'Farmland',
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.front.choices.find((c) => c !== b.front.answer).ar);
+          await snap('river-place');
+        }
+        await cards.nth(b.front.choices.indexOf(b.front.answer)).tap();
+        if (n === 1) {
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).pivot, true);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Said’s compass');
+          await button('Said’s compass').scrollIntoViewIfNeeded();
+          await snap('river-turn-small');
+          await tap('Meaning');
+        }
+        if (n === 22) await snap('river-turn');
+        await cards.nth(b.back.choices.indexOf(b.back.answer)).tap();
+        assert.equal((await state()).pivot, undefined);
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        await tap(/^Walk the map/);
+        for (let w = nextLeg(await state()); w; w = nextLeg(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('river-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Walk the map/);
+            assert.equal((await state()).traced, 1);
+            await tap('Earlier on this route');
+            assert.equal(
+              await button('Earlier on this route').getAttribute('aria-expanded'),
+              'true'
+            );
+            await tap('Earlier on this route');
+            await tap('Meaning');
+            await tap('Said’s compass');
+            await snap('river-change');
+            await tap('Meaning');
+          }
+          if (w.cursor === 17) {
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('river-map-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).traced, w.cursor + 1);
+        }
+        await tap('Back to the river');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).traced, 72);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the routes/);
+        await tap('Previous route');
+        await tap('Meaning');
+        await snap('river-four');
+        await tap('Back to the river');
+        await tap('Meaning');
       },
     });
   if (inBarter)

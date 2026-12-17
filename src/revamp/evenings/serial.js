@@ -21,6 +21,8 @@ import {
   KILN,
   INN,
   BARTER,
+  RIVER,
+  STABLE,
   guessNights,
 } from './serialLog.js';
 // A stable order across restores. Give both sides four or five right answers
@@ -130,6 +132,22 @@ export function seriesEvent(log, event, series, id = WELL) {
   if (id === DOORSTEP && file.step === 1 && guessNights.includes(episode.number)) {
     if (type !== 'guess' || !Number.isInteger(value) || value < 0 || value > 4) return log;
     return amend({ step: 2, guesses: (file.guesses ?? '') + value });
+  }
+  if (id === STABLE && file.step === 1) {
+    const { asked, ...position } = file;
+    const side = asked ? episode.offer : episode.pick;
+    if (type !== (asked ? 'offer' : 'request') || !side.choices.some((line) => line.ar === value))
+      return log;
+    if (side.answer.ar !== value) return retry();
+    return asked ? amend({ step: 2 }, position) : amend({ asked: true });
+  }
+  if (id === RIVER && file.step === 1) {
+    const { pivot, ...position } = file;
+    const side = pivot ? episode.back : episode.front;
+    if (type !== (pivot ? 'turn' : 'face') || !side.choices.some((line) => line.ar === value))
+      return log;
+    if (side.answer.ar !== value) return retry();
+    return pivot ? amend({ step: 2 }, position) : amend({ pivot: true });
   }
   if (id === BARTER && file.step === 1) {
     const { flipped, ...position } = file;

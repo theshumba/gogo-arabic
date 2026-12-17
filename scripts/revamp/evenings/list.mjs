@@ -20,6 +20,8 @@ import {
   KILN,
   INN,
   BARTER,
+  RIVER,
+  STABLE,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -78,6 +80,8 @@ const titles = {
   [KILN]: "The potter's three daughters",
   [INN]: 'The inn at the crossroads',
   [BARTER]: 'The night market',
+  [RIVER]: 'The year the river moved',
+  [STABLE]: 'The donkey who inherited a farm',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',
