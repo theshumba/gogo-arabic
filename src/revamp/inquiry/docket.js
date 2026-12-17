@@ -311,6 +311,20 @@ export const docket = [
     'Nobody was hurt. Somebody could have been, and everybody knows it.',
     () => import('./matters/HRG-43.js'),
   ],
+  [
+    'HRG-44',
+    'Palace',
+    'A short cut through a garden',
+    'For thirty years, with a good morning each time. Now there is a wall.',
+    () => import('./matters/HRG-44.js'),
+  ],
+  [
+    'HRG-45',
+    'Palace',
+    'The race',
+    'The judge was at the wrong end.',
+    () => import('./matters/HRG-45.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

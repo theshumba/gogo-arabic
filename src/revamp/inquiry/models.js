@@ -3,6 +3,97 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-45': [
+    {
+      title: 'The new finish',
+      clue: both(
+        'اِنْقُلْ مَكْتَبَ فَاضِلٍ إِلَى الْعَمُودِ الْأَبْيَضِ الَّذِي يُجَاوِرُ الرَّايَةَ الصَّفْرَاءَ عِنْدَ الْمَنَارَةِ.',
+        'Move Fadil’s desk to the white post beside the yellow flag by the lighthouse.'
+      ),
+      action: 'Where should the judge sit this year?',
+      moves: ['Storehouse', 'Halfway down', 'Lighthouse'],
+      captions: [
+        'The desk is level with the pair of posts nearest the storehouse.',
+        'The desk is halfway between the two pairs of posts.',
+        'The desk is beside the second pair, under the yellow flag by the lighthouse.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'There are two pairs of white posts. Which pair has the broad yellow flag?',
+      found: both(
+        'جَلَسَ فَاضِلٌ عِنْدَ خَطِّ الْبِدَايَةِ وَحْدَهُ وَمَعَهُ دَفْتَرُ النَّتَائِجِ.',
+        'Fadil sat alone at the start with the book of results.'
+      ),
+    },
+    {
+      title: 'Two knots in a cotton thread',
+      clue: both(
+        'رَأَى الْحَكَمُ الْمَرْكَبَيْنِ عِنْدَ الْعُقْدَةِ الْأُولَى وَرَأَتْهُمَا بَسْمَةُ عِنْدَ الشَّبَكَةِ.',
+        'The judge saw the boats at the first knot. Basma saw them at the net.'
+      ),
+      action: 'Put the pin where an observation is missing.',
+      moves: ['First knot', 'Last knot', 'Net'],
+      captions: [
+        'The pin marks the first knot, level with the starting posts.',
+        'The pin marks the second knot, level with the finishing posts.',
+        'The pin reaches the net beyond both knots.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'If two boats could trade places after the finish, would the order at the net tell us who won?',
+      found: both(
+        'بَقِيَ سَطْرٌ أَبْيَضُ بَيْنَ خَبَرَيْنِ صَحِيحَيْنِ.',
+        'An empty line was left between two true accounts.'
+      ),
+    },
+  ],
+  'HRG-44': [
+    {
+      title: 'Where the dots stop',
+      clue: both(
+        'اِتْبَعِ الطَّرِيقَ الَّذِي يَمُرُّ بِالْفُرْنِ وَالْعَيْنِ وَيَنْتَهِي عِنْدَ الْمَقَاعِدِ الثَّلَاثَةِ.',
+        'Follow the way past the bakery and the spring to the three seats.'
+      ),
+      action: 'Which line belongs on the station map?',
+      moves: ['Dots', 'West chimney', 'East chimney'],
+      captions: [
+        'The dots end beside the chair under the pear tree.',
+        'The line goes round the garden and past the spring to a house with a plain chimney.',
+        'The line turns by the house with the loaf, passes the spring and stops at three benches.',
+      ],
+      start: 1,
+      answer: 2,
+      retry:
+        'The bakery has a loaf next to its chimney. The little garden where people wait has three seats.',
+      found: both(
+        'كَانَتِ النُّقَطُ رِسَالَةً إِلَى صَاحِبَةِ الْكُرْسِيِّ.',
+        'The dots were a letter to the lady in the chair.'
+      ),
+    },
+    {
+      title: 'A place to say good morning',
+      clue: both(
+        'ضَعِ الْكُرْسِيَّيْنِ مَعًا تَحْتَ الصَّنَوْبَرِ وَدَعْ طَرِيقَ الْعَرَبَةِ خَالِيًا.',
+        'Put both chairs together under the pines. Leave the way clear for the cart.'
+      ),
+      action: 'Where can the neighbours sit and let the apple seller through?',
+      moves: ['On the bend', 'Beside the bend', 'One each side'],
+      captions: [
+        'Both chairs stand in the middle of the road at the bend.',
+        'The chairs are together off the road under the trees. The bend is clear.',
+        'One chair is on the far verge. The other is in front of the apple cart.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'Follow the wheels. Both seats need to be away from the road and within easy speaking distance.',
+      found: both(
+        'بَقِيَ الْحَائِطُ وَعَادَتْ تَحِيَّةُ الصَّبَاحِ.',
+        'The wall stayed. The morning greeting came back.'
+      ),
+    },
+  ],
   'HRG-43': [
     {
       title: 'Bashir’s window',

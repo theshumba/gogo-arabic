@@ -4964,4 +4964,8 @@ The eighth shorter Grade Six edition adds 4,995 draft Arabic words in 171 passag
 
 The eighteenth reading circle brings 3,584 draft Arabic story words in five sittings. Across 67 passages the reader has one restoration and 57 sets of loose pages. The man who wants something from the cabinet at the end of his working life gives Musa a new reason to ask about his own lunch.
 
-Where the story stands, the local shelf has 102 books and 18 reading circles across 718 sittings with 354,885 draft Arabic story words. 17 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 656. The chair under the pear tree and the judge at the wrong end
+
+Samar and Abdullah find a new place to say good morning on the Mountain. Lujayn takes her wheat receipt up to the Palace after the race at the harbour.
+
+Where the story stands, the 44th and 45th Palace hearings add 2,794 draft Arabic reading words and 483 in 48 written notes. Compare the directions on a hand-drawn map with the view at a bend in the road. Move the judge along the quay and use two knots in a thread to reconstruct the course. Both endings for each file leave traces at the waiting garden in the healer’s court and beside the anchor on the Arrival quay.

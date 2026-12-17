@@ -200,3 +200,7 @@ The forty-second Palace hearing adds 1,344 draft Arabic reading words and 238 wo
 ## The last of twelve
 
 The forty-third Palace hearing adds 1,401 draft Arabic reading words and 237 in 24 written notes. Either answer leaves something at the lantern in the Evening Market. The keeper’s three views and the three places for a light have written descriptions. All six visits to the first long inquiry, through two returns in the grove, still work with the equally long choices.
+
+## The chair under the pear tree and the judge at the wrong end
+
+The 44th and 45th Palace hearings add 2,794 draft Arabic reading words and 483 in 48 written notes. Compare the directions on a hand-drawn map with the view at a bend in the road. Move the judge along the quay and use two knots in a thread to reconstruct the course. Both endings for each file leave traces at the waiting garden in the healer’s court and beside the anchor on the Arrival quay.

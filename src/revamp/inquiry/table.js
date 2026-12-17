@@ -31,6 +31,24 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'harbour-quay|anchor',
+    [
+      'HRG-45',
+      'A sheet pinned beside the anchor has Hani’s striped sail on the first line. There is an empty space in the middle. Hani and his mother are still there.',
+      'The children have set two chairs beside the anchor. They take them down to the second pair of posts and try every seat before the next race.',
+      'On the Coast, look at the anchor on the Arrival quay.',
+    ],
+  ],
+  [
+    'healer-court|waiting garden',
+    [
+      'HRG-44',
+      'The baker passes the waiting garden with a little stool under his arm. A child wants a seat of her own between two pines, just big enough for her and a pear.',
+      'A new map hangs over the seat by the road. There are three very careful cuts across the loaf above the bakery. The apple seller can point it out without getting off his cart.',
+      'On the Mountain, look at the waiting garden at the healer’s court.',
+    ],
+  ],
+  [
     'evening-square|lantern',
     [
       'HRG-43',
