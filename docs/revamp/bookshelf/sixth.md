@@ -45,3 +45,9 @@ Farmland · 4,881 Arabic story words in 168 captioned passages · 20 sittings of
 A city mapmaker and six children’s aunt come to opposite sides of a mountain. Both bring boats. The question is where to find the sea. Follow two editions of a map, read what a wheel missed on a stone, and compare two market days to find out why a dinner invitation has stood for twenty years.
 
 Camp · 4,964 Arabic story words in 169 captioned passages · 20 sittings of 240 to 282 words · 35 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The witness · SHE-6-08
+
+On retiring from the post, Hind can at last tell an eleven-year-old what she saw from under a bench at that age. Two brothers take different roads to the same gate. Tell their hands apart by a rose on a cuff, follow the paint on the old post box and find out why the official result of the race needs a second page.
+
+Camp · 4,995 Arabic story words in 171 captioned passages · 20 sittings of 240 to 284 words · 38 glossary entries · 20 restorations · 20 evidence questions · two recommendations.

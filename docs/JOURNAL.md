@@ -4956,4 +4956,8 @@ The three shorter Palace editions add 72 nights, 648 replies and twelve recaps. 
 
 The fourteenth Grade Five book brings 10,890 draft Arabic words, 209 passages and four restorations. Across twelve sittings the pupil has 185 groups of loose pages to put back. The book and the three earlier files survived their return in Firefox, including the second reading circle.
 
-Where the story stands, the local shelf has 101 books and 17 reading circles across 693 sittings with 346,306 draft Arabic story words. 16 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 654. From under a bench
+
+The eighth shorter Grade Six edition adds 4,995 draft Arabic words in 171 passages, with twenty sittings, 38 glossary words, twenty restorations and twenty evidence questions. The traveller at Camp can compare accounts of two brothers and carry both recommendations through the book.
+
+Where the story stands, the local shelf has 102 books and 17 reading circles across 713 sittings with 351,301 draft Arabic story words. 17 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

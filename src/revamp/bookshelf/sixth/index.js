@@ -42,6 +42,12 @@ export const editions = [
     true,
     () => import('./folds.js'),
   ],
+  [
+    'SHE-6-08|Camp|The witness|الشَّاهِدَةُ|Hind|Quiet|They called everyone who was there to give an account. Then they sent me to find enough cups for them all.',
+    4995,
+    true,
+    () => import('./finishLine.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -58,4 +64,6 @@ export const opening = {
     'Mark the moment the stones start turning and keep an eye on the window over the river. Which reply can the witness actually count?',
   'SHE-6-07':
     'Keep both parties in view at the first fold. Is the edge in the country or on the sheet?',
+  'SHE-6-08':
+    'Keep track of which side of the line each witness could see. Whose hands do you see when you shut your eyes?',
 };
