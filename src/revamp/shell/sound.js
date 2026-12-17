@@ -1,3 +1,5 @@
+import { readCharacter } from '../character/profile.js';
+import { replySpeaker } from '../character/reply.js';
 import { quiet, speaking, resting } from '../sound/mix.js';
 export { quiet };
 import { generatedLine, generatedReplacement } from '../../services/elevenV4Audio.js';
@@ -75,7 +77,9 @@ export async function playWord(id, ar, speaker, track) {
 
 export function pageVoice(page) {
   if (page.word) return voiceFor(page.wordId, page.word.ar);
-  const who = page.voiceSpeaker || page.who;
+  const speaker = page.voiceSpeaker || page.who;
+  const who = speaker === 'Player' ? replySpeaker(page.sound,page.ar,readCharacter().reader) : speaker;
+  if (who === null) return null;
   const take =
     generatedLine(who, page.ar ? 'ar' : 'en', page.ar || page.en) ||
     (page.sound ? voiceFor(page.sound, page.ar || '', who) : null);

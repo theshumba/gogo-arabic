@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useSettings } from '../shell/settings.js';
 import { gestures } from './tailor.js';
 import Friend from './thread/Friend.jsx';
+import { chapter } from './yesterday.js';
 import { greetings } from './greetings.js';
 import { commissionFor } from './commissions.js';
 import {
@@ -274,6 +275,7 @@ function Route({ p, back, tools, saveWork, complete }) {
                 <div className="wc-message" aria-live="polite">
                   <b>{label(place)}</b>
                   <p>{greetings[place.id]}</p>
+                  {p.origin === place.id && chapter(p) && <p>{chapter(p).reply}</p>}
                   <Friend
                     p={p}
                     id={place.id}

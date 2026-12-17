@@ -1,3 +1,4 @@
+import { FamilyMemory } from './FamilyMemory.jsx';
 import { headdresses, mantles, carries } from './thread/needle.js';
 import { cards, silks } from './thread/patterns.js';
 import { useEffect, useRef, useState } from 'react';
@@ -42,7 +43,7 @@ function Pick({ label, values, value, set }) {
   return (
     <label>
       {label}
-      <select value={value} onChange={(e) => set(+e.target.value)}>
+      <select aria-label={label} value={value} onChange={(e) => set(+e.target.value)}>
         {values.map((name, i) => (
           <option key={name} value={i}>
             {name}
@@ -135,12 +136,12 @@ const basics = [
   ['spool', 'Silk dye', silks.map(([name]) => name)],
   ['carry', 'At your side', carries],
 ];
-export function Outfit({ w, edit, origin = 0, visit, sewing }) {
+export function Outfit({ w, edit, origin = 0, visit, sewing, preview = false }) {
   return (
     <>
       <div className="wc-line">
         <h2>Choose a starting look</h2>
-        <CardWord id="qumash" />
+        {!preview && <CardWord id="qumash" />}
       </div>
       <div className="wc-cuts">
         {outfitNames.map((name, i) => (
@@ -158,18 +159,20 @@ export function Outfit({ w, edit, origin = 0, visit, sewing }) {
           Clear work layers
         </button>
       </div>
-      <div className="wc-line">
-        <button onClick={visit} className="wc-main">
-          {sewing?.active
-            ? 'Resume weaving'
-            : w.signature
-              ? cards[w.signature - 1].name + ' · Loom'
-              : 'Sew a signature hem'}
-        </button>
-        {!!w.signature && (
-          <button onClick={() => edit({ signature: 0, reverse: 0 })}>Remove hem</button>
-        )}
-      </div>
+      {visit && (
+        <div className="wc-line">
+          <button onClick={visit} className="wc-main">
+            {sewing?.active
+              ? 'Resume weaving'
+              : w.signature
+                ? cards[w.signature - 1].name + ' · Loom'
+                : 'Sew a signature hem'}
+          </button>
+          {!!w.signature && (
+            <button onClick={() => edit({ signature: 0, reverse: 0 })}>Remove hem</button>
+          )}
+        </div>
+      )}
       <p>
         Starting looks change clothes, fit and poses. Community workwear keeps your size, skin tone
         and supports.
@@ -191,7 +194,7 @@ const dyesFor = [
   ['skin', 'Skin', skinTones],
   ['hair', 'Hair', hairTones],
 ];
-export function Colours({ w, edit }) {
+export function Colours({ w, edit, preview = false }) {
   const [slot, select] = useState(1);
   const [field, label, options] = dyesFor[slot];
   const selected = options[w[field]][0];
@@ -200,7 +203,7 @@ export function Colours({ w, edit }) {
     <>
       <div className="wc-line">
         <h2>Dye table</h2>
-        <CardWord id="lawn" />
+        {!preview && <CardWord id="lawn" />}
       </div>
       <div className="wc-parts">
         {dyesFor.map(([field, label, tones], i) => (
@@ -240,12 +243,12 @@ const sliders = [
   ['fold', 'Drape', ['Short', 'Medium', 'Long']],
   ['detail', 'Embroidery', ['None', 'Hem', 'Hem and band', 'Full pattern']],
 ];
-export function Fit({ w, edit, show }) {
+export function Fit({ w, edit, show, preview = false }) {
   return (
     <>
       <div className="wc-line">
         <h2>Fit and movement</h2>
-        <CardWord id="ibra" />
+        {!preview && <CardWord id="ibra" />}
       </div>
       <div className="wc-fields">
         {sliders.map(([key, label, names]) => (
@@ -324,7 +327,7 @@ export function Stats({ p }) {
     </div>
   );
 }
-export function Origins({ p, change, go, visit }) {
+export function Origins({ p, change, go, visit, show }) {
   const home = origins[p.origin];
   return (
     <>
@@ -365,6 +368,7 @@ export function Origins({ p, change, go, visit }) {
           {p.sewing.active ? 'Resume weaving' : 'Sew ' + cards[p.origin].name}
         </button>
       </div>
+      <FamilyMemory p={p} change={change} show={show} />
       <h3>Skills with your aids</h3>
       <Stats p={p} />
     </>

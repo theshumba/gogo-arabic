@@ -1,3 +1,4 @@
+import { Reader } from './Reader.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { decode, readCharacter, writeCharacter, loadout, saveOutfit, origins } from './profile.js';
 import { keepScore } from './round.js';
@@ -270,9 +271,14 @@ export default function Character({ onClose, sound }) {
                         />
                       )}
                       {page === 'Colours' && <Colours w={p.fit} edit={edit} />}
-                      {page === 'Fit' && <Fit w={p.fit} edit={edit} show={show} />}
+                      {page === 'Fit' && (
+                        <>
+                          <Fit w={p.fit} edit={edit} show={show} />
+                          <Reader p={p} change={change} />
+                        </>
+                      )}
                       {page === 'Origins' && (
-                        <Origins p={p} change={change} go={board} visit={visit} />
+                        <Origins show={show} p={p} change={change} go={board} visit={visit} />
                       )}
                       {page === 'Aids' && (
                         <Gear p={p} change={change} saveWork={saveWork} go={() => board()} />

@@ -14,6 +14,8 @@ import { SettingsScreen } from './shell/Settings.jsx';
 import { Moment } from './shell/Moment.jsx';
 import { PANELS, panelFor } from './shell/panels/index.js';
 import { loadTrailBonuses } from './nature/companion.js';
+import { readCharacter, writeCharacter } from './character/profile.js';
+import { childhood } from './character/yesterday.js';
 import { fieldNote } from './inquiry/table.js';
 import { caseAt, memoryAt } from './reading/kept.js';
 import { stopAt, tripAvailable, rememberTrip, lastTrip } from './story/activities.js';
@@ -109,6 +111,8 @@ function World({ soundScape, playerRow, onQuit }) {
     }
     const memory = type==='look' && memoryAt(placeId.current,detail.name,openingState()?.facts);
     if(memory) next.push({en:memory.en});
+    const oldMemory = type === 'look' && childhood(placeId.current, detail.name, readCharacter);
+    if (oldMemory) next.push(oldMemory);
     const trace = type === 'look' && fieldNote(placeId.current, detail.name);
     if (trace) next.push({ en: trace });
     const trip = offer || (type === 'look' && stopAt(placeId.current, detail.name)) ||
@@ -349,11 +353,12 @@ export default function RevampWorld({ afterFilm = false } = {}) {
   const [look, setLook] = useState(() => readLook().id);
 
   // New game: the old journey is cleared only when the player presses Begin, so Back keeps it.
-  const begin = useCallback((id, start) => {
+  const begin = useCallback((id, start, design) => {
     clearSeenPages();
     wipeSave(store.dispatch);
     if(start){ saveStart(start); store.dispatch(setOpeningProfile(profiles[start.read])); }
     writeLook(id);
+    if (design) writeCharacter(design);
     setLook(id);
     setScreen('world');
   }, []);

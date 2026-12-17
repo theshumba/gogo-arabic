@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { readCharacter } from '../character/profile.js';
+import { replySpeaker } from '../character/reply.js';
 import { store } from '../../store/store.js';
 import { WORDS, LETTERS, wordModality } from '../../data/opening/learning.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
@@ -58,11 +60,13 @@ function Choice({ step, onDone }) {
       pause();
     };
   },[pause]);
-  const canHear = (option) => !!option.voice && !quiet() && !!voiceFor(option.voice, option.ar, 'Player');
+  const [preference] = useState(() => options.some(o=>o.voice) ? readCharacter().reader : 0);
+  const speaker = (option) => replySpeaker(option.voice, option.ar, preference);
+  const canHear = (option) => !!option.voice && !quiet() && !!speaker(option) && !!voiceFor(option.voice, option.ar, speaker(option));
   const preview = (option) => {
     if(!option?.voice) return;
     const fresh = attempt?.preview(option.key);
-    if (canHear(option)) playWord(option.voice,option.ar,'Player',fresh ? attempt.sound : undefined);
+    if (canHear(option)) playWord(option.voice,option.ar,speaker(option),fresh ? attempt.sound : undefined);
     else stopWord();
   };
   const [missing,setMissing] = useState(false);

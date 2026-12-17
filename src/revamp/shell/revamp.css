@@ -390,3 +390,42 @@
 .revamp .keep-game { font:clamp(14px,calc(15 * var(--t)),21px)/1.55 var(--font-ui); max-height:calc(100dvh - 42px); overflow:auto; touch-action:pan-y }
 .revamp .keep-game progress {width:100%;height:18px;accent-color:var(--accent-dark)}
 .revamp .settings-actions {flex-wrap:wrap}
+.create .create-story {
+  display: flex;
+  gap: calc(12 * var(--u));
+  align-items: center;
+  justify-content: start;
+  width: 100%;
+  text-align: left;
+  font: max(12px,calc(13 * var(--t)))/1.45 var(--font-ui);
+  min-height: 44px;
+  margin-bottom: 8px;
+}
+.create .create-story[aria-pressed=true] {
+  color: var(--ink);
+  background: var(--accent);
+}
+.create .create-story strong { white-space: nowrap; }
+.create .create-story .tri { margin-left: auto; }
+.create .create-story:focus-visible {
+  outline: 3px solid var(--surface-frame-deep);
+  outline-offset: 1px;
+}
+/* Short starter screens. Keep the chosen look and the way forward together. */
+@media (max-width: 520px) {
+  .screen-night.create-night { padding: 9px; }
+  .create { padding: 12px; gap: 9px; grid-template-columns: minmax(0,1fr); --big: 4px; --small: 2px; }
+  .create-side { display: grid; grid-template-columns: minmax(0,1fr) 82px; gap: 9px; }
+  .create-stage { height: 120px; }
+  .create-turn { margin-top: 0; flex-direction: column; }
+  .create-turn button { min-height: 46px; justify-content: center; }
+  .create .ptitle { font-size: calc(17 * var(--t)); }
+  .create .ptitle-ar { font-size: calc(25 * var(--t)); margin: 0 0 5px; }
+  .create .look-grid { gap: 7px; margin: 6px 0 9px; }
+  .create .look { padding: 5px 2px; gap: 4px; }
+  .create-actions { padding-top: 10px; gap: 7px; flex-wrap: wrap; }
+  .create-actions .pbtn { padding: 9px 7px; font-size: calc(13 * var(--t)); min-height: 46px; gap: 5px; }
+  .create .create-story { gap: 8px; }
+  .create-kept .plabel, .create-kept .look-grid { order: 1; }
+  .create-kept .plabel { margin-top: 14px; }
+}

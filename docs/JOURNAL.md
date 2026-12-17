@@ -4374,4 +4374,10 @@ Visit the slate board in the Library or open Letters by hand. Work round the rug
 
 The 36 sheets draw on 188 different written words. They include 144 answers, 36 existing recordings with a quiet route and distinct exchanges at the delivery desk. A trace is for comparison. The game judges the entered word and keeps the strokes off the save. The tracker counts each sheet once and counts only the requests and replies in its estimate of reading.
 
-Where the story stands, 110 of 182 subjects from the first list have playable drafts here. The extra text and vowel signs await human review.
+### 541. Where you grew up
+
+There are six balconies, 24 family hangings and two childhood memories per family. Keep the one that fits. Look at the named object in its room to see what came of it, then visit the family stall. A porter’s washing line, a slip in a book and an unlabelled cutting each follow different decisions.
+
+The six old looks still start a game immediately. My story keeps a draft through the family, outfit, colours, fit and My Arabic screens. Begin carries it into the bedroom. The Wardrobe can change it afterwards. Older saves start with empty memories. For six matching early replies, choose the player, the teacher or your own quiet reading. Both voice options use existing V4 files.
+
+Where the story stands, all 48 memory choices reached their objects in the eight worlds. The Arabic is draft text. No time is credited for character creation.
