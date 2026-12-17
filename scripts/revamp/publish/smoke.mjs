@@ -98,6 +98,7 @@ try {
       'The long table',
       'Letters by hand',
       'The reading room',
+      'District stories',
       'The long shelf',
       'Writing room',
       'The inquiry desk',
@@ -148,6 +149,26 @@ try {
         await page.getByText(/Matched without help/).waitFor();
         await shot('long-table');
         await btn('Put away');
+      }
+      if (label === 'District stories') {
+        const story=page.locator('.ep-panel');
+        const hit=(k)=>story.locator('[data-'+k+']').first().click();
+        await story.locator('[data-episode="STO-OAS-1"]').waitFor();
+        await hit('choice="0"');
+        await hit('continue');
+        await story.locator('[data-at="1"]').waitFor();
+        await hit('choice="1"');
+        await page.waitForTimeout(650);
+        await shot('district-bakery');
+        await hit('continue');
+        await story.locator('[data-at="2"]').waitFor();
+        await hit('choice="1"');
+        await story.locator('[data-miss]').waitFor();
+        await hit('choice="0"');
+        await hit('continue');
+        await story.locator('[data-at="3"]').waitFor();
+        await page.waitForTimeout(900);
+        await shot('district-slip');
       }
       if (label === 'The reading room') {
         await page.locator('[data-file="ladder"]').click();
@@ -796,6 +817,7 @@ try {
       console.log(label, errors.slice(0, 4));
       if (
         [
+          'District stories',
           'Evening stories',
           'Conversations',
           'Writing room',

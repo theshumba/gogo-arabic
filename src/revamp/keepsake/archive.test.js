@@ -318,6 +318,29 @@ it('takes the saved decisions along each road but leaves personal writing behind
   }
 });
 
+it('keeps just the District stories route and current handling puzzle', async () => {
+  const { o, storage, f } = fixture();
+  const k = key('episodes-v1');
+  const before = snapshot(o, storage);
+  const id = 'STO-OAS-2';
+  const valid = { v: 1, active: id, records: { [id]: { route: '100', stage: 11 } } };
+  storage.setItem(k, JSON.stringify(valid));
+  const saved = await decode(await encode(snapshot(o, storage)));
+  restore(before, saved, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(saved, before, () => {}, storage);
+  expect(JSON.parse(storage.getItem(k))).toEqual(valid);
+  for (const data of [
+    { ...valid, active: 'STO-OAS-99' },
+    { ...valid, records: { [id]: { route: '110', stage: 0 } } },
+    { ...valid, records: { [id]: { route: '100', stage: 256 } } },
+    { ...valid, records: { [id]: { route: '100', stage: 11, note: 'draft' } } },
+  ]) {
+    storage.setItem(k, JSON.stringify(data));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+});
+
 it('carries only the pupils’ desk and stamps on the exercise sheets', async () => {
   const { o, storage, f } = fixture();
   const k = key('hands-v1');

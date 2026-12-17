@@ -1,3 +1,5 @@
+import { ids as storyIds } from '../episodes/archive.js';
+import { site as storySite } from '../episodes/locations.js';
 import { ids as roadIds } from '../threeRoads/archive.js';
 import { episodes as roadStops } from '../threeRoads/sites.js';
 import { eveningInvitations } from './rooftops.js';
@@ -71,6 +73,11 @@ export const stops = [
   ['chancery-court', "the runner's horse", 'nature', 'Visit the paddocks'],
   ['manuscript-hall', 'the manuscript', 'manuscript', 'Read your pages'],
   ['palace-gate', 'petition board', 'work', 'See who needs a hand'],
+  ...storyIds.map((id) => {
+    const { place, object, label } = storySite[id];
+    return [place, object, 'episodes', label, id];
+  }),
+  ['downstairs', 'lamp', 'episodes', 'Remember the people you met', 'home'],
 ];
 const destinations = new Set(['homecoming', 'thread', 'conversations', 'bookshelf', 'writers', ...stops.map((s) => s[2])]);
 export function stopAt(place, object) {

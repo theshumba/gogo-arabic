@@ -64,6 +64,17 @@ export async function countDrafts(root) {
         model(part.line[0]);
       }
   }
+  if (present('episodes/stories/index')) {
+    const { stories } = await get('episodes/stories/index');
+    const { read, model } = group('District stories');
+    for (const story of stories) {
+      for (const turn of story.turns) {
+        if (turn.kind === 'line') model(turn.text[0]);
+        else read(turn.text[0]);
+      }
+      if (story.coda) read(story.coda[0]);
+    }
+  }
   if (present('hands/questions')) {
     const { questions } = await get('hands/questions');
     const { lessons } = await get('hands/lessons');

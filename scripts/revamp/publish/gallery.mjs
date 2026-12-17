@@ -28,6 +28,8 @@ const places=[
  ['class-day','A cushion by the door','Choose The second circle on the teaching road. Who needs a place before they can begin to read?'],
  ['The-way-home','When you come back','Mum has kept a place for you. Follow the knots in the basket or correct Adil’s memory.'],
  ['case-notes','Three witnesses','In The reading room, a ladder has gone missing. Read all three accounts before deciding where to look.'],
+ ['district-bakery','The other order','After taking the loaf home, choose District stories. At Fatima’s counter ask for water. This time you see the cost of mixing up two orders.'],
+ ['district-slip','At the oven','Read Fatima’s order for the house by the well. Decide what to take home.'],
  ['letter','A message for Omar','Type what happened or build a reply with the word tray. Continue brings you back to the task. Your draft stays private.'],
  ['register','Find the name pad','Type سجل الحضور to find the story of Noor’s five mornings at school.'],
  ['two-rooms','Was Noor there?','Read the two notes. Look closely at the difference between a school and a classroom. The teachers need your help.'],

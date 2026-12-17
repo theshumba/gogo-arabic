@@ -4546,4 +4546,10 @@ Each story has 24 nights, a choice after each reading and four retellings. Corre
 
 Melusi is working on other things while the game grows. A small copy of the harbour now fits in a corner of the display. At 320 pixels across, Amal can still walk towards the lights. A glance shows the next update in hours and minutes, the current work and when the last checkpoint was made. Full view opens the list behind the number.
 
-Where the story stands, Pocket view and the full page both worked from the local server and the standalone file with motion on or off. The tab title follows the selected count. The estimate for the complete game still depends on recording, full journeys and human Arabic review. The public game remains b673b17d.
+### 577. A pebble at every basket
+
+After you take the bread home, look at Fatima’s oven. At the counting bench there are ten stones and eight baskets. In the market a rumour changes all three prices. Find a stranger at the end of the road and set out the same breakfast for someone else.
+
+The seven Oasis stories have 1,873 shared caption words, 365 more on paper, 75 replies and 43 words to write. They are draft formal Arabic. The lamp at home also opens the index. To leave the bread free for Three roads, the first invitation moved to the oven. After correcting a rehearsal that delivered the loaf before collecting it, both paths worked in muted Firefox with keyboard, touch and simulated controller, across desktop and 390 and 320 pixel phones. All 37 focused checks passed. A different practice ending never replaces the first one.
+
+Where the story stands, 7 of the 56 district scenes have their own playable stories. The first writing list has 135 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.

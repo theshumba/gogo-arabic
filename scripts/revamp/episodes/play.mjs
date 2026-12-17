@@ -1,0 +1,259 @@
+// Disposable local journeys inside the real room. Tested against both the
+// first and last valid options, without speech, saved prose or owner data.
+import assert from 'node:assert/strict';
+import { mkdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { passTrials } from '../trial-fixture.mjs';
+import { WORLDS, OASIS_AND_LIBRARY } from '../worlds.mjs';
+import { firefox } from '../silent-firefox.mjs';
+import { key, ids, empty, isEpisodes, done } from '../../../src/revamp/episodes/archive.js';
+import { page } from '../../../src/revamp/episodes/walk.js';
+import { sceneState, targets } from '../../../src/revamp/episodes/actions.js';
+import { plainWords } from '../../../src/revamp/mumsRoad/script.js';
+const second = !!process.env.GOGO_DISTRICT_SECOND;
+const delivery = !!process.env.GOGO_DISTRICT_DELIVERY;
+const middle = !!process.env.GOGO_DISTRICT_MIDDLE;
+const chapter = Number(process.env.GOGO_STORY ?? 0);
+const idsHere = ids.slice(chapter * 7, (chapter + 1) * 7);
+const url = new URL(process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153');
+assert(['127.0.0.1', 'localhost'].includes(url.hostname));
+const out = process.env.GOGO_DISTRICT_PLAY || '/tmp/houseproof/episodes/play';
+mkdirSync(out, { recursive: true });
+const selected = process.env.GOGO_DISTRICT_IDS?.split(',') || idsHere;
+assert(selected.length && selected.every((id) => ids.includes(id)));
+const desktop = { width: 1330, height: 920 },
+  phone = { width: 390, height: 844 },
+  small = { width: 320, height: 680 };
+const browser = await firefox.launch();
+let p;
+try {
+  p = await browser.newPage({ viewport: desktop, hasTouch: true });
+  const errors = [];
+  p.on('pageerror', (e) => errors.push(e.message));
+  p.setDefaultTimeout(6500);
+  const pick = (name, i) =>
+    p.locator('.ep-panel [data-' + name + (i == null ? '' : '="' + i + '"') + ']').first();
+  const tap = (name, i) => pick(name, i).tap();
+  const settle = () =>
+    p.evaluate(
+      () =>
+        new Promise((resolve) =>
+          requestAnimationFrame(() => requestAnimationFrame(() => resolve(true)))
+        )
+    );
+  const pad = async (i) => {
+    await p.evaluate((j) => (window.controller.buttons[j].pressed = true), i);
+    await settle();
+    await p.evaluate((j) => (window.controller.buttons[j].pressed = false), i);
+    await settle();
+  };
+  async function save() {
+    const saved = await p.evaluate((k) => JSON.parse(localStorage.getItem(k)), key);
+    assert(isEpisodes(saved));
+    return saved;
+  }
+  async function shot(name) {
+    if (second) return;
+    await settle();
+    const reveal = p.getByRole('button', { name: 'Show all', exact: true });
+    if (await reveal.count()) await reveal.tap();
+    const meaning = p.getByRole('button', { name: 'Show meaning', exact: true });
+    if (await meaning.count()) await meaning.tap();
+    await p.waitForFunction(
+      () =>
+        !document
+          .querySelector('.ep-panel')
+          .getAnimations({ subtree: true })
+          .some((a) => a.animationName === 'dawn' && a.playState === 'running')
+    );
+    const over = await p.evaluate(() => {
+      const panel = document.querySelector('.ep-panel'),
+        desk = panel.querySelector('main');
+      panel.scrollTop = desk.scrollTop = 0;
+      return Math.max(
+        ...[panel, desk, ...desk.querySelectorAll('button')].map(
+          (el) => el.scrollWidth - el.clientWidth
+        )
+      );
+    });
+    assert(over <= 1, name + ' overflows by ' + over);
+    await settle();
+    if (!chapter || name.includes('-work-') || name.endsWith('-intro') || name.includes('MAS-'))
+      await p.screenshot({ path: join(out, name + '.png') });
+  }
+  await p.addInitScript(() => {
+    localStorage.setItem('gogo-revamp:sound-off', '1');
+    window.controller = {
+      buttons: Array.from({ length: 16 }, () => ({ pressed: false })),
+      axes: [0, 0],
+    };
+    Object.defineProperty(navigator, 'getGamepads', { value: () => [window.controller] });
+  });
+
+  let ready = false;
+  await p.clock.install();
+  async function enter(id, seed) {
+    await p.goto(url.origin + '/play?skip-title', {
+      waitUntil: 'domcontentloaded',
+      timeout: 105000,
+    });
+    await p.waitForFunction(() => window.__gogoRevamp?.scene()?.walker, null, { timeout: 65000 });
+    if (!ready && !delivery) {
+      assert.deepEqual(
+        await passTrials(p, [
+          ...OASIS_AND_LIBRARY,
+          ...['market', 'farm', 'camp', 'mountain', 'coast', 'palace'].flatMap(
+            (k) => WORLDS[k].trials
+          ),
+        ]),
+        []
+      );
+      ready = true;
+    }
+    await p.evaluate(
+      async ({ key, seed }) => {
+        const { setOpeningFact } = await import('/src/store/slices/openingSlice.js');
+        const store = window.__gogoRevamp.store;
+        for (const fact of ['errand', 'bread', 'loafLayla', 'delivered', 'boundManuscript', 'cup'])
+          store.dispatch(setOpeningFact(fact));
+        if (seed) localStorage.setItem(key, JSON.stringify(seed));
+      },
+      { key, seed }
+    );
+    await p.locator('.menu-btn:visible,.ep-panel:visible').first().waitFor({ timeout: 45000 });
+    if (!(await p.locator('.ep-panel').count())) {
+      await p.locator('.menu-btn').first().tap();
+      await p.getByRole('menuitem', { name: 'District stories', exact: true }).tap();
+    }
+    await pick('episode', id).waitFor({ timeout: 40000 });
+    await p.waitForFunction(
+      () =>
+        document.querySelector('.ep-art canvas')?.getContext('2d').getImageData(12, 12, 1, 1)
+          .data[3]
+    );
+    await p.evaluate(() => document.fonts.ready);
+  }
+
+  let first = true;
+  for (const id of selected) {
+    await p.setViewportSize(desktop);
+    if (first) await enter(id, { ...empty(), active: id });
+    else {
+      await tap('list');
+      await tap('entry', id);
+    }
+    await pick('episode', id).waitFor();
+    await shot(id + '-intro');
+    if (first) {
+      await tap('help');
+      await tap('pace');
+      await p.locator('.ep-panel mark').first().waitFor();
+      await tap('help');
+      await tap('list');
+      await pick('entry', id).waitFor();
+      await p.keyboard.press('Escape');
+    }
+    let steps = 0;
+    while (!done(await save(), id)) {
+      assert(++steps < 60);
+      const s = await save();
+      const view = page(s);
+      const { story, at, turn, action, answers, stage, route } = view;
+      await pick('at', at).waitFor();
+      await p.setViewportSize([desktop, phone, small, desktop, phone, phone, desktop][at % 7]);
+      const pending = action && !action.ready;
+      const spots = targets(id, at, sceneState(story, route, at, stage), action);
+      const intro = first && at === 0;
+      if (pending) {
+        const correct = action.mask
+          ? action.items.findIndex((_, i) => !(stage & (1 << i)))
+          : action.choose && second
+            ? 1
+            : action.next;
+        if (!stage && action.miss) {
+          await tap('item', (correct + 1) % action.items.length);
+          await pick('miss').waitFor();
+        }
+        if (!stage && action.cover) await tap('hide');
+        if (!stage || (action.mask && stage === 15)) await shot(id + '-work-' + at + '-' + stage);
+        await tap(spots[correct] && !second ? 'spot' : 'item', correct);
+        if (action.mask && stage === 3) {
+          const before = await save();
+          await enter(id);
+          assert.deepEqual(await save(), before);
+        }
+        continue;
+      }
+      if (turn.kind === 'paper') {
+        await tap('paper');
+      } else if (turn.kind === 'line') {
+        if (second || story.i % 2) {
+          await tap('type');
+          const text = p.locator('.ep-panel textarea');
+          await text.fill('private');
+          await tap('send');
+          await p.locator('.ep-panel form [role=status]').waitFor();
+          assert(!JSON.stringify(await save()).includes('private'));
+          await text.fill(turn.text[0]);
+        } else {
+          const list = plainWords(turn.text[0]);
+          for (const i of list.keys()) await tap('tile', i);
+        }
+        await shot(id + '-writing');
+        await tap('send');
+      } else {
+        const valid = answers.flatMap((a, i) => (a.ok ? [i] : []));
+        const i = valid[middle ? Math.floor(valid.length / 2) : second ? valid.length - 1 : 0],
+          bad = answers.findIndex((a) => !a.ok);
+        if ((await pick('flip').count()) && !second) {
+          await tap('flip');
+          await tap('flip');
+        }
+        if ((at === 4 || at === 7 || (id === 'STO-OAS-3' && at === 5)) && !second)
+          await shot(id + '-moment-' + at);
+        if (bad >= 0) {
+          await tap('choice', bad);
+          await pick('miss').waitFor();
+          assert.deepEqual(await save(), s);
+        }
+        if (intro) {
+          await pick('choice', i).focus();
+          await p.keyboard.press('Enter');
+          await pick('receipt').waitFor();
+          await settle();
+          await pad(0);
+        } else {
+          await tap(spots[i] && !second ? 'spot' : 'choice', i);
+          await tap('continue');
+        }
+      }
+      assert.equal(page(await save()).at, at + 1, id + ' step ' + at);
+      if (intro) {
+        await tap('review');
+        await pick('return').waitFor();
+        await tap('return');
+      }
+    }
+    await pick('end').waitFor();
+    await shot(id + '-end');
+    const data = await save();
+    await tap('again');
+    await pick('at', 0).waitFor();
+    await tap('choice', 0);
+    await tap('continue');
+    await tap('original');
+    await pick('end').waitFor();
+    assert.deepEqual(await save(), data);
+    assert.deepEqual(errors, []);
+    console.log(id, data.records[id]);
+    first = false;
+  }
+} catch (e) {
+  if (p) {
+    console.log((await p.locator('body').innerText()).slice(-640));
+    await p.screenshot({ path: join(out, 'error.png') });
+  }
+  throw e;
+} finally {
+  await browser.close();
+}

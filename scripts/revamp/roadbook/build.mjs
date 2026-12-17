@@ -12,6 +12,7 @@ import { titles, openVolume } from '../../../src/revamp/bookshelf/volumes.js';
 import { works } from '../../../src/revamp/writers/cases.js';
 import { requests } from '../../../src/revamp/careers/requests/list.js';
 import { ids as mumEvenings, occasions } from '../../../src/revamp/mumsRoad/archive.js';
+import { ids as episodeIds } from '../../../src/revamp/episodes/archive.js';
 import { ids as roads } from '../../../src/revamp/threeRoads/archive.js';
 import { ids as handwriting } from '../../../src/revamp/hands/archive.js';
 import { limits } from '../../../src/revamp/inquiry/progress.js';
@@ -23,7 +24,15 @@ const state = JSON.parse(text('progress.json'));
 const totals = [182, 160, 264, 180, 176, 256, 248, 192, 192];
 const books = await Promise.all(titles.map(openVolume));
 const subjects = [
-  ['STO-LIB-3', 'STO-PAL-6', ...mumEvenings, ...Object.keys(occasions), ...handwriting, ...roads],
+  [
+    'STO-LIB-3',
+    'STO-PAL-6',
+    ...mumEvenings,
+    ...Object.keys(occasions),
+    ...handwriting,
+    ...roads,
+    ...episodeIds.filter((id) => !['STO-LIB-3', 'STO-PAL-6'].includes(id)),
+  ],
   cases.filter((b) => b.source?.startsWith('CAS-')).map((b) => b.source),
   [
     ...evenings.map((b) => b.id),

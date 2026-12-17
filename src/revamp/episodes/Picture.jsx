@@ -1,0 +1,81 @@
+import { useEffect, useRef, useState } from 'react';
+import { CAST_URL, readLook } from '../shell/looks.js';
+import { readCharacter } from '../character/profile.js';
+import { useSettings } from '../shell/settings.js';
+import { sceneState, targets } from './actions.js';
+import { paint as oasis } from './art/oasis.js';
+
+const render = [oasis];
+function getKit() {
+  try {
+    const p = readCharacter();
+    return p.enabled ? { fit: p.fit } : { look: readLook().row };
+  } catch {
+    return { look: 0 };
+  }
+}
+let cast;
+function image() {
+  return (cast ??= new Promise((resolve) => {
+    const im = new Image();
+    im.onload = () => resolve(im);
+    im.onerror = () => resolve(null);
+    im.src = CAST_URL;
+  }));
+}
+export function Picture({ p, dispatch, swap, enabled }) {
+  const [kit] = useState(getKit),
+    surface = useRef(null);
+  const calm = useSettings().reducedMotion;
+  const { id, story, at, stage, route, action, answers } = p;
+  const state = sceneState(story, route, at, stage, swap);
+  const work = action && !action.ready;
+  const spots = enabled ? targets(id, at, state, action) : [];
+  useEffect(() => {
+    let alive = true,
+      frame;
+    const g = surface.current?.getContext('2d');
+    if (!g) return;
+    image().then((people) => {
+      if (!alive) return;
+      const s = sceneState(story, route, at, stage, swap);
+      function draw() {
+        if (!alive) return;
+        const tick = calm ? 0 : Math.floor(performance.now() / 182);
+        render[story.chapter](g, people, { ...s, ...kit }, tick);
+        if (!calm && ['STO-OAS-1', 'STO-OAS-3'].includes(id)) frame = setTimeout(draw, 180);
+      }
+      draw();
+    });
+    return () => {
+      alive = false;
+      clearTimeout(frame);
+    };
+  }, [story, route, at, stage, swap, kit, calm, id]);
+  return (
+    <div className="mr-art ep-art">
+      <canvas
+        width={320}
+        height={192}
+        ref={surface}
+        aria-label={story.title + ' · ' + story.world}
+      />
+      {spots.map(([x, y, w, h], i) => (
+        <button
+          type="button"
+          key={i}
+          tabIndex={-1}
+          data-spot={i}
+          style={{
+            left: x / 3.2 + '%',
+            top: y / 1.92 + '%',
+            width: w / 3.2 + '%',
+            height: h / 1.92 + '%',
+          }}
+          aria-label={work ? action.items[i][1] : answers[i].text[1]}
+          onClick={() => dispatch(work ? 'item' : 'talk', i)}
+        />
+      ))}
+    </div>
+  );
+}
