@@ -4390,4 +4390,10 @@ The public journey now starts from a custom family memory in the release exercis
 
 The release check read the extra handwriting keys as unvowelled words. Store each as its own letter. The six letters that let go now share one list between the classroom label and the joining rule. The keyboard, answers and Arabic checks keep the same rules.
 
-Where the story stands, the selected lessons retain all 144 tasks. Language and pronunciation still await human review.
+### 544. A memory before breakfast
+
+The [December game](https://theshumba.github.io/gogo-arabic/play/?v=ec646e87&quiet) now has 43 public game milestones. The new three cover the animal homes, the twelve ranger cases and personal histories. From an existing save, try Wardrobe and Origins. Choose Letters by hand for the new classroom, or ask Mum about the eighth page.
+
+Source a96498b3 passed 1,075 checks. The Pages build ec646e87 opened 20 activities from the menu in Firefox and carried a new family into Continue. The offline set has 1,807 files. With networking disabled, a fresh tab reached the Palace gate and served part of a recording. The gallery and the harbour show the same public copy.
+
+Where the story stands, 1,601 of 1,850 subjects have public drafts. A first path through eleven collections has 316,474 reading words and 31,484 model words after removing repeated sentences. These counts leave open length, practice time, teacher review, complete speech and the remaining 21 milestones.

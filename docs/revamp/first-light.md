@@ -1,10 +1,14 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=25ce0a9a). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=25ce0a9a&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=ec646e87). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=ec646e87&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
 Open [the game](http://127.0.0.1:3131/play) and [the comparisons](http://127.0.0.1:3131/docs/stills-first-light/index.html) in a fresh Firefox profile. If the server has stopped, run `node_modules/.bin/vite --host 127.0.0.1 --port 3131` in the project folder. To recreate the local pictures with that server running, use `node docs/stills-first-light/build.mjs`.
+
+## Before you leave home
+
+Try **My story** on the first screen of New game. Pick a family, try their clothes and decide how to answer. The porters remember a broken basket. Look at the crate on the Arrival quay to see how your answer matters. Keep story lets you see your design. Begin starts the new journey. You can also visit **Wardrobe**, then **Origins**, in a journey you already have.
 
 ## Take the long way to breakfast
 
@@ -54,15 +58,23 @@ For **The dress nobody will wear**, compare the boxes in the weavers’ lane and
 
 In **The pupil who learned nothing**, move a lamp down to the edge of a wax tablet. Send a cart one boat further. Keep the last decision and look at the work board in the Coast boatyard.
 
-## Forty-two evenings at home
+## Write a label for Salim
+
+Choose **Letters by hand** or use the slate in the Library script class. Find the standing alif, copy a word and turn the model over. Najwa wants to wash a slate. Work out which label she needs. [Inside the classroom](hands/README.md).
+
+## Forty-eight evenings at home
 
 After the manuscript, choose **Sit with Mum** at the downstairs table. Return to an earlier question and ask the other one. In the notebook you can rebuild a line, draw something you remember and download a private copy. Try **The seven doors of Husna’s aunt** in Evening stories for another family’s week. Following the key takes twenty-four nights.
 
-Mum now has six evenings for each of the first seven worlds. At the Coast, give her room to decline a question about the sea. Choose your own wording or put a question together from the phrases. In **The library that moved house** in Evening stories, follow the new reading room through Dima’s 24 nights, four summaries and forty carts.
+Mum now has six evenings for each of the eight worlds. Choose **What the others remember** to compare four accounts of each of 24 occasions. At the Coast, give her room to decline a question about the sea. Choose your own wording or put a question together from the phrases. In **The library that moved house** in Evening stories, follow the new reading room through Dima’s 24 nights, four summaries and forty carts.
 
 ## A morning on the water
 
 From Pause, open **Field guide**, **Shore**, then **Fish with a rod**. Try Calm mode. Use the wind arrow and the Arabic cue before you cast. Pause a cast and keep it for later or stay with the same fish while you choose a tide. [Tackle and controls](fishing.md).
+
+## When the birds settle down
+
+Open **Field guide**. Under **Sanctuary**, find the Ranger station. Leave a quiet place for the birds and check if visitors can reach the arch. Then open **Paddock**, take a **Night round** and read the note before picking a bed. [Caring for the family](night-round.md).
 
 ## A room for the class
 
