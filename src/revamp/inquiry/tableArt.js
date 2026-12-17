@@ -11,6 +11,7 @@ import { paintPupil } from './pupil.js';
 import { paintMaster } from './master.js';
 import { paintDawnLoom } from './dawnLoom.js';
 import { paintPan } from './pan.js';
+import { paintPole } from './pole.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -288,6 +289,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'HRG-14') return paintMaster(plot, part, position, take);
   if (id === 'HRG-15') return paintDawnLoom(plot, part, position, take);
   if (id === 'HRG-16') return paintPan(plot, part, position, take);
+  if (id === 'HRG-17') return paintPole(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

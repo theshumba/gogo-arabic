@@ -115,3 +115,7 @@ The fifteenth Palace hearing has 1,225 words of draft reading and 224 to reconst
 ## One thumb short
 
 The sixteenth hearing has 1,213 words of draft reading and 224 to reconstruct. Firefox reached both endings and all 56 steps. In the shared kitchen in the Marketplace, look in the basket for Akram’s folded paper or two splendid moustaches made of raisins.
+
+## Four white knots
+
+The seventeenth Palace hearing includes two visits and 56 decisions. Turn the little millstone in your hands by moving its handle clear of the grain. The last message comes back at the weather post in Mountain Village. Both endings are accessible. The 18 files on the desk now contain 25,351 reading words and 4,212 words in reconstruction prompts. The draft still needs a human reader.

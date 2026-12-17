@@ -4410,4 +4410,10 @@ The basket line carries Arabic orders across twelve valleys. Three neighbours pe
 
 The line uses all 126 specialities through ten kinds of practice. A serviced tool can help once per slot and basket. The first delivery in a world cuts future incoming fares by up to one. A letter earns its own reward. Each note to a driver can be rebuilt from slips or typed. A full set of three stocks the free caravan for that region. Only the mark travels with the save.
 
-Where the story stands, 44 of 64 game milestones are in the local project, 43 public. In a fresh quiet Firefox all 36 messages reached their stops. The route checks cover the 5,120 boards at 1,280 sites. These are seasonal variations of 36 requests. The optional notes are draft work outside the RETURN list.
+### 548. Four white knots
+
+Rabi says he turned back because of the wind. Latifa heard him ask after his lunch. Raise four knots above the mill and hear the boy explain where he found the lid.
+
+The picture and its description give the same information. Asking what Asma saw from the yard is a different question from asking what she could have known a few minutes later.
+
+Where the story stands, the seventeenth Palace hearing includes two visits and 56 decisions. Turn the little millstone in your hands by moving its handle clear of the grain. The last message comes back at the weather post in Mountain Village. Both endings are accessible. The 18 files on the desk now contain 25,351 reading words and 4,212 words in reconstruction prompts. The draft still needs a human reader.

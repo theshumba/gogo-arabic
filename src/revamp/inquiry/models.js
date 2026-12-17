@@ -3,6 +3,50 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-17': [
+    {
+      title: 'A shirt on the hill',
+      clue: both(
+        'اِرْفَعْ آخِرَ عُقْدَةٍ حَتَّى تَكُونَ بِحِذَاءِ الْأُولَى.',
+        'Raise the last knot until it is level with the first.'
+      ),
+      action: 'When would Rabi ask the party to turn back?',
+      moves: ['Still air', 'A little wind', 'A strong wind'],
+      captions: [
+        'The white cloth hangs beside the post. The fourth knot almost touches the rock.',
+        'The fourth knot rises halfway towards the height of the first. The strip slopes down over the trees.',
+        'The cloth stretches out above the mill. The last knot is as high as the one by the post.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'Compare the two ends of the strip. Ignore the smoke down in the village.',
+      found: both(
+        'تَسْكُنُ الرِّيحُ فِي الدَّارِ وَتَشْتَدُّ عِنْدَ الْمَمَرِّ.',
+        'The air is still in the yard. The wind is strong by the pass.'
+      ),
+    },
+    {
+      title: 'One last turn',
+      clue: both(
+        'ضَعِ الْعُودَ عَلَى النُّقْطَةِ الزَّرْقَاءِ وَاتْرُكْ لِلْحَبِّ مَكَانًا.',
+        'Put the handle on the blue dot and leave room for the grain.'
+      ),
+      action: 'Where did the boy mean to put the handle?',
+      moves: ['Left rim', 'In the middle', 'Right rim'],
+      captions: [
+        'The handle stands on the left of the stone. A spot of blue paint shows on the other side.',
+        'The handle fills the hole in the middle. The painted spot sits to its right.',
+        'The handle covers the painted spot on the right. You can still see wheat through the middle of the stone.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Leave the middle open. Find the little pool of blue before you move the handle.',
+      found: both(
+        'يَدُورُ الْحَجَرُ وَتَسْقُطُ الْحَبَّاتُ فِي الثُّقْبِ.',
+        'The wheel turns and the grains fall into the hole.'
+      ),
+    },
+  ],
   'HRG-16': [
     {
       title: 'A drawing at the window',

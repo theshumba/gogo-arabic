@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'mountain-arrival|weather post',
+    [
+      'HRG-17',
+      'There is a second white strip on the far side of the pass. A small hand has added the four knots. Under the post lie seven stones, six well worn and one with a bright blue dot.',
+      'A brand new grain mill sits under the weather post. Beside it lies a very small heap of flour. It seems the girl has finally let her brother have a turn.',
+      'On the first bend in Mountain Village, look at the weather post.',
+    ],
+  ],
+  [
     'shared-kitchen|basket',
     [
       'HRG-16',
