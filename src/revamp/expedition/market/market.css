@@ -1,0 +1,267 @@
+.ym-market {
+  --ym-brass: var(--accent);
+  --ym-shadow: var(--surface-frame-deep);
+  --ym-lamp: var(--accent-light);
+  --ym-enamel: var(--surface-frame-soft);
+  --ym-linen: var(--surface-panel-light);
+  --ym-rim: var(--accent-dark);
+}
+.ym-market .ef-land:focus,
+.ym-market .ef-card:focus {
+  outline: none;
+}
+.ym-market .ef-tabs {
+  margin: 0 0 10px;
+}
+.ym-market .ef-tabs button {
+  min-width: 7em;
+}
+.ym-year {
+  border-top: 2px dotted var(--ym-rim);
+  padding-top: 12px;
+}
+.ym-seasons {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 12px;
+  box-shadow: 0 0 0 2px var(--ym-shadow);
+  background: var(--ym-shadow);
+  gap: 2px;
+}
+.ym-seasons span {
+  padding: 6px 1px;
+  text-align: center;
+  font-size: clamp(12px, 1.2vw, 15px);
+  background: var(--ym-enamel);
+  color: var(--ink-on-dark);
+  border-bottom: 4px solid transparent;
+}
+.ym-seasons span[aria-current] {
+  border-color: var(--ym-brass);
+}
+.ym-seasons small {
+  display: block;
+  font-weight: bold;
+}
+.ym-seasons .ym-done {
+  background: var(--ym-lamp);
+  color: var(--ink);
+}
+.ym-year > small,
+.ym-ledger small {
+  display: block;
+  margin-top: 7px;
+  color: var(--ink-muted);
+}
+.ym-card {
+  margin: 10px 0;
+  border-inline-end: 4px solid var(--ym-rim);
+  background: var(--surface-panel);
+  padding: 6px 10px;
+}
+.ym-card p {
+  font-size: 14px;
+}
+.ym-line {
+  font: 600 clamp(24px, 2vw, 28px)/1.73 var(--font-ar);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.ym-short {
+  font: 600 21px/1.65 var(--font-ar);
+  display: block;
+}
+.ym-line span,
+.ym-short span {
+  animation-duration: 100ms;
+  animation-fill-mode: backwards;
+}
+@keyframes ym-say {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.ym-stops,
+.ym-atlas,
+.ym-choices,
+.ym-levers {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 126px), 1fr));
+}
+.ym-stops button,
+.ym-choices button,
+.ym-levers button {
+  padding: 6px 4px;
+}
+.ym-stops button {
+  box-shadow: inset 0 -3px var(--ym-rim);
+}
+.ym-choices {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 90px), 1fr));
+}
+.ym-choices > div {
+  text-align: center;
+}
+.ym-choices button {
+  width: 100%;
+}
+.ym-choices button[aria-pressed='true'],
+.ym-stops button[aria-pressed='true'] {
+  outline: 2px solid var(--ym-rim);
+}
+.ym-choices .ef-token bdi {
+  font-size: 22px;
+}
+.ym-atlas {
+  grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+  margin: 10px 0;
+}
+.ym-atlas button {
+  padding: 5px;
+}
+.ym-atlas .eq-picture {
+  margin: auto;
+}
+.ym-atlas span {
+  display: block;
+  font-size: 22px;
+}
+.ym-ledger label {
+  display: block;
+  margin: 12px 0;
+}
+.ym-go {
+  width: 100%;
+  margin: 10px 0;
+}
+.ym-found {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-top: 16px;
+}
+.ym-marks button.ex-link {
+  padding: 4px 6px;
+  min-height: 36px;
+}
+.ym-correction {
+  border-inline-start: 3px solid var(--field-red);
+  padding-left: 10px;
+}
+.ym-machine {
+  margin-top: 14px;
+}
+.ym-tray {
+  padding: 6px 0 0;
+}
+.ym-hardware {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 4px;
+  background: var(--ym-shadow);
+  padding: 4px;
+  border: 2px solid var(--ym-rim);
+  text-align: center;
+  color: var(--ink-on-dark);
+  font-weight: bold;
+  margin-top: 5px;
+}
+.ym-hardware > div {
+  flex: 1;
+  font-size: 14px;
+}
+.ym-hardware svg {
+  height: 44px;
+  display: block;
+  margin: auto;
+  max-width: 100%;
+}
+.ym-orange {
+  fill: var(--field-red);
+}
+.ym-leaf {
+  fill: var(--field-leaf);
+}
+.ym-blue {
+  fill: var(--field-blue);
+}
+.ym-wood {
+  fill: var(--ym-brass);
+}
+.ym-paper {
+  fill: var(--ym-linen);
+}
+.ym-gold {
+  fill: var(--ym-lamp);
+}
+.ym-wire {
+  stroke: var(--ym-rim);
+  stroke-width: 2;
+  fill: none;
+}
+.ym-dark {
+  fill: var(--ym-enamel);
+}
+.ym-levers {
+  margin: 12px 0;
+}
+.ym-machine .ym-line {
+  border-bottom: 2px dotted var(--ym-rim);
+}
+.ym-rules {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.ym-return {
+  display: none;
+}
+@media (max-width: 810px) {
+  .ym-return {
+    display: block;
+    margin-top: 14px;
+  }
+  .ym-atlas {
+    grid-template-columns: repeat(auto-fit, minmax(74px, 1fr));
+  }
+  .ym-market .ef-controls {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 370px) {
+  .ym-stops {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ym-atlas {
+    gap: 4px;
+  }
+  .ym-choices {
+    grid-template-columns: 1fr;
+  }
+  .ym-choices .ef-token {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+  }
+  .ym-choices > div {
+    display: flex;
+    align-items: center;
+  }
+  .ym-choices .ex-link {
+    width: auto;
+  }
+  .ym-line {
+    font-size: 22px;
+  }
+  .ym-market .ef-controls select {
+    width: 100%;
+  }
+  .ym-short {
+    font-size: 19px;
+  }
+}

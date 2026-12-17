@@ -234,6 +234,16 @@ export async function countDrafts(root) {
     for (const row of notes)
       for (const sentence of [row.need, ...row.items, row.thanks]) read(sentence.ar);
   }
+  if (present('expedition/market/year')) {
+    const { finds } = await get('expedition/market/secrets');
+    const { orders } = await get('expedition/market/requests');
+    const { print } = await get('expedition/market/machines');
+    const { read } = group('Year market');
+    for (const clue of finds) read(clue.ar);
+    for (const order of orders.flat())
+      for (const line of [order.call, ...order.lines]) read(line.ar);
+    for (const [sentence] of print) read(sentence);
+  }
   return rows();
 }
 

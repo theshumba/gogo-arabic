@@ -4,6 +4,8 @@ Finish the first errand. Open Pause, Expeditions. The chart, full field walk, re
 
 Choose [Basket line](basket-line.md) to carry two parcels up the valley. You can take as long as you want to read, plan or write back. Send a message for each of three households to stock the caravan in this cluster.
 
+Choose [Year market](year-market.md) in a quarter for four seasonal jobs and the word under the bridge. The market keeps its own stamps in your expedition save.
+
 ## Offline tables
 
 In **Expeditions → Logbook**, select Worlds CSV, Biomes CSV or Travel CSV. Each is a UTF-8 file with a header. The browser builds these from the game files already in memory. There is no export server. In a spreadsheet keep the **Site ID** column as text, or join on **Site key** to preserve values like 1.10.

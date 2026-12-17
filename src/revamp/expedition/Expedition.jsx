@@ -6,6 +6,8 @@ import Voyage, { resume } from './routes/Voyage.jsx';
 import { voyage } from './routes/legs.js';
 import Album from './quarters/Album.jsx';
 import Quarter from './quarters/Quarter.jsx';
+import Market from './market/Market.jsx';
+import { marketMove } from './market/year.js';
 import { revise, record } from './quarters/local.js';
 import { memories } from './quarters/memories.js';
 import { Tile } from './quarters/Tasks.jsx';
@@ -111,6 +113,7 @@ function Chart({ site, state, pick, selected, walk, aim }) {
 const activities = {
   range: rangeMove,
   quarter: revise,
+  year: marketMove,
   postcard: postMove,
   round: roundMove,
   room: insideMove,
@@ -236,8 +239,13 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
               : move(st, action, perks);
     if (result === st) return;
     const next =
-      result.site !== st.site && (result.below || result.backcountry)
-        ? { ...result, below: null, backcountry: null }
+      result.site !== st.site
+        ? {
+            ...result,
+            below: null,
+            backcountry: null,
+            ...(result.year ? { year: { ...result.year, visiting: null } } : {}),
+          }
         : result;
     if (next.site !== st.site) {
       if (action.act === 'sail') openTask('');
@@ -388,7 +396,15 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
               travel={() => show('Travel')}
             />
           )}
-          {page === 'Quarter' && (
+          {page === 'Quarter' && st.year?.visiting === w.id && (
+            <Market
+              key={site.id}
+              st={st}
+              change={change}
+              go={(target) => plot(target, 'Quarter')}
+            />
+          )}
+          {page === 'Quarter' && st.year?.visiting !== w.id && (
             <Quarter
               key={site.id}
               st={st}

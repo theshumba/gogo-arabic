@@ -4598,4 +4598,12 @@ Seven Marketplace stories have joined District stories. Find the right Kamal in 
 
 Twenty dirhams in four purses stay on the counter. Speaking to Kamal changes who settles with him. The branch leaves the player’s coins alone. The square adds at least 2,074 words of new draft Arabic dialogue plus 404 on paper and 75 in replies. The scene paths ran in silent Firefox on a phone and desktop, including the return from the Library.
 
-Where the story stands, 21 of the 56 district scenes have their own playable stories. The first writing list has 148 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.
+### 586. Spring at Pear Steps
+
+The stallholder knows why the first basket comes back heavier. A different memory is waiting across each of 300 towns. In Year market, read an Arabic clue, take one of three labelled crossings and give the keeper your answer. The picture belongs to the town wall. The stamps track first tries, including whether the player used an English line or a pointer. Walking past a door never answers a question.
+
+Each of the twelve buildings has a working device. The first press sorts pears, the fifth station moves shutters and the tenth sets type right to left. All 48 seasonal orders have two different deliveries with replies, a physical puzzle and a consequence. Finishing a year changes the walking map of the whole region. An unfinished job follows the player to another town but keeps its own season. The new words are draft readings. The selected catalogue adds 3,840 distinct reading words.
+
+The nine market tests covered paths to the 21,600 combinations of doorway, town, season and repairs, all reachable machine states, all discoveries on one save and recovery after bad commands. Silent disposable Firefox ran all four seasons at the press, the eleven other workshops, a wrong stall, an incorrect bridge, a reload at the bench and both a touch walk and a simulated controller step. The narrowest screen was 320 pixels. See docs/revamp/expedition/year-market.md.
+
+Where the story stands, 50 of 64 milestones work here. The public release is still b673b17d. The game has 1,663 distinct adaptations on this Mac with seven new Marketplace scenes awaiting publication.

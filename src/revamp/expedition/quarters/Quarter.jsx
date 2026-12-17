@@ -344,6 +344,13 @@ export default function Quarter({ st, change, go, back }) {
                 : 'Tap a door or follow the paths with arrows or WASD. The gold marker shows the next stop.')}
         </p>
         <div className="ex-actions">
+          <button
+            disabled={!!motion}
+            className="primary"
+            onClick={() => change({ type: 'year', act: 'enter', site: st.site })}
+          >
+            Year market
+          </button>
           <button disabled={!!motion} onClick={rest}>
             Rest a day
           </button>
