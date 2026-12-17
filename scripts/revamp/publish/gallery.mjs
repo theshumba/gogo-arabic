@@ -85,7 +85,7 @@ const places=[
  ['port','Take an order','In Expeditions, visit Port and walk to the work yard. Find the reply someone needs and bring it back.'],
  ['quarter','A wall and a memory','Choose Quarter at a landing. Help a keeper put a picture back together or take a task to a neighbour on the back streets.'],
  ['chamber-2','The great wheel','Open Cisterns. Step on the Arabic sign matching the word and guard just as the water rises.'],
- ['glass-room','The glasshouse','Enter from Cisterns. Start in the dry garden, fit the heat sleeve and strike the patch of grass with brass corners.'],
+ ['glass-room','The glasshouse','Enter from Cisterns. At the spring, fit the heat sleeve and strike the patch of grass with brass corners.'],
  ['glass-bells','The message above the bells','Read what the keeper needs. Aim at a word above the bell and walk within reach to sound it. Return to the middle to bring the water back.'],
  ['fault-room','The book of repairs','In Cisterns, choose Headworks, then Last fault. A new order arrives in Arabic. Try a control to see what else it moves.'],
  ['last-fault','The four districts','Bring a carriage of water to the mill, the dyer, the school and the garden. Each roof lights when you have delivered its share.'],

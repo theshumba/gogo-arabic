@@ -4530,4 +4530,10 @@ In the first room you can smell the dry grass. Heat it and strike lightly. The k
 
 The glasshouse opens at fourteen real landmarks and from Cisterns. Fourteen tools change reach, recovery or the shape of a stroke. Current follows water, ice cuts it off and a blow can break the ice. In Live the clock stops for reading. In Plan a turn, a new message interrupts the queue. In my time waits through every decision. The first touch run stopped at “A clue” after opening the English. Translation and next-step advice now stand apart, and either keeps that attempt out of the independent reading record.
 
-Where the story stands, 42 messages in all eight districts worked on one disposable Firefox save, including the controller simulation, touch, pauses, a reload, free aim, planning and live play. The 14 checks also covered the 588 pairings of tool and message and 126 possible records. The 285 new words are draft reading. The progress pier has 47 built milestones, 45 published, and 1,637 of 1,850 subjects in the local game. The public version is still bea22212.
+### 574. The last road comes ashore
+
+The copy that went out this morning brings together 160 mechanical repairs, fourteen glasshouses and all eighteen stops on Three roads. Take a letter to the other town and come home to a different drawing in the sand. There are now 86 books, ten circles and 22 short serials alongside the single evenings.
+
+The public copy was built from a394797b. All 1,194 checks passed in 198 files. The fresh build reached 21 activities, a delayed return and the last world offline. The first glasshouse and a repair in the book worked on the published game too. The static branch is b673b17d. No source, personal save, tracker, rough recording or secret is in that branch.
+
+Where the story stands, the 1,832-file offline game and the public copy have 47 of 64 milestones. There are 1,637 playable drafts for 1,850 proposed subjects. After repeated sentences are removed, seventeen selected collections hold 426,095 words to read and 33,412 in possible answers. These counts do not establish 2,200 hours on any route. At the quay the first drawings of eight club pennants put the weaver’s original sash back into play.

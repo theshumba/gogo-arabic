@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=bea22212). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=bea22212&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=b673b17d). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=b673b17d&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -98,6 +98,10 @@ For the bakery, fit a tray, turn a piece and put it down. Leave the kitchen, com
 
 A first restoration in Cisterns opens Crew operations. Choose Underways. Start at Copper Stairs and look for a written message from the bank. The launch takes one neighbour at a time. Save and close with a passenger aboard to come back to that crossing.
 
+At **Headworks**, open **Last fault**. The small gold marks are the target. Try a control and watch which needles move. You can undo a move. When the repair is finished, read what they send back from the workshop. [The book of repairs](vault/last-fault.md).
+
+Look at the pool at Khadija’s Spring or open **Glasshouse** in **Cisterns**. Select **Heat**, then **Light**. The three bells above the glass have Arabic labels. Read the keeper’s message and tap a label to aim. Strike the bell when you are in reach. On a return to the pool, look for a drawing in the sand. [Find the other thirteen rooms](vault/glasshouse.md).
+
 ## The cup that comes back full
 
 Open Camp in the reading room and search for Salt in the tea. The host and the guest both know something about the first cup. Send the host what they agree on. After seven reports, leave a new way of recognising the sugar beside the coffee on Tent Lane.
@@ -124,7 +128,7 @@ In Careers, open Arabic at work to carry a request through several stops. In a h
 
 See Sakina in the manuscript hall. You can take the book back to Mum. Work opens in the menu. Choose a trade, then speak to the person there. Each trade has three different written requests. Check each detail and price. Continue returns to the place, and the person remembers an order in progress. These are comprehension activities. They do not establish job skills or spoken proficiency.
 
-Choose **Three roads** in Pause after binding the manuscript. Look at the bread in the Oasis bakery to begin the trader’s story. For the first classroom open **Roads** and choose the Palace on the teaching road. Yahya and Layla remember what happened in the Oasis. Carry a lesson across Dima’s table, tell one Layla what the other said and hear Farah out over tea. [All ten stops](threeRoads/Progress.md).
+Choose **Three roads** in Pause after binding the manuscript. Look at the bread in the Oasis bakery to begin the trader’s story. For the first classroom open **Roads** and choose the Palace on the teaching road. Yahya and Layla remember what happened in the Oasis. Carry a lesson across Dima’s table, tell one Layla what the other said and hear Farah out over tea. At the border, measure what is owed to each town. On the traveller’s road, follow Mum’s blue thread to the far side of the map. [All eighteen stops](threeRoads/Progress.md).
 
 At Sadiqa’s table in the small council, open **Two tickets for one place**. Slide the papers until you can see a red seal and a boat. After the last decision visit the gangway on the departure quay.
 

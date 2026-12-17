@@ -1,33 +1,32 @@
 {
-  "stamp": "2026-12-17T08:32:08Z",
-  "release": "bea22212",
-  "next": ["2026-12-17T08:30:00Z", "2026-12-17T10:00:00Z"],
-  "note": "Look at the pool at Khadija’s Spring. In the first glasshouse, put heat on the dry grass, read the message and ring the three bells in order. All fourteen rooms have three different letters and three ways to play.",
-  "recent": "A slow room now waits for the traveller before opening the menu. After binding the book, choose Three roads for six visits with the trader and four in the school. Try the brass scales at the market or the basket line in Expeditions.",
-  "headline": "Three bells above the water",
+  "stamp": "2026-12-17T08:39:57Z",
+  "release": "b673b17d",
+  "next": ["2026-12-17T10:30:00Z", "2026-12-17T12:30:00Z"],
+  "note": "A weaver brings his first sash back to the quay. The next solo campaign follows a series of rival captains through four seasons. The first new Oasis story scenes are taking shape too.",
+  "recent": "Look at the pool at Khadija’s Spring or choose Glasshouse in Cisterns. Read the keeper’s message to ring the bells. At Headworks, repair the Last fault. Three roads now reaches all eighteen stops.",
+  "headline": "The borrowed sash",
   "writing": [
-    ["Story scenes", 120, 128, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons and 18 chapters of Three roads."],
+    ["Story scenes", 128, 128, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons and 18 chapters of Three roads."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 234, 238, 264, "216 single evenings and 22 shorter serials of 24 nights. Each complete serial counts once."],
+    ["Evenings", 238, 238, 264, "216 single evenings and 22 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 92, 96, 176, "86 books, including 9 shorter editions. 10 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 96, 96, 176, "86 books, including 9 shorter editions. 10 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 139, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T08:32:08Z", "bea22212", "Three bells above the water", "Look at the pool at Khadija’s Spring. In the first glasshouse, put heat on the dry grass, read the message and ring the three bells in order. All fourteen rooms have three different letters and three ways to play.", 47, 1637, 1621],
     ["2026-12-17T08:28:30Z", "bea22212", "At the edge of the map", "All three roads now reach their last stop. Sort ten orders under Bassam’s lamp, settle a water measure between two towns and take Mum’s blue thread to Sakina’s sister.", 46, 1637, 1621],
     ["2026-12-17T08:25:24Z", "bea22212", "An onion at the council", "Spend twelve days on a small farm, then take your seat at a council interrupted by an onion.", 46, 1634, 1621],
     ["2026-12-17T08:04:18Z", "bea22212", "Ten lamps on the workshop pier", "Every one of the 160 jobs now has its own last repair. Open the note from the person who wrote to you and answer a question about something that happened after the work. The seal opens on a little print of your repair.", 46, 1632, 1621],
     ["2026-12-17T07:57:29Z", "bea22212", "Eight letters in the traveller’s bag", "Learn Labib’s signs from both sides of the conversation. Siham remembers what happened in Camp and the road brings you back to a report you left in Oasis.", 45, 1632, 1621],
     ["2026-12-17T07:50:28Z", "bea22212", "Seven pots and a quiet mill", "In Farmland, hang the two halves of Samah’s family notes and find out who helped. In Marwan’s mill, move the red peg along the queue to see which witness could have seen what happened.", 45, 1629, 1621],
-    ["2026-12-17T07:32:21Z", "bea22212", "A word in three pieces", "Set three brass blocks in order from the right to make the Arabic word for a pen. Take the watch at the harbour and hang three lamps on the launch. There are seven lights on the workshop counter now.", 45, 1627, 1621],
-    ["2026-12-17T07:28:46Z", "bea22212", "Four seeds for twelve verdicts", "Siham gives you four melon seeds. Leave one beside each water dispute you want the court to hear again. At the Palace nine people have a say in where the next clerk should sit.", 45, 1627, 1621]
+    ["2026-12-17T07:32:21Z", "bea22212", "A word in three pieces", "Set three brass blocks in order from the right to make the Arabic word for a pen. Take the watch at the harbour and hang three lamps on the launch. There are seven lights on the workshop counter now.", 45, 1627, 1621]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
-  "batch": ["Glasshouse messages",42,42,7],
-  "inventory": ["bea22212",["Mum’s road",38216,3142],["Three roads",15089,707],["Handwriting",348,0],["Cases",13024,6219],["Evenings",63267,0],["Long letters",6044,2577],["Long shelf",172296,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6823],["Patterns",15292,5177],["Inquiries",26552,4457],["Basket line",169,182],["Brass scales",876,0]],
+  "inventory": ["b673b17d",["Mum’s road",38216,3142],["Three roads",27204,1275],["Handwriting",348,0],["Cases",13024,6219],["Evenings",73069,0],["Long letters",6039,2577],["Long shelf",201184,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6823],["Patterns",15292,5177],["Inquiries",26552,4457],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0]],
   "steps": [
     ["The eight worlds", [
       "P Begin at home, skip the film or continue a save",
@@ -94,8 +93,8 @@
       "P Read the 24 by 24 interaction chart",
       "P Explore over 100 underground routes",
       "P Direct crews of 10, 20 or 40 local teammates",
-      "B Build 150 distinct mechanical boss encounters beyond shared variants",
-      "B Finish action controls, tactical play and environmental puzzles",
+      "P Build 150 distinct mechanical boss encounters beyond shared variants",
+      "P Finish action controls, tactical play and environmental puzzles",
       "W Finish small squads, season play and solo rival campaigns",
       "W Link territories, rescues, sea and air challenges"
     ]],
