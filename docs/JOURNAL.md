@@ -4462,4 +4462,8 @@ The public build a3e2cab1 carries the brass scales, the basket line, the trader�
 
 Start at either end of Dima’s table and try explaining the lesson to her brother in Arabic. Tell one Layla what the other said. Then see if Farah can teach you something before the tea goes cold.
 
-Where the story stands, ten chapters of Three roads are ready here. The public game has seven. These new chapters bring the local count to 1,621 subjects. The Arabic is still in draft.
+### 559. An early tap at the bedroom door
+
+A cold return to the published a3e2cab1 copy let the player ask for the menu while the bedroom was still coming over the wire. “this.walker is undefined” stopped the menu from opening. Show the buttons once the room has a traveller. Keep an early Escape until the room is ready, giving an interrupted trial or reading priority. A door now lets go of the previous traveller before loading the next one.
+
+Where the story stands, the public copy still has the cold return fault. The release tour now withholds a room, requests the menu, opens the room and checks that one Escape closes that menu again.

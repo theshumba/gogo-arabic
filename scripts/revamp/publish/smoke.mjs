@@ -776,6 +776,29 @@ try {
     await btn(/^Close$/);
     await panel.waitFor({ state: 'hidden' });
     console.log('Three roads', errors.slice(0, 4));
+    // A cold return can spend a few seconds waiting for a room. Simulate
+    // that delay deterministically. A queued Escape must open exactly once.
+    let resume;
+    const gate = new Promise((resolve) => { resume = resolve; });
+    const room = '**/revamp/places/**/place.json*';
+    await page.route(room, async (route) => {
+      await gate;
+      return route.fallback();
+    });
+    await page.reload();
+    await btn('Skip');
+    await Promise.all([page.waitForRequest(room), btn(/continue/i)]);
+    try {
+      assert.equal(await page.locator('.menu-btn,.act-btn').count(), 0);
+      await page.keyboard.press('Escape');
+      assert.equal(await page.getByRole('menuitem').count(), 0);
+    } finally {
+      resume();
+    }
+    await page.getByRole('menuitem', { name: 'Three roads', exact: true }).waitFor();
+    await page.keyboard.press('Escape');
+    await page.locator('.menu-btn').waitFor();
+    console.log('Cold return', errors.slice(0, 4));
     assert.deepEqual(errors, []);
   } catch (e) {
     await shot('error');

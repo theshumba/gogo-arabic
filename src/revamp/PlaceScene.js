@@ -36,6 +36,10 @@ export class PlaceScene extends Phaser.Scene {
   constructor() { super('PlaceScene'); }
 
   init(data) {
+    // Phaser reuses this instance after a door. Nothing in the shell
+    // should interact with the previous room during the next preload.
+    this.walker = null;
+    this.place = null;
     this.placeId = data.placeId;
     this.arrival = data.position || null;
     this.bus = data.bus || this.registry.get('bus');
@@ -215,7 +219,7 @@ export class PlaceScene extends Phaser.Scene {
   }
 
   leave(door) {
-    if (this.leaving) return;
+    if (!this.walker || this.leaving) return;
     this.leaving = true;
     this.walker.path = [];
     this.sound?.shot(door.kind === 'stairs' ? 'stairs' : 'door-open');
@@ -243,7 +247,7 @@ export class PlaceScene extends Phaser.Scene {
   }
 
   interact() {
-    if (this.frozen || this.leaving || this.walker.motion) return;
+    if (!this.walker || this.frozen || this.leaving || this.walker.motion) return;
     const here = this.walker.position, ahead = facingSquare(here);
     const someone = this.occupiedBy(ahead.x, ahead.y, 'player');
     if (someone && someone !== 'player') { this.talkTo(someone); return; }
@@ -282,7 +286,7 @@ export class PlaceScene extends Phaser.Scene {
 
   // Tap: walk there along open squares. Tapping a person or a thing walks next to it, then faces it and acts.
   tap(x, y) {
-    if (this.frozen || this.leaving) return;
+    if (!this.walker || this.frozen || this.leaving) return;
     // Mid-step, a route would be planned from the square being left: wait for the step to land.
     if (this.walker.motion) {
       // Finish only the step in progress, never the rest of a superseded walk.
@@ -493,6 +497,7 @@ export class PlaceScene extends Phaser.Scene {
   // ---------------------------------------------------------------- shell link
   emit(type, detail) { this.bus?.dispatchEvent(new CustomEvent(type, { detail })); }
   freeze() {
+    if (!this.walker) return;
     this.frozen = true;
     this.walker.path = [];
     this.pendingStand = this.pendingFace = this.queuedTap = this.tapTarget = null;
@@ -501,6 +506,7 @@ export class PlaceScene extends Phaser.Scene {
     this.input.keyboard.disableGlobalCapture();
   }
   release() {
+    if (!this.walker) return;
     refreshWardrobe(this);
     // A decision made on paper can be visible before the next step.
     updateMemories(this.place, this.registry.get('facts')?.() || {}, activeIn);

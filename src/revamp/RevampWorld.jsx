@@ -74,6 +74,7 @@ function World({ soundScape, playerRow, onQuit }) {
   const [pages, setPages] = useState(null);
   const [moment, setMoment] = useState(null);
   const placeId = useRef(null);
+  const pendingMenu = useRef(false);
   const [toast, setToast] = useState(null);
   const [place, setPlace] = useState(null);
   const [panel, setPanel] = useState(null);
@@ -168,6 +169,17 @@ function World({ soundScape, playerRow, onQuit }) {
   });
 
   const openPanel = useCallback((name) => { scene()?.freeze(); sound.current.shot('book-open'); setPanel(name); }, []);
+  // The shell can accept Escape while a cold room is still fetching its
+  // tiles, or while a door is fading. Wait for the matching walker before
+  // pausing it. An interrupted conversation or trial still takes priority.
+  const requestMenu = useCallback(() => {
+    const room = scene();
+    if (!room?.walker || room.leaving) {
+      pendingMenu.current = true;
+      return;
+    }
+    openPanel('menu');
+  }, [openPanel]);
   const visit = useCallback((id, destination) => {
     if (!tripAvailable(id, openingState(), panelFor) || id === panel) return;
     stopWord();
@@ -225,11 +237,11 @@ function World({ soundScape, playerRow, onQuit }) {
 
   useEffect(() => {
     const onKey = (e) => {
-      if (e.code === 'Escape' && !pages && !moment && !panel) openPanel('menu');
+      if (e.code === 'Escape' && !e.repeat && !pages && !moment && !panel) requestMenu();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [pages, moment, panel, anyHeard, openPanel]);
+  }, [pages, moment, panel, requestMenu]);
 
   useEffect(() => {
     const events = bus.current;
@@ -243,7 +255,12 @@ function World({ soundScape, playerRow, onQuit }) {
         placeId.current = e.detail.id;
         writePlace(e.detail.id, e.detail.position);
         setPlace({ label:e.detail.label, labelAr:e.detail.labelAr, at:Date.now() });
-        if(!firstArrival)return;
+        const waiting = pendingMenu.current;
+        pendingMenu.current = false;
+        if (!firstArrival) {
+          if (waiting) openPanel('menu');
+          return;
+        }
         firstArrival=false;
         const steps=resumeTrial(store.getState().opening?.trial);
         if(steps.length){
@@ -261,7 +278,7 @@ function World({ soundScape, playerRow, onQuit }) {
         } else if (readyForHome(openingState(),lastSeen,Date.now())) {
           scene()?.freeze();
           setPanel('homecoming');
-        }
+        } else if (waiting) openPanel('menu');
       },
       moved: (e) => writePlace(e.detail.id, e.detail.position),
     };
@@ -305,7 +322,7 @@ function World({ soundScape, playerRow, onQuit }) {
       game.current = null;
       if (import.meta.env.DEV) delete window.__gogoRevamp;
     };
-  }, [open, playerRow]);
+  }, [open, playerRow, openPanel]);
 
   const followDoor = useCallback((door) => { close(); scene()?.leave(door); }, [close]);
 
@@ -333,7 +350,7 @@ function World({ soundScape, playerRow, onQuit }) {
       <div className="revamp-stage" ref={mount} />
       <PlacePlate place={place} />
       <Toast toast={toast} />
-      {!pages && !moment && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={() => openPanel('menu')} menuReady />}
+      {place && !pages && !moment && !panel && <TouchControls onAct={() => scene()?.interact()} onMenu={requestMenu} menuReady />}
       {pages && <TextBox pages={pages} onDone={close} onTrip={visit} />}
       {moment && <Moment key={moment.at} steps={moment.steps} trip={moment.trip} onTrip={visit} onDone={close} onTravel={followDoor} />}
       {panel === 'menu' && <PauseMenu items={menuItems} onPick={pick} onClose={closePanel}
