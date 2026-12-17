@@ -151,6 +151,28 @@ try {
     await p.setViewportSize(desktop);
     if (first) {
       const r = { ...empty(), active: id };
+      if (second && chapter === 6) {
+        for (const [past, turn, a] of [
+          ['STO-OAS-5', 4, 2],
+          ['STO-OAS-1', 1, 1],
+          ['STO-MTN-6', 7, 1],
+          ['STO-MTN-5', 1, 2],
+          ['STO-CMP-6', 8, 1],
+          ['STO-MKT-4', 5, 1],
+        ]) {
+          const route = Array.from(choices[past], (_, j) => (j === turn ? String(a) : '0')).join(
+            ''
+          );
+          r.records[past] = { route, stage: 0 };
+        }
+        const jar = Number(process.env.GOGO_JAR ?? -1);
+        if (jar >= 0) {
+          const route = Array.from(choices['STO-MKT-1'], (_, j) =>
+            j === 5 && jar < 3 ? String(jar) : j === 6 && jar === 3 ? '1' : '0'
+          ).join('');
+          r.records['STO-MKT-1'] = { route, stage: 0 };
+        }
+      }
       if (second && chapter === 5) {
         for (const [past, turn, a] of [
           ['STO-OAS-5', 4, 2],
@@ -200,6 +222,20 @@ try {
       const pending = action && !action.ready;
       const spots = targets(id, at, sceneState(story, route, at, stage), action);
       const intro = first && at === 0;
+      if (id === 'STO-CST-1' && at === 0)
+        assert.equal(
+          await p.locator('.ep-art canvas').getAttribute('data-guest'),
+          second ? 'soup' : 'quay'
+        );
+      if (id === 'STO-CST-5' && at === 6) {
+        assert.equal(
+          await p.locator('.ep-art canvas').getAttribute('data-jar'),
+          String([0, 2, 3, 4, 1][route[5]])
+        );
+        await shot(id + '-work-jar');
+      }
+      if (id === 'STO-CST-5' && at === 10) await shot(id + '-work-cloth');
+      if (id === 'STO-CST-6' && at === 10) await shot(id + '-work-aboard');
       if (id === 'STO-MTN-3' && at === 8)
         assert.equal(
           await p.locator('.ep-art canvas').getAttribute('data-loaf'),
@@ -224,6 +260,9 @@ try {
         await tap(spots[correct] && !second ? 'spot' : 'item', correct);
         if (
           (action.mask && (stage === 3 || (stage === 1 && id === 'STO-MKT-4'))) ||
+          (id === 'STO-CST-2' && at === 8 && stage === 1) ||
+          (id === 'STO-CST-5' && at === 8 && stage === 1) ||
+          (id === 'MAS-CST' && at === 12 && stage === 0) ||
           (id === 'MAS-MTN' && at === 10 && stage === 2) ||
           (id === 'STO-MTN-6' && at === 8 && stage === 1) ||
           (id === 'STO-CMP-4' && at === 9 && stage === 1) ||

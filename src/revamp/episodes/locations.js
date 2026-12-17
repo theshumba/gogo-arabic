@@ -109,6 +109,29 @@ const worlds = [
       ['pass-gate', 'register board', 'Stay until they come', 'Keep watch from Adila’s doorway'],
     ],
   ],
+  [
+    'CST',
+    'Coast',
+    [
+      [
+        'harbour-quay',
+        'the record room',
+        'They have heard about you',
+        'Find out who made it to the quay',
+      ],
+      ['boatyard', 'work board', 'Broken, by whom?', 'Look at Yasir’s unfilled line'],
+      ['travel-lane', 'the first stop', 'Morning, crossed out', 'Sit with Layla at the first stop'],
+      ['islets', 'the landmark', 'Which Layla?', 'Trace your letter through the islets'],
+      ['delivery-quay', "Hani's house", 'Two things that must arrive', 'See what came of the jar'],
+      [
+        'departure-quay',
+        'the departure office',
+        'The ship that stays',
+        'Ask Zaki about the seven voyages',
+      ],
+      ['coastal-scholar-room', 'door', 'Tell it for her', 'Tell Layla’s side with Maryam'],
+    ],
+  ],
 ];
 export const locations = worlds.flatMap(([code, world, rows], chapter) =>
   rows.map(([place, object, title, label], i) => ({

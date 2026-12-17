@@ -40,6 +40,13 @@ import { ropes } from './ropes.js';
 import { knock } from './knock.js';
 import { pass } from './pass.js';
 import { white } from './white.js';
+import { quay } from './quay.js';
+import { broken } from './broken.js';
+import { notice } from './notice.js';
+import { names } from './names.js';
+import { checked } from './checked.js';
+import { voyage } from './voyage.js';
+import { two } from './two.js';
 export const stories = [
   basket,
   dates,
@@ -83,5 +90,12 @@ export const stories = [
   knock,
   pass,
   white,
+  quay,
+  broken,
+  notice,
+  names,
+  checked,
+  voyage,
+  two,
 ];
 export const books = Object.fromEntries(stories.map((s) => [s.id, s]));

@@ -4702,4 +4702,10 @@ Eight days on the mountain look different through three sets of eyes. Separate w
 
 Two new serials keep 48 nights, eight recaps, 24 pairs of memories and 24 questions. On a disposable journey the two serials reached their final pages with 432 story replies, the small phone pages and a return after a wrong answer. Neither the additional questions nor the short recaps give us a time estimate.
 
-Where the story stands, the local shelf has 216 evenings and 33 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 604. Five stories for the same jar
+
+Seven Coast stories have landed. Husam’s nod changes the arrival. Four patches mend a real sail. A jar at the quay can have five different histories, depending on what happened at the stall.
+
+The Coast adds 76 replies including 43 to write. Zaki’s small boat never leaves its mooring. Twenty-nine muted journeys included three tellings of each new story, four more jar variants and four earlier decisions restored from the market. The other three worlds beyond the Coast in the wider atlas cannot pass the Palace trials.
+
+Where the story stands, 49 of the 56 district scenes have their own playable stories. The first writing list has 176 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.

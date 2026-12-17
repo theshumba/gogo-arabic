@@ -45,6 +45,13 @@ export const choices = {
   'STO-MTN-5': '2312111112121',
   'STO-MTN-6': '231122331111111',
   'MAS-MTN': '121212311212211211',
+  'STO-CST-1': '2111232113211',
+  'STO-CST-2': '1211141111221',
+  'STO-CST-3': '2111311112211',
+  'STO-CST-4': '1214111122121',
+  'STO-CST-5': '13121511132211',
+  'STO-CST-6': '2114111121111',
+  'MAS-CST': '231232212111221311',
 };
 export const ids = Object.keys(choices);
 export const empty = () => ({ v: 1, active: ids[0], records: {} });
@@ -95,6 +102,13 @@ export const limits = {
   'STO-MTN-5': { 5: 3, 8: 3 },
   'STO-MTN-6': { 3: 3, 8: 3, 11: 3, 12: 3 },
   'MAS-MTN': { 5: 3, 10: 5 },
+  'STO-CST-1': { 8: 3, 10: 3 },
+  'STO-CST-2': { 4: 3, 8: 15 },
+  'STO-CST-3': { 3: 2, 9: 4 },
+  'STO-CST-4': { 5: 3, 9: 2 },
+  'STO-CST-5': { 3: 3, 8: 3 },
+  'STO-CST-6': { 6: 3, 8: 2 },
+  'MAS-CST': { 3: 3, 7: 2, 12: 2 },
 };
 export function isEpisodes(s) {
   if (

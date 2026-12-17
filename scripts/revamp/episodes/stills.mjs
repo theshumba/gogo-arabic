@@ -95,6 +95,32 @@ for (const e of locations.filter((s) => s.chapter === chapter)) {
     save(e.id + '-' + kind, [room, now], 2, zoom, [...offset(before), ...offset(after, 326)]);
   }
   gallery.push({ now, after });
+  const coastViews = {
+    'STO-CST-1': [['dusk', { late: true, here: true, glow: 2 }]],
+    'STO-CST-2': [['mended', { seams: 4, timber: true }]],
+    'STO-CST-3': [['evening', { late: true, far: true }]],
+    'STO-CST-4': [['tide', { high: true }]],
+    'STO-CST-5': [
+      ['pail', { jar: 2, covered: false, fill: true }],
+      ['salt', { jar: 4 }],
+    ],
+    'STO-CST-6': [['aboard', { aboard: true, late: true }]],
+    'MAS-CST': [['laid', { items: 7, write: true }]],
+  };
+  for (const [name, s] of coastViews[e.id] ?? []) {
+    const v = surface(320, 192);
+    const nowItems = paint(v, art.people, { id: e.id, i: e.i, at: 10, look: 0, ...s }, 5);
+    if (v.clips) throw Error('scene clipping ' + e.id);
+    for (const [kind, zoom] of [
+      ['phone', 1],
+      ['laptop', 2],
+      ['monitor', 4],
+    ])
+      save(e.id + '-' + name + '-' + kind, [room, v], 2, zoom, [
+        ...offset(before),
+        ...offset(nowItems, 326),
+      ]);
+  }
   const mountainViews = {
     'STO-MTN-5': [['closed', { open: false, warm: true }]],
     'STO-MTN-6': [['gone', { left: 3, high: false }]],

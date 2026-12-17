@@ -107,3 +107,19 @@ The choices here apply only to the model, fictional reports and story voices. No
 | MAS-MTN | Register board | Use Adila’s drawing to find the travellers and relay a whole set of movements with a voice or slate. Everyone arrives. The guide is last. |
 
 At least 1,936 draft Arabic words in captions, 355 on paper, 77 replies and 47 words to write. Quiet written scenes, no hours claimed.
+
+## Coast
+
+The ropes, patchwork and tides belong to story models. Nobody needs to predict real weather, sail or spend a limited item.
+
+| Story | Where to find it | What changes |
+| --- | --- | --- |
+| STO-CST-1 | Harbour quay | Connect three arrivals to the right times and tie the knots. A nod on the mountain matters here. |
+| STO-CST-2 | Boatyard | Separate cause from blame. Mend four parts of a sail in any order and choose how to account for the crack. |
+| STO-CST-3 | Travel lane | Cross out a notice, ask Luay and sit through Layla’s missing morning. |
+| STO-CST-4 | Islets | Find a letter and distinguish the two Laylas. One route floods the model causeway. |
+| STO-CST-5 | Delivery quay | Uncover the lining, account for the starter and complete two deliveries. The jar follows the player’s earlier choice. A separate rehearsal can try other routes. |
+| STO-CST-6 | Departure quay | Shift the days on Zaki’s chart and see him aboard. The small boat stays tied. |
+| MAS-CST | Coastal scholar room | Reassemble the rug for Maryam and give an account of the road with Layla as its subject. |
+
+At least 1,937 draft Arabic words in captions, 358 on paper, 76 replies and 43 words to write. Written scenes, no hours claimed.

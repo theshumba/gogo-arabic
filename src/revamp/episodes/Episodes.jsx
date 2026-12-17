@@ -148,9 +148,10 @@ function Room({ opening: o, entry, onSection, onClose }) {
     [wide, size] = useState(true);
   const shell = useRef(null),
     paper = useRef(null);
-  const p = page(s, review),
-    { id, story, route, at } = p;
   const [journey] = useState(() => loadJournal());
+  const p = page(s, review, journey, second),
+    { id, story, route, at } = p;
+
   const history = [firstJourney(s, journey), ...memories(s, o)].filter(Boolean);
   const end = done(s, id),
     view = review != null;
@@ -193,7 +194,7 @@ function Room({ opening: o, entry, onSection, onClose }) {
   }
   function dispatch(action, value) {
     if (list || view || receipt || s !== head.current) return;
-    const data = step(s, action, value, o);
+    const data = step(s, action, value, o, journey, second);
     if (data === s) {
       tell(
         action === 'talk'
@@ -361,6 +362,11 @@ function Room({ opening: o, entry, onSection, onClose }) {
                       Next
                     </Action>
                   </div>
+                )}
+                {p.hint && !view && (
+                  <small className="mr-inset" data-hint>
+                    {p.hint}
+                  </small>
                 )}
                 <Scene
                   p={p}

@@ -134,6 +134,48 @@ const road = {
     'You wrote just the name.',
     'No letter went in the bag.',
   ],
+  'STO-CST-1': [
+    'CST-1',
+    'You planned to ask Mum about Fadil’s empty line.',
+    'You took a rubbing of the old mark.',
+    'Fadil left a line across the gap.',
+  ],
+  'STO-CST-2': [
+    'CST-5',
+    'You wrote down what happened to the boat.',
+    'You gave Yasir the pen.',
+    'Marwan put down a short account.',
+  ],
+  'STO-CST-3': [
+    'CST-3',
+    'You began with what Layla heard.',
+    'You began with what you read.',
+    'Layla interrupted the account of your road.',
+  ],
+  'STO-CST-4': [
+    'MTN-3',
+    'You described the storyteller on the cover.',
+    'You gave Ruba just the name.',
+    'The bag went without a letter.',
+  ],
+  'STO-CST-5': [
+    'CST-4',
+    'You told Suhaila only what you knew.',
+    'You asked her to record what she could feel.',
+    'Suhaila closed the lining.',
+  ],
+  'STO-CST-6': [
+    'CST-2',
+    'You asked the captain for time.',
+    'You sat with Zaki until the ramp went quiet.',
+    'Zaki decided for himself.',
+  ],
+  'MAS-CST': [
+    'CST-3',
+    'You started with what Layla heard.',
+    'You started with the written notice.',
+    'You went first. Layla kept interrupting.',
+  ],
 };
 export function original(s, j) {
   const info = road[s.active];
@@ -736,6 +778,213 @@ export const letters = [
       [
         'مَشَى حُسَامٌ بِإِصْبَعَيْهِ. حَاوَلْتُ أَنْ أَمْشِي مِثْلَهُ فَابْتَلَّ كُمِّي.',
         'Husam walked with his fingers. I tried to walk like him and got my sleeve wet.',
+      ],
+    ],
+  ],
+  [
+    'STO-CST-1',
+    1,
+    'STO-MTN-6',
+    5,
+    'Rana · at the gate',
+    [
+      [
+        'خُذِي طَرِيقَ الْجَرْفِ. هَذَا مَا قُلْتِ لِي وَهَذَا مَا فَعَلْتُ.',
+        'Take the cliff road. That’s what you told me and that’s what I did.',
+      ],
+      [
+        'مَرَرْتُ بِإِيَادٍ عِنْدَ السُّورِ. الطَّرِيقُ الطَّوِيلُ جَمِيلٌ جِدًّا وَطَوِيلٌ جِدًّا.',
+        'I passed Iyad by the wall. The long road’s very lovely and very long.',
+      ],
+    ],
+  ],
+  [
+    'STO-CST-1',
+    4,
+    'STO-MTN-6',
+    7,
+    'Husam · the recipe',
+    [
+      [
+        'سَأَلْتِنِي مَاذَا فَهِمْتُ. جِئْتُ مِنَ الطَّرِيقِ الْقَصِيرِ وَأَكَلْتُ هُنَا مَعَ الطَّبَّاخِ.',
+        'You asked what I’d understood. I came the short way and ate here with the cook.',
+      ],
+      [
+        'هَزَزْتُ رَأْسِي. وَصَلْتُ عِنْدَ الْغُرُوبِ وَقَدِ احْمَرَّ وَجْهِي. صَارَ لِي ثَلَاثَةُ أَصْدِقَاءَ وَوَصْفَةٌ لِلْحَسَاءِ.',
+        'I nodded. I got in at sunset with a red face, three new friends and a recipe for soup.',
+      ],
+      [
+        'مَشَيْتُ بِقَدَمَيَّ كَمَا مَشَيْتُ بِإِصْبَعَيَّ. سَبَقْتُ صَاحِبَيَّ إِلَى الْمَطْبَخِ.',
+        'I walked with my feet just the way I’d walked with my fingers. Beat the other two to the kitchen.',
+      ],
+    ],
+  ],
+  [
+    'STO-CST-1',
+    6,
+    'STO-MKT-4',
+    5,
+    'Kamal · a short account',
+    [
+      [
+        'أَعْرِفُهَا. أَعَادَتْ إِلَيَّ مَالِي وَمَا عَلِمَ أَحَدٌ. أَجْلِسْهَا عِنْدَكَ يَا فَاضِلُ.',
+        'I know her. She returned my money without anyone knowing. Give her a seat, Fadil.',
+      ],
+      [
+        'رَأَيْتُهَا. وَسَمِعْتُهَا أَنَا وَنِصْفُ السُّوقِ.',
+        'I saw her. I heard her too. So did half the market.',
+      ],
+      [
+        'رَأَيْتُهَا وَسَافَرْتُ بِجَرَّةٍ تَحْمِلُ أَرْبَعَةَ دَرَاهِمَ فِي طَيَّةٍ صَغِيرَةٍ.',
+        'I saw her. I went away with a jar carrying four dirhams in a little fold.',
+      ],
+      [
+        'رَأَيْتُهَا. وَعِنْدَ عَدْنَانَ لِي حِسَابٌ مَا زِلْتُ أُرِيدُ أَنْ أَرَاهُ.',
+        'I saw her. Adnan still has an account I want to see.',
+      ],
+    ],
+  ],
+  [
+    'STO-CST-2',
+    4,
+    'STO-CST-1',
+    9,
+    'Fadil · space for another hand',
+    [
+      [
+        'تَرَكْنَا السَّطْرَ لِأُمِّكِ. هَلْ نَتْرُكُ سَطْرًا لِيَاسِرٍ؟',
+        'We left your mother her line. Shall we leave Yasir one?',
+      ],
+      [
+        'عِنْدَكِ نُسْخَةٌ مِنْ عَلَامَةِ السُّنْبُلَةِ. عِنْدِي السَّطْرُ نَفْسُهُ دُونَ زِيَادَةٍ.',
+        'You have a copy of the wheat mark. I have the very same line, nothing added.',
+      ],
+      [
+        'تَرَكْتِ لِي الْفَرَاغَ. وَالْآنَ يَسْأَلُنِي يَاسِرٌ مَاذَا نَكْتُبُ فِيهِ.',
+        'You left the space for me. Now Yasir’s asking what to put in it.',
+      ],
+    ],
+  ],
+  [
+    'STO-CST-3',
+    6,
+    'STO-OAS-5',
+    4,
+    'Layla remembers Samira’s class',
+    [
+      [
+        'جَلَسْتِ مَعِي قُرْبَ الْكِتَابِ. هَذِهِ الْمَرَّةَ عِنْدَنَا بَحْرٌ.',
+        'You sat with me by the book. This time we have the sea.',
+      ],
+      [
+        'لَوْ أَدَرْنَا اللَّوْحَةَ كَمَا أَدَرْنَا الْكِتَابَ هَلْ يَعُودُ الصَّبَاحُ؟',
+        'If we turn the board like we turned the book, will the morning come back?',
+      ],
+      [
+        'قُلْتِ لَهُمْ إِنَّ الْكِتَابَ مَقْلُوبٌ. هَذِهِ الْمَرَّةَ اِسْأَلِينِي أَنَا أَوَّلًا.',
+        'You told them the book was upside down. This time please ask me first.',
+      ],
+    ],
+  ],
+  [
+    'STO-CST-4',
+    5,
+    'STO-MTN-5',
+    1,
+    'Out of the rock',
+    [
+      [
+        'تَفَضَّلِي. أَفْتَحُ لَكِ حَتَّى قَبْلَ أَنْ أَعْرِفَ مَنْ أَنْتِ!',
+        'Come in. I’ll open it for you before I even know who you are!',
+      ],
+      [
+        'أُوقِظُ بَاسِمًا لِيَسْمَعَ. هَلْ أُوقِظُهُ مَرَّةً أُخْرَى؟',
+        'I’ll wake Basim to listen. Shall I wake him up again?',
+      ],
+      ['مَنْ بِالْبَابِ؟ أَنَا. وَمَنْ أَنَا؟', 'Who’s at the door? Me. And who’s me?'],
+    ],
+  ],
+  [
+    'STO-CST-5',
+    10,
+    'STO-MTN-3',
+    4,
+    'A line from Fawzi on the wrapping',
+    [
+      [
+        'قُلْتِ لِي يَوْمَهَا إِنَّكِ تُرِيدِينَ مَزِيدًا مِنَ الْأَمَلِ. أَرْسَلْتُهُ لَكِ فِي كُوبٍ صَغِيرٍ.',
+        'You wanted a little more hope that day. I sent it to you in a small cup.',
+      ],
+      [
+        'مَا زِلْنَا نَخْبِزُ بِالْحَطَبِ الَّذِي حَمَلْتِهِ. سَمَّاهُ الصِّغَارُ أَمَلًا.',
+        'We’re still baking with the wood you brought in. The children named it Hope.',
+      ],
+    ],
+  ],
+  [
+    'STO-CST-6',
+    8,
+    'STO-CMP-6',
+    8,
+    'Safiya · what travelled further than you',
+    [
+      [
+        'وَجَدْنَا خَيْطَكِ تَحْتَ الْحَجَرِ. أَصْلَحْنَا بِهِ طَرَفَ الشِّرَاعِ وَأَصْلَحْنَا الْبَكَرَةَ لَكِ.',
+        'We found your thread under the stone. We mended the edge of the sail with it and mended the spool for you.',
+      ],
+      [
+        'فِي الْجَرَّةِ الَّتِي تَرَكْتِهَا تَحْتَ الْحَجَرِ مَاءٌ. أَصْلَحَ يُونُسُ مِقْبَضَهَا.',
+        'There’s water in the jar you left under the stone. Yunus mended the handle.',
+      ],
+      [
+        'تَتَبَّعْنَا وَرَقَتَكِ حَتَّى الْبِئْرِ. أَعَدْنَا إِلَيْهَا طَرَفًا كَانَ قَدْ تَمَزَّقَ.',
+        'We followed your note to the well. We put back the corner that had torn off.',
+      ],
+    ],
+  ],
+  [
+    'MAS-CST',
+    13,
+    'STO-OAS-1',
+    1,
+    'Layla · at Fatima’s',
+    [
+      [
+        'قُلْتِ أُرِيدُ خُبْزًا. قَالَتْ فَاطِمَةُ إِنَّهَا سَمِعَتِ الْكَلِمَةَ مِنْ آخِرِ الدُّكَّانِ.',
+        'You said “I want bread.” Fatima said she could hear you from the far end of the shop.',
+      ],
+      [
+        'قُلْتِ أُرِيدُ مَاءً. أَتَذْكُرِينَ كَمْ مَرَّةً طَلَبْتِ الْمَاءَ فِي الطَّرِيقِ بَعْدَ ذَلِكَ؟',
+        'You said “I want water.” Remember how often you asked for water on the road after that?',
+      ],
+    ],
+  ],
+  [
+    'MAS-CST',
+    16,
+    'STO-CST-5',
+    5,
+    'Layla · the jar on the rug',
+    [
+      [
+        'حَكَى لِي مَظْهَرٌ عَنْ أَكْيَاسِ الدَّقِيقِ الصَّغِيرَةِ. كَانَ يَعُدُّهَا عَلَى أَصَابِعِهِ.',
+        'Mazhar told me about his little bags of flour. He counted them on his fingers.',
+      ],
+      [
+        'مَضَى رِضًا وَتَرَكَ لَنَا دَلْوًا تَكْفِي لِأَهْلِ الْجُزُرِ.',
+        'Rida went on and left us enough in the bucket for all the islands.',
+      ],
+      [
+        'لَمْ يَقُلْ مُنَوَّرٌ إِلَّا نَعَمْ. عَرَفْتُ الْبَقِيَّةَ مِنْ ثِيَابِهِ.',
+        'Munawar only said yes. I could tell the rest from his clothes.',
+      ],
+      [
+        'أَكَلْتُ رَغِيفًا مِنْ خُبْزِ سَنَاءَ. بَقِيَ عِنْدِي مِلْحٌ مِنَ الْكِيسِ.',
+        'I had one of Sanaa’s loaves. I’ve still got salt from the sack.',
+      ],
+      [
+        'قَالَ مَظْهَرٌ إِنَّهُ سَمِعَ الصَّبَاحَ مَرَّةً وَاحِدَةً. كَانَ يَسْتَمِعُ إِلَيْكِ جَيِّدًا.',
+        'Mazhar said he heard morning only once. He was listening very carefully to you.',
       ],
     ],
   ],

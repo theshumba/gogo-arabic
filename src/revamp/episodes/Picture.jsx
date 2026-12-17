@@ -10,7 +10,8 @@ import { paint as market } from './art/market.js';
 import { paint as farm } from './art/farm.js';
 import { paint as camp } from './art/camp.js';
 import { paint as mountain } from './art/mountain.js';
-const render = [oasis, library, market, farm, camp, mountain];
+import { paint as coast } from './art/coast.js';
+const render = [oasis, library, market, farm, camp, mountain, coast];
 function getKit() {
   try {
     const p = readCharacter();
@@ -45,6 +46,7 @@ export function Picture({
     surface = useRef(null);
   const calm = useSettings().reducedMotion;
   const { id, story, at, stage, route, action, answers } = p;
+  const { late, here, jar, back } = p.tide ?? {};
   const state = sceneState(story, route, at, stage, swap);
   const work = action && !action.ready;
   const spots = enabled ? targets(id, at, state, action) : [];
@@ -56,6 +58,12 @@ export function Picture({
     image().then((people) => {
       if (!alive) return;
       const s = sceneState(story, route, at, stage, swap);
+      if (id === 'STO-CST-1') {
+        s.here = here;
+        s.late = late;
+      }
+      if (id === 'STO-CST-5' && jar !== undefined) s.jar = jar;
+      if (id === 'MAS-CST') s.back = back;
       if (id === 'STO-FRM-1' && s.sacks === null && delivery !== undefined)
         s.sacks = delivery === '2';
       if (id === 'STO-MTN-3') {
@@ -74,7 +82,19 @@ export function Picture({
         if (!alive) return;
         const tick = calm ? 0 : Math.floor(performance.now() / 182);
         render[story.chapter](g, people, { ...s, ...kit }, tick);
-        if (!calm && ['STO-OAS-1', 'STO-OAS-3', 'STO-CMP-4', 'STO-MTN-3'].includes(id))
+        if (
+          !calm &&
+          [
+            'STO-OAS-1',
+            'STO-OAS-3',
+            'STO-CMP-4',
+            'STO-MTN-3',
+            'STO-CST-1',
+            'STO-CST-4',
+            'STO-CST-5',
+            'STO-CST-6',
+          ].includes(id)
+        )
           frame = setTimeout(draw, 180);
       }
       draw();
@@ -92,6 +112,10 @@ export function Picture({
     kit,
     calm,
     id,
+    late,
+    here,
+    jar,
+    back,
     firstRow,
     delivery,
     clayNail,
@@ -105,6 +129,8 @@ export function Picture({
         width={320}
         height={192}
         ref={surface}
+        data-jar={id === 'STO-CST-5' ? jar : undefined}
+        data-guest={id === 'STO-CST-1' ? (here ? 'quay' : 'soup') : undefined}
         data-loaf={
           id === 'STO-MTN-3' ? (long ? 'long' : 'short') + (sour ? '-sour' : '-sweet') : undefined
         }

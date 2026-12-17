@@ -318,6 +318,62 @@ export function memories(s, o) {
           ? 'Ruba remembers someone who said he understood a little too readily.'
           : '',
       ].filter(Boolean);
+    case 'STO-CST-1':
+      return [
+        route('STO-MTN-6')[7]
+          ? 'Ruba left the second column for you. The two voices from the pass came from somewhere here.'
+          : '',
+        route('STO-MTN-6')[6] === '2' ? 'Samir has kept his copy of the slate in his sleeve.' : '',
+        route('MAS-FRM')[9] === '2'
+          ? 'The miller has already told his brother why your wheat took a bend.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-CST-2':
+      return [
+        route('STO-CST-1')[9] === '0'
+          ? 'Fadil still has a space for your mother. Here’s a first line waiting for someone else.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-CST-3':
+      return [
+        route('STO-MTN-5')[3] === '1'
+          ? 'You held a slate up in the light so Layla could see the dots. Here the writing is high on a board.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-CST-4':
+      return [
+        route('STO-CST-3')[4] === '0'
+          ? 'The last time you saw Layla she’d gone round to the far side of a rock.'
+          : '',
+        route('STO-MTN-6')[14]
+          ? 'Ruba’s bag carried your question about the way down to the harbour.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-CST-5':
+      return [
+        route('STO-CST-1')[10] ? 'The knot Nadia knew is on the lining of your basket.' : '',
+        route('STO-MKT-1')[6] === '1'
+          ? 'There were forty guests in the market and Sanaa had the jar.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-CST-6':
+      return [
+        route('STO-CST-3')[9]
+          ? 'Luay has begun calling the changes out along the lane. He passes Zaki every evening.'
+          : '',
+        route('STO-CMP-6')[8]
+          ? 'Something you put under a stone in the Camp has made it here before you.'
+          : '',
+      ].filter(Boolean);
+    case 'MAS-CST':
+      return [
+        route('STO-OAS-5')[4] === '2'
+          ? 'Layla has never forgotten telling the class a story and having her secret told for her. Give her the choice this time.'
+          : '',
+        route('STO-CST-4')[9]
+          ? 'You last saw Layla practise a letter where the sea would come and take it away.'
+          : '',
+      ].filter(Boolean);
     default:
       return [];
   }
