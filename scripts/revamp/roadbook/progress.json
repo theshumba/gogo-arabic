@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-16T23:57:01Z",
+  "stamp": "2026-12-17T00:02:17Z",
   "release": "b7854f2f",
   "next": ["2026-12-17T00:30:00Z", "2026-12-17T02:00:00Z"],
-  "note": "Sit with Mum after the manuscript to hear about the other girl at the well and the camel. Earlier in the story, visit a date palm for the six parts of Omar’s map mystery. These evenings and investigations have written Arabic and English help.",
+  "note": "A leaf in the basket keeps soft fruit from falling out. Lift the handle to see what Harun missed. Try the neighbours’ plan with a curtain and three balls of wool.",
   "recent": "Look for Jaddah’s 24 nights in Evening stories. Visit The long shelf for The night copyist. At the end of the journey find The door she came home to in Writing room.",
-  "headline": "At Mum’s table",
+  "headline": "Fallen figs",
   "writing": [
     ["Story scenes", 2, 8, 182, "Sentences, Faris’s account and Mum’s six Oasis evenings. Existing trials only count when their story is adapted."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -14,16 +14,16 @@
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 185, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
-    ["Inquiries", 120, 124, 192, "120 language patterns, three Palace hearings and a six-visit investigation in the grove."]
+    ["Inquiries", 120, 125, 192, "120 language patterns, four Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-16T23:57:01Z", "b7854f2f", "At Mum’s table", "Sit with Mum after the manuscript to hear about the other girl at the well and the camel. Earlier in the story, visit a date palm for the six parts of Omar’s map mystery. These evenings and investigations have written Arabic and English help.", 36, 1456, 1431],
     ["2026-12-16T23:53:11Z", "b7854f2f", "Inside the public copy", "The Arabic hours screen now lists reading and model replies by room. It follows one answer at each fork and drops repeated sentences. These counts change with each public release.", 36, 1449, 1431],
     ["2026-12-16T23:51:04Z", "b7854f2f", "Four feet on hard ground", "In How we learned to plough, Amal and Fadil each write half the book. Follow the ox’s tracks through their eight sittings to find the path they overlooked.", 36, 1449, 1431],
     ["2026-12-16T23:46:21Z", "b7854f2f", "The price of a question", "The third serial opens at Tariq’s stall. Keep the price you heard, then see what made it change. There are 24 nightly visitors and a question to write for each.", 36, 1448, 1431],
     ["2026-12-16T23:34:10Z", "b7854f2f", "A blue thread on the canal", "Two new Farmland books. Follow one thread across a year with Hana, or help Basma work out how somebody stole the shade from a tree. Both have eight sittings.", 36, 1447, 1431],
     ["2026-12-16T23:23:31Z", "b7854f2f", "Try it on Sadiqa’s mat", "The Palace now has six working models. Move the cart, turn the light or slide a page through the press. Sadiqa keeps her invitations on the table inside the small council room.", 36, 1445, 1431],
-    ["2026-12-16T23:18:21Z", "b7854f2f", "The last curtain", "The writing room now has all 192 works. Write both parts of eight plays, change seats and give the Mountain audience a choice of endings. The public build still has the first play until the next update.", 36, 1445, 1431],
-    ["2026-12-16T23:16:14Z", "b7854f2f", "The caravan that went home", "The second serial has all 24 nights and four letters from home. Match the travellers with their belongings. At Dima’s desk you can pin three clues while reading The case of the light loaf.", 35, 1438, 1431]
+    ["2026-12-16T23:18:21Z", "b7854f2f", "The last curtain", "The writing room now has all 192 works. Write both parts of eight plays, change seats and give the Mountain audience a choice of endings. The public build still has the first play until the next update.", 36, 1445, 1431]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["b7854f2f",["Cases",13024,6219],["Evenings",26030,0],["Long letters",6047,2578],["Long shelf",44223,0],["At work",5207,1187],["Conversations",13019,2373],["Writing room",2889,5741],["Patterns",15294,5177]],

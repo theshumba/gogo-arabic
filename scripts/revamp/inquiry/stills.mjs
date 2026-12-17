@@ -1,3 +1,4 @@
+import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
 import { createRequire } from 'node:module';
@@ -97,6 +98,11 @@ for (let j = 0; j < 6; j++)
   for (let pos = 0; pos < 3; pos++)
     sheet('INQ-01-' + j + '-' + pos, 'By the fifth palm', ...size, (plot, _paste, _actor, take) =>
       paintPalms(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('HRG-04-' + j + '-' + pos, 'Fallen figs', ...size, (plot, _paste, _actor, take) =>
+      paintFigs(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

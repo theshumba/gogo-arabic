@@ -31,14 +31,23 @@ export const docket = [
     'Omar needs a map. Who planted the row, and what were they looking at when they put the fifth tree out of line?',
     () => import('./matters/INQ-01.js'),
   ],
-].map(([id, world, title, brief, load]) => ({
-  id,
-  world,
-  title,
-  brief,
-  load,
-  size: longLimits[id],
-}));
+  [
+    'HRG-04',
+    'Palace',
+    'Fallen figs',
+    'The tree is in Harun’s yard. The figs land on the washing next door. What is the green leaf for?',
+    () => import('./matters/HRG-04.js'),
+  ],
+]
+  .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+  .map(([id, world, title, brief, load]) => ({
+    id,
+    world,
+    title,
+    brief,
+    load,
+    size: longLimits[id],
+  }));
 export const matterById = Object.fromEntries(docket.map((c) => [c.id, c]));
 export async function readMatter(id) {
   const card = matterById[id];

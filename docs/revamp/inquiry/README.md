@@ -57,3 +57,6 @@ Omar has six visits for a reader who already knows some Arabic. Find the words t
 All six models can be used with touch, keyboard or the direction pad. Find the tile, string the nine pegs, move the beans, smooth the receipt, take two people past each other and decide what to write about the planter. You can also use only the written accounts. The last decision leaves a memory on the date palm. The two endings count as one chance to decide.
 
 There are 4,395 words in the eighteen accounts and acknowledgements, 90 questions and 440 words in 54 sentences to reconstruct. These are original drafts, with no listening credit or approval implied. Run `node scripts/revamp/inquiry/hearing.mjs INQ-01` from the project with the game on port 3131. It uses a disposable opening fixture with an errand and no trials completed, finishes the six visits and returns to the tree.
+## Fallen figs
+
+Three knots in a handle give Harun’s sister a reason to speak at the hearing. Lift the basket to see why the neighbour leaves a green leaf in the bottom. Lower a striped curtain and find out where the fruit will roll. The two sittings offer 30 questions about 1,250 words of draft accounts and acknowledgements, plus 214 words in 24 written notes. Both weekly arrangements are by agreement between neighbours.

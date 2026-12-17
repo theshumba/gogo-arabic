@@ -4088,4 +4088,10 @@ Open Arabic hours in the harbour. See a count by room of selected reading and mo
 
 The next inventory travels with the next published release. The Desktop and local pages agree at phone and laptop widths. Text counts cannot establish learning time. The three proposed route durations and the need for evidence from actual learners remain visible.
 
-Where the story stands, 36 of 64 milestones and 1,456 of 1,850 subjects in playable draft here. The pending release has more work than the one in the inventory.
+### 487. The hole you cannot see until you lift the basket
+
+Fallen figs starts with a leaf and a white shirt. Hear from the basket maker before you try the loose weave on Sadiqa’s mat. On the return visit, experiment with Lubna’s old curtain and three balls of wool. The two options involve different kinds of help for the school. Both neighbours agree to try one for a week.
+
+The court now keeps its own files together when the field desk has a question as well. The fourth case played through both sittings, including the pictures, a difficult passage and a return to the final finding.
+
+Where the story stands, 120 language patterns, four hearings and the first six-visit inquiry. All of the new writing is draft.

@@ -214,6 +214,50 @@ const items = {
       ),
     },
   ],
+  'HRG-04': [
+    {
+      title: 'What Harun could not see',
+      clue: both(
+        'لَمَّا ارْتَفَعَتِ السَّلَّةُ سَقَطَتْ مِنْهَا حَبَّتَانِ.',
+        'When the basket came up, two beans fell out.'
+      ),
+      action: 'Find the moment that explains why Lubna needed a leaf.',
+      moves: ['Set it down', 'Lift the handle', 'Mend the gap'],
+      captions: [
+        'Six beans stay in the basket. The loose strip sits against the mat.',
+        'The strip hangs down. Four beans stay inside. Two drop through the bottom.',
+        'The green thread holds the strip in place. All six beans stay inside as you lift.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'Before Widad uses the green thread, try holding the basket in the air.',
+      found: both(
+        'تُغَطِّي الْوَرَقَةُ ثَقْبًا لَا يَكَادُ يَظْهَرُ وَالسَّلَّةُ عَلَى الْأَرْضِ.',
+        'The leaf covers a hole that almost disappears when the basket is down.'
+      ),
+    },
+    {
+      title: 'The blue stripe',
+      clue: both(
+        'أَبْقَى الطَّرَفَ الْقَرِيبَ مِنَ السَّلَّةِ مُنْخَفِضًا.',
+        'He kept the edge nearest the basket low.'
+      ),
+      action: 'Tilt the old curtain so the wool rolls into the basket.',
+      moves: ['Lift by the tree', 'Hold it flat', 'Lift by the basket'],
+      captions: [
+        'The tree end rises. The wool runs down the stripe and into the basket on the right.',
+        'The cloth is level. Three balls of wool rest in the middle.',
+        'The balls roll towards the wall by the tree. The basket stays empty.',
+      ],
+      start: 1,
+      answer: 0,
+      retry: 'The basket is on the right. Raise the end farthest from it.',
+      found: both(
+        'تَسْتَطِيعُ لُبْنَى أَنْ تَفُكَّ الْحَلْقَتَيْنِ مِنْ نَافِذَتِهَا.',
+        'Lubna can unhook the two rings from her window.'
+      ),
+    },
+  ],
   'HRG-03': [
     {
       title: 'The mark on the spoon',
