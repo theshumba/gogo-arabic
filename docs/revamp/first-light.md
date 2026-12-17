@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=c0fd1439). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=c0fd1439&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=766ce7fc). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=766ce7fc&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -73,6 +73,14 @@ Mum now has six evenings for each of the eight worlds. Choose **What the others 
 Choose **Expeditions**, then **Basket line**. Salma wants apples before honey. Find each parcel and aim for the high window. Try the hand crank first. The lost letter is worth a detour. [Cross the valley](expedition/basket-line.md).
 
 In **Town square**, find **Brass scales** in the market. Read the clue, choose the word for the packet and place weights on the other pan. Work out the change. If the pantry is bare, use the customer’s own stock. Return to that lane in the evening. [Work in the market](household/brass-scales.md).
+
+## Behind the shutters
+
+Choose **District stories** in Farmland. Ask Husam where the first row ends. When the shutters close, follow the Arabic directions and plant a practice row beside the original. At Camp, the stories you can tell by the fire depend on your earlier travels.
+
+Try **Read in steps** in a note from **The borrowed ladder**. Choose one word to follow its letters. Switch to **Short lines** to see one group at a time. **From memory** lets you cover a line and rebuild it. You can leave the lamp and return to the same question.
+
+On the long shelf, search for **Twelve evenings with my uncle** or join **The road sign**. In Evening stories look for the spoon passed from one host to another.
 
 ## A word under the bridge
 

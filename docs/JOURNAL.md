@@ -4664,4 +4664,10 @@ The first Mountain serial sends one red basket and a paper shoe through the clou
 
 Enter from Two friends and one pair of boots or the Arrival trial. The red basket links two villages. There are 216 replies and four recaps. All 24 letters and the journey back worked in muted Firefox.
 
-Where the story stands, the local shelf has 216 evenings and 31 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 597. Read in steps leaves for the public game
+
+The public game is 766ce7fc, built from 02c23ce3. The new release covers the reading lamp, retrying a missed offline part, seven Farmland stories, seven at Camp, four full sets of shorter Camp nights, Twelve evenings with my uncle and The road sign. It includes 1,848 offline entries and the same 543 registered V4 recordings. The earlier release estimate elapsed when the session clock advanced from 11:15 to 17:12 between commands.
+
+The isolated source passed 1,343 checks in 219 files. Twenty-one local screens opened along with the film, retry, cold return and a fresh offline tab. The published index matched the build. The new public set counts 490,125 draft Arabic reading words and 33,626 model words in 21 collections, with repeated sentences removed. None is a claim of active hours.
+
+Where the story stands, 51 of 64 milestones and 1,683 adapted subjects have shipped. One more serial is on this Mac. The balcony is still being connected. Language review, real learner timing, the remaining writing and voice coverage are open.
