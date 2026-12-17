@@ -227,3 +227,27 @@
   font: 34px/1.5 var(--font-ar);
   color: var(--accent-light);
 }
+.op .ff-post:focus {
+  outline: none;
+}
+.op .ff-post .ff-buttons {
+  grid-template-columns: minmax(0, 1fr);
+}
+.op .ff-post h3 {
+  margin: 0 0 9px;
+}
+.op .ff-post p {
+  margin: 10px 0;
+  line-height: 1.42;
+}
+.op .ff-post u {
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.28em;
+}
+.op .ff-guidance {
+  color: var(--accent-light);
+  font-size: 0.95em;
+}
+.op .ff-post .ff-options {
+  margin-block-start: 12px;
+}

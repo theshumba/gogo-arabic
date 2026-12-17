@@ -1,6 +1,7 @@
 import { useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { useSettings, textTiming } from '../../shell/settings.js';
-import { Label } from '../ControlFloor.jsx';
+import { Word } from '../MachineRoom.jsx';
+import Post, { Message, Envelope } from './Post.jsx';
+import { filed, matchesFilter } from './post.js';
 import { systems } from '../mechanisms.js';
 import { seals } from '../inspections.js';
 import { commissions } from '../commissions.js';
@@ -17,26 +18,10 @@ const tag = (c, k) =>
   c.gold[k] ? 'Gold' : c.best[k] ? 'Fixed' : c.work[k]?.tape ? 'Started' : 'New';
 const title = (p) => systems[commissions[p.id].shape].name;
 function Cue({ panel }) {
-  const settings = useSettings(),
-    { wordMs } = textTiming(settings);
   const [help, show] = useState(true);
   return (
     <div className="ff-cue">
-      <div className="ff-ar" dir="rtl" lang="ar">
-        {panel.ar.split(' ').map((word, i) => (
-          <span
-            key={i}
-            style={
-              settings.reducedMotion
-                ? undefined
-                : { animationDelay: i * wordMs + 'ms', animationName: 'ff-word' }
-            }
-          >
-            {i ? ' ' : ''}
-            {word}
-          </span>
-        ))}
-      </div>
+      <Message ar={panel.ar} />
       {help && <p>{panel.en}</p>}
       <button type="button" className="ff-text" onClick={() => show(!help)}>
         {help ? 'Fold meaning' : 'Show meaning'}
@@ -47,13 +32,7 @@ function Cue({ panel }) {
 function Directory({ c, active, open, exit, completed }) {
   const [family, pick] = useState(active % 10),
     [filter, show] = useState('all');
-  const shows = (k) =>
-    filter === 'all' ||
-    (filter === 'pair'
-      ? !!completed[k] && !c.best[k]
-      : filter === 'gold'
-        ? !c.gold[k]
-        : !c.best[k]);
+  const shows = (k) => matchesFilter(filter, c, completed, k);
   const list = cabinets[family].filter((p) => shows(p.id));
   return (
     <section>
@@ -83,6 +62,7 @@ function Directory({ c, active, open, exit, completed }) {
             <option value="all">All faults</option>
             <option value="left">Still to fix</option>
             <option value="pair">Crew waiting for me</option>
+            <option value="mail">Unread notes</option>
             <option value="gold">Still to earn gold</option>
           </select>
         </label>
@@ -98,6 +78,7 @@ function Directory({ c, active, open, exit, completed }) {
             <b>{nameOf(p.id)}</b>
             <span>
               {tag(c, p.id)}
+              {c.best[p.id] ? (filed(c.mail[p.id]) ? ' · Note filed' : ' · New note') : ''}
               {completed[p.id] ? ' · Crew done' : ''}
             </span>
             <span>{p.en}</span>
@@ -168,7 +149,7 @@ function Controls({ view, send }) {
     </>
   );
 }
-function Result({ view, send, another, back, complete }) {
+function Result({ view, send, another, back, complete, outcome }) {
   const { panel, tape, help, par, gold } = view;
   return (
     <div className="ff-result">
@@ -192,6 +173,9 @@ function Result({ view, send, another, back, complete }) {
           : 'Your crew can now use this repair at the governor.'}
       </p>
       <div className="ff-options">
+        <button onClick={() => send('post')}>
+          {filed(outcome) ? 'Read note again' : 'Read the note'}
+        </button>
         <button className="op-primary" onClick={another}>
           Next fault
         </button>
@@ -211,6 +195,16 @@ export default function LastFault({ s, save, board, enter }) {
   const { state, panel, done, help, par } = part;
   const job = commissions[id];
   const resolved = Object.keys(c.best).length;
+  const outcome = c.mail[id],
+    notes = Object.values(c.mail).filter(filed).length;
+  const pending = faults.filter((p) => p.id !== id && c.best[p.id] && !filed(c.mail[p.id]));
+  function nextMessage() {
+    const target = (pending.find((p) => p.id > id) || pending[0])?.id;
+    if (target == null) return;
+    const updated = adjust(s, target, 'visit');
+    save(adjust(updated, target, 'post'));
+  }
+
   const paired = Object.keys(c.best).filter((i) => h.cases[i]).length;
   const send = (key) => save(adjust(s, id, key));
   const press = (e) => {
@@ -225,6 +219,16 @@ export default function LastFault({ s, save, board, enter }) {
       return;
     const k = e.key?.toLowerCase();
     const code = /^[1-4]$/.test(k) ? Number(k) - 1 : k === 'u' ? 'undo' : k === 'h' ? 'hint' : null;
+    if (c.reading) {
+      if ((typeof code === 'number' && code < 3) || code === 'hint') {
+        e.preventDefault();
+        if (!filed(outcome)) {
+          if (code === 'hint') send('clue');
+          else ref.current.querySelectorAll('.ff-post .ff-buttons button')[code]?.click();
+        }
+      }
+      return;
+    }
     if (code !== null && !done) {
       e.preventDefault();
       if (!part.next.rewind || typeof code !== 'number') send(code);
@@ -237,9 +241,10 @@ export default function LastFault({ s, save, board, enter }) {
     return () => window.removeEventListener('keydown', press);
   });
   useLayoutEffect(() => {
+    if (c.reading && !browsing) return;
     ref.current.focus({ preventScroll: true });
     ref.current.scrollIntoView({ block: 'start' });
-  }, [id, browsing, done]);
+  }, [id, browsing, done, c.reading]);
   const reading = panel.labels
     .map((name, i) => name + ' ' + state[i] + ', target ' + panel.last[i])
     .join('. ');
@@ -272,7 +277,11 @@ export default function LastFault({ s, save, board, enter }) {
           </div>
           <div className="ff-grid">
             <div className="ff-scene">
-              <Gallery key={id} {...{ panel, state, description: reading }} />
+              {c.reading ? (
+                <Envelope key={id} {...{ panel, outcome }} />
+              ) : (
+                <Gallery key={id} {...{ panel, state, description: reading }} />
+              )}
               <div className="ff-captions" aria-live="polite">
                 {panel.labels.map((label, i) => (
                   <span
@@ -291,8 +300,13 @@ export default function LastFault({ s, save, board, enter }) {
               </div>
             </div>
             <div className="ff-main" key={id}>
-              {done ? (
-                <Result view={part} {...{ send, another, complete: !!h.cases[id], back: board }} />
+              {c.reading ? (
+                <Post {...{ id, outcome, send, another: nextMessage, waiting: !!pending.length }} />
+              ) : done ? (
+                <Result
+                  view={part}
+                  {...{ send, another, outcome, complete: !!h.cases[id], back: board }}
+                />
               ) : (
                 <>
                   <Cue panel={panel} />
@@ -304,6 +318,12 @@ export default function LastFault({ s, save, board, enter }) {
                       <p>
                         North is 0 at the top. Going clockwise, east is 2, south is 4 and west is 6.
                         The points between them have odd numbers.
+                      </p>
+                    )}
+                    {fittings(id).includes('arrow') && (
+                      <p>
+                        North is 0 at the top. One quarter turn takes you east to 1, then south to 2
+                        and west to 3.
                       </p>
                     )}
                     <p>
@@ -328,11 +348,16 @@ export default function LastFault({ s, save, board, enter }) {
                   · A pen
                 </p>
               )}
+              {c.best[id] && !done && !c.reading && (
+                <button onClick={() => send('post')}>
+                  {filed(outcome) ? 'Read note again' : 'Read the note'}
+                </button>
+              )}
               <p>{job.issue}</p>
-              <Label id={seals[id].word} />
+              <Word id={seals[id].word} />
               <p>
                 {resolved} of {faults.length} fixed · {Object.keys(c.gold).length} gold · {paired}{' '}
-                paired with crew
+                paired with crew · {notes} notes filed
               </p>
               <small>
                 One workshop bolt for the first fix. Your crew recovers its role one beat sooner on

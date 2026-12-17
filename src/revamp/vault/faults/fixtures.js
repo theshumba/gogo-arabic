@@ -6,6 +6,9 @@ import { rose, pennant, fan } from './roofs.js';
 import { clock, hourglass } from './tower.js';
 import { tympan, folios, typeblock } from './typecases.js';
 import { bar, ledgerPage } from './watch.js';
+import { pulley, weights } from './freight.js';
+import { lemon, trough } from './gardens.js';
+import { arrow, wards } from './junction.js';
 import { shutter, skiff } from './lockside.js';
 const digits = [
   '75557',
@@ -421,6 +424,25 @@ function cart(g, x, fill) {
 export function make(g, x, key, n, max, t, partner) {
   const f = n / max;
   switch (key) {
+    case 'arrow':
+      arrow(g, x, n);
+      break;
+    case 'wards':
+      wards(g, x, n);
+      break;
+    case 'lemon':
+      lemon(g, x, f);
+      break;
+    case 'trough':
+      trough(g, x, f, t);
+      break;
+    case 'lift':
+    case 'hook':
+      pulley(g, x, f, key === 'hook');
+      break;
+    case 'weight':
+      weights(g, x, n, max);
+      break;
     case 'bar':
       bar(g, x, n, max, t);
       break;

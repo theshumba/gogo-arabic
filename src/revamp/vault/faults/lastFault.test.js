@@ -1,3 +1,6 @@
+import { postage, filed, matchesFilter } from './post.js';
+import { lettersByJob } from './letters.js';
+import { packet } from './packet.js';
 import { it, expect } from 'vitest';
 import { office, loadOffice } from '../operation.js';
 import { ledger, benefits, readLedger, enlist, release } from '../dockets.js';
@@ -160,7 +163,82 @@ it('opens an old save and discards unearned records or invalid presses without l
     work: { 0: { tape, help: false } },
     best: { 0: tape },
     gold: { 0: 1 },
+    mail: {},
+    reading: false,
   });
   expect(move(faults[0], faults[0].first, null)).toBeUndefined();
   expect(adjust(start(), -1, 'visit')).toEqual(start());
+});
+it('all 160 customers send different notes, complete with a clue in the text and one accepted choice', () => {
+  const orders = Object.values(lettersByJob);
+  expect(faults).toHaveLength(160);
+  expect(orders).toHaveLength(faults.length);
+  expect(new Set(orders.map((p) => p.ar)).size).toBe(faults.length);
+  const slot = [0, 0, 0];
+  let s = start();
+  for (const panel of faults) {
+    const { id } = panel;
+    const note = postage(id);
+    expect(note.ar).toContain(note.phrase);
+    expect(note.question.endsWith('?')).toBe(true);
+    expect(new Set(note.choices).size).toBe(3);
+    expect(note.choices[note.right]).toBe(lettersByJob[id].choices[0]);
+    slot[note.right]++;
+    for (const pos of [0, 0.45, 1]) packet({ fillRect() {} }, panel, pos);
+    s = adjust(s, id, 'visit');
+    expect(adjust(s, id, 'post')).toBe(s);
+    s = replay(s, id, diagram(panel).par);
+    s = adjust(s, id, 'post');
+    expect(s.headworks.faults.reading).toBe(true);
+    expect(adjust(s, id, 'reset')).toBe(s);
+    expect(adjust(s, id, 'reply3')).toBe(s);
+    expect(adjust(s, id, 'reply' + ((note.right + 1) % 3)).headworks.faults.mail[id]).toBe('clue');
+    s = adjust(s, id, 'reply' + note.right);
+    expect(s.headworks.faults.mail[id]).toBe('alone');
+    expect(adjust(s, id, 'meaning')).toBe(s);
+  }
+  expect(slot.every((n) => n > 30)).toBe(true);
+  expect(reload(s).headworks.faults).toEqual(s.headworks.faults);
+  expect(s.bolts).toBe(faults.length);
+});
+it('a wrong reading, a marked phrase or the English survive a return without being counted as independent', () => {
+  const { right } = postage(0);
+  for (const action of ['reply' + ((right + 2) % 3), 'clue', 'meaning']) {
+    let s = adjust(start(), 0, 'visit');
+    s = replay(s, 0, diagram(faults[0]).par);
+    s = adjust(s, 0, 'post');
+    s = reload(adjust(s, 0, action));
+    expect(s.headworks.faults.reading).toBe(true);
+    expect(filed(s.headworks.faults.mail[0])).toBe(false);
+    s = adjust(s, 0, 'close');
+    expect(s.headworks.faults.reading).toBe(false);
+    s = adjust(s, 0, 'visit');
+    expect(adjust(s, 0, 'reply' + right)).toBe(s);
+    s = adjust(s, 0, 'post');
+    s = adjust(s, 0, 'reply' + right);
+    expect(s.headworks.faults.mail[0]).toBe('read');
+    s = adjust(s, 0, 'post');
+    s = adjust(s, 0, 'reset');
+    expect(reload(s).headworks.faults.mail[0]).toBe('read');
+    expect(s.bolts).toBe(1);
+  }
+  const fake = readCabinet({ open: 0, reading: true, mail: { 0: 'alone', 1: 'read' } });
+  expect(fake.reading).toBe(false);
+  expect(fake.mail).toEqual({});
+});
+it('keeps all sixteen orders on the first page while filtering crew and customer slips independently', () => {
+  const bench = fresh();
+  const count = (filter) =>
+    cabinets[0]
+      .filter(({ id }) => matchesFilter(filter, bench, { 10: true, 20: true }, id))
+      .map((p) => p.id);
+  expect(count('all')).toHaveLength(16);
+  expect(count('mail')).toHaveLength(0);
+  bench.best[10] = '1';
+  expect(count('all')).toHaveLength(16);
+  expect(count('mail')).toEqual([10]);
+  expect(count('pair')).toEqual([20]);
+  bench.mail[10] = 'read';
+  expect(count('mail')).toEqual([]);
+  expect(count('all')).toHaveLength(16);
 });

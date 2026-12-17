@@ -28,3 +28,10 @@ The coupled wheels connect a second millstone, school taps, the soap moulds and 
 The wind vane has eight points. The blue mark at the top is north. At the tower use the hand with a red tip. Two faces on the pier share a time, but those at the school need to be linked. At the press put the three pieces of type in reading order. At the harbour answer with a signal or go back to the bend with an unlit lantern.
 
 Set GOGO_FAULTS_ALL to 1 on the Firefox run to follow every shortest path with the keyboard. The traveller reopens the book after each group and the final gold records must survive a reload.
+At the freight winch, ease a loaded platform into its bay or keep a line of carts balanced. In the garden, guide water to a lemon tree or a bed of thyme. At the crossing, deliver seven measures of water to four districts. An arrow points north at zero, east at one, south at two and west at three.
+
+## A note for you
+
+Choose Read the note on a finished job. The Arabic mentions something that the finished machine cannot tell you. Pick the new detail. A wrong answer underlines a clue, or ask for it with H. The whole English sense is available too. Returning to the bench after a clue keeps the help. Reading on your own and reading with help both open the envelope and keep the print. They are recorded separately from a gold repair. Filter the book for Unread notes or follow the next one from an open letter. Neither option needs more grinding or pays twice.
+
+The vocabulary button can play a registered matching take when the voice is available and sound is enabled. It never voices a customer note. Add GOGO_FAULTS_POST=1 to the full play run for a visit to each new customer. The letter and its print stay with the repair. The customer note and order are counted separately in the text inventory. None of these drafts are minutes of tested language time.

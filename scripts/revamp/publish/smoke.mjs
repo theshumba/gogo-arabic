@@ -1,4 +1,6 @@
 // A fresh Firefox context, never a player's save. Pass the release directory or --live.
+import { diagram } from '../../../src/revamp/vault/faults/instrument.js';
+import { byId } from '../../../src/revamp/vault/faults/cabinet.js';
 import { enter, initial, tick, warning } from '../../../src/revamp/vault/engine.js';
 import { firefox } from '../silent-firefox.mjs';
 import { existsSync } from 'node:fs';
@@ -513,6 +515,34 @@ try {
         await page.getByRole('button', { name: 'Enter the underways' }).waitFor();
         await page.waitForTimeout(550);
         await shot('waterworks');
+        await btn(/^Headworks$/);
+        await btn(/^Last fault$/);
+        await page.locator('.ff-picture').waitFor();
+        await page.waitForTimeout(1650);
+        await shot('fault-room');
+        await btn(/^Book of repairs$/);
+        await page.locator('.ff-selects select').first().selectOption('9');
+        const repairs = page.locator('.ff-catalogue button');
+        assert.equal(await repairs.count(), 16);
+        await repairs.nth(15).click();
+        await page.locator('.ff-picture').waitFor();
+        for (const turn of diagram(byId[159]).par)
+          await page.keyboard.press(String(Number(turn) + 1));
+        await page.locator('.ff-result').getByText('Gold repair').waitFor();
+        const storageKey = 'gogo-revamp:vault-v1';
+        const saved = await page.evaluate(
+          (k) => JSON.parse(localStorage.getItem(k)).ops.headworks.faults,
+          storageKey
+        );
+        assert.equal(saved.gold[159], 1);
+        await page.waitForTimeout(630);
+        await shot('last-fault');
+        await btn(/^Read the note$/);
+        await btn(/^The mill owner$/);
+        await page.locator('.ff-post').getByText('Note filed').waitFor();
+        await page.waitForTimeout(1700);
+        await shot('workshop-post');
+        await btn(/^Back to the repair$/);
       }
       if (label === 'Homestead') {
         await btn(/^Walk the rows$/);

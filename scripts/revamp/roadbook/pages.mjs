@@ -193,6 +193,16 @@ export async function countDrafts(root) {
     const { read } = group('Brass scales');
     for (const [, , ar] of Object.values(notices).flat()) read(ar);
   }
+  if (present('vault/faults/cabinet')) {
+    const { faults } = await get('vault/faults/cabinet');
+    const { read } = group('Book of repairs');
+    for (const order of faults) read(order);
+  }
+  if (present('vault/faults/letters')) {
+    const { lettersByJob } = await get('vault/faults/letters');
+    const { read } = group('Workshop post');
+    for (const note of Object.values(lettersByJob)) read(note);
+  }
   return rows();
 }
 

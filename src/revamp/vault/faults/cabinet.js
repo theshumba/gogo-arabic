@@ -1,20 +1,35 @@
 // The final fault is tied to its own governor. Each job can be left on
 // the bench. Save control presses, never a guessed reading or reward.
+import { validOutcome, reply } from './post.js';
 import { shutters } from './diagrams/shutters.js';
 import { wheels } from './diagrams/wheels.js';
 import { wind } from './diagrams/wind.js';
 import { clocks } from './diagrams/clocks.js';
 import { press } from './diagrams/press.js';
 import { lamps } from './diagrams/lamps.js';
+import { weights } from './diagrams/weights.js';
+import { waterways } from './diagrams/waterways.js';
+import { crossings } from './diagrams/crossings.js';
 import { drums } from './diagrams/drums.js';
 import { move, aligned, unwind, diagram, rescue } from './instrument.js';
 
-export const cabinets = [drums, shutters, wheels, wind, clocks, press, lamps];
+export const cabinets = [
+  drums,
+  shutters,
+  wheels,
+  wind,
+  clocks,
+  press,
+  lamps,
+  weights,
+  waterways,
+  crossings,
+];
 export const faults = cabinets.flat().sort((a, b) => a.id - b.id);
 export const byId = Object.fromEntries(faults.map((p) => [p.id, p]));
 const known = (id) => Number.isInteger(id) && Object.hasOwn(byId, id);
 const empty = () => ({ tape: '', help: false });
-export const fresh = () => ({ open: null, work: {}, best: {}, gold: {} });
+export const fresh = () => ({ open: null, work: {}, best: {}, gold: {}, mail: {}, reading: false });
 export function readCabinet(raw) {
   const c = fresh();
   if (!raw || typeof raw !== 'object') return c;
@@ -31,6 +46,8 @@ export function readCabinet(raw) {
     const last = unwind(p, best);
     if (!last || !aligned(p, last)) continue;
     c.best[id] = best;
+    if (validOutcome(raw.mail?.[id])) c.mail[id] = raw.mail[id];
+    if (id === c.open && raw.reading === true) c.reading = true;
     if (raw.gold?.[id] === 1 && diagram(p).par.length === best.length) c.gold[id] = 1;
   }
   return c;
@@ -57,9 +74,17 @@ export function adjust(s, id, action) {
     bolts: s.bolts + add,
     headworks: { ...h, faults: { ...c, ...props } },
   });
-  if (action === 'visit') return c.open === id ? s : update({ open: id });
+  if (action === 'visit')
+    return c.open === id && !c.reading ? s : update({ open: id, reading: false });
   if (c.open !== id) return s;
-  if (action === 'close') return update({ open: null });
+  if (action === 'close') return update({ open: null, reading: false });
+  if (action === 'post') return c.best[id] ? update({ reading: !c.reading }) : s;
+  if (c.reading) {
+    if (!c.best[id] || typeof action !== 'string') return s;
+    const before = c.mail[id];
+    const result = reply(id, before, action);
+    return before === result ? s : update({ mail: { ...c.mail, [id]: result } });
+  }
   const { panel, tape, help, state, done, par, best, gold, next: guide } = gauge(c, id);
   const keep = (tape, help) => update({ work: { ...c.work, [id]: { tape, help } } });
   if (action === 'reset') return tape || help ? keep('', false) : s;

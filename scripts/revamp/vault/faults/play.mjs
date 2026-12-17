@@ -6,6 +6,7 @@ import { firefox } from '../../silent-firefox.mjs';
 import { createServer } from 'vite';
 import { key } from '../../../../src/revamp/vault/engine.js';
 import { faults, cabinets, byId } from '../../../../src/revamp/vault/faults/cabinet.js';
+import { postage } from '../../../../src/revamp/vault/faults/post.js';
 import { diagram } from '../../../../src/revamp/vault/faults/instrument.js';
 import { guidance } from '../../../../src/revamp/vault/fieldRules.js';
 import { walkStep } from '../../../../src/revamp/vault/service.js';
@@ -152,6 +153,20 @@ try {
   await p.evaluate(() => document.activeElement?.blur());
   await finish(10);
   await snap('04-service');
+  await tap('Read the note');
+  const dyer = postage(10);
+  await p.keyboard.press(String(1 + ((dyer.right + 1) % 3)));
+  assert.equal((await saved()).mail[10], 'clue');
+  await open();
+  await part.locator('.ff-post u').first().waitFor();
+  await snap('04a-underlined');
+  await tap('Read in English');
+  await part.getByText(dyer.en, { exact: true }).waitFor();
+  await tap(dyer.choices[dyer.right]);
+  assert.equal((await saved()).mail[10], 'read');
+  await p.waitForTimeout(710);
+  await snap('04b-guided');
+  await tap('Back to the repair');
   assert.equal((await saved()).gold[10], 1);
   assert.equal((await state()).bolts, 1);
   await tap('Book of repairs');
@@ -174,6 +189,14 @@ try {
   await tap('Revisit last fault');
   await part.getByText('Both parts of this job are done.').waitFor();
   await snap('07-pair');
+  await tap('Read the note');
+  const miller = postage(0);
+  await snap('07a-post');
+  await p.keyboard.press(String(1 + miller.right));
+  assert.equal((await saved()).mail[0], 'alone');
+  await p.waitForTimeout(760);
+  await snap('07b-post');
+  await tap('Back to the repair');
   await tap('Next fault');
   const next = faults.find((p) => p.id !== 0 && p.id !== 10);
   assert.equal((await saved()).open, next.id);
@@ -225,7 +248,30 @@ try {
     await tap('Book of repairs');
     await p.locator('.ff-selects select').last().selectOption('gold');
     assert.equal(await p.locator('.ff-catalogue button').count(), 0);
+    await p.locator('.ff-selects select').last().selectOption('mail');
+    const last = (await saved()).open % 10;
+    assert.equal(await p.locator('.ff-catalogue button').count(), last ? 16 : 14);
     await part.locator('.op-line button').first().tap();
+    await tap('Read the note');
+    if (process.env.GOGO_FAULTS_POST) {
+      for (let i = 2; i < faults.length; i++) {
+        const c = await saved();
+        const card = postage(c.open);
+        assert(c.reading && !c.mail[c.open]);
+        assert.equal((await part.locator('.ff-post .ff-ar').textContent()).trim(), card.ar);
+        await p.keyboard.press(String(card.right + 1));
+        assert.equal((await saved()).mail[c.open], 'alone');
+        if (i + 1 < faults.length) await tap('Next unread note');
+        if (i % 37 === 0) await open();
+      }
+      await open();
+      await part.getByText('Note filed').waitFor();
+      assert.equal(Object.keys((await saved()).mail).length, faults.length);
+      assert.equal(await button('Next unread note').count(), 0);
+      assert.equal((await state()).bolts, final.bolts);
+      await snap('10-post');
+    }
+    await tap('Back to the repair');
   }
   assert.deepEqual(issues, []);
   console.log(

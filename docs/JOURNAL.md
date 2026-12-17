@@ -4512,4 +4512,8 @@ Seven bad harvests and The miller’s silence are both playable for 24 nights. T
 
 Learn Labib’s signs from both sides of the conversation. Siham remembers what happened in Camp and the road brings you back to a report you left in Oasis.
 
-Where the story stands, the first three traveller chapters open out of the mailbag. The fifteen chapters of Three roads have 14,065 draft caption words, 8,623 in separate readings, 360 replies and 1,064 written words. The new choices and older memories play through in quiet Firefox. The remaining three traveller chapters are still being written.
+### 570. Ten lamps on the workshop pier
+
+Every one of the 160 jobs now has its own last repair. Open the note from the person who wrote to you and answer a question about something that happened after the work. The seal opens on a little print of your repair.
+
+Where the story stands, there are 7,490 reachable configurations, including jams. Shortest repairs run from four to fifteen moves and total 1,196 moves. All 160 were repaired for gold and all 160 notes read in one disposable Firefox save. The comparison checks distinct mechanisms even if the gauges are renamed and the buttons reordered. A clue in the crossing note initially failed “expected 'عَبَرَتِ امْرَأَةٌ' to contain 'اِمْرَأَةٌ'”. The clue now uses the same vowel marks as the line. The first reading filter mixed all faults with unread notes, producing “locator.tap: Timeout 9500ms exceeded”. The filters are now separate and a regression covers the full first page. The reading questions await teacher review.
