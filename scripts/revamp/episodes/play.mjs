@@ -7,12 +7,17 @@ import { passTrials } from '../trial-fixture.mjs';
 import { WORLDS, OASIS_AND_LIBRARY } from '../worlds.mjs';
 import { firefox } from '../silent-firefox.mjs';
 import { key, ids, empty, isEpisodes, done } from '../../../src/revamp/episodes/archive.js';
+import { carried } from '../../../src/revamp/episodes/letters.js';
 import { page } from '../../../src/revamp/episodes/walk.js';
 import { sceneState, targets } from '../../../src/revamp/episodes/actions.js';
 import { plainWords } from '../../../src/revamp/mumsRoad/script.js';
 const second = !!process.env.GOGO_DISTRICT_SECOND;
 const delivery = !!process.env.GOGO_DISTRICT_DELIVERY;
 const middle = !!process.env.GOGO_DISTRICT_MIDDLE;
+const picks = (process.env.GOGO_DISTRICT_PICKS || '')
+  .split(',')
+  .filter(Boolean)
+  .map((e) => e.split('.'));
 const chapter = Number(process.env.GOGO_STORY ?? 0);
 const idsHere = ids.slice(chapter * 7, (chapter + 1) * 7);
 const url = new URL(process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153');
@@ -177,7 +182,11 @@ try {
         if (!stage && action.cover) await tap('hide');
         if (!stage || (action.mask && stage === 15)) await shot(id + '-work-' + at + '-' + stage);
         await tap(spots[correct] && !second ? 'spot' : 'item', correct);
-        if ((action.mask && stage === 3) || (id === 'STO-LIB-5' && stage === 1)) {
+        if (
+          (action.mask && (stage === 3 || (stage === 1 && id === 'STO-MKT-4'))) ||
+          (id === 'STO-MKT-1' && stage === 1) ||
+          (id === 'STO-LIB-5' && stage === 1)
+        ) {
           const before = await save();
           await enter(id);
           assert.deepEqual(await save(), before);
@@ -203,7 +212,17 @@ try {
         await tap('send');
       } else {
         const valid = answers.flatMap((a, i) => (a.ok ? [i] : []));
-        const i = valid[middle ? Math.floor(valid.length / 2) : second ? valid.length - 1 : 0],
+        const custom = picks.find(([key, n]) => key === id && Number(n) === at);
+        const i =
+            valid[
+              custom
+                ? Number(custom[2])
+                : middle
+                  ? Math.floor(valid.length / 2)
+                  : second
+                    ? valid.length - 1
+                    : 0
+            ],
           bad = answers.findIndex((a) => !a.ok);
         if (turn.from != null) {
           const ar = await p.locator('.ep-panel [data-line]').textContent();
@@ -228,6 +247,13 @@ try {
           await pad(0);
         } else {
           await tap(spots[i] && !second ? 'spot' : 'choice', i);
+          const after = await save();
+          const letter = carried(after, at);
+          if (letter) {
+            await pick('carry').waitFor();
+            const ar = await pick('carry').locator('[lang=ar]').textContent();
+            assert.equal(ar.trim(), letter.pair[0]);
+          }
           await tap('continue');
         }
       }

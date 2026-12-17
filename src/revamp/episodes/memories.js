@@ -92,6 +92,57 @@ export function memories(s, o) {
           ? 'A pupil’s missing dots sent you up to the roof. Here the same three shapes belong to a much older letter.'
           : '',
       ].filter(Boolean);
+    case 'STO-MKT-1':
+      return [
+        [
+          'Adil’s holding a reply to Mazin. His mother has drawn the well where he promised to meet her.',
+          'A woman sets a huge bag down on Adil’s foot. She tells him that if Mazin doesn’t want her there, he can tell her to her face.',
+          '“He remembered the garment!” Adil had to hear his mother read the three little words at least five times.',
+        ][route('STO-LIB-1')[10]],
+        route('MAS-LIB')[15]
+          ? 'Ilyas’s note for Qasim is still here under the knot in your thread.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-MKT-2':
+      return [
+        route('STO-MKT-1')[6] === '1'
+          ? 'Sanaa made bread with the leaven you left her. A jar of the rest is packed with the salt.'
+          : '',
+        route('STO-LIB-6')[8]
+          ? 'A stranger reports an entire sea in the Oasis. A goat rescued the baker. You know who told you, at least.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-MKT-3':
+      return [
+        route('STO-MKT-2')[4] === '2'
+          ? 'Bashir shouts across to Harun. A bent sign needs mending and the makers will hear about it.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-MKT-4':
+      return [
+        route('STO-MKT-3')[10] === '0'
+          ? 'Salma tucked your little clay nail in cloth with the same marks as the four lids.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-MKT-5':
+      return [
+        route('STO-MKT-4')[5] === '1'
+          ? 'The man who raised his voice above everyone in the square just came in through a little door.'
+          : '',
+        route('STO-MKT-1')[5] ? 'You know one thing that can lift a hat without hands.' : '',
+      ].filter(Boolean);
+    case 'STO-MKT-6':
+      return [
+        route('STO-MKT-1')[6] === '1'
+          ? 'A little jar with a question mark waits to travel with the salt sacks.'
+          : '',
+      ].filter(Boolean);
+    case 'MAS-MKT':
+      return [
+        route('MAS-OAS')[0]
+          ? 'At Nabil’s table you had to find out what the stranger meant. Now you are the hungry one.'
+          : '',
+      ].filter(Boolean);
     default:
       return [];
   }

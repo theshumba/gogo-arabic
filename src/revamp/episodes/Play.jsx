@@ -234,7 +234,7 @@ function Hand({ pair, dispatch }) {
 }
 function Practice({ p, dispatch, help }) {
   const { action: task, stage } = p;
-  const [hidden, fold] = useState(false);
+  const [hidden, fold] = useState(!!task.hidden);
   return (
     <div className="mr-inset" data-work={stage} data-marks={task.marks || undefined}>
       <strong>{task.title}</strong>
@@ -242,7 +242,7 @@ function Practice({ p, dispatch, help }) {
       {task.prompt && !hidden && <Bilingual row={task.prompt} help={help} />}
       {task.cover && (
         <Action data-hide onClick={() => fold(!hidden)}>
-          {hidden ? 'See quote' : 'Cover quote'}
+          {hidden ? task.ask || 'See quote' : task.dismiss || 'Cover quote'}
         </Action>
       )}
       <div className={task.mask ? 'ep-count' : 'mr-row'}>
@@ -273,28 +273,40 @@ export function Scene({ p, dispatch, help, change, review, swap, exchange, probl
   const pending = action && !action.ready;
   const flip = (id === 'STO-OAS-1' && (at === 1 || at === 2)) || (id === 'MAS-OAS' && at === 4);
   const spots = targets(id, at, sceneState(story, route, at, p.stage, swap), action);
+  const taskHint = {
+    'STO-MKT-1': 'Mazhar is on the left. Rida stands below you. Munawar is to your right.',
+    'STO-MKT-2': 'Bashir keeps the red stall. The green one belongs to Harun.',
+    'STO-MKT-3': 'Left to right · Salma, Idris, Huda.',
+    'STO-MKT-4': 'Tap any of the four purses on the desk.',
+    'STO-MKT-5':
+      at === 5
+        ? 'Give the traveller the seat, take it yourself or stay with Razan.'
+        : 'Tap Wait below until you reach the last line.',
+    'MAS-MKT': 'Tap a plate or choose below.',
+  }[id];
   const hint = spots.length
-    ? id === 'STO-LIB-3' && at === 3
-      ? 'Tap Dima on the ladder or Basil on the right.'
-      : id === 'STO-LIB-3' && at === 6
-        ? 'Tap Basil or the slip on the middle table.'
-        : id === 'STO-LIB-6'
-          ? at === 9
-            ? 'Top or bottom of the ruled wall behind Latif.'
-            : 'Left to right · Seen, heard, source unknown.'
-          : id === 'STO-OAS-1' && at === 7
-            ? 'Tap the door mat, Hassan or Layla.'
-            : flip
-              ? 'Tap a tray in the room, or choose a reply below.'
-              : id === 'STO-OAS-3' && at === 4
-                ? 'Try any of the three openings. Wind has moved the cloths.'
-                : id === 'STO-OAS-3' && at === 5 && !pending
-                  ? 'Look just below the pale crescent in the middle arch.'
-                  : id === 'STO-OAS-6'
-                    ? 'Tap a road in the picture or point below.'
-                    : !pending
-                      ? 'Try the picture or answer below.'
-                      : 'Use the picture or the buttons below.'
+    ? (taskHint ??
+      (id === 'STO-LIB-3' && at === 3
+        ? 'Tap Dima on the ladder or Basil on the right.'
+        : id === 'STO-LIB-3' && at === 6
+          ? 'Tap Basil or the slip on the middle table.'
+          : id === 'STO-LIB-6'
+            ? at === 9
+              ? 'Top or bottom of the ruled wall behind Latif.'
+              : 'Left to right · Seen, heard, source unknown.'
+            : id === 'STO-OAS-1' && at === 7
+              ? 'Tap the door mat, Hassan or Layla.'
+              : flip
+                ? 'Tap a tray in the room, or choose a reply below.'
+                : id === 'STO-OAS-3' && at === 4
+                  ? 'Try any of the three openings. Wind has moved the cloths.'
+                  : id === 'STO-OAS-3' && at === 5 && !pending
+                    ? 'Look just below the pale crescent in the middle arch.'
+                    : id === 'STO-OAS-6'
+                      ? 'Tap a road in the picture or point below.'
+                      : !pending
+                        ? 'Try the picture or answer below.'
+                        : 'Use the picture or the buttons below.'))
     : '';
   const code = id + '-' + at;
   const chosen = answers[route[at]];
@@ -314,7 +326,13 @@ export function Scene({ p, dispatch, help, change, review, swap, exchange, probl
         <Hand pair={turn.text} dispatch={dispatch} />
       ) : (
         <>
-          <Caption story={story} pair={turn.text} help={help} change={change} />
+          <Caption
+            key={pending && action.instead ? 'intro' : 'message'}
+            story={story}
+            pair={pending && action.instead && !review ? action.instead : turn.text}
+            help={help}
+            change={change}
+          />
           {review ? (
             <>
               {chosen && (

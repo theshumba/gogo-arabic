@@ -47,6 +47,19 @@ const worlds = [
       ],
     ],
   ],
+  [
+    'MKT',
+    'Marketplace',
+    [
+      ['market-arrival', 'great scale', 'A jar that breathes', 'Claim the rising parcel'],
+      ['grain-store', 'lentils', 'Two partners', 'Carry a word across the square'],
+      ['makers-court', 'tool rack', 'One word between hammer blows', 'Catch Idris between blows'],
+      ['shared-counter', 'bill', 'Four dirhams too many', 'Return four extra coins'],
+      ['evening-square', 'lamps', 'The quiet room', 'Whisper a riddle or leave on the cart'],
+      ['council-room', 'council table', 'Four what?', 'Ask before the seal goes on'],
+      ['contract-room', 'contracts', 'A man of his word', 'Ask Tahir for bread'],
+    ],
+  ],
 ];
 export const locations = worlds.flatMap(([code, world, rows], chapter) =>
   rows.map(([place, object, title, label], i) => ({

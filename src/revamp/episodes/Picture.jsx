@@ -6,7 +6,8 @@ import { sceneState, targets } from './actions.js';
 import { paint as oasis } from './art/oasis.js';
 
 import { paint as library } from './art/library.js';
-const render = [oasis, library];
+import { paint as market } from './art/market.js';
+const render = [oasis, library, market];
 function getKit() {
   try {
     const p = readCharacter();

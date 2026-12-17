@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { stories } from '../../../src/revamp/episodes/stories/index.js';
 import { turnFor } from '../../../src/revamp/episodes/text.js';
+import { letters } from '../../../src/revamp/episodes/letters.js';
 import { taskFor } from '../../../src/revamp/episodes/actions.js';
 import { ids, choices, limits } from '../../../src/revamp/episodes/archive.js';
 import { checkHarakat, checkMechanical, checkVerses, readQuran } from '../check-arabic.mjs';
@@ -91,7 +92,7 @@ for (const s of stories) {
       for (let stage = 0; stage <= max; stage++) {
         const t = taskFor(id, i, route, stage);
         if (!t) continue;
-        for (const pair of [t.prompt, ...t.items, ...(t.echo ?? [])])
+        for (const pair of [t.prompt, t.instead, ...t.items, ...(t.echo ?? [])])
           if (pair?.[0]) count(pair[0], pair[1] || 'mark');
       }
     }
@@ -117,6 +118,12 @@ for (const s of stories) {
   for (const [ar, tr, en] of s.words) {
     assert(tr);
     count(ar, en);
+  }
+  for (const [room, at, prev, decision, , options] of letters) {
+    if (id !== room) continue;
+    assert.equal(s.turns[at]?.kind, 'talk');
+    assert.equal(Number(choices[prev][decision]), options.length);
+    for (const pair of options) count(...pair);
   }
   count(...s.coda);
   const shape = s.turns

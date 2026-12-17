@@ -24,7 +24,9 @@ const quoted = [
   ['ثَمَنُ الْقُمَاشِ أَرْبَعَةُ دَرَاهِمَ.', 'Cloth is four dirhams.'],
 ];
 import * as library from './library.js';
+import * as market from './market.js';
 export function taskFor(id, n, route, stage) {
+  if (id.includes('-MKT')) return market.taskFor(id, n, route, stage);
   if (id.includes('-LIB')) return library.taskFor(id, n, route, stage);
   if (id === dates && n === 3) {
     const total = num(stage);
@@ -133,6 +135,7 @@ export function placeItem(task, stage, i) {
 export function sceneState(story, route, at, stage, swapped = false) {
   const { id, i } = story;
   const s = { id, i, at };
+  if (id.includes('-MKT')) return market.scene(s, route, stage);
   if (id.includes('-LIB')) return library.scene(s, route, stage);
   if (id === bread) {
     s.flip = at >= 2 !== swapped;
@@ -164,6 +167,7 @@ export function sceneState(story, route, at, stage, swapped = false) {
 const rect = (x, y, w = 52, h = 48) => [x - w / 2, y - h / 2, w, h];
 const trays = (x, dx, y) => [rect(x, y, 70, 49), rect(x + dx, y, 70, 49)];
 export function targets(id, at, s, task) {
+  if (id.includes('-MKT')) return market.targets(s, task, rect);
   if (id.includes('-LIB')) return library.targets(s, task, rect);
   if (task && !task.ready) {
     if (task.mask)
@@ -186,6 +190,7 @@ export function targets(id, at, s, task) {
   return [];
 }
 export function interpret(id, n, route, stage, index, answer) {
+  if (id.includes('-MKT')) return market.interpret(id, n, route, index, answer);
   if (id.includes('-LIB')) return library.interpret(id, n, route, index, answer);
   if (id === bread && n === 9 && index === 0)
     return {

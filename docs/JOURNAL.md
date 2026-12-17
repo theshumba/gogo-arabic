@@ -4592,4 +4592,10 @@ A second path leads away from each of the old town halls on paper. At the other 
 
 The first pass at the market had an expanse of bare floor. Beds of plants, loading cases, lamps set in rock and samples of local work now fit the gaps between the stalls. Neighbours walk under the flags and the keeper has brought the picture from the quarter. The 25 land plans and 12 regional treatments lead to nine places on every street. All 10,800 approaches in the four seasons were reachable. Only the position of the wide crossing changes with each season.
 
-Where the story stands, the paintings, routes and changing weather are separate from play while the seasonal requests and discoveries take shape. The pier is at 49 of 64 milestones, with 1,656 writing subjects here.
+### 585. Which Kamal wanted the seat?
+
+Seven Marketplace stories have joined District stories. Find the right Kamal in the lamplight, carry three words across thirty footsteps or decide what to do when the bill at the shared counter comes up short. Adil brings a reply from the Library.
+
+Twenty dirhams in four purses stay on the counter. Speaking to Kamal changes who settles with him. The branch leaves the player’s coins alone. The square adds at least 2,074 words of new draft Arabic dialogue plus 404 on paper and 75 in replies. The scene paths ran in silent Firefox on a phone and desktop, including the return from the Library.
+
+Where the story stands, 21 of the 56 district scenes have their own playable stories. The first writing list has 148 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.

@@ -6,6 +6,8 @@ import { Action } from '../mumsRoad/Line.jsx';
 import { Picture } from './Picture.jsx';
 import { Scene, Bilingual } from './Play.jsx';
 import { done, ids, ready, blank } from './archive.js';
+import { loadJournal } from '../thread/journal.js';
+import { original as firstJourney, carried } from './letters.js';
 import { memories } from './memories.js';
 import { site } from './locations.js';
 import { available, read, page, step, write, follow } from './walk.js';
@@ -112,6 +114,15 @@ function End({ s, o, p, help, go, visit, browse, again }) {
     </>
   );
 }
+function Message({ s, n, help }) {
+  const item = carried(s, n);
+  return item ? (
+    <div className="mr-strip" data-carry>
+      <strong>{item.from}</strong>
+      <Bilingual row={item.pair} help={help} />
+    </div>
+  ) : null;
+}
 function Room({ opening: o, entry, onSection, onClose }) {
   const [load] = useState(() => read(o, entry));
   const [s, set] = useState(load.s),
@@ -130,7 +141,8 @@ function Room({ opening: o, entry, onSection, onClose }) {
     paper = useRef(null);
   const p = page(s, review),
     { id, story, route, at } = p;
-  const history = memories(s, o);
+  const [journey] = useState(() => loadJournal());
+  const history = [firstJourney(s, journey), ...memories(s, o)].filter(Boolean);
   const end = done(s, id),
     view = review != null;
   function reset() {
@@ -285,6 +297,7 @@ function Room({ opening: o, entry, onSection, onClose }) {
                   <Bilingual row={receipt.before.answers[receipt.i].text} help={help} />
                 </div>
                 <p>{receipt.before.answers[receipt.i].effect}</p>
+                <Message s={s} n={receipt.before.at} help={help} />
                 <Action data-continue first primary onClick={reset}>
                   Continue
                 </Action>
@@ -334,6 +347,7 @@ function Room({ opening: o, entry, onSection, onClose }) {
                   exchange={() => flip(!swap)}
                   problem={problem}
                 />
+                {view && <Message s={s} n={at} help={help} />}
                 {!!at && !view && (
                   <Action data-review onClick={() => visit(at - 1)}>
                     Look back

@@ -1,12 +1,12 @@
 {
-  "stamp": "2026-12-17T09:44:08Z",
+  "stamp": "2026-12-17T10:00:38Z",
   "release": "b673b17d",
   "next": ["2026-12-17T10:30:00Z", "2026-12-17T12:30:00Z"],
-  "note": "The twelve new market buildings are drawn. I’m fitting them into the expeditions. Each town borrows its own wall picture, and the three crossing plates use the marks you saw at Lantern Coast.",
+  "note": "Seven Marketplace stories have joined District stories. Find the right Kamal in the lamplight, carry three words across thirty footsteps or decide what to do when the bill at the shared counter comes up short. Adil brings a reply from the Library.",
   "recent": "Look at the pool at Khadija’s Spring or choose Glasshouse in Cisterns. Read the keeper’s message to ring the bells. At Headworks, repair the Last fault. Three roads now reaches all eighteen stops.",
-  "headline": "One orchard in four seasons",
+  "headline": "Which Kamal wanted the seat?",
   "writing": [
-    ["Story scenes", 128, 141, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 14 district scenes. Sentences also has a district retelling and counts once."],
+    ["Story scenes", 128, 148, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 21 district scenes. Sentences also has a district retelling and counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 238, 242, 264, "216 single evenings and 26 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
@@ -17,16 +17,16 @@
     ["Inquiries", 139, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T10:00:18Z", "b673b17d", "Who brought the basket back?", "A little clue for each expedition town. The marks on the bridges point to three different words. Find the one that fits the keeper’s memory. Each lamp is another region of 25 clues. I’m still writing these.", 49, 1656, 1637],
+    ["2026-12-17T09:44:08Z", "b673b17d", "One orchard in four seasons", "The twelve new market buildings are drawn. I’m fitting them into the expeditions. Each town borrows its own wall picture, and the three crossing plates use the marks you saw at Lantern Coast.", 49, 1656, 1637],
     ["2026-12-17T09:30:44Z", "b673b17d", "All six crews home", "In Beacon trials, choose Lantern Coast and Watch. All six routes now run from the high pass to the ferry and the fields. Return to a district for a second request. The seven Library stories are also playable here.", 49, 1656, 1637],
     ["2026-12-17T09:27:45Z", "b673b17d", "A blank in the night watch", "All seven Library stories are now in the local game. Hand back a catalogue card with the wrong dot, leave a gap in the night watch or trace the height of a flood across a box of papers.", 48, 1656, 1637],
     ["2026-12-17T09:25:00Z", "b673b17d", "Where did the seventh cake go?", "Abeer wraps seven cakes in blue cloth. By evening the last cake is back in her own hand. Find out why in the Palace reading circle. At Camp, two strangers need directions while carrying a bed.", 48, 1650, 1637],
     ["2026-12-17T09:20:30Z", "b673b17d", "A place at the supper table", "At Camp, a travelling cushion brings a stranger to the fire each night. Everyone leaves a question for tomorrow’s guest. In the carpenter’s account, the initials of 24 borrowed names make a six-word message.", 48, 1648, 1637],
-    ["2026-12-17T09:18:06Z", "b673b17d", "The tide on a slate", "The harbour now has 18 rescue maps and 30 draft calls. I’m fitting them into Lantern Coast. You can already play all eight meetings in The borrowed sash on this Mac.", 48, 1646, 1637],
-    ["2026-12-17T09:00:52Z", "b673b17d", "A year on the quay", "In Beacon trials, choose Team arena and The borrowed sash. A weaver, a bookbinder and six other captains send 24 letters. Each changes a rule. Finish the last race to share the fourth loaf at the winter table.", 48, 1646, 1637],
-    ["2026-12-17T08:58:44Z", "b673b17d", "A pebble at every basket", "After you take the bread home, look at Fatima’s oven. At the counting bench there are ten stones and eight baskets. In the market a rumour changes all three prices. Find a stranger at the end of the road and set out the same breakfast for someone else.", 47, 1646, 1637]
+    ["2026-12-17T09:18:06Z", "b673b17d", "The tide on a slate", "The harbour now has 18 rescue maps and 30 draft calls. I’m fitting them into Lantern Coast. You can already play all eight meetings in The borrowed sash on this Mac.", 48, 1646, 1637]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
-  "batch": ["Market workshops",12,12,1],
+  "batch": ["Hidden town clues drafted",275,300,25],
   "inventory": ["b673b17d",["Mum’s road",38216,3142],["Three roads",27204,1275],["Handwriting",348,0],["Cases",13024,6219],["Evenings",73069,0],["Long letters",6039,2577],["Long shelf",201184,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6823],["Patterns",15292,5177],["Inquiries",26552,4457],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0]],
   "steps": [
     ["The eight worlds", [

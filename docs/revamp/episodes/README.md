@@ -41,3 +41,21 @@ The six districts and final study draw on RETURN 03 and List 1. This is a second
 The Library adds at least 1,943 Arabic words in captions, 368 on reading slips, 75 replies and 47 words of writing. The count takes the shortest route for each measure. No extra words are counted for puzzles, alternate replies or corrections. These are original drafts in text. No new recording or measured hours.
 
 A line such as `^3:1` in a script gives a different version of the last conversation turn for someone who took reply 1 at turn 3. Both numbers start at zero. The number of accepted answers stays fixed across variations. The same route recovers both the next conversation and its rereading.
+
+## Marketplace
+
+RETURN 04 and List 1 provide the situations and the questions behind these seven trades. Choices persist as digits in the same record. An existing promise is identified as “Your thread”. A District stories telling can go differently without changing that promise. Travellers bring back short Arabic messages that fit earlier decisions. These can also be found by rereading the relevant reply.
+
+| Story | Where to find it | What changes |
+| --- | --- | --- |
+| STO-MKT-1 | Great scale | Give three instructions to a named carrier. Each asks in a different order. Send the jar or let Sanaa bake. Adil brings a personal answer to whichever note Mazin sent in the Library. |
+| STO-MKT-2 | Lentils | Carry three words across thirty footsteps. Choosing a harsher sentence brings the partners face to face. Decide whether to mention the last handful of lentils. |
+| STO-MKT-3 | Tool rack | Catch Idris’s request between hammer blows. Take iron, clay and a patch to the three benches. Salma offers you a clay nail to keep. |
+| STO-MKT-4 | Bill at the shared counter | Move a coin from each purse and check the price yourself. Who hears the news changes how Kamal gets his money. Keeping the coins outstanding produces a second count at the coffee house. There is no financial reward. |
+| STO-MKT-5 | Lamps | Wait through three clues before pointing. Whisper, shout or show. Tell two men named Kamal apart, choose who takes the last seat and leave a riddle for the next visitor. |
+| STO-MKT-6 | Council table | Ask what the four pebbles stand for or leave it till after the seal. Replace them with the vehicles or sacks Suhayl is taking. |
+| MAS-MKT | Contracts | A complete order brings the bread at once and you teach yesterday’s guest. Otherwise follow a crumb all the way back to the oven. Give the clerk four words to carry, check a readback and sign the terms. |
+
+Minimum across paths adds 2,074 draft Arabic words in dialogue, 404 on paper, 75 replies and 43 words to write. Puzzle clues, returned messages, alternative replies and corrections remain outside these counts. Captions are silent. The market custom of a third witness belongs to this fictional square.
+
+To exercise scene bounds in memory, pass the zero-based world in `GOGO_STORY` to `scripts/revamp/episodes/poses.mjs`. It plays four sample paths, paints the stages and checks hit areas. It opens no browser and writes no files.

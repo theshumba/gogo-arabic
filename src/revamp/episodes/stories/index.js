@@ -12,6 +12,13 @@ import { chalk } from './chalk.js';
 import { roof } from './roof.js';
 import { flood } from './flood.js';
 import { inks } from './inks.js';
+import { jar } from './jar.js';
+import { beans } from './beans.js';
+import { makers } from './makers.js';
+import { change } from './change.js';
+import { dusk } from './dusk.js';
+import { salt } from './salt.js';
+import { literal } from './literal.js';
 export const stories = [
   basket,
   dates,
@@ -27,5 +34,12 @@ export const stories = [
   roof,
   flood,
   inks,
+  jar,
+  beans,
+  makers,
+  change,
+  dusk,
+  salt,
+  literal,
 ];
 export const books = Object.fromEntries(stories.map((s) => [s.id, s]));
