@@ -556,11 +556,12 @@ export default function Serial({ tale, title, log, commit, onClose, leave, leave
         file.checked ??
         file.called ??
         file.served ??
+        file.linked ??
         0)
       : view === 'long'
         ? file.long
         : view === 'play'
-          ? file.step + '-' + file.summary + (file.turned ? '-pass' : '')
+          ? file.step + '-' + file.summary + (file.turned ? '-pass' : file.flipped ? '-back' : '')
           : view === 'review'
             ? selected
             : n;

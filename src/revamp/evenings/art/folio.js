@@ -174,8 +174,10 @@ export function folio(id, host, stages, style = {}) {
     const w = workbench({ id: id + k }, 'library');
     w.layer(id, 0, 0, 352, 144, 0, (b) => {
       sky(b, k, morning, t);
-      houses(b, k, morning, t);
-      parapet(b, t);
+      if (!style.hills) {
+        houses(b, k, morning, t);
+        parapet(b, t);
+      }
       underfoot(b, t, k, kind);
       paint(b, t, (n - 1) % 4, morning, n);
       textile(b, 102, 94, 150, 45, v, style.trim ?? olive);

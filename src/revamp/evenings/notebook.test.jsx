@@ -23,6 +23,8 @@ import {
   PLEDGE,
   KILN,
   INN,
+  BARTER,
+  CUSHION_BOOK,
   YARD_BOOK,
   CUP_BOOK,
   PLANK_BOOK,
@@ -39,6 +41,7 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { barter } from './tales/barter/index.js';
 import { inn } from './tales/inn/index.js';
 import { kiln } from './tales/kiln/index.js';
 import { pledge } from './tales/pledge/index.js';
@@ -72,6 +75,10 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/barter.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Razan’s market' }] }),
   scene: () => null,
 }));
 vi.mock('./art/inn.js', () => ({
@@ -684,6 +691,40 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The night market', () => {
+  it('saves Razan’s slip on its second side and returns to the cushion', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: CUSHION_BOOK, placeId: 'story-room', onSection: section });
+    click('Next line');
+    click('Ask Razan · The night market');
+    expect(section).toHaveBeenLastCalledWith(BARTER);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click(barter[0].stall.offer.ar);
+    expect(loadLog().series[BARTER].corrections).toBe(1);
+    click(barter[0].front.answer.ar);
+    expect(loadLog().series[BARTER].flipped).toBe(true);
+    expect(document.activeElement).toBe(get(barter[0].back.choices[0].ar));
+    click('Your nights');
+    click('The cushion by the wall');
+    expect(section).toHaveBeenLastCalledWith(CUSHION_BOOK);
+    expect(loadLog().files[CUSHION_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: BARTER });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(barter[0].back.answer.ar);
+    expect(loadLog().series[BARTER]).not.toHaveProperty('flipped');
+    click('Where were we?');
+    for (const q of barter[0].questions) click(q.answer);
+    click(barter[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[BARTER]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The inn at the crossroads', () => {

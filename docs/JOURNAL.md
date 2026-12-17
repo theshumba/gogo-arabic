@@ -4432,4 +4432,10 @@ Rana arrives in Acacia Lane. What did we sift before we kneaded the dough? Find 
 
 A shift can start with empty pockets. It connects all 42 trades and three specialities each to the same bag, bench, larder, shop, six co-operatives and shared purse. Take up to three different lanes each day. An order adds friendship. Look for what the neighbour remembers and where the coins went.
 
-Where the story stands, 45 of 64 milestones are playable here. The public release is ec646e87. The brass scales, basket line, new chapters and hearings are in the next release. The pacing of the economy with human players, review of the language and confirmed active hours are still open.
+### 552. An hour to spare
+
+Razan has an hour to spare. Pass it round the night market, then go the other way and find out what happened to six circles of favours.
+
+The eighteenth serial has 24 nights, 216 replies and a second side to each practice slip. The studies for the six Farmland books include the bridge, cart, mill, hives, harvest and fence.
+
+Where the story stands, the local shelf has 216 evenings and 18 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

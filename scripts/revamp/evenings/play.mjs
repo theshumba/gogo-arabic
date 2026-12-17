@@ -24,6 +24,7 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { barter, nextExchange } from '../../../src/revamp/evenings/tales/barter/index.js';
 import { inn, nextPlace } from '../../../src/revamp/evenings/tales/inn/index.js';
 import { kiln, nextCall } from '../../../src/revamp/evenings/tales/kiln/index.js';
 import { pledge, nextCopy, rulings } from '../../../src/revamp/evenings/tales/pledge/index.js';
@@ -48,6 +49,8 @@ import {
   PLEDGE,
   KILN,
   INN,
+  BARTER,
+  CUSHION_BOOK,
   YARD_BOOK,
   CUP_BOOK,
   PLANK_BOOK,
@@ -76,6 +79,7 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inBarter = mode.includes('barter') || mode.includes('all');
 const inInn = mode.includes('inn') || mode.includes('all');
 const inKiln = mode.includes('kiln') || mode.includes('all');
 const inPledge = mode.includes('pledge') || mode.includes('all');
@@ -141,7 +145,7 @@ try {
           ]
         : inFarm
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
-          : inMarket || inReceipts || inCounter || inPledge || inKiln || inInn
+          : inMarket || inReceipts || inCounter || inPledge || inKiln || inInn || inBarter
             ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
             : inLibrary || inCarts || inDay || inGate || inReaders || inLetters || inVillage
               ? OASIS_AND_LIBRARY
@@ -2291,6 +2295,80 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inBarter)
+    await playSerial({
+      id: BARTER,
+      bookId: CUSHION_BOOK,
+      title: 'The night market',
+      teller: 'Razan',
+      first: 'barter',
+      returnTo: 'The cushion by the wall',
+      journey: barter,
+      world: 'Marketplace',
+      streetEntry: true,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.stall.offer.ar);
+          await snap('barter-offer');
+        }
+        await cards.nth(b.front.choices.indexOf(b.front.answer)).tap();
+        if (n === 1) {
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).flipped, true);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Help from Razan');
+          await button('Help from Razan').scrollIntoViewIfNeeded();
+          await snap('barter-ask-small');
+          await tap('Meaning');
+        }
+        if (n === 22) await snap('barter-ask');
+        await cards.nth(b.back.choices.indexOf(b.back.answer)).tap();
+        assert.equal((await state()).flipped, undefined);
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        await tap(/^Complete a circle/);
+        for (let w = nextExchange(await state()); w; w = nextExchange(await state())) {
+          const choices = w.choices.filter((p) => p.name !== w.host);
+          if (w.cursor === 0) {
+            await cards.nth(choices.findIndex((p) => p.name !== w.answer)).tap();
+            await snap('barter-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Complete a circle/);
+            assert.equal((await state()).linked, 1);
+            await tap('Meaning');
+            await tap('Follow the thread');
+            await snap('barter-change');
+            await tap('Meaning');
+          }
+          if (w.cursor === 17) {
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('barter-match-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(choices.findIndex((p) => p.name === w.answer)).tap();
+          assert.equal((await state()).linked, w.cursor + 1);
+        }
+        await tap('Back to Razan');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).linked, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the circles/);
+        await tap('Circle 2');
+        await tap('Meaning');
+        await snap('barter-four');
+        await tap('Back to Razan');
+        await tap('Meaning');
       },
     });
   if (inInn)

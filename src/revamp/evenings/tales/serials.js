@@ -18,11 +18,13 @@ import {
   PLEDGE,
   KILN,
   INN,
+  BARTER,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { barter } from './barter/index.js';
 import { inn } from './inn/index.js';
 import { kiln } from './kiln/index.js';
 import { pledge } from './pledge/index.js';
@@ -55,4 +57,5 @@ export const serials = Object.freeze({
   [PLEDGE]: pledge,
   [KILN]: kiln,
   [INN]: inn,
+  [BARTER]: barter,
 });

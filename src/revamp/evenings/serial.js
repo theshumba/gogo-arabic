@@ -20,6 +20,7 @@ import {
   PLEDGE,
   KILN,
   INN,
+  BARTER,
   guessNights,
 } from './serialLog.js';
 // A stable order across restores. Give both sides four or five right answers
@@ -129,6 +130,14 @@ export function seriesEvent(log, event, series, id = WELL) {
   if (id === DOORSTEP && file.step === 1 && guessNights.includes(episode.number)) {
     if (type !== 'guess' || !Number.isInteger(value) || value < 0 || value > 4) return log;
     return amend({ step: 2, guesses: (file.guesses ?? '') + value });
+  }
+  if (id === BARTER && file.step === 1) {
+    const { flipped, ...position } = file;
+    const side = flipped ? episode.back : episode.front;
+    if (type !== (flipped ? 'ask' : 'give') || !side.choices.some((line) => line.ar === value))
+      return log;
+    if (side.answer.ar !== value) return retry();
+    return flipped ? amend({ step: 2 }, position) : amend({ flipped: true });
   }
   if (id === INN && file.step === 1) {
     const { plate, ...position } = file;

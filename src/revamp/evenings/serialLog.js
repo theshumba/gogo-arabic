@@ -1,5 +1,11 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const BARTER = 'SER-MKT-6';
+export const CUSHION_BOOK = 'EVE-MKT-17';
+export const barterLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskRazan(opening, log) {
+  return Boolean(log.series?.[BARTER] || log.files?.[CUSHION_BOOK]);
+}
 export const INN = 'SER-MKT-5';
 export const YARD_BOOK = 'EVE-MKT-08';
 export const innLimit = (file) => Math.floor(file.marks.length / 4) * 4;
@@ -207,6 +213,7 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === BARTER && ['flipped', 'linked'].includes(k)) &&
         !(id === INN && ['plate', 'served'].includes(k)) &&
         !(id === KILN && ['turned', 'called'].includes(k)) &&
         !(id === PLEDGE && ['stamp', 'checked'].includes(k)) &&
@@ -238,6 +245,10 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === BARTER) {
+    if (Object.hasOwn(file, 'flipped') && (step !== 1 || file.flipped !== true)) return false;
+    if (Object.hasOwn(file, 'linked') && !indexed(file.linked, barterLimit(file))) return false;
+  }
   if (id === INN) {
     if (Object.hasOwn(file, 'plate') && (step !== 1 || ![1, 2, 4, 5].includes(file.plate)))
       return false;
@@ -367,6 +378,7 @@ export function validSeries(series) {
         PLEDGE,
         KILN,
         INN,
+        BARTER,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

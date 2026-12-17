@@ -79,6 +79,9 @@ import {
   canAskTahir,
   canAskSalma,
   canAskUsama,
+  canAskRazan,
+  BARTER,
+  CUSHION_BOOK,
   INN,
   YARD_BOOK,
   KILN,
@@ -265,6 +268,16 @@ const longTales = [
     ask: 'Usama',
     hint: 'Open The yard when it is empty or finish the Caravan arrival yard.',
     load: () => import('./Inn.jsx'),
+  },
+  {
+    id: BARTER,
+    title: 'The night market',
+    ready: canAskRazan,
+    invitation: CUSHION_BOOK,
+    returnTo: 'The cushion by the wall',
+    ask: 'Razan',
+    hint: 'Find the cushions in Razan’s story room off Evening Square.',
+    load: () => import('./Barter.jsx'),
   },
 ].map((t) => ({ ...t, world: t.id.split('-')[1], Screen: whenOpened(t.title, t.load) }));
 function Painting({ book, morning, artwork }) {
