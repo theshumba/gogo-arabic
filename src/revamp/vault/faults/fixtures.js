@@ -1,6 +1,7 @@
 // Brass, cherry wood and glass in the service gallery.
 // Every marker uses both a position and a number. Moving the handle
 // never moves its label, even when a second gauge changes on the same pull.
+import { shutter, skiff } from './lockside.js';
 const digits = [
   '75557',
   '26227',
@@ -415,6 +416,16 @@ function cart(g, x, fill) {
 export function make(g, x, key, n, max, t) {
   const f = n / max;
   switch (key) {
+    case 'canvas':
+      shutter(g, x, 1 - f, true);
+      break;
+    case 'shutter':
+    case 'shade':
+      shutter(g, x, f, key === 'shade');
+      break;
+    case 'skiff':
+      skiff(g, x, f, t);
+      break;
     case 'wheat':
     case 'dye':
     case 'hot':

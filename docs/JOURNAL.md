@@ -4472,4 +4472,8 @@ At Headworks choose Last fault. The mill’s first sack needs four scoops, but t
 
 The harbour now has a string of lamps for work within a milestone. The first shines for all sixteen meter faults. The bar still counts the 45 finished milestones once each. See docs/revamp/vault/last-fault.md for how the advice and scores work.
 
-Where the story stands, the first workshop is local. A small public correction for the menu is in preparation from 25b101e0.
+### 561. The last boat through
+
+Five mail boats must pass an inner gate at dawn. Borrow space from the outer gate to let them through. Upstairs, one handle works both the water gate and the market awning. Can you give the queue enough shade and still fill their jugs?
+
+Where the story stands, 32 different faults are playable here. A shutter can block a wave, close a room or unfurl the cloth that covers a queue. Two lamps are lit.

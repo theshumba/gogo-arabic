@@ -23,3 +23,4 @@ Run `scripts/revamp/vault/faults/play.mjs` locally with Node for the silent Fire
 ## Instruments
 
 The meter drum serves the mill, the dyer and fourteen other businesses. At the date press the spindle warms in alternating steps. At the orchard the outlet leaks until it is sealed. At the ferry steps a late wave can undo an earlier pumping stroke.
+The shutter rack has sixteen jobs. In the paper kitchen, the smaller of two vents limits the escape of steam. At the mail channel aim to let five boats pass and close the gates. A short turn from one shore of the ferry opens a notch on the other.

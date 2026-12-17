@@ -19,6 +19,24 @@ const sets = [
     'water pump rack',
     'dial glass cart',
   ],
+  [
+    'shutter cart shutter',
+    'canvas dye cart',
+    'hot shutter shutter',
+    'wheel shutter rack',
+    'shutter shutter skiff',
+    'canvas shutter rack',
+    'skiff water shutter',
+    'shutter rack dial',
+    'shutter wheel rack',
+    'water water dye',
+    'flame shutter rack',
+    'shutter shade rack',
+    'rack rack cart',
+    'shade shutter shutter',
+    'shutter shutter water',
+    'shutter skiff shutter',
+  ],
 ];
 export function fittings(id) {
   const key = sets[id % 10]?.[Math.floor(id / 10)];

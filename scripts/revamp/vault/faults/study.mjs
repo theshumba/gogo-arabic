@@ -5,7 +5,15 @@ import { commissions } from '../../../../src/revamp/vault/commissions.js';
 import { paint, view } from '../../../../src/revamp/vault/faults/stage.js';
 const [w, h] = view;
 const selected = process.argv.slice(2).map(Number);
-for (const f of faults) {
+let subjects = faults;
+const preview = process.env.GOGO_MACHINE_PREVIEW;
+if (preview) {
+  if (!/^[a-z]+$/.test(preview)) throw Error('Invalid instrument');
+  subjects = (await import('../../../../src/revamp/vault/faults/diagrams/' + preview + '.js'))[
+    preview
+  ];
+}
+for (const f of subjects) {
   if (selected.length && !selected.includes(f.id)) continue;
   const { name } = commissions[f.id];
   const route = diagram(f).par;

@@ -6,6 +6,7 @@ import { seals } from '../inspections.js';
 import { faults, cabinets, adjust, gauge, readCabinet, fresh } from './cabinet.js';
 import { diagram, unwind, move, rescue } from './instrument.js';
 import { fittings } from './plans.js';
+import { engraving } from './arcade.js';
 import { make } from './fixtures.js';
 
 const start = () => ({ ...office(), headworks: ledger() });
@@ -39,7 +40,7 @@ it('every fault has its own reachable mechanism, repair and consequence', () => 
     expect(new Set(faults.map((p) => p[key])).size, key).toBe(faults.length);
   }
   expect(faults.length).toBe(cabinets.length * 16);
-  const g = new Proxy({}, { get: () => () => {} });
+  const g = engraving({ fillRect() {} }, 0);
   for (const [k, rows] of cabinets.entries()) {
     expect(rows.length).toBe(16);
     for (const [i, p] of rows.entries()) {
