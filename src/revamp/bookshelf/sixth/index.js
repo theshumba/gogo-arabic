@@ -60,6 +60,18 @@ export const editions = [
     true,
     () => import('./overTheRoad.js'),
   ],
+  [
+    'SHE-6-11|Coast|The harbour book|دَفْتَرُ الْمِينَاءِ|Ribhi|Wave|One ferry enters harbour and dozens of things leave it. Read across each opening. The port clerk has forty years of his father’s life to account for in thirty days.',
+    4858,
+    true,
+    () => import('./theLongStep.js'),
+  ],
+  [
+    'SHE-6-12|Coast|The lamp on the rock|مِصْبَاحُ الصَّخْرَةِ|Thurayya|Sky|Two keepers spend a hundred nights at the lamp. A schoolgirl has come to ask them a question. They’ve brought a hundred pictures of the same view, each one quite different.',
+    4842,
+    true,
+    () => import('./aHundredMornings.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -82,4 +94,8 @@ export const opening = {
     'Note each time you change the way you carry your load. How many different things did you promise would arrive?',
   'SHE-6-10':
     'Keep two lists, the people who have slept here and the members of the family. When does a visitor begin to appear on both lists?',
+  'SHE-6-11':
+    'Try reading just the two outside entries of an opening. What does the clerk have to leave out to make them balance?',
+  'SHE-6-12':
+    'Keep the two women’s accounts side by side. Which things on this rock belong to both of them, and which can they carry home alone?',
 };

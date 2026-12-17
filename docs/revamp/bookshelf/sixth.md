@@ -63,3 +63,15 @@ Mountain · 4,864 Arabic story words in 172 captioned passages · 20 sittings of
 Follow the room above the old road from its first visitor to a night when its own family needs a bed. Count Farha’s seven nights, read a schoolgirl’s first washing line, keep a watch over the potters and see why two girls can differ over a night neither will forget.
 
 Mountain · 4,840 Arabic story words in 154 captioned passages · 20 sittings of 240 to 253 words · 43 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The harbour book · SHE-6-11
+
+Ribhi’s account of the retirement of the Great Step opens each time on the left with an arrival and closes on the right with a departure. Track thirty passengers, an unexpected number of rings and a boy’s debt to a schoolmaster. The space between the columns leaves room for what happened to Ribhi’s father.
+
+Coast · 4,858 Arabic story words in 162 captioned passages · 20 sittings of 240 to 266 words · 39 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The lamp on the rock · SHE-6-12
+
+Suad has a two-page school newspaper assignment and a question of her own. The answers take an entire winter to tell. Compare two keepers’ accounts of a lamp, a single lemon and a picture you can read only by holding two objects together. Let the women choose which parts they want to share.
+
+Coast · 4,842 Arabic story words in 152 captioned passages · 20 sittings of 240 to 256 words · 37 glossary entries · 20 restorations · 20 evidence questions · two recommendations.

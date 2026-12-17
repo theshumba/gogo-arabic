@@ -5008,4 +5008,8 @@ The day the rule was right gives Azza five sittings, with 3,517 draft Arabic sto
 
 The inquiry desk uses 74 short words to recognise an unfinished quotation. The Arabic scan also found the two copies of the article used to spot a noun. The list now carries its own vowels and the comparison drops them at the same point as it does for a sentence. The 74 spellings match the original list in order. A beginning-of-word rule recognises the article in both places.
 
-Where the story stands, the local shelf has 106 books and 19 reading circles across 803 sittings with 384,100 draft Arabic story words. 20 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 666. The harbour ledger and the lamp
+
+The harbour book opens at arrivals and closes at departures. Between those two lists there is room for Ribhi’s father. In The lamp on the rock the two keepers of a light get to decide which parts of a winter’s story to make public. These shorter Coast books add 9,700 draft Arabic story words over 40 sittings with 76 glossary entries.
+
+Where the story stands, the local shelf has 108 books and 19 reading circles across 843 sittings with 393,800 draft Arabic story words. 22 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
