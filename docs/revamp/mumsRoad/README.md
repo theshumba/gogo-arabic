@@ -107,13 +107,32 @@ The shore uses the two marks and the passage through the rock in 08-Coast. Choos
 
 Before the fourth evening, ask about the sea in your own words in Arabic or English, or compose a question from Arabic phrases. The word check recognises a topic. You decide for yourself whether your invitation leaves her room to say no. Read it back with the offer to wait, change it, ask or leave the letter for another time. Only asking opens the evening. This creates an ordinary entry with zero answers, so on a return visit Mum is ready to tell it. No text of the question is kept. Her last reply is followed by an action in the kitchen. Her answer belongs beside Fadil’s line if the player later chooses to take it there.
 
+## Palace
+
+| Source | Moment | Second activity | Reading | Copy |
+| --- | --- | --- | ---: | ---: |
+| MUM-PAL-1 | What I thought it looked like | Put two views of the Palace on opposite sides of an envelope. Leave a space, add a detail or keep both | 649 | 49 |
+| MUM-PAL-2 | The first letter from there | Lift each fold and decide which words Adil heard in the doorway | 645 | 49 |
+| MUM-PAL-3 | An oven nobody has lit | Move two books to measure a space for loaves | 650 | 49 |
+| MUM-PAL-4 | Why I did not go | Sort four memories by year and witness and keep all four reasons | 652 | 50 |
+| MUM-PAL-5 | The day you asked me what it said | Set a table under the table and find the guest a dry seat | 650 | 48 |
+| MUM-PAL-6 | The night with the lamp | Rebuild the sounds of Mum’s last night of sewing with written words | 650 | 47 |
+
+The view through the envelope draws on 09-Palace, the WIT rows in 11-List-1-story and the gate in `public/revamp/places/palace-gate/place.json`. Mum’s picture of the Palace is her own. She never went.
+
+## Mum’s eighth page
+
+After the last of the 48 evenings, select **Make Mum’s eighth page** there or on the shelf. Each of eight painted windows lets you choose one of six lines from that place. Each line comes straight from the telling and points back to the story and moment it came from. **Read the moment again** opens the paragraph with word help and the exchange you chose. Choose **Back to this line** to return without disturbing your places. You can practise writing any of those lines in your own hand. Read the selection as a whole, choose a hand and add Mum’s ear of wheat. Until you do, your old choices stay in place. On later visits, **Return to the saved page** undoes unsealed changes.
+
+The two hands have different captions and colours. The lettering on the download is typeset. Keep the illustrated Arabic page as a PNG, or choose a plain text copy for both languages and the story references. The text of the book comes from the kitchen. No personal writing enters this page.
+
 The writing brief comes from the local RETURN files, particularly 01-Continuity, 02-Oasis, 10-After-the-manuscript, 11-List-1-story and the MUM section in 11-Time-evidence. This is original prose. The well girl is understood here to be Sakina. The two girls first speak at the Library. Mum draws her flour sack and retraces the embroidered wheat, which outlasts the faint outline. The gate account stands alongside a future recollection from Jaddah. The camel’s kneeling, Sakina’s report and Rashid’s denial remain separate.
 
 The counts above are Arabic words. The read count uses only the uninterrupted common narrative. It excludes questions, replies, alternate routes, duplicate sentences, exercises, English and interface text. The six notebook lines give the copy count. The activities are optional. There is no timing, proficiency or completion credit for rereading. No voice recordings were created.
 
 ## Storage and checks
 
-`gogo-revamp:mums-road-v1` stores an active story ID and one record per visited story. Each has a moment number, up to twelve answer indexes and a six-bit field for completed lines. The archive checker imports no text or artwork. An unrecognised save remains untouched. Private paragraphs, keyboard attempts and drawings live in the open room only. The optional local text file contains passages reached, the chosen dialogue, completed lines and any personal paragraph. Sketches download separately as PNG files.
+`gogo-revamp:mums-road-v1` stores an active story ID and one record per visited story. Each has a moment number, up to twelve answer indexes and a six-bit field for completed lines. When all evenings are finished, a bound page can add the hand number (0 or 1) and the eight selected story numbers (0 to 5). Earlier saves with a hand but no selections open with a starting set of lines. The archive checker imports no text or artwork. An unrecognised save remains untouched. Private paragraphs, keyboard attempts and drawings live in the open room only. The optional local text file contains passages reached, the chosen dialogue, completed lines and any personal paragraph. Sketches download separately as PNG files.
 
 From the project root, run these checks sequentially. The audit reads a local copy of the source list. It checks each story against the source ID, region, Writing room recollection and Arabic text rules. A human language review is still needed.
 
@@ -122,4 +141,4 @@ nice -n 15 node scripts/revamp/mumsRoad/audit.mjs ~/Downloads/RETURN/11-List-1-s
 nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/mumsRoad src/revamp/writers --maxWorkers=1
 ```
 
-The local browser proof in `scripts/revamp/mumsRoad/play.mjs` uses the project's silent Firefox wrapper and a disposable local profile on port 3153. It supplies the completed home commission and story gates as fixtures. All the kitchen answers, notebook and drawing actions use the interface.
+The local browser proof in `scripts/revamp/mumsRoad/play.mjs` uses the project's silent Firefox wrapper and a disposable local profile on port 3153. It supplies the completed home commission and story gates as fixtures. Set `GOGO_MUM_IDS=all` to read all 48 evenings, answer through the interface and make the page. A comma-separated list of story IDs runs those after the first Oasis evening. A short run including MUM-PAL-6 supplies completed records for omitted evenings before opening the page.

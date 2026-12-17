@@ -1,5 +1,42 @@
 // One line per region story. Moment numbers match the numbers at Mum's table.
 export const trail = {
+  'MUM-PAL-1': [
+    [6, 'أَمَلُ', 'Amalu', 'Amal', 'Looking out from behind the glass.'],
+    [5, 'الْمَكْتَبَةِ', 'al-maktabati', 'the Library', 'Where Huda knows that sound.'],
+    [1, 'السُّرُورِ', 'as-surūri', 'delight', 'What Mum can read in your eyes.'],
+  ],
+  'MUM-PAL-2': [
+    [1, 'عَادِلٌ', 'ʿĀdilun', 'Adil', 'The man bringing news.'],
+    [7, 'الْقَصْرِ', 'al-qaṣri', 'the Palace', 'Where there’s a man just like him.'],
+    [4, 'وَعَجِبْتُ', 'wa-ʿajibtu', 'and I wondered', 'How did all that paper fit?'],
+  ],
+  'MUM-PAL-3': [
+    [6, 'أَمَلُ', 'Amalu', 'Amal', 'She asks you about the two.'],
+    [3, 'الْحَدِيقَةِ', 'al-ḥadīqati', 'the garden', 'Where water trickles through a gap.'],
+    [
+      10,
+      'وَتَعَجَّبْتِ',
+      'wa-taʿajjabti',
+      'and you were surprised',
+      'She rubs the end of your sleeve.',
+    ],
+  ],
+  'MUM-PAL-4': [
+    [8, 'سَكِينَةُ', 'Sakīnatu', 'Sakina', 'An invitation every year.'],
+    [6, 'السُّوقِ', 'as-sūqi', 'the market', 'Where forty loaves are waiting.'],
+    [7, 'حَائِرَةً', 'ḥāʾiratan', 'uncertain', 'Which letter will she put there?'],
+  ],
+  'MUM-PAL-5': [
+    [11, 'أَمَلُ', 'Amalu', 'Amal', 'A question in the letter.'],
+    [5, 'الْبَابِ', 'al-bābi', 'the door', 'Two stones for a pot to dry on.'],
+    [12, 'أَسْتَحْيِي', 'astaḥyī', 'I feel ashamed', 'She hasn’t told you her name yet.'],
+  ],
+  'MUM-PAL-6': [
+    [4, 'أَمَلُ', 'Amalu', 'Amal', 'She’s talking to you about the slip of paper.'],
+    [11, 'الْبَابِ', 'al-bābi', 'the door', 'Where the neighbour comes calling.'],
+    [12, 'رَجَوْتُ', 'rajawtu', 'I hoped', 'What did the night with the lamp mean?'],
+  ],
+
   'MUM-CST-1': [
     [6, 'فَاضِلٌ', 'Fāḍilun', 'Fadil', 'The man who writes down who comes and goes.'],
     [1, 'الْبَحْرَ', 'al-baḥra', 'the sea', 'What Mum had never seen.'],

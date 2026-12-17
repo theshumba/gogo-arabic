@@ -1,5 +1,6 @@
 import { useState, useRef, useLayoutEffect } from 'react';
 import { Marks } from './Sea.jsx';
+import { MyEnvelope } from './Palace.jsx';
 import { TwoWords } from './Plank.jsx';
 import { Studio } from './Loom.jsx';
 import { roundCount, Workshop } from './Exercises.jsx';
@@ -135,6 +136,7 @@ export function TableGame({ story, help, explain, home, Form, draw }) {
         <div className="mr-inset">
           <Pair row={game.ending} help={help} />
           {game.kind === 'shore' && <Marks {...{ game, help }} />}
+          {game.kind === 'twoSides' && <MyEnvelope {...{ game, marks, help }} />}
           {game.kind === 'trace' && <TwoWords {...{ game, help }} />}
           {game.kind === 'loom' && <Studio {...{ game, help }} />}
           {game.draw && (
@@ -170,6 +172,9 @@ export function TableGame({ story, help, explain, home, Form, draw }) {
             'rocks',
             'loom',
             'trace',
+            'twoSides',
+            'folds',
+            'books',
             'shore',
             'opposite',
             'shelter',

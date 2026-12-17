@@ -2,7 +2,24 @@
 export function rehearsal(game) {
   const list = [];
   const send = () => list.push(['send', 0]);
-  if (game.kind === 'shore') {
+  if (game.kind === 'twoSides') {
+    for (let i = 0; i < game.rounds.length; i++) {
+      list.push(['side', i % 3]);
+      send();
+    }
+  } else if (game.kind === 'folds') {
+    for (const [, i] of game.rounds) {
+      list.push(['fold', i]);
+      send();
+      list.push(['pass', 0]);
+    }
+  } else if (game.kind === 'books') {
+    for (const [, n, w] of game.rounds) {
+      for (let i = 0; i < w / 2 - n; i++) list.push(['finger', 0], ['finger', 1]);
+      send();
+      list.push(['pass', 0]);
+    }
+  } else if (game.kind === 'shore') {
     for (const [, goal] of game.rounds) {
       list.push(['listen', goal]);
       send();

@@ -3,7 +3,7 @@
 // are fixtures. Mum's kitchen starts with no record.
 import { rehearsal } from './rounds.mjs';
 import assert from 'node:assert/strict';
-import { mkdirSync, readFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { passTrials } from '../trial-fixture.mjs';
 import { WORLDS, OASIS_AND_LIBRARY } from '../worlds.mjs';
@@ -13,6 +13,7 @@ import { key as writer, isWriters } from '../../../src/revamp/writers/archive.js
 import { sitting, copyText } from '../../../src/revamp/mumsRoad/road.js';
 import { stories, catalogue } from '../../../src/revamp/mumsRoad/stories.js';
 import { script, plainWords } from '../../../src/revamp/mumsRoad/script.js';
+import { leafText, quoted } from '../../../src/revamp/mumsRoad/page.js';
 import { games } from '../../../src/revamp/mumsRoad/games.js';
 const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153';
 assert(['localhost', '127.0.0.1'].includes(new URL(base).hostname));
@@ -394,7 +395,10 @@ try {
   assert.equal((await record()).written, 63);
   await tap('Back to my notebook');
   const rest =
-    process.env.GOGO_MUM_IDS?.split(',').map((id) => catalogue.get(id)) ?? stories.slice(1, 6);
+    process.env.GOGO_MUM_IDS === 'all'
+      ? stories.slice(1)
+      : (process.env.GOGO_MUM_IDS?.split(',').map((id) => catalogue.get(id)) ??
+        stories.slice(1, 6));
   for (const w of rest) {
     assert(w);
     await choose('spot', 0);
@@ -436,6 +440,60 @@ try {
     assert.equal((await record()).at, 12);
     await play(w);
     console.log(w.id, 'complete');
+  }
+  if (rest.some((w) => w.id === 'MUM-PAL-6')) {
+    const s = await get(key);
+    if (process.env.GOGO_MUM_IDS === 'all') assert.equal(Object.keys(s.records).length, 48);
+    if (Object.keys(s.records).length < 48) {
+      // A focused Palace run can borrow the earlier answers to try the final
+      // page. A complete run never enters this path.
+      console.log('Using completed-answer fixture for omitted evenings.');
+      for (const { id } of stories)
+        s.records[id] ??= { at: 12, written: 0, answers: Array(12).fill(2) };
+      assert(isMumsRoad(s));
+      await tap('Close');
+      await p.locator('.mr-panel').waitFor({ state: 'detached' });
+      await p.evaluate(([k, v]) => localStorage.setItem(k, JSON.stringify(v)), [key, s]);
+      await enter(false);
+    }
+    await choose('spot', 2);
+    await choose('eighth');
+    await p.setViewportSize(small);
+    await shot('folio-phone');
+    await millTap(60, 145);
+    await d('arch', 7).waitFor();
+    await choose('line-prev');
+    await choose('read-back');
+    await p.getByText('Your words that evening', { exact: true }).waitFor();
+    await tap('Back to this line');
+    await choose('copy-line');
+    await tap('Type instead');
+    await p.getByLabel('Line for Mum').fill(plain(quoted(7, 4).pair[0]));
+    await p.getByLabel('Line for Mum').press('Enter');
+    await button('Copied · try again').waitFor();
+    await p.setViewportSize(desktop);
+    await choose('hand', 1);
+    await shot('folio-edit');
+    await choose('preview');
+    assert.equal((await get(key)).hand, undefined);
+    await choose('seal');
+    await button('Download the page (.txt)').waitFor();
+    await shot('folio-mum');
+    const first = await get(key);
+    assert(isMumsRoad(first));
+    assert.equal(first.hand, 1);
+    assert.equal(first.leaves[7], 4);
+    const image = await file('Download the page (.png)');
+    assert.equal(image.readUInt32BE(16), 1240);
+    assert.equal(image.readUInt32BE(20), 1850);
+    writeFileSync(join(out, 'eighth.png'), image);
+    const raw = await file('Download the page (.txt)');
+    assert.equal(raw.toString('utf8'), leafText(first));
+    await choose('quote', 0);
+    await choose('hand', 0);
+    await choose('seal');
+    assert.equal((await get(key)).hand, 0);
+    await tap('Back to Mum');
   }
   await choose('spot', 2);
   await tap('Oasis');

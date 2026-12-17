@@ -6,7 +6,9 @@ import { farmlandGames } from './games/farmland.js';
 import { campGames } from './games/camp.js';
 import { mountainGames } from './games/mountain.js';
 import { coastGames } from './games/coast.js';
+import { palaceGames } from './games/palace.js';
 export const games = {
+  ...palaceGames,
   ...coastGames,
   ...mountainGames,
   ...campGames,

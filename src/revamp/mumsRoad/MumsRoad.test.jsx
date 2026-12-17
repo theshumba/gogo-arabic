@@ -6,6 +6,7 @@ import { key, ids } from './archive.js';
 import { read, sitting } from './road.js';
 import { stories } from './stories.js';
 import { script, plainWords } from './script.js';
+import { quoted } from './page.js';
 import { games } from './games.js';
 import MumsRoad from './MumsRoad.jsx';
 
@@ -257,4 +258,54 @@ it('keeps a newer or malformed save intact and shows a warning', () => {
   at('say', 0);
   at('turn', 0);
   expect(localStorage.getItem(key)).toBe('{"v":2}');
+});
+it('offers the eighth page from the shelf and the final evening, binding the selected quotes and changing hands on return', () => {
+  const s = {
+    v: 1,
+    active: ids[47],
+    records: Object.fromEntries(
+      ids.map((id) => [id, { at: 12, written: 0, answers: Array(12).fill(2) }])
+    ),
+  };
+  localStorage.setItem(key, JSON.stringify(s));
+  vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockImplementation(() => null);
+  open();
+  tap('Make Mum’s eighth page');
+  tap('Read the moment again');
+  expect(screen.getByText('You let Mum speak.')).toBeTruthy();
+  tap('Word help');
+  tap('Back to this line');
+  tap('Copy this line in my hand');
+  tap('Type instead');
+  press(screen.getByLabelText('Line for Mum'), plain(quoted(0, 1).pair[0]));
+  tap('Place these words');
+  expect(screen.getByText('Copied · try again')).toBeTruthy();
+  at('hand', 1);
+  tap('Next line');
+  tap('Previous place');
+  tap('Palace');
+  at('world', 3);
+  tap('Previous line');
+  tap('Read all eight lines');
+  expect(read().state).toEqual(s);
+  tap('Add Mum’s wheat and keep this page');
+  const first = read().state;
+  expect(first.hand).toBe(1);
+  expect(first.leaves[0]).toBe(2);
+  expect(first.leaves[3]).toBe(5);
+  expect(screen.getByText('Download the page (.txt)')).toBeTruthy();
+  cleanup();
+  open();
+  at('spot', 2);
+  tap('Mum’s eighth page');
+  at('quote', 5);
+  tap('Next line');
+  tap('Return to the saved page');
+  expect(read().state).toEqual(first);
+  at('quote', 5);
+  at('hand', 0);
+  tap('Add Mum’s wheat and keep this page');
+  expect(read().state).toEqual({ ...first, hand: 0 });
+  tap('Back to Mum');
+  expect(screen.getByText('The evening is on your shelf.')).toBeTruthy();
 });

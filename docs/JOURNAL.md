@@ -4292,4 +4292,10 @@ Warda’s yellow pages can be marked for closer inspection. Their references mak
 
 Tasnim’s dictionary had two copies of the same alphabet. The long one looked like a single unmarked word to the Arabic checker. Take the initial from each of the 28 letter names, file both hamzas with alif and keep the two-letter ordering on the shelf.
 
-Where the story stands, all 24 entries keep their places. The public game is still daf5cec4. The new kitchen and museum are ready here.
+### 526. Mum has her eighth page
+
+In the Palace, find space for the loaves. Decide which words Adil could have heard from the door. Rebuild the last night of sewing with written sounds. Each of the eight little pictures in Mum’s book has six lines to choose from. Follow a line straight to the conversation it came from.
+
+All 48 evenings have been through Firefox. The eight windows opened and one led back to the exact moment. The last step expected “Show all now” during a visit where everything was already visible. The script accounts for that now. The file download still needs a fresh run.
+
+Where the story stands, Mum’s local road has 31,563 Arabic words on the shared route and 2,420 notebook words. The release being prepared from 5bf46863 reaches the Coast. The six Palace stories and the new page will follow.

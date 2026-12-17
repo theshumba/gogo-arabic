@@ -1,5 +1,6 @@
 // The route floor uses only Mum's shared narrative on one uninterrupted pass.
 // Ignore replies, choices, activities, translated text and writing exercises.
+import { cover, picks } from '../../../src/revamp/mumsRoad/page.js';
 import { invitation } from '../../../src/revamp/mumsRoad/invitation.js';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -39,6 +40,14 @@ function add(id, ar, en) {
   assert(count(ar) > 0 && en?.trim() && !/\p{Script=Arabic}/u.test(en), id);
   texts.push({ id, text: ar });
 }
+assert.equal(picks.length, 48);
+for (const row of [cover.title, cover.opening, cover.mark, cover.finish, ...cover.captions])
+  add('MUM-PAL-page', ...row);
+for (const q of picks) {
+  const story = stories.find((w) => w.id === q.id);
+  assert(story.body[q.at][1].includes(q.pair[0]));
+  add(q.id, ...q.pair);
+}
 for (const s of stories) {
   const { id } = s;
   assert.equal(source.get(id), destinations[where(id)], id);
@@ -63,7 +72,24 @@ for (const s of stories) {
   const game = games[id];
   if (game) {
     add(id, ...game.ending);
-    if (game.kind === 'shore') {
+    if (game.kind === 'twoSides') {
+      for (const row of [...game.sides, ...game.rounds.flat()]) add(id, ...row);
+      assert(game.sides.length === 3 && game.rounds.every((r) => r.length === 5), id);
+    } else if (game.kind === 'folds') {
+      for (const row of game.sides) add(id, ...row);
+      for (const [cue, i, hint, reply] of game.rounds) {
+        add(id, ...cue);
+        add(id, ...reply);
+        assert(game.sides[i] && hint, id);
+      }
+    } else if (game.kind === 'books') {
+      for (const row of game.scale) add(id, ...row);
+      for (const [cue, n, count, reply] of game.rounds) {
+        add(id, ...cue);
+        add(id, ...reply);
+        assert(Number.isInteger(count / 2 - n) && count / 2 > n && count / 2 - n <= 6, id);
+      }
+    } else if (game.kind === 'shore') {
       for (const row of [...game.places, ...game.listen, ...game.marks, ...game.voices])
         add(id, ...row);
       for (const [cue, goal, hint] of game.rounds) {

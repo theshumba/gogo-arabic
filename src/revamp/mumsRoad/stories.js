@@ -40,6 +40,12 @@ import cst3 from './stories/cst-3.js';
 import cst4 from './stories/cst-4.js';
 import cst5 from './stories/cst-5.js';
 import cst6 from './stories/cst-6.js';
+import pal1 from './stories/pal-1.js';
+import pal2 from './stories/pal-2.js';
+import pal3 from './stories/pal-3.js';
+import pal4 from './stories/pal-4.js';
+import pal5 from './stories/pal-5.js';
+import pal6 from './stories/pal-6.js';
 export const stories = [
   oas1,
   oas2,
@@ -83,5 +89,11 @@ export const stories = [
   cst4,
   cst5,
   cst6,
+  pal1,
+  pal2,
+  pal3,
+  pal4,
+  pal5,
+  pal6,
 ];
 export const catalogue = new Map(stories.map((w) => [w.id, w]));

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Nights, Timing, Soup, Signs } from './Mountain.jsx';
 import { Sounds, Opposite } from './Sea.jsx';
+import { TwoSides, Folds, Books } from './Palace.jsx';
 import { Trace } from './Plank.jsx';
 import { Weave } from './Loom.jsx';
 import { Bearing, Dates, Rocks } from './Camp.jsx';
@@ -226,6 +227,9 @@ export function Workshop(props) {
     rocks: Rocks,
     loom: Weave,
     trace: Trace,
+    twoSides: TwoSides,
+    folds: Folds,
+    books: Books,
     shore: Sounds,
     opposite: Opposite,
     shelter: Nights,

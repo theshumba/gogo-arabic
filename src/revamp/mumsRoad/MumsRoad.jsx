@@ -2,6 +2,8 @@ import { useEffect, useMemo, useRef, useState, useLayoutEffect } from 'react';
 import { useNavKeys } from '../shell/keys.js';
 import { useMenuPad } from '../vault/deckInput.js';
 import { stories, catalogue } from './stories.js';
+import { whole } from './archive.js';
+import { Eighth, PageButton } from './Eighth.jsx';
 import { Invite } from './Invite.jsx';
 import { letter } from './invitation.js';
 import { Table } from './Table.jsx';
@@ -35,7 +37,7 @@ function download(title, text, sketch) {
   link.click();
   if (!sketch) setTimeout(() => URL.revokeObjectURL(href), 5000);
 }
-function Shelf({ s, back, open, only }) {
+function Shelf({ s, back, open, only, bind }) {
   const [region, go] = useState(where(s.active));
   const [search, query] = useState('');
   const rows = stories.filter((story) => !only || s.records[story.id]);
@@ -51,6 +53,10 @@ function Shelf({ s, back, open, only }) {
       <Action primary first onClick={back}>
         Back to Mum
       </Action>
+      {only && <PageButton {...{ s, bind }} />}
+      {only && finished(s) < whole && (
+        <small>Keep all {whole} evenings to make Mum’s eighth page.</small>
+      )}
       <strong>{only ? 'My shelf · ' + finished(s) + ' complete' : 'Choose a memory'}</strong>
       {!rows.length ? (
         <p>Once you answer Mum or read on, this is where your place is kept.</p>
@@ -207,6 +213,7 @@ function Kitchen({ entry, onClose, onSection, opening }) {
     window.addEventListener('beforeunload', hold);
     return () => window.removeEventListener('beforeunload', hold);
   }, [privatePages.length]);
+  const bind = finished(s) === whole ? () => visit(6) : null;
   const props = {
     r,
     story,
@@ -296,7 +303,13 @@ function Kitchen({ entry, onClose, onSection, opening }) {
             ) : (
               <div className="mr-stack">
                 {place === 0 || place === 2 ? (
-                  <Shelf key={place} s={s} open={open} only={place === 2} back={home} />
+                  <Shelf bind={bind} key={place} s={s} open={open} only={place === 2} back={home} />
+                ) : place === 6 && bind ? (
+                  <Eighth
+                    Form={FormQuestion}
+                    {...{ s, help, explain, dispatch, home }}
+                    shelf={() => visit(2)}
+                  />
                 ) : (
                   <>
                     <h3>{story.title}</h3>
@@ -309,6 +322,8 @@ function Kitchen({ entry, onClose, onSection, opening }) {
                     ) : place === 1 ? (
                       r.at === 12 ? (
                         <After
+                          s={s}
+                          bind={bind}
                           {...props}
                           shelf={() => visit(2)}
                           play={() => visit(4)}

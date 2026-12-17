@@ -2,6 +2,7 @@ import { games } from './games.js';
 import { useState, useLayoutEffect, useRef } from 'react';
 import { Arabic, Action, Pair, Passage } from './Line.jsx';
 import { script, reply, comparison, route, tiles, plainWords } from './script.js';
+import { PageButton } from './Eighth.jsx';
 import { indexWords, heard, written, speaker } from './road.js';
 
 export function FormQuestion({ option, choose, cancel, line = false }) {
@@ -210,12 +211,25 @@ export function Conversation({
   );
 }
 
-export function After({ r, story, dispatch, desk, play, another, shelf, stage }) {
+export function After({ s, bind, r, story, dispatch, desk, play, another, shelf, stage }) {
   const complete = indexWords(r).filter((n) => written(r, n));
   return (
     <>
       <strong>The evening is on your shelf.</strong>
-      <Action primary first data-play-again onClick={play}>
+      <PageButton {...{ s, bind }} />
+      {story.id === 'MUM-CST-4' && (
+        <p>
+          When you’re ready, Fadil keeps the register in the record room at the Coast. Lubaba is at
+          Hani’s house.
+        </p>
+      )}
+      {story.id === 'MUM-PAL-6' && !bind && (
+        <small>
+          When all the evenings are together on your shelf, choose eight lines in Mum’s words for
+          the place Sakina kept.
+        </small>
+      )}
+      <Action primary first={!bind} data-play-again onClick={play}>
         {story.aim[0]}
       </Action>
       <p>{story.aim[1]}</p>

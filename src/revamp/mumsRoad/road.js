@@ -1,5 +1,5 @@
 import { letter } from './invitation.js';
-import { ids, isMumsRoad, key, places, whole } from './archive.js';
+import { ids, isMumsRoad, key, places, whole, validLeaves } from './archive.js';
 export const destinations = [
   'Oasis',
   'Library',
@@ -65,6 +65,15 @@ export function change(s, op, value) {
     return keep({ at: value });
   if (op === 'write' && indexWords(r).includes(value) && !written(r, value))
     return keep({ written: r.written | (1 << value) });
+  if (
+    op === 'bind' &&
+    finished(s) === whole &&
+    [0, 1].includes(value?.hand) &&
+    validLeaves(value.leaves)
+  ) {
+    if (s.hand === value.hand && value.leaves.every((n, i) => n === s.leaves?.[i])) return s;
+    return { ...s, hand: value.hand, leaves: value.leaves.slice() };
+  }
   if (op === 'sign' && finished(s) === whole && [0, 1].includes(value))
     return { ...s, hand: value };
   return s;
