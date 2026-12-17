@@ -35,6 +35,8 @@ import {
   MIST,
   WINTERS,
   GUIDE,
+  APPRENTICE,
+  PROMISE,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -108,6 +110,8 @@ const titles = {
   [MIST]: 'The village above the cloud',
   [WINTERS]: 'Three winters',
   [GUIDE]: 'The last guide',
+  [APPRENTICE]: 'The apprentice who listened',
+  [PROMISE]: 'The bridge that was promised',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',

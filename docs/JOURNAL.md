@@ -4730,4 +4730,10 @@ Under the next update window, a second boat shows the journey from the workshop 
 
 A disposable Desktop copy loaded, packed, sailed and landed with a late addition waiting for the next crossing. Comparing the stage name alone had caught the previous list before the new list arrived. The exercise now also waits for a fresh headline. Both versions passed on the narrow phone and the laptop. The panels share a keyboard exit and honour reduced motion.
 
-Where the story stands, 52 of 64 milestones and 1,707 of 1,850 adaptations are here. The public build remains 766ce7fc until the next crossing. The date is still a window for the next update. The final language, voice and learner time decisions have no date.
+### 609. Anwar listens and Imad remembers
+
+An apprentice listens for what each visitor wants or declines. On the bridge, keep track of who made each promise. Twenty-three pairs of neighbours lead back to the very first promise.
+
+Both stories ran on a phone and a laptop in silent Firefox through 48 evenings, 432 replies and eight summaries. The two extra activities have a separate place in the same evening book. The mountain now has five serials. The evening suite passed all 205 checks.
+
+Where the story stands, the local shelf has 216 evenings and 35 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

@@ -39,6 +39,10 @@ import {
   MIST,
   WINTERS,
   GUIDE,
+  APPRENTICE,
+  PROMISE,
+  GOAT_BOOK,
+  ROPE_BOOK,
   PATH_BOOK,
   LAMP_BOOK,
   BOOTS_BOOK,
@@ -71,6 +75,8 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { promise } from './tales/promise/index.js';
+import { apprentice } from './tales/apprentice/index.js';
 import { guide } from './tales/guide/index.js';
 import { winters } from './tales/winters/index.js';
 import { mist } from './tales/mist/index.js';
@@ -120,6 +126,14 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/promise.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The model in the workshop' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/apprentice.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The tree beside the bench' }] }),
   scene: () => null,
 }));
 vi.mock('./art/guide.js', () => ({
@@ -796,6 +810,70 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The bridge that was promised', () => {
+  it('returns to the invitation between the two pages, with the wrong name corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: GOAT_BOOK, placeId: 'mountain-arrival', onSection: section });
+    click('Next line');
+    click('Ask Imad · The bridge that was promised');
+    expect(section).toHaveBeenLastCalledWith(PROMISE);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = promise[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[PROMISE].corrections).toBe(1);
+    click('Your nights');
+    click('The visitor who was afraid of goats');
+    expect(section).toHaveBeenLastCalledWith(GOAT_BOOK);
+    expect(loadLog().files[GOAT_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: PROMISE });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[PROMISE].step).toBe(2);
+    click('Where were we?');
+    for (const q of promise[0].questions) click(q.answer);
+    click(promise[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[PROMISE]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The apprentice who listened', () => {
+  it('returns to the invitation between the two pages, with the wrong request corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: ROPE_BOOK, placeId: 'mountain-arrival', onSection: section });
+    click('Next line');
+    click('Ask Anwar · The apprentice who listened');
+    expect(section).toHaveBeenLastCalledWith(APPRENTICE);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = apprentice[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[APPRENTICE].corrections).toBe(1);
+    click('Your nights');
+    click('A rope as long as a story');
+    expect(section).toHaveBeenLastCalledWith(ROPE_BOOK);
+    expect(loadLog().files[ROPE_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: APPRENTICE });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[APPRENTICE].step).toBe(2);
+    click('Where were we?');
+    for (const q of apprentice[0].questions) click(q.answer);
+    click(apprentice[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[APPRENTICE]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The last guide', () => {

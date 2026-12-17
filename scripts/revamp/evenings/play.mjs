@@ -24,6 +24,8 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { promise, nextPledge } from '../../../src/revamp/evenings/tales/promise/index.js';
+import { apprentice, nextListener } from '../../../src/revamp/evenings/tales/apprentice/index.js';
 import { guide, nextGuide } from '../../../src/revamp/evenings/tales/guide/index.js';
 import { winters, nextWinter } from '../../../src/revamp/evenings/tales/winters/index.js';
 import { mist, nextMountainPost } from '../../../src/revamp/evenings/tales/mist/index.js';
@@ -80,6 +82,10 @@ import {
   MIST,
   WINTERS,
   GUIDE,
+  APPRENTICE,
+  PROMISE,
+  GOAT_BOOK,
+  ROPE_BOOK,
   PATH_BOOK,
   LAMP_BOOK,
   BOOTS_BOOK,
@@ -124,6 +130,8 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inPromise = mode.includes('promise') || mode.includes('all');
+const inApprentice = mode.includes('apprentice') || mode.includes('all');
 const inGuide = mode.includes('guide') || mode.includes('all');
 const inWinters = mode.includes('winters') || mode.includes('all');
 const inMist = mode.includes('mist') || mode.includes('all');
@@ -162,7 +170,7 @@ const inHome = mode.includes('home') || mode.includes('all');
 const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
 const inMountain = mode.includes('mountain') || mode.includes('all');
-const needsMountain = inMountain || inWinters || inGuide || inMist;
+const needsMountain = inMountain || inWinters || inGuide || inApprentice || inPromise || inMist;
 const inCamp = mode.includes('camp') || mode.includes('all');
 const errors = [];
 const browser = await firefox.launch();
@@ -2366,6 +2374,148 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inPromise)
+    await playSerial({
+      id: PROMISE,
+      bookId: GOAT_BOOK,
+      title: 'The bridge that was promised',
+      teller: 'Imad',
+      first: 'promise',
+      returnTo: 'The visitor who was afraid of goats',
+      journey: promise,
+      world: 'Mountain',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('promise-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read the names');
+          await button('Read the names').scrollIntoViewIfNeeded();
+          await snap('promise-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextPledge(await state())) return;
+        await tap(/^Match the promises/);
+        for (let w = nextPledge(await state()); w; w = nextPledge(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('promise-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the promises/);
+            assert.equal((await state()).bridges, 1);
+            await tap('Meaning');
+            await tap('Ask Imad');
+            await snap('promise-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the promises/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('promise-bridges-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).bridges, w.cursor + 1);
+        }
+        await tap('Back to Imad');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).bridges, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the bridge book/);
+        await tap('Meaning');
+        await snap('promise-list');
+        await tap('Back to Imad');
+        await tap('Meaning');
+      },
+    });
+  if (inApprentice)
+    await playSerial({
+      id: APPRENTICE,
+      bookId: ROPE_BOOK,
+      title: 'The apprentice who listened',
+      teller: 'Anwar',
+      first: 'apprentice',
+      returnTo: 'A rope as long as a story',
+      journey: apprentice,
+      world: 'Mountain',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('apprentice-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Hisham');
+          await button('Read with Hisham').scrollIntoViewIfNeeded();
+          await snap('apprentice-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextListener(await state())) return;
+        await tap(/^Help the visitors/);
+        for (let w = nextListener(await state()); w; w = nextListener(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('apprentice-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Help the visitors/);
+            assert.equal((await state()).gestures, 1);
+            await tap('Meaning');
+            await tap('Ask Anwar');
+            await snap('apprentice-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Help the visitors/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('apprentice-gestures-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).gestures, w.cursor + 1);
+        }
+        await tap('Back to Anwar');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).gestures, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the visitors’ book/);
+        await tap('Meaning');
+        await snap('apprentice-list');
+        await tap('Back to Anwar');
+        await tap('Meaning');
       },
     });
   if (inGuide)

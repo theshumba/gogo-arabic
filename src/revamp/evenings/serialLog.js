@@ -1,5 +1,31 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const PROMISE = 'SER-MTN-5';
+export const GOAT_BOOK = 'EVE-MTN-15';
+export const promiseLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskImad(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[PROMISE] ||
+    log.files?.[GOAT_BOOK] ||
+    f?.mountainPassPassed ||
+    f?.mountainMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const APPRENTICE = 'SER-MTN-4';
+export const ROPE_BOOK = 'EVE-MTN-07';
+export const apprenticeLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskAnwar(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[APPRENTICE] ||
+    log.files?.[ROPE_BOOK] ||
+    f?.mountainHearthPassed ||
+    f?.mountainMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const GUIDE = 'SER-MTN-3';
 export const PATH_BOOK = 'EVE-MTN-16';
 export const guideLimit = (file) => 4 * Math.floor(file.marks.length / 4);
@@ -396,6 +422,8 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === PROMISE && k === 'bridges') &&
+        !(id === APPRENTICE && k === 'gestures') &&
         !(id === GUIDE && k === 'guidance') &&
         !(id === WINTERS && k === 'seasons') &&
         !(id === MIST && k === 'mail') &&
@@ -443,6 +471,13 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === PROMISE) {
+    if (Object.hasOwn(file, 'bridges') && !indexed(file.bridges, promiseLimit(file))) return false;
+  }
+  if (id === APPRENTICE) {
+    if (Object.hasOwn(file, 'gestures') && !indexed(file.gestures, apprenticeLimit(file)))
+      return false;
+  }
   if (id === GUIDE) {
     if (Object.hasOwn(file, 'guidance') && !indexed(file.guidance, guideLimit(file))) return false;
   }
@@ -641,6 +676,8 @@ export function validSeries(series) {
         MIST,
         WINTERS,
         GUIDE,
+        APPRENTICE,
+        PROMISE,
       ].includes(id) && validEpisodeState(file, id)
   );
 }
