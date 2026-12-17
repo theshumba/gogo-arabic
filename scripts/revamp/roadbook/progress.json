@@ -1,29 +1,29 @@
 {
-  "stamp": "2026-12-17T17:19:07Z",
+  "stamp": "2026-12-17T17:23:32Z",
   "release": "766ce7fc",
   "next": ["2026-12-17T18:30:00Z", "2026-12-17T19:15:00Z"],
-  "note": "Read in steps is live across all nine writing collections. So are seven stories apiece in Farmland and Camp. On this Mac the first Mountain serial is ready and the travelling balcony is taking shape.",
+  "note": "In The rope a girl with two pockets changes the guest list. Follow the fair from the rope maker’s workshop, a seat over the square and the winning team’s end of the rope.",
   "recent": "Open The borrowed ladder in The reading room, choose a note and tap Read in steps. In District stories try Farmland’s shuttered garden or tell an old story at the Camp fire. There are four new serials at Camp and two more long readings.",
-  "headline": "Behind the shutters",
+  "headline": "An apple fair from both ends",
   "writing": [
     ["Story scenes", 162, 162, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 35 district scenes. Sentences also has a district retelling and counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 246, 247, 264, "216 single evenings and 31 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 100, 100, 176, "88 books, including 9 shorter editions. 12 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 100, 101, 176, "89 books, including 9 shorter editions. 12 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 139, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T17:19:07Z", "766ce7fc", "Behind the shutters", "Read in steps is live across all nine writing collections. So are seven stories apiece in Farmland and Camp. On this Mac the first Mountain serial is ready and the travelling balcony is taking shape.", 51, 1684, 1683],
     ["2026-12-17T17:13:02Z", "c0fd1439", "One village above the clouds", "The first Mountain serial sends one red basket and a paper shoe through the cloud. Sort 24 unsigned notes by thinking about who will receive them. This one is on the local shelf, just beyond the build now leaving for the public game.", 51, 1684, 1663],
     ["2026-12-17T17:12:38Z", "c0fd1439", "A new sailing time", "The earlier window passed. The next update will bring Read in steps, seven Farmland stories, seven at Camp, four serials and two new readings. The lamps count scripts for the balcony, which will follow.", 51, 1683, 1663],
     ["2026-12-17T11:15:11Z", "c0fd1439", "A lamp at the Library door", "Both paths now have all 56 scripts. Send the Oasis lamp to the Library and Ilyas can welcome the reader who arrives before dawn. There are 32 possible replies. The two bookmarks, sealed choices and earned roads are ready for the new controls.", 51, 1683, 1663],
     ["2026-12-17T11:09:00Z", "c0fd1439", "A line for Mum", "Both scripts are written for each of the 56 stops. The last asks whether Mum has received the book or just the news that it is coming. The two paths still need their controls and saved places.", 51, 1683, 1663],
     ["2026-12-17T11:07:41Z", "c0fd1439", "The narrow ribbon", "At the port, the colour of a ribbon tells the dispatcher where to send a parcel. Its width tells a different story. Seven worlds have both routes written. The Palace is next.", 51, 1683, 1663],
-    ["2026-12-17T11:06:14Z", "c0fd1439", "The key under the stone", "Six worlds have both scripts. At the pass, the walker and the keeper give you different places to look for the key. Listen to who came first, before the snow melted. Each lamp counts seven pairs of visits written.", 51, 1683, 1663],
-    ["2026-12-17T11:04:50Z", "c0fd1439", "Names on the back of things", "Four worlds have both paths written. At the Library it matters which side of the card bears your father’s name. On the farm, what looks like two missing sacks may be next season’s wheat. The new balcony is still being made.", 51, 1683, 1663]
+    ["2026-12-17T11:06:14Z", "c0fd1439", "The key under the stone", "Six worlds have both scripts. At the pass, the walker and the keeper give you different places to look for the key. Listen to who came first, before the snow melted. Each lamp counts seven pairs of visits written.", 51, 1683, 1663]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["766ce7fc",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",12176,219],["Handwriting",348,0],["Cases",13024,6219],["Evenings",91198,0],["Long letters",6032,2577],["Long shelf",229933,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3379,6821],["Patterns",15289,5177],["Inquiries",26552,4457],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0]],

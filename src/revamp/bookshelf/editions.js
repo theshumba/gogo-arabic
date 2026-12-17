@@ -236,4 +236,10 @@ export const editions = [
     false,
     () => import('./stories/switchback.js'),
   ],
+  [
+    'SHE-5-09|Mountain|The rope|الْحَبْلُ|Layla|Thread|The boy who bought it wanted the weakest team on the mountain to win. The woman who made it wanted her son back in the square. In the middle of the rope, a piece of red cloth neither of them ordered.',
+    10840,
+    false,
+    () => import('./stories/plait.js'),
+  ],
 ];

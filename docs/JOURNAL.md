@@ -4670,4 +4670,8 @@ The public game is 766ce7fc, built from 02c23ce3. The new release covers the rea
 
 The isolated source passed 1,343 checks in 219 files. Twenty-one local screens opened along with the film, retry, cold return and a fresh offline tab. The published index matched the build. The new public set counts 490,125 draft Arabic reading words and 33,626 model words in 21 collections, with repeated sentences removed. None is a claim of active hours.
 
-Where the story stands, 51 of 64 milestones and 1,683 adapted subjects have shipped. One more serial is on this Mac. The balcony is still being connected. Language review, real learner timing, the remaining writing and voice coverage are open.
+### 598. An apple fair from both ends
+
+The full Mountain novel adds 10,840 draft story words in twelve sittings. Find The rope on the long shelf. The shelf has 5,993 passages and 192 repairs. Fourteen shelf checks passed. The next reading circle is separate.
+
+Where the story stands, the local shelf has 89 books and 12 reading circles across 468 sittings with 240,935 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still 766ce7fc. Teacher review and measured study time remain open.

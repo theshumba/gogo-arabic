@@ -1,6 +1,8 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'SHE-5-09':
+    'Pin where one witness sits, what the captain forgets and what a girl cuts out of her dress. Who can see the whole pull?',
   'CIR-12':
     'Which way would you have gone? Trace the rider, a runner who knows the way and a visitor looking for water.',
   'SHE-5-08':
