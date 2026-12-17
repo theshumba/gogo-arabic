@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'bakery|bread',
+    [
+      'HRG-36',
+      'Beside a loaf with a little knot is an open book. The first name on Thursday’s list has been written with a finger dipped in flour.',
+      'A narrow strip of bread paper sticks out of Iman’s book. Written on it is the time she lent Muna her ruler, down to the minute.',
+      'In Oasis Village, look at the bread in Fatima’s bakery.',
+    ],
+  ],
+  [
     'travel-lane|announcement board',
     [
       'HRG-35',

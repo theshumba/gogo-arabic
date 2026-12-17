@@ -3,6 +3,50 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-36': [
+    {
+      title: 'Grandmother’s kitchen',
+      clue: both(
+        'يَزِنُ الرَّغِيفُ أَرْبَعَمِائَةٍ وَتِسْعِينَ غِرَامًا. زِدْ مَعَهُ حَتَّى تُعَادِلَ نِصْفَ كِيلُوغْرَامٍ.',
+        'The loaf weighs 490 grams. Put enough beside it to balance half a kilo.'
+      ),
+      action: 'Each little weight is five grams. How many go beside the loaf?',
+      moves: ['Two', 'None', 'One'],
+      captions: [
+        'Two small weights beside the bread. Both pans are level.',
+        'The bread alone sits well above the large weight.',
+        'One small weight beside the bread. Its pan is still slightly higher.',
+      ],
+      start: 1,
+      answer: 0,
+      retry: 'Half a kilo is 500 grams. Find the gap from 490, then count in fives.',
+      found: both(
+        'عَادَلَ الرَّغِيفُ وَعَشَرَةُ غِرَامَاتٍ نِصْفَ كِيلُوغْرَامٍ.',
+        'The loaf and ten grams together balanced half a kilo.'
+      ),
+    },
+    {
+      title: 'The next morning',
+      clue: both(
+        'خَفَّ رَغِيفُ الْيَوْمِ خَمْسَةَ غِرَامَاتٍ. أَعِدِ الْكِفَّتَيْنِ إِلَى مَا كَانَتَا عَلَيْهِ فِي الثَّامِنَةِ.',
+        'Today’s loaf has lost five grams. Bring the pans level again as they were at eight.'
+      ),
+      action: 'How many little weights go beside this loaf now?',
+      moves: ['Two', 'None', 'One'],
+      captions: [
+        'Two little weights bring the bread pan below the other.',
+        'The bread pan on its own is just above the other.',
+        'A single little weight has brought both pans level.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'This time the loaf stayed on its board. One little weight is five grams.',
+      found: both(
+        'رَأَيْنَا مَا حَدَثَ لِرَغِيفِ الْيَوْمِ وَأَمَّا رَغِيفُ أَمْسِ فَلَمْ نَرَهُ.',
+        'We saw what happened to today’s loaf. We never saw the one Muna bought yesterday.'
+      ),
+    },
+  ],
   'HRG-35': [
     {
       title: 'The piece of blue cloth',

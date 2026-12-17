@@ -171,3 +171,7 @@ Two Palace hearings bring the total to 34. Across four sittings there are 2,540 
 ## The cap at the travel office
 
 The 35th hearing has 1,291 draft Arabic reading words, 30 questions, 24 notes containing 230 words and six arrangements, with captions. Both endings appear at the Coast announcement board. None of the timings inside the story counts towards study time.
+
+## A loaf that went nowhere
+
+There are now 36 hearings and one longer investigation. This hearing has 1,323 Arabic reading words and 228 words in 24 notes. The kitchen and Souk balances each show three weights. The figures are part of the story. Only the bread on the boards can be compared. The two endings leave different traces among the loaves at Fatima’s in Oasis Village.

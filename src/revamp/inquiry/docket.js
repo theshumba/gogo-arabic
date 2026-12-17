@@ -255,6 +255,13 @@ export const docket = [
     'Everybody laughed except the person it was about.',
     () => import('./matters/HRG-35.js'),
   ],
+  [
+    'HRG-36',
+    'Palace',
+    'Bread that was weighed hot',
+    'By the time she got home it was lighter. Iman has been called as an expert.',
+    () => import('./matters/HRG-36.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

@@ -4870,4 +4870,10 @@ A drawing for a friend acquires a caption on a public notice. Find what the boy 
 
 A game played by pointing explains a question asked over and over at the water’s edge. The boy keeps the original drawing, and the choice of what he tells his friends stays his.
 
-Where the story stands, the 35th hearing has 1,291 draft Arabic reading words, 30 questions, 24 notes containing 230 words and six arrangements, with captions. Both endings appear at the Coast announcement board. None of the timings inside the story counts towards study time.
+### 636. A loaf that went nowhere
+
+Muna’s loaf weighs less at home. Help Iman watch two others through the bakery window. See what changes in the pans and what Grandmother meant when she asked for the rest of the bread.
+
+A ruler from The case of the light loaf returns in Iman’s hands. A visit to the watchmaker and a folded recipe explain a misunderstanding without laying blame on the child or the baker.
+
+Where the story stands, there are now 36 hearings and one longer investigation. This hearing has 1,323 Arabic reading words and 228 words in 24 notes. The kitchen and Souk balances each show three weights. The figures are part of the story. Only the bread on the boards can be compared. The two endings leave different traces among the loaves at Fatima’s in Oasis Village.

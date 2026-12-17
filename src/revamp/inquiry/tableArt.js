@@ -30,6 +30,7 @@ import { paintCampCloth } from './campCloth.js';
 import { paintBlueCups } from './blueCups.js';
 import { paintTwoSigns } from './twoSigns.js';
 import { paintLostSea } from './lostSea.js';
+import { paintWarmBread } from './warmBread.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -326,6 +327,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'HRG-33') return paintBlueCups(plot, part, position, take);
   if (id === 'HRG-34') return paintTwoSigns(plot, part, position, take);
   if (id === 'HRG-35') return paintLostSea(plot, part, position, take);
+  if (id === 'HRG-36') return paintWarmBread(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));
