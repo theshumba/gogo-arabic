@@ -5060,4 +5060,8 @@ Sami wants to learn how to carve a letter. Nabil gives him a brush. By the time 
 
 The last choice in each Oasis investigation now changes the scene you reopen. Salim’s three white markers and Omar’s map, the tablets and the waiting signature at Husna’s, and the road and sandals at Nabil’s give each location two possible pictures. The objects you visit in the world still tell their own stories.
 
-Where the story stands, the picture reads the final digit already kept in the file. No save format change. The caption and action remain available without the picture. The two outcomes in each investigation now have to paint differently and recover from the same choices. In the Caravan Road run the little sandals came back with three blue ties and the player’s decision after 150 turns.
+### 677. The value of shade
+
+In What a thing is worth Nadir has three different offers to consider and six people in the village who can read the same sum differently. The third shorter Grade Seven novel adds 5,313 words and 56 entries in the glossary.
+
+Where the story stands, the local shelf has 112 books and 20 reading circles across 936 sittings with 423,710 draft Arabic story words. 25 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

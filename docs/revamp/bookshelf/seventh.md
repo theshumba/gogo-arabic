@@ -15,3 +15,9 @@ Library · 5,137 Arabic words · 56 glossary entries
 Hind has fourteen days to move her printing shop. Her father has written a practical book about moving house. His biggest cupboard is just too long for his own instructions. A novel in the handwritten margins of a set of printing proofs.
 
 Library · 5,359 Arabic words · 56 glossary entries
+
+## What a thing is worth · SHE-7-03
+
+Maysun buys a patched awning for the nursery at the edge of town. Seven stalls discover what the old shade had been doing for them. Nadir has to explain how a cloth his family spent years paying for could cost its new owner more to give back than to keep.
+
+Marketplace · 5,313 Arabic words · 56 glossary entries

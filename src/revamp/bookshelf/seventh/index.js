@@ -12,9 +12,17 @@ export const editions = [
     true,
     () => import('./margin.js'),
   ],
+  [
+    'SHE-7-03|Marketplace|What a thing is worth|مَا قِيمَةُ الشَّيْءِ؟|Maysun|Cloth|I sold Nadir’s mother a tree. He sold me a stretch of old cloth. Two days later a party came to buy their shade back, with three offers between them.',
+    5313,
+    true,
+    () => import('./worth.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
     'Pin the sentence about the unopened case in essay nine. Which hands did it leave out?',
   'SHE-7-02': 'Keep a note of the span everyone uses and the words the cabinet prints backwards.',
+  'SHE-7-03':
+    'Keep the three offers apart. Which expenses would a refund of eight dirhams leave unpaid?',
 };
