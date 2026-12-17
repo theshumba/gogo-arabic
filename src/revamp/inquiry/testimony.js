@@ -1,5 +1,6 @@
 import { longLimits, isHearing, turns } from './progress.js';
 import { mix } from '../study/text.js';
+import { excerpts } from './excerpts.js';
 
 // A part has three sources. In each source the square brackets enclose
 // the extract that answers a question. Curly brackets are other things
@@ -41,7 +42,14 @@ export function bindMatter(id, text) {
           i
         );
         const ar = b.replace(/[[\]{}]/gu, '');
-        src.pages.push({ kind: 'page', prompt: a, ar, en: c, answer: 0, labels });
+        src.pages.push({
+          kind: 'page',
+          prompt: a,
+          ar,
+          en: c,
+          answer: 0,
+          labels: excerpts(ar, labels),
+        });
         break;
       }
       case '+':

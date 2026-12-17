@@ -183,3 +183,8 @@ There are 38 Palace hearings. The newest pair has four sittings with 2,767 draft
 ## First on the steps
 
 The 39th Palace hearing has 1,425 draft Arabic reading words and 229 words in 24 notes. Six arrangements have descriptions. Look at the box of documents outside the Library archive afterwards to see what Dunya and Farid did. Both choices at each sitting lead back to that box.
+## Choosing a passage
+
+The brackets in each hearing and long question mark the answer. Braces suggest two other phrases from the same page. When the lengths would give the answer away, the desk takes two separate runs of whole words from that page, keeping those suggestions where possible. The three extracts contain the same number of words. Nothing is stitched together, no new quote is made and the full statement stays above them. For an editorial override, mark three non-overlapping extracts with the same word count. They will stay as written.
+
+The desk tests keep the labels distinct without short vowels and catch a trend towards always choosing the shortest, middle or longest strip, or the first words on the page. This is a check for visual clues. A fluent reader must still flag plausible second answers and awkward cut points.

@@ -4922,4 +4922,10 @@ Five evenings in the Palace circle add 3,520 draft Arabic words. Follow the two 
 
 Each series has six pictures, from Badia’s row of painted doors to the empty chair in Rashida’s library. Naima’s last planting is legible if you put the pieces of the garden together. The daylight and night versions share the woodwork and put the light in different places.
 
+### 647. Three passages of equal length
+
+At the inquiry desk the longest quotation by word count won 91.28% of a mechanical guessing exercise across 1,290 questions including Nuha’s draft, sharing ties equally. In the same exercise the three options now tie on every page. By letter count without vowels the longest wins 33.06%. Selecting whichever extract occurs first on the page wins 409 of 1,290. These are properties of the text. No learner results were collected.
+
+The author keeps the exact answer and can specify the two other extracts in full. The page about Sulayman now includes the initial conjunction of the word marked in the source. Saved positions, help and the quiet reading path are unchanged. The extracts belong in language review.
+
 Where the story stands, these settings have been shown beside the streets and rooms the player knows. They have no entry on the long table until their own evenings are ready.
