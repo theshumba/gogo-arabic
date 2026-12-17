@@ -4960,4 +4960,8 @@ The fourteenth Grade Five book brings 10,890 draft Arabic words, 209 passages an
 
 The eighth shorter Grade Six edition adds 4,995 draft Arabic words in 171 passages, with twenty sittings, 38 glossary words, twenty restorations and twenty evidence questions. The traveller at Camp can compare accounts of two brothers and carry both recommendations through the book.
 
-Where the story stands, the local shelf has 102 books and 17 reading circles across 713 sittings with 351,301 draft Arabic story words. 17 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 655. A spoon behind glass
+
+The eighteenth reading circle brings 3,584 draft Arabic story words in five sittings. Across 67 passages the reader has one restoration and 57 sets of loose pages. The man who wants something from the cabinet at the end of his working life gives Musa a new reason to ask about his own lunch.
+
+Where the story stands, the local shelf has 102 books and 18 reading circles across 718 sittings with 354,885 draft Arabic story words. 17 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'CIR-18':
+    'Collect one detail from above the tray, one from underneath and one that helps you see how a man’s name might be used twice.',
   'SHE-5-14':
     'Pin a measurement, a welcome and a reason to keep a page blank. What does Wajdi learn from the other side of the gate?',
   'CIR-17':

@@ -149,6 +149,7 @@ it('checks the complete text, attached glossary, answers and evidence on every p
       t.id === 'CIR-15' ||
       t.id === 'CIR-16' ||
       t.id === 'CIR-17' ||
+      t.id === 'CIR-18' ||
       t.id === 'SHE-5-01' ||
       t.id === 'SHE-5-02' ||
       t.id === 'SHE-5-03' ||

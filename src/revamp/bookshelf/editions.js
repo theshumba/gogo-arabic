@@ -302,4 +302,10 @@ export const editions = [
     false,
     () => import('./stories/sundial.js'),
   ],
+  [
+    'CIR-18|Palace|What the porter carried|مَا حَمَلَهُ الْحَمَّالُ|Musa|Plate|They’ve got his tray behind glass. Father wants something out of it. First I have to prove it was ever his.',
+    3584,
+    false,
+    () => import('./stories/porterTray.js'),
+  ],
 ];
