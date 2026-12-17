@@ -4586,4 +4586,10 @@ The first crew went to the wrong flag, followed a hint at sea and found the fig 
 
 A return after saving once opened the map after filing the last result. Now the Watch stays open on the next choice. A gallery wait for text in a closed page was removed too. All six trips, assisted steering and hand steering, a corrected pickup, a real save and return, an opt-out, a race and a later delivery worked in silent Firefox. The routes were played with keyboard, touch and a simulated controller across compact phones and a laptop. There were 29 focused checks. The 18 requests and the rescue letters together add 852 draft words before further comparisons with other shelves.
 
-Where the story stands, all eight solo trial milestones have a playable version on this Mac. The pier counts 49 of 64 overall and 47 published. The public game is still b673b17d.
+### 584. One orchard in four seasons
+
+A second path leads away from each of the old town halls on paper. At the other end is a market. Water turns two great wheels under the gallery in Canopy Sound. The kiln has a wall of glazed tiles. Above the last house in Turning Ring a crop is growing under glass. Melusi can see the twelve old and new buildings and look at the same orchard street in spring, summer, autumn and winter.
+
+The first pass at the market had an expanse of bare floor. Beds of plants, loading cases, lamps set in rock and samples of local work now fit the gaps between the stalls. Neighbours walk under the flags and the keeper has brought the picture from the quarter. The 25 land plans and 12 regional treatments lead to nine places on every street. All 10,800 approaches in the four seasons were reachable. Only the position of the wide crossing changes with each season.
+
+Where the story stands, the paintings, routes and changing weather are separate from play while the seasonal requests and discoveries take shape. The pier is at 49 of 64 milestones, with 1,656 writing subjects here.
