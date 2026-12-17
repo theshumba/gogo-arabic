@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import './forecast.js';
 import { homedir } from 'node:os';
 import { firefox } from '../silent-firefox.mjs';
 import { pathToFileURL } from 'node:url';
@@ -153,7 +154,25 @@ try {
       pendingItems.reduce((a, s) => a + Number(s.match(/\d+/u)[0]), 0),
       pending
     );
+    const plan = globalThis.harbourForecast(state);
+    assert.equal(plan.count + plan.classics, pending);
+    assert(await p.locator('#forecast').isVisible());
+    assert.equal(await p.locator('#desks li').count(), 4);
+    const left = await p.locator('#desks b').allTextContents();
+    assert.equal(
+      left.reduce((s, n) => s + Number(n), 0),
+      plan.count
+    );
     await shot('pending-' + target);
+    if (plan.count) {
+      await p.locator('#showRates').tap();
+      assert.equal(await p.locator('#showRates').getAttribute('aria-expanded'), 'true');
+      assert.equal(await p.locator('#assumptions li').count(), 7);
+      await p.locator('#rates').evaluate((el) => el.scrollIntoView({ block: 'center' }));
+      await shot('rates-' + target);
+      await p.locator('#showRates').tap();
+      assert(await p.locator('#rates').isHidden());
+    }
     await p.locator('#foldUp').tap();
     assert(await p.locator('#horizon').isHidden());
     assert(await p.locator('#lookAhead').evaluate((el) => document.activeElement === el));

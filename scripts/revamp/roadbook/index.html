@@ -64,6 +64,17 @@
    <section id="horizon" tabindex="-1" hidden aria-label="What remains">
      <div class="line"><h2>Beyond the pier</h2><span class="eyebrow" id="pending"></span></div>
      <p id="balance"></p>
+     <section id="forecast" aria-labelledby="forecastLabel" hidden>
+       <div class="line"><h3 id="forecastLabel">Original drafts</h3><strong id="draftHours"></strong></div>
+       <p id="workLeft"></p>
+       <ul id="desks"></ul>
+       <button id="showRates" type="button" aria-expanded="false" aria-controls="rates">How we estimate</button>
+       <div id="rates" hidden>
+         <p>Each desk works through its list while the others write. The longest list in hours sets the range. The gold line shows the shorter estimate and its striped end shows the extra time it might take.</p>
+         <ul id="assumptions"></ul>
+         <p>These are rough allowances per draft, including shorter editions. The long investigations and Grade 7 books have the most uncertainty. Breaks, review, recording and release work take extra time.</p>
+       </div>
+     </section>
      <div id="stillOpen"></div>
      <p class="timing">One short story can be ready in a morning. Finishing the recordings, reviewing the Arabic with teachers and measuring three full journeys will take much longer. That’s why the bar can’t predict a finish date.</p>
      <button id="foldUp" type="button">Close list</button>
@@ -88,6 +99,7 @@
  </main>
  <img id="cast" src="/assets/opening/people.png" hidden alt="">
  <script src="road.js"></script>
+ <script src="forecast.js"></script>
  <script src="board.js"></script>
 </body>
 </html>

@@ -17,6 +17,7 @@ import { ids as roads } from '../../../src/revamp/threeRoads/archive.js';
 import { ids as handwriting } from '../../../src/revamp/hands/archive.js';
 import { limits } from '../../../src/revamp/inquiry/progress.js';
 import { docket, readMatter } from '../../../src/revamp/inquiry/docket.js';
+import './forecast.js';
 const dir = dirname(fileURLToPath(import.meta.url));
 const text = (f) => readFileSync(resolve(dir, f), 'utf8');
 const b64 = (f) => readFileSync(resolve(dir, '../../../public/assets', f)).toString('base64');
@@ -76,6 +77,19 @@ for (const [i, [key, live, done, total]] of state.writing.entries()) {
       key + ' is ahead of the local catalogue'
     );
 }
+const forecast = globalThis.harbourForecast(state);
+assert(forecast, 'Forecast has conflicting writing counts');
+for (const [index, prefix] of ['SHE-5-', 'SHE-6-', 'SHE-7-', 'CIR-', 'HRG-', 'INQ-'].entries()) {
+  const ids = new Set(subjects[index < 4 ? 4 : 8]);
+  for (let i = 1; i <= state.work[index]; i++) {
+    const id = prefix + String(i).padStart(2, '0');
+    assert(ids.has(id), id + ' missing from the catalogue');
+  }
+}
+assert.equal(
+  forecast.count + forecast.classics,
+  state.writing.reduce((a, row) => a + row[3] - row[2], 0)
+);
 if (state.boat) {
   const ship = state.boat;
   assert(ship.base === state.release && [1, 2].includes(ship.stage));
@@ -140,6 +154,10 @@ const html = text('index.html')
       '</style>'
   )
   .replace('/assets/opening/people.png', 'data:image/png;base64,' + b64('opening/people.png'))
+  .replace(
+    '<script src="forecast.js"></script>',
+    () => '<script>' + text('forecast.js') + '</script>'
+  )
   .replace('<script src="road.js"></script>', () => '<script>' + text('road.js') + '</script>')
   .replace(
     '<script src="board.js"></script>',

@@ -4794,4 +4794,8 @@ Help the keeper make a rest visible to anyone who calls for Filfil the donkey. A
 
 Two spots of sky along the left edge were missing in the first picture of the farm. A full band of sky under the ridge fixed both. All 112 turns ran in a silent game. Both choices at the end of each hearing left a note in the correct place. The oven from the third hearing is in the Oasis Souk. A clue had previously sent people to the Desert Marketplace. Every clue now has to name the right world as well as the right object.
 
-Where the story stands, The two new hearings add 2,594 draft reading words and 503 model words. There are 27 hearings and one longer inquiry. Look at the trough in the keeper’s yard and the scale in the weigh house to see where the two listeners went next.
+### 621. How long will the writing take?
+
+The traveller on the pier had taken fifty-four of her sixty-four steps. That was an honest count and a poor clock. A little hearing moves two afternoons forward. A teacher’s reading might change a line in each of eight worlds. Melusi wanted to be able to see how long the work would take. The harbour now keeps four lists behind What’s left. Each gets a gold line and a striped stretch for uncertainty. A reader can turn the estimates over and see the time allowed for a single book, hearing or serial.
+
+Where the story stands, the original drafts still needed 114 subjects at this checkpoint. Allowing four desks to work together gave roughly fourteen to twenty-eight working hours at the planned lengths. A new checkpoint moves the estimate. The twelve classical selections, recordings, review and long journeys remain separate. Both copies of the harbour open the same list on the phone and laptop.

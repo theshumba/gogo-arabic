@@ -346,7 +346,65 @@
       })
       .join('');
   }
+  function showForecast(d) {
+    const view = globalThis.harbourForecast(d);
+    $('forecast').hidden = !view;
+    if (!view) return;
+    const { lanes, low, high, count, classics } = view;
+    const range = (a, b, short = false) => {
+      if (!b) return 'Ready';
+      if (a < 60) return a + ' to ' + b + ' min';
+      return Math.floor(a / 60) + ' to ' + Math.ceil(b / 60) + (short ? ' hr' : ' working hours');
+    };
+    insert('draftHours', range(low, high));
+    insert(
+      'workLeft',
+      (count
+        ? count +
+          (count === 1 ? ' draft left' : ' drafts left') +
+          ' across four desks working in parallel.'
+        : 'All the original subjects have a playable draft.') +
+        (classics
+          ? ' ' +
+            classics +
+            (classics === 1 ? ' classical text needs' : ' classical texts need') +
+            ' a suitable edition and review, outside this estimate.'
+          : '')
+    );
+    $('desks').innerHTML = lanes
+      .map(({ queue, low: a, high: b }) => {
+        const label = queue
+          .map(([name, n]) => '<span class="deskJob">' + name + ' · <b>' + n + '</b></span>')
+          .join(' / ');
+        const unit = 100 / (high || 1);
+        return (
+          '<li><div>' +
+          label +
+          '</div><span>' +
+          range(a, b, true) +
+          '</span>' +
+          '<div class="allowance" aria-hidden="true"><i style="width:' +
+          unit * a +
+          '%"></i><i style="width:' +
+          unit * (b - a) +
+          '%"></i></div></li>'
+        );
+      })
+      .join('');
+    $('assumptions').innerHTML = lanes
+      .flatMap((row) => row.queue)
+      .map(([name, , a, b]) => '<li>' + name + ' · ' + a + ' to ' + b + ' min</li>')
+      .join('');
+    $('showRates').hidden = !count;
+    if (!count) $('rates').hidden = true;
+  }
+  $('showRates').onclick = () => {
+    $('rates').hidden = !$('rates').hidden;
+    $('showRates').setAttribute('aria-expanded', String(!$('rates').hidden));
+    insert('showRates', $('rates').hidden ? 'How we estimate' : 'Hide estimates');
+  };
   function beyond(d) {
+    showForecast(d);
     const sum = (i) => d.writing.reduce((a, row) => a + row[i], 0);
     const open = d.steps
       .map(([k, rows]) => [k, rows.filter((s) => s[0] === 'W')])

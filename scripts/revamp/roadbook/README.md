@@ -12,6 +12,10 @@ The second view counts distinct adapted subjects in the nine writing lists. The 
 
 Open What’s left under the full game estimate to see each remaining milestone. Work in progress stays visible here until it is playable. The overall percentage counts checkpoints and cannot predict a finish date.
 
+**Original drafts** shows a rough range of working hours for the remaining adaptations that can be written here. Each of four desks works down its own list. The longest low and longest high determine the overall range. How we estimate shows the time allowed per draft. The gold line covers the lower end and stripes extend to the upper end. The lengths rescale to the longest estimate. No time comes off just for leaving the screen open. Classical selections need a suitable edition and review. Neither the classical selections nor recording, teacher review and playthroughs are part of the drafting estimate.
+
+The work array stores completed Grade 5, 6 and 7 books, reading circles, hearings and investigations in that order. The other count comes from the evening catalogue. Use `node --test scripts/revamp/roadbook/forecast.spec.mjs` to exercise the boundaries and the point when the longest queue changes.
+
 The lamps under the news show how far the current job has come. A lit lamp represents one complete group. A single lit wick means that a group has started. A lamp does not move the overall milestone count.
 
 Choose **Departure board** to see what changed since the public release. The ferry starts at Loading when there are new drafts or milestones. Packed uses a copy of the counts at the point the build was set aside. At sea means the upload has gone to Pages. The public totals only move once the new build can be played and the offline copy opens. Work added after packing waits for another crossing. Tap a different harbour panel or press Escape to put this one away.

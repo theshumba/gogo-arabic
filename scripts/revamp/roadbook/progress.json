@@ -1,5 +1,5 @@
 {
-  "stamp": "2026-12-17T19:00:04Z",
+  "stamp": "2026-12-17T19:03:47Z",
   "release": "8599e78d",
   "next": ["2026-12-17T20:30:00Z", "2026-12-17T21:15:00Z"],
   "note": "Help the keeper make a rest visible to anyone who calls for Filfil the donkey. At the weigh house fit two baskets into one window and balance six white onions against the ones Rana points to.",
@@ -25,6 +25,7 @@
     ["2026-12-17T18:38:39Z", "8599e78d", "The missing hour and the blue cord", "The watchman and the keeper of the cloth chest have each come to the Palace. Was it a quiet hour if nobody was watching? What do you copy when a key on a fraying cord comes with a request for another one like it?", 53, 1718, 1709],
     ["2026-12-17T18:37:01Z", "8599e78d", "Two paths are open in all eight worlds", "The two bookmarks and 26 drafts have arrived. There are 1,709 playable writing subjects on the public pier. The Palace districts and a circle at the reading table are here for the next crossing.", 53, 1716, 1709]
   ],
+  "work": [11,1,0,14,27,1],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["8599e78d",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",16935,309],["Handwriting",348,0],["Cases",13024,6219],["Evenings",102091,0],["Long letters",6030,2572],["Long shelf",255116,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",31182,5453],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [
