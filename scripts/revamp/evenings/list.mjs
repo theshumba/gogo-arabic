@@ -37,6 +37,7 @@ import {
   GUIDE,
   APPRENTICE,
   PROMISE,
+  SOUP,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -112,6 +113,7 @@ const titles = {
   [GUIDE]: 'The last guide',
   [APPRENTICE]: 'The apprentice who listened',
   [PROMISE]: 'The bridge that was promised',
+  [SOUP]: 'The soup house',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',
@@ -130,7 +132,7 @@ for (const [id, nights] of Object.entries(serials)) {
   assert.equal(source.region, regions[id.split('-')[1]].name);
   assert.equal(
     source.kind,
-    [DOORSTEP, GATE, BARTER, FENCE, EMBERS].includes(id) ? 'find' : 'comes'
+    [DOORSTEP, GATE, BARTER, FENCE, EMBERS, SOUP].includes(id) ? 'find' : 'comes'
   );
   assert.equal(source.units, nights.length);
   const lengths = nights.map((b) => length(b.pages));

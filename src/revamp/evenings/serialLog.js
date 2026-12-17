@@ -1,5 +1,11 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const SOUP = 'SER-MTN-6';
+export const CLOUD_BOOK = 'EVE-MTN-18';
+export const soupLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskHarun(_opening, log) {
+  return Boolean(log.series?.[SOUP] || log.files?.[CLOUD_BOOK]);
+}
 export const PROMISE = 'SER-MTN-5';
 export const GOAT_BOOK = 'EVE-MTN-15';
 export const promiseLimit = (file) => 4 * Math.floor(file.marks.length / 4);
@@ -422,6 +428,7 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === SOUP && k === 'bowls') &&
         !(id === PROMISE && k === 'bridges') &&
         !(id === APPRENTICE && k === 'gestures') &&
         !(id === GUIDE && k === 'guidance') &&
@@ -471,6 +478,9 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === SOUP) {
+    if (Object.hasOwn(file, 'bowls') && !indexed(file.bowls, soupLimit(file))) return false;
+  }
   if (id === PROMISE) {
     if (Object.hasOwn(file, 'bridges') && !indexed(file.bridges, promiseLimit(file))) return false;
   }
@@ -678,6 +688,7 @@ export function validSeries(series) {
         GUIDE,
         APPRENTICE,
         PROMISE,
+        SOUP,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

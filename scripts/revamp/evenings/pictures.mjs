@@ -8,6 +8,37 @@ const route = process.env.GOGO_STUDY || 'oasis';
 const out = '/tmp/gogo-evenings' + (route === 'oasis' ? '' : '/' + route);
 
 const studies = {
+  helm: [
+    ['departure-quay', 'boatyard', 'sail-loft', 'harbour-quay', 'islets', 'departure-quay'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  shore: [
+    ['dispatch-office', 'delivery-quay', 'quay-store', 'islets', 'logbook-room', 'travel-lane'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  diver: [
+    ['harbour-quay', 'islets', 'boatyard', 'sail-loft', 'islets', 'record-room'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  voyages: [
+    [
+      'departure-quay',
+      'harbour-quay',
+      'travel-office',
+      'repair-shed',
+      'logbook-room',
+      'departure-office',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  witness: [
+    ['logbook-room', 'islets', 'harbour-quay', 'boatyard', 'departure-quay', 'logbook-room'],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  island: [
+    ['islets', 'travel-lane', 'quay-store', 'repair-shed', 'delivery-quay', 'islets'],
+    [1, 5, 9, 13, 17, 24],
+  ],
   mist: [
     [
       'mountain-arrival',

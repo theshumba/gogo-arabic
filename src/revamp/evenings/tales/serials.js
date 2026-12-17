@@ -36,11 +36,13 @@ import {
   GUIDE,
   APPRENTICE,
   PROMISE,
+  SOUP,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { soup } from './soup/index.js';
 import { promise } from './promise/index.js';
 import { apprentice } from './apprentice/index.js';
 import { guide } from './guide/index.js';
@@ -109,4 +111,5 @@ export const serials = Object.freeze({
   [GUIDE]: guide,
   [APPRENTICE]: apprentice,
   [PROMISE]: promise,
+  [SOUP]: soup,
 });

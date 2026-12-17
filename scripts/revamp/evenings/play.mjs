@@ -24,6 +24,7 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { soup, nextBowl } from '../../../src/revamp/evenings/tales/soup/index.js';
 import { promise, nextPledge } from '../../../src/revamp/evenings/tales/promise/index.js';
 import { apprentice, nextListener } from '../../../src/revamp/evenings/tales/apprentice/index.js';
 import { guide, nextGuide } from '../../../src/revamp/evenings/tales/guide/index.js';
@@ -84,6 +85,8 @@ import {
   GUIDE,
   APPRENTICE,
   PROMISE,
+  SOUP,
+  CLOUD_BOOK,
   GOAT_BOOK,
   ROPE_BOOK,
   PATH_BOOK,
@@ -130,6 +133,7 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inSoup = mode.includes('soup') || mode.includes('all');
 const inPromise = mode.includes('promise') || mode.includes('all');
 const inApprentice = mode.includes('apprentice') || mode.includes('all');
 const inGuide = mode.includes('guide') || mode.includes('all');
@@ -170,7 +174,8 @@ const inHome = mode.includes('home') || mode.includes('all');
 const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
 const inMountain = mode.includes('mountain') || mode.includes('all');
-const needsMountain = inMountain || inWinters || inGuide || inApprentice || inPromise || inMist;
+const needsMountain =
+  inMountain || inWinters || inGuide || inApprentice || inPromise || inSoup || inMist;
 const inCamp = mode.includes('camp') || mode.includes('all');
 const errors = [];
 const browser = await firefox.launch();
@@ -2374,6 +2379,78 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inSoup)
+    await playSerial({
+      id: SOUP,
+      bookId: CLOUD_BOOK,
+      title: 'The soup house',
+      teller: 'Harun',
+      first: 'soup',
+      returnTo: 'A cloud in the kitchen',
+      journey: soup,
+      world: 'Mountain',
+      streetEntry: true,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('soup-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await page.getByText('Read the two amounts', { exact: true }).tap();
+          await tap('Count with Harun');
+          await button('Count with Harun').scrollIntoViewIfNeeded();
+          await snap('soup-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextBowl(await state())) return;
+        await tap(/^Set the supper table/);
+        for (let w = nextBowl(await state()); w; w = nextBowl(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('soup-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Set the supper table/);
+            assert.equal((await state()).bowls, 1);
+            await tap('Meaning');
+            await tap('Ask the cook');
+            await snap('soup-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Set the supper table/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('soup-bowls-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).bowls, w.cursor + 1);
+        }
+        await tap('Back to Harun');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).bowls, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the cook’s account/);
+        await tap('Meaning');
+        await snap('soup-list');
+        await tap('Back to Harun');
+        await tap('Meaning');
       },
     });
   if (inPromise)

@@ -20,6 +20,9 @@ const dawn = {
   sea: ['#19527a', '#267da6', '#27abb7', '#65c9be', '#e3f8de'],
   sand: ['#6b3841', '#b9654a', '#e59969', '#ffcd87', '#fff0a9'],
 };
+// The longer tellings at these same fathoms share the horizon and the boats.
+export { sea, evening, dawn, wind, dhow, coil, crate, cliff, beam, inside, sailcloth };
+
 function sea(b, k, t, morning) {
   const { r, d, rand } = b,
     a = t.sea;

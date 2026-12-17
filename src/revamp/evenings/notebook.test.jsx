@@ -41,6 +41,8 @@ import {
   GUIDE,
   APPRENTICE,
   PROMISE,
+  SOUP,
+  CLOUD_BOOK,
   GOAT_BOOK,
   ROPE_BOOK,
   PATH_BOOK,
@@ -75,6 +77,7 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { soup } from './tales/soup/index.js';
 import { promise } from './tales/promise/index.js';
 import { apprentice } from './tales/apprentice/index.js';
 import { guide } from './tales/guide/index.js';
@@ -126,6 +129,10 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/soup.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'A bowl of blue clay' }] }),
   scene: () => null,
 }));
 vi.mock('./art/promise.js', () => ({
@@ -810,6 +817,38 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The soup house', () => {
+  it('returns to the invitation between the two pages, with the wrong serving corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: CLOUD_BOOK, placeId: 'hearth-kitchen', onSection: section });
+    click('Next line');
+    click('Ask Harun · The soup house');
+    expect(section).toHaveBeenLastCalledWith(SOUP);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = soup[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[SOUP].corrections).toBe(1);
+    click('Your nights');
+    click('A cloud in the kitchen');
+    expect(section).toHaveBeenLastCalledWith(CLOUD_BOOK);
+    expect(loadLog().files[CLOUD_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: SOUP });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[SOUP].step).toBe(2);
+    click('Where were we?');
+    for (const q of soup[0].questions) click(q.answer);
+    click(soup[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[SOUP]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The bridge that was promised', () => {

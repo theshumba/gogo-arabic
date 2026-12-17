@@ -114,6 +114,9 @@ import {
   APPRENTICE,
   canAskImad,
   PROMISE,
+  canAskHarun,
+  SOUP,
+  CLOUD_BOOK,
   GOAT_BOOK,
   ROPE_BOOK,
   PATH_BOOK,
@@ -500,6 +503,16 @@ const longTales = [
     ask: 'Imad',
     hint: 'Open The visitor who was afraid of goats or finish the Pass trial.',
     load: () => import('./Promise.jsx'),
+  },
+  {
+    id: SOUP,
+    title: 'The soup house',
+    ready: canAskHarun,
+    invitation: CLOUD_BOOK,
+    returnTo: 'A cloud in the kitchen',
+    ask: 'Harun',
+    hint: 'Look at the table in the kitchen off Hearth Lane.',
+    load: () => import('./Soup.jsx'),
   },
 ].map((t) => ({ ...t, world: t.id.split('-')[1], Screen: whenOpened(t.title, t.load) }));
 function Painting({ book, morning, artwork }) {

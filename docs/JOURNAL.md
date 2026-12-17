@@ -4774,4 +4774,10 @@ Three siblings own their father’s chair. Before you sit down, look for the two
 
 The open door and the bench in the right place made one picture identical in both visits. Iyad now brings a sealed letter from the port to the second one. The 168 views are distinct. Both endings reached the chair in a quiet journey.
 
-Where the story stands, The twenty-fifth hearing has 1,260 Arabic reading words and 246 words in the models. The clerk’s envelope and a boy’s bookshelf travel to the chair in the welcome reading room at the Ancient Library. Language review is open.
+### 617. A place at Harun’s table
+
+The last Mountain serial brings you to the soup house for 24 nights. Remember what each guest contributed. Count the bowls served and work out what should be left for the last person.
+
+From the kitchen table the player can reach Harun through A cloud in the kitchen. A silent visit on a small phone went from a wrong answer through a saved return to all 216 replies, four longer summaries and the optional game about bowls. The 209 checks passed. The next six series have 36 new places to read on the Coast. The night comparisons put a ship’s wheel between the sails, laundry lines of letters across the quay and lanterns over the water.
+
+Where the story stands, the local shelf has 216 evenings and 36 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
