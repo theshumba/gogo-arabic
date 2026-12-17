@@ -5000,4 +5000,8 @@ In one letter a boy has a loop on his apron for the ladle. In the other he sets 
 
 On borrowing takes you from the book cupboard to the tool cupboard and on to a borrowed name and an hour of somebody’s time. The first shorter Grade Seven edition has 28 sittings, 5,137 Arabic reading words and 56 glossary entries. It follows the Palace stories onto the next ferry.
 
-Where the story stands, the local shelf has 106 books and 18 reading circles across 798 sittings with 380,583 draft Arabic story words. 20 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 664. An echo for Azza
+
+The day the rule was right gives Azza five sittings, with 3,517 draft Arabic story words on 75 pages, one restoration and 65 combinations of loose pages. Ten doors on the square have an answer for her.
+
+Where the story stands, the local shelf has 106 books and 19 reading circles across 803 sittings with 384,100 draft Arabic story words. 20 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

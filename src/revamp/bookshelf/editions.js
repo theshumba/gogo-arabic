@@ -314,4 +314,10 @@ export const editions = [
     false,
     () => import('./stories/grainHouse.js'),
   ],
+  [
+    'CIR-19|Palace|The day the rule was right|يَوْمَ أَصَابَتِ الْقَاعِدَةُ|Azza|Quiet|Take down a notice. Stand two steps back. Read it to the nail. Here’s my written request for an end to the practice.',
+    3517,
+    false,
+    () => import('./stories/bareNail.js'),
+  ],
 ];
