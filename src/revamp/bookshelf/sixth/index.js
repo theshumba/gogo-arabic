@@ -12,10 +12,26 @@ export const editions = [
     true,
     () => import('./notebook.js'),
   ],
+  [
+    'SHE-6-03|Marketplace|The lentil merchant|تَاجِرُ الْعَدَسِ|Hilal|Bean|Somebody steals a lentil a day. By the time I find out how many lentils fit in a spoon, I may have to move to a bigger office.',
+    4828,
+    true,
+    () => import('./oneLentil.js'),
+  ],
+  [
+    'SHE-6-04|Marketplace|A town without a clock|بَلْدَةٌ بِلَا سَاعَةٍ|Samar|Sky|Four of us remember the day the town learnt to tell the time. I asked each one when the clock arrived. Try getting us to agree.',
+    4906,
+    true,
+    () => import('./westFace.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
     'Keep a finger on the entry for 714. Which of its odd details would you need if you had to move it?',
   'SHE-6-02':
     'Pin one promise, one doubt and one number. Look for a sentence that passes through Manal’s hands twice.',
+  'SHE-6-03':
+    'Keep track of where each man stands at noon. Who would notice if one of them moved a pace?',
+  'SHE-6-04':
+    'Find a name for each shore’s morning. What event can a boatman see from the river that the driver cannot see from the road?',
 };

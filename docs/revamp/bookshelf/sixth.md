@@ -15,3 +15,15 @@ The 20 sittings contain 4,088 Arabic reading words in 121 captioned passages. Ea
 Manal interprets between a visiting theatre company and the local seamstresses. Her daughter keeps a record of what happens afterwards. Follow a yellow invitation from the kitchen to the stage, compare three notices and decide who’s getting paid to make the curtain. Manal renders the other shore’s language in Arabic. The differences she describes belong to the fiction.
 
 Library · 4,863 Arabic story words in 140 captioned passages · 20 sittings of 240 to 250 words · 25 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The lentil merchant · SHE-6-03
+
+Hilal’s youngest witness insists the thief will be easier to find than the missing lentil. Follow a complaint from spring into autumn. Test the school’s clay seeds against the merchant’s stock, trace the price of a chair through the coffee accounts and work out why the handwriting at the foot of a receipt matters.
+
+Marketplace · 4,828 Arabic story words in 140 captioned passages · 20 sittings of 240 to 248 words · 32 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## A town without a clock · SHE-6-04
+
+Four witnesses disagree about when the town’s first clock arrived. The ferrier’s daughter sees a brass paddle. The clockmaker sees the house he left as a boy. A dyer and a coachman know how a parcel the size of two fingers can lose a summer’s work. Compare what each could see from their own side of the river before the morning post leaves.
+
+Marketplace · 4,906 Arabic story words in 143 captioned passages · 20 sittings of 240 to 286 words · 30 glossary entries · 20 restorations · 20 evidence questions · two recommendations.

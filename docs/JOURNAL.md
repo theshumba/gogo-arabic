@@ -4850,4 +4850,8 @@ The new readings cover another 48 nights, with 432 replies and eight longer reca
 
 The twelfth Grade Five book brings Isam to the quay with a complaint on a single sheet of paper. Its length is a matter of some surprise. Across twelve sittings there are 207 passages and 10,920 Arabic story words.
 
-Where the story stands, the local shelf has 94 books and 15 reading circles across 559 sittings with 293,042 draft Arabic story words. 11 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 632. One lost lentil a day and a town without a clock
+
+The lentil merchant and A town without a clock join the upper shelf in shorter editions. Across forty sittings there are 9,734 Arabic story words. Each sitting has one passage to restore and one question to answer from the text.
+
+Where the story stands, the local shelf has 96 books and 15 reading circles across 599 sittings with 302,776 draft Arabic story words. 13 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
