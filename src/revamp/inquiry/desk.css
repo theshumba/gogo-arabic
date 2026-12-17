@@ -281,3 +281,27 @@
     margin: 6px 0;
   }
 }
+.iq-thread {
+  border-block: 2px solid var(--p-parch-shade);
+  padding: 0.7rem 0;
+  margin: 0.75rem auto;
+}
+.iq-thread .rr-quote {
+  overflow-wrap: anywhere;
+}
+.iq-thread .iq-options .pbtn {
+  text-wrap: balance;
+}
+.iq-thread h3 {
+  margin: 0.7rem 0;
+  scroll-margin-block: 0.5rem;
+}
+.iq-thread .iq-options button:disabled[aria-pressed='true'] {
+  opacity: 1;
+}
+.iq-thread > button > span,
+.iq-thread h3 > span {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: 0.9em;
+}

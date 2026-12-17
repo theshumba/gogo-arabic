@@ -281,7 +281,7 @@ export default function Desk({ opening, onClose, onSection, entry, placeId }) {
         ) : card ? (
           <Hearing
             key={code}
-            {...{ card, at, file, open, style, swap }}
+            {...{ card, at, file, open, style, swap, log }}
             send={submit}
             practise={review}
             review={!!queue}

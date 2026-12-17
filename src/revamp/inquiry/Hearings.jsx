@@ -12,6 +12,7 @@ import { Scene } from './Scene.jsx';
 import { Model } from './Model.jsx';
 import { exhibit } from './models.js';
 import { trailFor } from './table.js';
+import ThreadPost from './ThreadPost.jsx';
 
 const roomFor = (court, id) => (id === 'HRG-48' ? 'chairs' : court ? 'court' : 'grove');
 const recordName = (court) => (court ? 'Both sittings' : 'All six steps');
@@ -98,6 +99,13 @@ export function Docket({ court, opening, placeId, log, open }) {
         </span>
       </div>
       <Scene room={roomFor(court)} />
+      {court && cards.some((c) => c.id === 'HRG-48' && c.n === c.size) && (
+        <div className="rr-row">
+          <Button flat onClick={() => open('HRG-48')}>
+            Return to the bench · {cards.filter((c) => c.n === c.size).length} / 48 letters
+          </Button>
+        </div>
+      )}
       <p>
         {court
           ? 'Sadiqa lays out three mats. Each person must recognise what they told you. Get three nods before you make a suggestion.'
@@ -238,7 +246,7 @@ function ReadBack({ part, through = 3, inkOnly = false, chosen }) {
     </>
   );
 }
-function KeptFile({ book, file, practise, open }) {
+function KeptFile({ book, file, practise, open, log }) {
   const [see, setSee] = useState(-1);
   const [replay, show] = useState(-1);
   const focus = useRef(null);
@@ -298,6 +306,7 @@ function KeptFile({ book, file, practise, open }) {
       )}
       <Quotation row={last} translate />
       <p>{last.after}</p>
+      {book.id === 'HRG-48' && <ThreadPost log={log} />}
       {trailFor(book.id) && (
         <p className="rr-quote">
           <strong>On your way back</strong> · {trailFor(book.id)}
@@ -529,7 +538,7 @@ function HearingTurn({ book, turn, file, at, send, review, style, swap }) {
     </Focus>
   );
 }
-export function Hearing({ card, at, file, send, practise, review, style, swap, open }) {
+export function Hearing({ card, at, file, send, practise, review, style, swap, open, log }) {
   const [book, setBook] = useState(),
     [attempt, retry] = useState(0);
   const focus = useRef(null);
@@ -573,7 +582,7 @@ export function Hearing({ card, at, file, send, practise, review, style, swap, o
           </Button>
         </div>
       ) : complete ? (
-        <KeptFile {...{ book, file, practise, open }} />
+        <KeptFile {...{ book, file, practise, open, log }} />
       ) : (
         <HearingTurn
           key={at}

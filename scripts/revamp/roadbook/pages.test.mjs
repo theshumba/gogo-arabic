@@ -22,9 +22,11 @@ test('count a sentence on one shelf only, including a reply, a different case en
 test('the postscripts add only one compatible exchange for each story', async () => {
   const { mail } = await import('../../../src/revamp/episodes/lamp.js');
   const root = fileURLToPath(new URL('../../../', import.meta.url));
-  const lines = [];
+  const lines = [],
+    bench = [];
   const sample = await countDrafts(root, (name, s, n) => {
     if (name === 'By the lamp') lines.push([s, n]);
+    if (name === 'The green thread') bench.push([s, n]);
   });
   const chosen = [...mail.values()].flatMap((t) => [
     t.echoes[0][0],
@@ -35,6 +37,12 @@ test('the postscripts add only one compatible exchange for each story', async ()
   assert.deepEqual(
     lines,
     chosen.map((s) => [s, 0])
+  );
+  const { lettersByCase } = await import('../../../src/revamp/inquiry/greenThread.js');
+  assert.equal(bench.length, 48);
+  assert.deepEqual(
+    bench,
+    Object.values(lettersByCase).map(([first]) => [first.ar, 0])
   );
   assert.equal(chosen.length, 56 * 4);
   const [, count, model] = sample.find(([key]) => key === 'By the lamp');

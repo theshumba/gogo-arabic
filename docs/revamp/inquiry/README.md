@@ -212,3 +212,8 @@ The 46th Palace hearing adds 1,229 draft Arabic reading words and 243 in 24 note
 ## The last two hearings
 
 The final pair of Palace hearings add 2,538 draft Arabic words in the accounts and 489 words in 48 written notes. A transparent vase shows how the water dropped just out of reach. Three marks on paper lead to three voices under the awning. In the last sitting the player takes the chair behind the desk and each nod lights a circle. The view outside and the note at the small council room door remember whether people will use wooden discs or speak in their own time. All 48 hearings now have two sittings and two places to try out an idea. The 23 remaining six-visit investigations are still to come.
+## Letters in the shade
+
+Keep **The council against itself** to get a place on the bench. Open **Letters in the shade** on that file, or use **Return to the bench** at the top of the small court. The first letter is Sadiqa’s. Each other finished hearing supplies one more letter. Read one word at a time or open the meaning, then match it to a hearing. Use the place on the envelope if you need a clue. Each match points to an object in the world.
+
+The post uses the last choice in each finished file. Keep hearings in any order. There are 96 original draft letters in 48 pairs. You can receive up to 48 on a save. The reading inventory counts one compatible path. There is no grade or extra time credit, and it writes no personal data or new progress. Use `node scripts/revamp/inquiry/bench.mjs` against local development for the two complete bundles in disposable profiles.

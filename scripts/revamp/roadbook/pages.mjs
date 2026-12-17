@@ -212,6 +212,11 @@ export async function countDrafts(root, onText) {
         }
     }
   }
+  if (present('inquiry/greenThread')) {
+    const { lettersByCase } = await get('inquiry/greenThread');
+    const { read } = group('The green thread');
+    for (const pair of Object.values(lettersByCase)) read(pair[0]);
+  }
   if (present('expedition/baskets/returns')) {
     const { loads } = await get('expedition/baskets/orders');
     const { returns } = await get('expedition/baskets/returns');

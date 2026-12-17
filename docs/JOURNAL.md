@@ -4992,4 +4992,8 @@ The same rule has followed the traveller all the way through the court. Each spe
 
 The fifteenth Grade Five book adds 10,857 draft Arabic reading words across twelve sittings. Flour has 201 passages, 177 sets of loose pages and four restorations. The eighteenth reading circle has its place at the porter’s tray.
 
-Where the story stands, the local shelf has 105 books and 18 reading circles across 770 sittings with 375,446 draft Arabic story words. 19 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 662. Letters in the shade
+
+In one letter a boy has a loop on his apron for the ladle. In the other he sets a pebble on an empty line to wait for a question. It matters which way the traveller helped him at Safiya’s tent. Neither traveller gets the other letter.
+
+Where the story stands, a green thread holds 48 small letters together under the new shade after the last hearing. The bench opens on Sadiqa’s own account. You can match the rest to any earlier case you have kept, even one finished later. The studio tried both complete bundles in quiet play on two screen sizes. Neither pass changed the decisions in the file. Only the first option in each of 48 pairs counts in the release inventory. Like the hearings themselves, all 96 letters still need a fluent reader.
