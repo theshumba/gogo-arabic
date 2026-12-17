@@ -2,7 +2,10 @@ import { useEffect, useMemo, useRef, useState, useLayoutEffect } from 'react';
 import { useNavKeys } from '../shell/keys.js';
 import { useMenuPad } from '../vault/deckInput.js';
 import { stories, catalogue } from './stories.js';
-import { whole } from './archive.js';
+import { whole, occasions } from './archive.js';
+import { Witnesses } from './Witness.jsx';
+import { hear, witnessesFor } from './witness.js';
+import { accountById } from './accounts/index.js';
 import { Eighth, PageButton } from './Eighth.jsx';
 import { Invite } from './Invite.jsx';
 import { letter } from './invitation.js';
@@ -37,7 +40,7 @@ function download(title, text, sketch) {
   link.click();
   if (!sketch) setTimeout(() => URL.revokeObjectURL(href), 5000);
 }
-function Shelf({ s, back, open, only, bind }) {
+function Shelf({ s, back, open, only, bind, gather }) {
   const [region, go] = useState(where(s.active));
   const [search, query] = useState('');
   const rows = stories.filter((story) => !only || s.records[story.id]);
@@ -54,6 +57,11 @@ function Shelf({ s, back, open, only, bind }) {
         Back to Mum
       </Action>
       {only && <PageButton {...{ s, bind }} />}
+      {only && gather && (
+        <Action data-witnesses onClick={() => gather(null)}>
+          What the others remember
+        </Action>
+      )}
       {only && finished(s) < whole && (
         <small>Keep all {whole} evenings to make Mum’s eighth page.</small>
       )}
@@ -117,6 +125,8 @@ function Kitchen({ entry, onClose, onSection, opening }) {
   const hand = useRef(s);
   const [warning, warn] = useState(file.locked);
   const [place, enter] = useState(1);
+  const [account, selectAccount] = useState(null);
+  const ready = witnessesFor(s);
   const [sheet, setSheet] = useState('guide');
   const [help, explain] = useState(opening.profile === 'beginner');
   const [track, follow] = useState(false);
@@ -145,7 +155,10 @@ function Kitchen({ entry, onClose, onSection, opening }) {
         ? 'confirm'
         : id + '-' + place + '-' + r.at;
   function dispatch(op, value) {
-    const newState = change(hand.current, op, value);
+    const newState =
+      op === 'witness'
+        ? hear(hand.current, value.id, value.k, value.op, value.value)
+        : change(hand.current, op, value);
     if (newState === hand.current) return;
     if (!file.locked) warn(!save(newState));
     hand.current = newState;
@@ -161,6 +174,11 @@ function Kitchen({ entry, onClose, onSection, opening }) {
   function open(key) {
     dispatch('open', key);
     visit(1);
+  }
+  function gather(which) {
+    selectAccount(which);
+    if (occasions[which]) dispatch('open', occasions[which]);
+    visit(7);
   }
   function home() {
     visit(1);
@@ -214,6 +232,7 @@ function Kitchen({ entry, onClose, onSection, opening }) {
     return () => window.removeEventListener('beforeunload', hold);
   }, [privatePages.length]);
   const bind = finished(s) === whole ? () => visit(6) : null;
+  const match = ready.find((code) => occasions[code] === id);
   const props = {
     r,
     story,
@@ -303,7 +322,25 @@ function Kitchen({ entry, onClose, onSection, opening }) {
             ) : (
               <div className="mr-stack">
                 {place === 0 || place === 2 ? (
-                  <Shelf bind={bind} key={place} s={s} open={open} only={place === 2} back={home} />
+                  <Shelf
+                    gather={ready.length ? gather : null}
+                    bind={bind}
+                    key={place}
+                    s={s}
+                    open={open}
+                    only={place === 2}
+                    back={home}
+                  />
+                ) : place === 7 ? (
+                  <Witnesses
+                    bind={bind}
+                    ids={ready}
+                    current={account}
+                    open={gather}
+                    visit={open}
+                    Form={FormQuestion}
+                    {...{ s, dispatch, help, explain, home }}
+                  />
                 ) : place === 6 && bind ? (
                   <Eighth
                     Form={FormQuestion}
@@ -322,6 +359,13 @@ function Kitchen({ entry, onClose, onSection, opening }) {
                     ) : place === 1 ? (
                       r.at === 12 ? (
                         <After
+                          witness={
+                            match && (
+                              <Action data-testimony onClick={() => gather(match)}>
+                                What the others remember · {accountById.get(match).title}
+                              </Action>
+                            )
+                          }
                           s={s}
                           bind={bind}
                           {...props}

@@ -44,6 +44,15 @@ export async function countDrafts(root) {
       for (const [, line] of s.body) read(line);
       for (let j = 0; j < 6; j++) model(script(s, j)[0]);
     }
+    if (present('mumsRoad/accounts/index')) {
+      const { accounts } = await get('mumsRoad/accounts/index');
+      for (const account of accounts) {
+        for (const row of account.body) {
+          read(row[1]);
+          model(row[6][0]);
+        }
+      }
+    }
   }
   {
     const { books } = await get('reading/catalogue');

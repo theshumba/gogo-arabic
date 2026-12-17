@@ -5,7 +5,13 @@ import { script, reply, comparison, route, tiles, plainWords } from './script.js
 import { PageButton } from './Eighth.jsx';
 import { indexWords, heard, written, speaker } from './road.js';
 
-export function FormQuestion({ option, choose, cancel, line = false }) {
+export function FormQuestion({
+  option,
+  choose,
+  cancel,
+  line = false,
+  questionText = 'Give Mum the question',
+}) {
   const [typing, type] = useState(false),
     [input, write] = useState(''),
     [row, pick] = useState([]),
@@ -17,7 +23,7 @@ export function FormQuestion({ option, choose, cancel, line = false }) {
   function submit(e) {
     e.preventDefault();
     const n = comparison(draft, model);
-    if (n === -1) choose();
+    if (n === -1) choose(draft);
     else hint(n);
   }
   return (
@@ -69,7 +75,7 @@ export function FormQuestion({ option, choose, cancel, line = false }) {
       </small>
       <div className="mr-row">
         <Action primary type="submit" disabled={!draft.trim()}>
-          {line ? 'Place these words' : 'Give Mum the question'}
+          {line ? 'Place these words' : questionText}
         </Action>
         {!typing && (
           <Action
@@ -211,12 +217,13 @@ export function Conversation({
   );
 }
 
-export function After({ s, bind, r, story, dispatch, desk, play, another, shelf, stage }) {
+export function After({ s, witness, bind, r, story, dispatch, desk, play, another, shelf, stage }) {
   const complete = indexWords(r).filter((n) => written(r, n));
   return (
     <>
       <strong>The evening is on your shelf.</strong>
       <PageButton {...{ s, bind }} />
+      {witness}
       {story.id === 'MUM-CST-4' && (
         <p>
           When you’re ready, Fadil keeps the register in the record room at the Coast. Lubaba is at

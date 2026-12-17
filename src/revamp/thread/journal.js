@@ -1,11 +1,16 @@
 import { districtOf, worldOf, isReached, districtDone, masterDone } from '../atlas.js';
 import { stories, byCode } from './collection.js';
+import { hasSeaAnswer } from '../mumsRoad/archive.js';
 import { middle } from './extra.js';
 export const journalKey = 'gogo-revamp:journal-v1';
 const group = new Map(
   stories.map((s) => [s.id, [s.start, ...(middle[s.id] || []), { ...s.end, after: s.after }]])
 );
 export const itinerary = (id) => group.get(id) || [];
+// With older saves the one evening had already been told during
+// homecoming. Only new homecomings point to a separate telling.
+export const carriesSeaAnswer = (f, storage) =>
+  !!(f.heardMumRoad && (!f.seaLetterNeeded || f.jarAnswered || hasSeaAnswer(storage)));
 const empty = () => ({ version: 1, records: {} });
 const object = (o) => o && typeof o === 'object' && !Array.isArray(o);
 export function restore(raw) {
@@ -74,7 +79,7 @@ function canMeet(contact, opening, here) {
   if (district === world.districts[0]) return isReached(world, opening, here);
   return false;
 }
-export function visitState(s, j, opening, here) {
+export function visitState(s, j, opening, here, storage) {
   const f = opening?.facts || {},
     r = j.records[s.id] || blank,
     route = itinerary(s.id),
@@ -83,7 +88,11 @@ export function visitState(s, j, opening, here) {
   if (!j.records[s.id] && !canMeet(s.start, opening, here)) return null;
   const done = r.step > last,
     at = route[Math.min(r.step, last)];
-  const gate = at.after && !f[at.after];
+  // CST-1 has two later meetings. Ask at the kitchen table before
+  // copying Mum’s words. Once copied, the journal itself carries them.
+  const letter =
+    s.id === 'CST-1' && r.step === 1 && f.heardMumRoad && !carriesSeaAnswer(f, storage);
+  const gate = letter || (at.after && !f[at.after]);
   const walking = s.id === 'HOME-3' && r.step > 0 && r.pick === 0 && !r.post;
   const nearby = here === at.place;
   const ready = !!(!gate && (nearby || (!walking && canMeet(at, opening, here))));
@@ -100,19 +109,21 @@ export function visitState(s, j, opening, here) {
   const district = districtOf(at.place),
     who = at.who;
   const where = district.en;
-  const destination = gate
-    ? s.destination ||
-      {
-        boundManuscript: 'Take the eighth page to Sakina.',
-        heardMumRoad: 'Hear Mum’s account of the journey at home.',
-        royalMasterPassed: 'Earn the eighth page at the palace.',
-        campMasterPassed: 'Finish your time at the camp.',
-        campStoriesPassed: 'Finish the story circle at camp.',
-        provisionsPassed: 'Visit both doors at the produce square.',
-        roadOpen: 'Learn the village words with Shaykh Tariq.',
-      }[at.after] ||
-      'Carry on with the journey.'
-    : who + ' · ' + where;
+  const destination = letter
+    ? 'Mum’s road · Coast · The letter. Ask at the kitchen table, then read her words here.'
+    : gate
+      ? s.destination ||
+        {
+          boundManuscript: 'Take the eighth page to Sakina.',
+          heardMumRoad: 'Hear Mum’s account of the journey at home.',
+          royalMasterPassed: 'Earn the eighth page at the palace.',
+          campMasterPassed: 'Finish your time at the camp.',
+          campStoriesPassed: 'Finish the story circle at camp.',
+          provisionsPassed: 'Visit both doors at the produce square.',
+          roadOpen: 'Learn the village words with Shaykh Tariq.',
+        }[at.after] ||
+        'Carry on with the journey.'
+      : who + ' · ' + where;
   return {
     s,
     at,
@@ -131,22 +142,22 @@ export function visitState(s, j, opening, here) {
     last: r.step === last,
   };
 }
-export function available(j, opening, here) {
+export function available(j, opening, here, storage) {
   const rank = (v) =>
     (v.done ? 50 : v.phase === 'waiting' ? 30 : v.phase === 'aside' ? 20 : 0) +
     (v.nearby ? 0 : 5) +
     (v.r.step ? 0 : 1);
   return stories
-    .map((s) => visitState(s, j, opening, here))
+    .map((s) => visitState(s, j, opening, here, storage))
     .filter(Boolean)
     .sort((a, b) => rank(a) - rank(b));
 }
 // A caller cannot use a stale prompt, a different traveller's id, or a later
 // answer to skip a meeting. All state changes are synchronous and serialisable.
-export function decide(j, opening, here, id, step, action, value) {
+export function decide(j, opening, here, id, step, action, value, storage) {
   const s = Object.hasOwn(byCode, id) && byCode[id];
   if (!s) return j;
-  const v = visitState(s, j, opening, here);
+  const v = visitState(s, j, opening, here, storage);
   if (!v || v.done || step !== v.r.step) return j;
   const r = { ...v.r };
   if (action === 'post' && v.walking) r.post = true;
@@ -177,8 +188,22 @@ export function decide(j, opening, here, id, step, action, value) {
 export function contactTip(opening, place, person, storage) {
   if (!opening?.facts?.errand || !person) return;
   const j = loadJournal(storage);
-  const next = available(j, opening, place).filter((v) => v.nearby && v.at.person === person);
-  const knot = next.find((v) => v.ready && !v.done);
+  const next = available(j, opening, place, storage).filter(
+    (v) => v.nearby && v.at.person === person
+  );
+  const f = opening.facts;
+  if (
+    place === 'downstairs' &&
+    person === 'umm' &&
+    f.boundManuscript &&
+    f.heardMumRoad &&
+    (j.records['CST-1']?.step === 1 || (f.jarStory && !f.jarAnswered)) &&
+    !carriesSeaAnswer(f, storage)
+  )
+    return { id: 'mumsRoad', entry: 'MUM-CST-4', label: 'Ask about the sea' };
+  const knot =
+    next.find((v) => v.s.id === 'CST-1' && v.r.step === 1 && v.ready) ||
+    next.find((v) => v.ready && !v.done);
   if (knot)
     return {
       id: 'thread',

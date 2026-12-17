@@ -4316,4 +4316,10 @@ The first family reached the lamp control but its name included the list of sett
 
 A pupil has had six extra minutes. A good turn for one writer could change another writer’s chance at the apprenticeship. The readers can take the test themselves before making up their minds. In another room a market woman has heard her childhood told by a friend and can no longer pick out the parts her friend improved. A third group is listening to a child who learned his teacher’s mistake perfectly. Each group meets over five evenings.
 
-Where the story stands, the local shelf has 81 books and 5 reading circles across 337 sittings with 128,962 draft Arabic story words. 9 books and one circle are shorter editions. The local copy now includes 1,533 adapted subjects. The public game is still 25ce0a9a. Language review and measured study time are open.
+### 530. The last fold at the gate
+
+Lay two versions of the same morning side by side. A word at the well depends on whose first word you mean. A loaf in the Library has two halves and two witnesses, who saw it at different times. One paper at the gate has a fold which can only be opened with Mum’s signature. Her eighth page now comes down as an illustrated sheet.
+
+The six new files carry 1,681 words of draft reading and 187 to write. They have been played in Firefox, including the signed accounts and the folded letter. The older journeys retain the Coast returns they earned. New journeys follow a letter all the way through before the return.
+
+Where the story stands, 56 of the 182 story subjects have dedicated scenes. The local tracker has 1,539 drafts. It also knows how to count the common readings and signed lines in the next published copy. The current game on Pages has 1,524.

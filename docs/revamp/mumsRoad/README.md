@@ -130,6 +130,27 @@ The writing brief comes from the local RETURN files, particularly 01-Continuity,
 
 The counts above are Arabic words. The read count uses only the uninterrupted common narrative. It excludes questions, replies, alternate routes, duplicate sentences, exercises, English and interface text. The six notebook lines give the copy count. The activities are optional. There is no timing, proficiency or completion credit for rereading. No voice recordings were created.
 
+## Other witnesses
+
+After a relevant evening, choose **What the others remember** from that story or from **My shelf**. The letters at the kitchen table take the place of travelling back to each witness. If you see titles still to open, select the source evening to hear Mum’s part first.
+
+Each investigation has four accounts. Ask a question or build one, pick the words that support an answer, choose a statement that the given evidence supports, then lay out or type that line. Supplied vowel marks are checked. You may hide the model and try it from memory. That’s twelve replies and four lines per subject. The draft dialogue has no new recording. The witness reading count excludes the earlier evening, the questions, all optional answers, copied text, repeated sentences and the closing activity.
+
+| Source | Opens after | What to do with the evidence | Reading | Copy |
+| --- | --- | --- | ---: | ---: |
+| WIT-OAS-1 | MUM-OAS-5 | Clear a path for Rashid’s cart and place the jug, animal and lid in order | 291 | 31 |
+| WIT-OAS-2 | MUM-OAS-2 | Change the definition of a first word to see whose word counts | 278 | 31 |
+| WIT-OAS-3 | MUM-OAS-4 | Fold two lines together. Return when Mum has signed the eighth page to open the last fold | 272 | 30 |
+| WIT-LIB-1 | MUM-LIB-2 | Count warnings on both sides of the red line | 281 | 32 |
+| WIT-LIB-2 | MUM-LIB-3 | Follow two claims from a copy to a register and leave the authorship open | 284 | 32 |
+| WIT-LIB-3 | MUM-LIB-1 | Separate evidence about different parts of the loaf and different hours of the day | 275 | 31 |
+
+The same kitchen save can carry an optional `witnesses` object keyed by the exact case ID. One small number per account encodes the question and the last task reached. Opening a completed exchange lets you change the question without erasing the written lines. A downloaded text copy includes the statements and chosen exchanges. The little games after the lines do not change these records.
+
+### The letter travels back
+
+Fresh homecomings mark that Mum has set the sea letter aside. At the kitchen table, **Mum’s road**, **Coast**, **The letter** gives her the chance to tell the whole account. Once her final answer is read, return to the open line in Promises, or to Lubaba at Hani’s house if the cloth has been unfolded. These are separate replies. A previous homecoming without the new marker keeps both routes open. Fadil can still accept the words once carried in the journal even if the kitchen record is lost.
+
 ## Storage and checks
 
 `gogo-revamp:mums-road-v1` stores an active story ID and one record per visited story. Each has a moment number, up to twelve answer indexes and a six-bit field for completed lines. When all evenings are finished, a bound page can add the hand number (0 or 1) and the eight selected story numbers (0 to 5). Earlier saves with a hand but no selections open with a starting set of lines. The archive checker imports no text or artwork. An unrecognised save remains untouched. Private paragraphs, keyboard attempts and drawings live in the open room only. The optional local text file contains passages reached, the chosen dialogue, completed lines and any personal paragraph. Sketches download separately as PNG files.
@@ -141,4 +162,4 @@ nice -n 15 node scripts/revamp/mumsRoad/audit.mjs ~/Downloads/RETURN/11-List-1-s
 nice -n 15 node node_modules/vitest/vitest.mjs run src/revamp/mumsRoad src/revamp/writers --maxWorkers=1
 ```
 
-The local browser proof in `scripts/revamp/mumsRoad/play.mjs` uses the project's silent Firefox wrapper and a disposable local profile on port 3153. It supplies the completed home commission and story gates as fixtures. Set `GOGO_MUM_IDS=all` to read all 48 evenings, answer through the interface and make the page. A comma-separated list of story IDs runs those after the first Oasis evening. A short run including MUM-PAL-6 supplies completed records for omitted evenings before opening the page.
+The local browser proof in `scripts/revamp/mumsRoad/play.mjs` uses the project's silent Firefox wrapper and a disposable local profile on port 3153. It supplies the completed home commission and story gates as fixtures. Set `GOGO_MUM_IDS=all` to read all 48 evenings, answer through the interface and make the page. A comma-separated list of story IDs runs those after the first Oasis evening. A short run including MUM-PAL-6 supplies completed records for omitted evenings before opening the page. Set `GOGO_WITNESS` to comma-separated witness IDs to play their exchanges, export signed lines and try the closing puzzles through the interface.

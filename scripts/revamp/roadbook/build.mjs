@@ -11,7 +11,7 @@ import { topics } from '../../../src/revamp/conversations/table.js';
 import { titles, openVolume } from '../../../src/revamp/bookshelf/volumes.js';
 import { works } from '../../../src/revamp/writers/cases.js';
 import { requests } from '../../../src/revamp/careers/requests/list.js';
-import { ids as mumEvenings } from '../../../src/revamp/mumsRoad/archive.js';
+import { ids as mumEvenings, occasions } from '../../../src/revamp/mumsRoad/archive.js';
 import { limits } from '../../../src/revamp/inquiry/progress.js';
 import { docket, readMatter } from '../../../src/revamp/inquiry/docket.js';
 const dir = dirname(fileURLToPath(import.meta.url));
@@ -21,7 +21,7 @@ const state = JSON.parse(text('progress.json'));
 const totals = [182, 160, 264, 180, 176, 256, 248, 192, 192];
 const books = await Promise.all(titles.map(openVolume));
 const subjects = [
-  ['STO-LIB-3', 'STO-PAL-6', ...mumEvenings],
+  ['STO-LIB-3', 'STO-PAL-6', ...mumEvenings, ...Object.keys(occasions)],
   cases.filter((b) => b.source?.startsWith('CAS-')).map((b) => b.source),
   [
     ...evenings.map((b) => b.id),

@@ -37,6 +37,67 @@ function storage() {
   const map = new Map();
   return { setItem: (k, v) => map.set(k, v), getItem: (k) => map.get(k) };
 }
+import { key as mumKey } from '../mumsRoad/archive.js';
+
+it.each([0, 1])(
+  'uses the sea letter for fresh visits to Fadil, respects earlier visits, choice %s',
+  (pick) => {
+    const db = storage(),
+      id = 'CST-1',
+      s = byCode[id],
+      [startAt, mum, fadil] = itinerary(id);
+    const recent = { facts: { ...end.facts, seaLetterNeeded: true } };
+    let j = start();
+    const ask = (place, step, op, value) => decide(j, recent, place, id, step, op, value, db);
+    j = ask(startAt.place, 0, 'answer', startAt.reading.answer);
+    j = ask(startAt.place, 0, 'promise', pick);
+    expect(j.records[id].step).toBe(1);
+    expect(writeJournal(j, db)).toBe(true);
+    const place = mum.place;
+    const view = () => visitState(s, j, recent, place, db);
+    const wait = () => {
+      expect(view().phase).toBe('waiting');
+      expect(view().destination).toContain('The letter');
+      expect(ask(place, 1, 'answer', mum.reading.answer)).toBe(j);
+      expect(contactTip(recent, place, 'umm', db)).toMatchObject({
+        id: 'mumsRoad',
+        entry: 'MUM-CST-4',
+      });
+    };
+    wait();
+    // An old game that heard Mum before the evenings were released keeps both
+    // open replies even while the new scene is still being read.
+    const load = (n) =>
+      db.setItem(
+        mumKey,
+        JSON.stringify({
+          v: 1,
+          active: 'MUM-CST-4',
+          records: { 'MUM-CST-4': { at: 0, written: 0, answers: Array(n).fill(2) } },
+        })
+      );
+    load(11);
+    wait();
+    expect(visitState(s, j, end, place, db).ready).toBe(true);
+    const old = decide(j, end, place, id, 1, 'answer', mum.reading.answer, db);
+    expect(visitState(s, old, end, fadil.place, db).ready).toBe(true);
+    load(12);
+    expect(view().ready).toBe(true);
+    expect(
+      visitState(s, j, { facts: { ...recent.facts, heardMumRoad: false } }, place, db).ready
+    ).toBe(false);
+    expect(contactTip(recent, place, 'umm', db)).toMatchObject({ id: 'thread', entry: id });
+    j = ask(place, 1, 'answer', mum.reading.answer);
+    expect(j.records[id].step).toBe(2);
+    expect(writeJournal(j, db)).toBe(true);
+    j = loadJournal(db);
+    db.setItem(mumKey, '{broken');
+    j = ask(fadil.place, 2, 'answer', fadil.reading.answer);
+    const completed = visitState(s, j, recent, fadil.place, db);
+    expect(completed.done).toBe(true);
+    expect(lastLine(completed, j)).toBe(s.choices[pick].ending);
+  }
+);
 it('has a real place and speaker at all 122 meetings, and puts no word or meaning in two slots', () => {
   const seen = new Set(),
     slots = [0, 0, 0];

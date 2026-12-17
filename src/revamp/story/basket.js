@@ -198,7 +198,11 @@ export function homecoming(f) {
         ],
       },
     ]),
-    line('Mum', 'I got home in time. I had one evening with her.'),
+    line('Mum', 'That letter beside the sea. Let’s sit down together when we come to that part.'),
+    line(
+      null,
+      'Mum draws up a second chair. At the kitchen table, open Mum’s road and find The letter under Coast.'
+    ),
     remember('heardMumRoad'),
   ];
 }

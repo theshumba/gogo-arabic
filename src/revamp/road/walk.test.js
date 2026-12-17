@@ -141,6 +141,59 @@ it.each(carriers.map((c, i) => [c.who, i]))(
     expect(facts().jarAnswered).toBe(true);
   }
 );
+it('marks only the first homecoming on this edition and lets older journeys finish open promises', () => {
+  seed({ basketKnot: true });
+  set('heardMumRoad');
+  expect(facts().heardMumRoad).toBeFalsy();
+  expect(facts().seaLetterNeeded).toBeFalsy();
+  seed({ basketKnot: true, boundManuscript: true });
+  meet('downstairs', 'umm', 'sea');
+  expect(facts()).toMatchObject({ heardMumRoad: true, seaLetterNeeded: true });
+  again();
+  expect(facts().seaLetterNeeded).toBe(true);
+  seed({ basketKnot: true, boundManuscript: true, heardMumRoad: true });
+  set('heardMumRoad');
+  expect(facts().seaLetterNeeded).toBeFalsy();
+});
+import { key as mumKey } from '../mumsRoad/archive.js';
+import { coastScene } from './coast.js';
+it('waits for Mum to tell her own story before offering a new answer at Lubaba’s door', () => {
+  seed({
+    mountainMasterPassed: true,
+    basketKnot: true,
+    heardMumRoad: true,
+    boundManuscript: true,
+    jarStory: true,
+    jarViaRida: true,
+    jarUnwrapped: true,
+    seaLetterNeeded: true,
+  });
+  const db = new Map(),
+    store = { getItem: (k) => db.get(k) ?? null };
+  const visit = () => coastScene('hani-home', 'lubaba', facts(), store);
+  const answers = (q) => q.find((x) => x.kind === 'ask').options;
+  const cloth = (q) =>
+    answers(q)
+      .find((x) => x.key === 'cloth')
+      .then();
+  for (const n of [0, 11, 12]) {
+    db.set(
+      mumKey,
+      JSON.stringify({
+        v: 1,
+        active: 'MUM-CST-4',
+        records: { 'MUM-CST-4': { written: 0, at: 0, answers: Array(n).fill(2) } },
+      })
+    );
+    for (const q of [visit(), cloth(visit())])
+      expect(answers(q).some((x) => x.key === 'time')).toBe(n === 12);
+  }
+  play(visit(), 'time', 'week', 'night');
+  expect(facts().jarAnswered).toBe(true);
+  again();
+  db.clear();
+  expect(answers(visit()).some((x) => x.key === 'time')).toBe(false);
+});
 it('leaves out the cup and the ending when the jar was never sent', () => {
   seed({ mountainMasterPassed: true });
   expect(jarAtDoor(facts())).toBe(-1);

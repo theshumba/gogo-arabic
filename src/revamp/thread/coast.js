@@ -11,7 +11,7 @@ export const coast = [
     ],
     [
       'Ask Mum in her own kitchen',
-      'Fadil keeps the space for her answer. He puts the pen beside the book so nobody will write in the gap.',
+      'Fadil keeps the space for her answer. He puts the pen beside the book. Ask Mum if she would like to talk about the letter by the sea.',
       'You write down the one evening Mum had with her mother. Fadil closes the entry with an ear of wheat. The ink runs into the old ink.',
     ],
     [
@@ -25,7 +25,7 @@ export const coast = [
     ],
     [
       'record-room/fadil',
-      'You have heard Mum’s account at home. Fadil turns to the entry without looking up the date.',
+      'Fadil turns to the entry without looking up the date. He puts the pen in your hand this time. There’s room for just one sentence.',
       'كَانَ لِي مَسَاءٌ وَاحِدٌ مَعَهَا|I had one evening with her.|I waited for her one evening.|I had one morning with her.',
     ],
     { after: 'heardMumRoad', destination: 'Hear Mum’s road in the kitchen, then return to Fadil.' }

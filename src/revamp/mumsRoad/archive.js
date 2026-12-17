@@ -28,16 +28,42 @@ export function validLeaves(rows) {
     places.every((_, i) => below(rows[i], 6))
   );
 }
+// Witness statements are optional. One number per account retains the
+// question chosen and the last task reached. Nothing typed is stored.
+export const occasions = {
+  'WIT-OAS-1': 'MUM-OAS-5',
+  'WIT-OAS-2': 'MUM-OAS-2',
+  'WIT-OAS-3': 'MUM-OAS-4',
+  'WIT-LIB-1': 'MUM-LIB-2',
+  'WIT-LIB-2': 'MUM-LIB-3',
+  'WIT-LIB-3': 'MUM-LIB-1',
+};
+function witnessEntries(data) {
+  if (data.witnesses === undefined) return true;
+  return (
+    obj(data.witnesses) &&
+    Object.entries(data.witnesses).every(
+      ([id, rows]) =>
+        Object.hasOwn(occasions, id) &&
+        data.records[occasions[id]]?.answers.length === 12 &&
+        Array.isArray(rows) &&
+        rows.length > 0 &&
+        rows.length <= 4 &&
+        rows.every((n, k) => below(n, 8) && (k === rows.length - 1 || n >= 6))
+    )
+  );
+}
 export function isMumsRoad(data) {
   if (
-    !keys(data, ['v', 'active', 'records', 'hand', 'leaves']) ||
+    !keys(data, ['v', 'active', 'records', 'hand', 'leaves', 'witnesses']) ||
     data.v !== 1 ||
     !ids.includes(data.active) ||
     !obj(data.records)
   )
     return false;
   const entries = Object.entries(data.records);
-  if (!entries.every(([id, record]) => ids.includes(id) && valid(record))) return false;
+  if (!entries.every(([id, record]) => ids.includes(id) && valid(record)) || !witnessEntries(data))
+    return false;
   return (
     (data.hand === undefined && data.leaves === undefined) ||
     (below(data.hand, 2) &&

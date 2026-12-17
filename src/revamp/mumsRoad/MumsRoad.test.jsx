@@ -1,8 +1,11 @@
+import { tests as extras } from './pieces.js';
 import { rehearsal } from '../../../scripts/revamp/mumsRoad/rounds.mjs';
 import { it, expect, vi, afterEach, beforeEach } from 'vitest';
 import { render, screen, fireEvent, cleanup } from '@testing-library/react';
 import { writeSettings, reloadSettings } from '../shell/settings.js';
-import { key, ids } from './archive.js';
+import { wordsAt } from './witness.js';
+import { accounts } from './accounts/index.js';
+import { key, ids, occasions } from './archive.js';
 import { read, sitting } from './road.js';
 import { stories } from './stories.js';
 import { script, plainWords } from './script.js';
@@ -259,6 +262,102 @@ it('keeps a newer or malformed save intact and shows a warning', () => {
   at('turn', 0);
   expect(localStorage.getItem(key)).toBe('{"v":2}');
 });
+it('takes a witness exchange from a finished evening and returns through the shelf with every mark kept', () => {
+  const w = accounts[0],
+    active = occasions[w.id];
+  const s = {
+    v: 1,
+    active,
+    records: { [active]: { at: 12, answers: Array(12).fill(2), written: 2 } },
+  };
+  localStorage.setItem(key, JSON.stringify(s));
+  open();
+  tap(/What the others remember/);
+  for (const [k, row] of w.body.entries()) {
+    if (k === 0) {
+      tap('Build a question');
+      at('witness-question', 1);
+      for (let i = 0; i < plainWords(row[4][0]).length; i++) at('ask-word', i);
+      tap('Ask this question');
+      tap('Ask again');
+    }
+    at('witness-question', 0);
+    const [a, b] = wordsAt(w, k);
+    at('evidence', a);
+    at('evidence', a);
+    tap('Give these words');
+    expect(screen.getByText(/Keep the first word/)).toBeTruthy();
+    tap('Show the first word');
+    at('evidence', b);
+    tap('Give these words');
+    if (k === 1) {
+      cleanup();
+      open();
+      at('spot', 2);
+      tap('What the others remember');
+      at('account', w.id);
+    }
+    at('weigh', 1);
+    expect(screen.getByText(row[7][2])).toBeTruthy();
+    at('weigh', 0);
+    tap('Type instead');
+    const input = screen.getByLabelText('Line for Mum');
+    press(input, 'not for the save');
+    tap('Place these words');
+    expect(localStorage.getItem(key)).not.toContain('not for');
+    press(input, plain(row[6][0]));
+    tap('Place these words');
+  }
+  expect(read().state.witnesses[w.id]).toEqual([6, 6, 6, 6]);
+  expect(screen.getByText('Download accounts (.txt)')).toBeTruthy();
+  at('revisit', 2);
+  tap('Ask another way');
+  at('witness-question', 1);
+  tap('Close exchange');
+  expect(read().state.witnesses[w.id]).toEqual([6, 6, 7, 6]);
+  tap('Back to Mum');
+  expect(read().state.records).toEqual(s.records);
+});
+it.each(accounts.filter((w) => extras[w.id]).map((w) => [w.id, w]))(
+  'lets the reader play the table puzzle for %s without losing the record',
+  (id, w) => {
+    const active = occasions[id];
+    const s = {
+      v: 1,
+      active,
+      records: { [active]: { at: 12, answers: Array(12).fill(2), written: 2 } },
+      witnesses: { [id]: [6, 6, 6, 7] },
+    };
+    localStorage.setItem(key, JSON.stringify(s));
+    open();
+    tap(/What the others remember/);
+    const t = extras[w.id];
+    tap(t.title);
+    if (t.kind === 'fold') {
+      tap('Unfold Mum’s line');
+      tap('Add Jaddah’s line');
+      expect(screen.getByText(/keeps the last fold/)).toBeTruthy();
+    } else if (t.kind === 'order') {
+      at('compare-pick', 1);
+      expect(screen.getByRole('status').textContent).toBe(t.rows[0][2]);
+      t.rows.forEach((_, k) => at('compare-pick', k));
+    } else if (t.kind === 'match') {
+      for (const row of t.rows) {
+        at('compare-pick', (row[2] + 1) % t.answers.length);
+        expect(screen.getByRole('status').textContent).toBe(row[3]);
+        at('compare-pick', row[2]);
+      }
+    } else if (t.kind === 'count') {
+      at('compare-pick', 4);
+      tap('Check both columns');
+      expect(screen.getByRole('status').textContent).toBe(t.rows[4][4]);
+      for (const k of [4, 1, 2, 3]) at('compare-pick', k);
+      tap('Check both columns');
+    }
+    tap('Try again');
+    expect(read().state).toEqual(s);
+  }
+);
 it('offers the eighth page from the shelf and the final evening, binding the selected quotes and changing hands on return', () => {
   const s = {
     v: 1,

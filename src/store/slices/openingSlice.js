@@ -82,6 +82,10 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
       springVisit: 'delivered', checkedBank: 'metKhadija', askedAgain: 'delivered',
       gaveWater: 'springFlowing', guideRetry: 'springFlowing', guideHelp: 'springFlowing', guidedSami: 'springFlowing',
     };
+    // Earlier homecomings already gave Mum’s answer at the door. Keep
+    // their Coast promises open, even if this fact is dispatched again.
+    if (payload === 'heardMumRoad' && state.facts.boundManuscript && !state.facts.heardMumRoad)
+      state.facts.seaLetterNeeded = true;
     if (Object.hasOwn(morning, payload) && state.facts[morning[payload]]) state.facts[payload] = true;
     if (payload === 'bread' && state.facts.errand) state.facts.bread = true;
     if (payload === 'delivered' && state.facts.bread) state.facts.delivered = true;

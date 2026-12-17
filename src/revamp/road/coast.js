@@ -1,6 +1,6 @@
 // CST-JAR. Keep the carrier selected at the scales. Each letter changes the
 // question at the quay. This episode never checks off the distinct knot.
-import { loadJournal } from '../thread/journal.js';
+import { carriesSeaAnswer, loadJournal } from '../thread/journal.js';
 import { ask, keep, later, line, miss, option, question, word } from './lines.js';
 
 export const carriers = [
@@ -119,8 +119,16 @@ function cloth(f, explained) {
       'طَوَتِ الْقُمَاشَ وَرَجَعَتْ إِلَى بَيْتِهَا. هَلْ وَصَلَتْ فِي الْوَقْتِ الْمُنَاسِبِ؟'
     ),
     keep('jarStory'),
+    ...(f.heardMumRoad && !f.answerReady
+      ? [
+          line(
+            null,
+            'Her thumb rests on a fold in the cloth. Ask Mum about the sea at home. Find The letter under Coast on Mum’s road.'
+          ),
+        ]
+      : []),
     ask(null, 'Lubaba looks at the knot on the basket and waits.', [
-      ...(f.heardMumRoad
+      ...(f.answerReady
         ? [option('time', 'Tell her what Mum remembered', () => tellLubaba(f))]
         : []),
       option('mother', 'One word', () => [
@@ -138,14 +146,19 @@ function cloth(f, explained) {
   ];
 }
 function tellLubaba(f) {
-  if (!f.heardMumRoad) return [];
+  if (!f.answerReady) return [];
   return [
     question('Lubaba', 'jar.answer', 'How much time did she have with her mother?', [
       word('night', 'مَسَاءً وَاحِدًا', () => [
         line('You', 'She got there in time.', 'وَصَلَتْ فِي الْوَقْتِ الْمُنَاسِبِ.'),
         keep('jarAnswered'),
         line('Lubaba', 'One evening. I’m glad.', 'مَسَاءٌ وَاحِدٌ. سَرَّنِي ذَلِكَ.'),
-        line(null, 'For the first time since you came in, she takes a seat at the table.'),
+        line(
+          null,
+          'Lubaba takes the seat facing the window. She presses a circle into the flour with the bottom of her cup.'
+        ),
+        line('Lubaba', 'I sit here when my son is late.', 'أَجْلِسُ هُنَا إِذَا تَأَخَّرَ ابْنِي.'),
+        line(null, 'From where she sits she can see straight down the road.'),
       ]),
       miss('winter', 'شِتَاءً كَامِلًا', 'That was the season she learned to read.'),
       miss('week', 'أُسْبُوعًا', 'A week? Mum remembered a single sunset.'),
@@ -259,8 +272,9 @@ function report(c, f) {
     ),
   ];
 }
-export function coastScene(place, id, f, storage) {
-  if (place !== 'hani-home' || id !== 'lubaba' || !f.mountainMasterPassed) return null;
+export function coastScene(place, id, facts, storage) {
+  if (place !== 'hani-home' || id !== 'lubaba' || !facts.mountainMasterPassed) return null;
+  const f = { ...facts, answerReady: carriesSeaAnswer(facts, storage) };
   const c = carriers[jarAtDoor(f, storage)];
   if (!c)
     return [
@@ -279,8 +293,16 @@ export function coastScene(place, id, f, storage) {
         null,
         'A bowl has left a pale ring on the red checks. Lubaba pats the stool beside her.'
       ),
+      ...(f.jarStory && f.heardMumRoad && !f.answerReady
+        ? [
+            line(
+              null,
+              'She leaves the place beside her empty. You can ask Mum about The letter on the Coast from Mum’s road.'
+            ),
+          ]
+        : []),
       ask('Lubaba', 'Will you sit for a moment?', [
-        ...(f.jarStory && f.heardMumRoad && !f.jarAnswered
+        ...(f.jarStory && f.answerReady && !f.jarAnswered
           ? [option('time', 'Answer her old question', () => tellLubaba(f))]
           : []),
         option('cloth', f.jarStory ? 'Tell me again' : 'Why two pieces of cloth?', () =>

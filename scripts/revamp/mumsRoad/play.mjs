@@ -13,6 +13,9 @@ import { key as writer, isWriters } from '../../../src/revamp/writers/archive.js
 import { sitting, copyText } from '../../../src/revamp/mumsRoad/road.js';
 import { stories, catalogue } from '../../../src/revamp/mumsRoad/stories.js';
 import { script, plainWords } from '../../../src/revamp/mumsRoad/script.js';
+import { tests } from '../../../src/revamp/mumsRoad/pieces.js';
+import { accountById } from '../../../src/revamp/mumsRoad/accounts/index.js';
+import { report, wordsAt } from '../../../src/revamp/mumsRoad/witness.js';
 import { leafText, quoted } from '../../../src/revamp/mumsRoad/page.js';
 import { games } from '../../../src/revamp/mumsRoad/games.js';
 const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3153';
@@ -494,6 +497,62 @@ try {
     await choose('seal');
     assert.equal((await get(key)).hand, 0);
     await tap('Back to Mum');
+  }
+  if (process.env.GOGO_WITNESS) {
+    const target = process.env.GOGO_WITNESS.split(',');
+    for (const id of target) {
+      const w = accountById.get(id);
+      assert(w, id);
+      await choose('spot', 2);
+      await choose('witnesses');
+      await choose('account', id);
+      await p.setViewportSize(small);
+      await shot(id + '-phone');
+      for (const [k] of w.body.entries()) {
+        await choose('witness-question', k % 2);
+        const [a, b] = wordsAt(w, k);
+        await choose('evidence', a);
+        await choose('evidence', b);
+        if (k === 1) await shot(id + '-words');
+        await choose('offer-evidence');
+        await choose('weigh', 1);
+        await p.getByText(w.body[k][7][2], { exact: true }).waitFor();
+        await choose('weigh', 0);
+        await tap('Type instead');
+        await p.getByLabel('Line for Mum').fill(plain(w.body[k][6][0]));
+        await p.getByLabel('Line for Mum').press('Enter');
+      }
+      await p.setViewportSize(desktop);
+      await shot(id + '-accounts');
+      const a = await get(key),
+        marks = a.witnesses[id];
+      assert.deepEqual(marks, [6, 7, 6, 7]);
+      const copy = await file('Download accounts (.txt)');
+      assert.equal(copy.toString('utf8'), report(w, marks));
+      if (tests[id]) {
+        const game = tests[id];
+        await choose('compare');
+        if (game.kind === 'fold') {
+          await choose('fold-line');
+          await choose('fold-line');
+          await button('Open Mum’s eighth page').waitFor();
+        } else if (game.kind === 'count') {
+          for (const i of [1, 2, 3]) await choose('compare-pick', i);
+          await choose('count-check');
+        } else {
+          for (const [k, row] of game.rows.entries())
+            await choose('compare-pick', game.kind === 'match' ? row[2] : k);
+        }
+        await d('retry-case').waitFor();
+        await shot(id + '-together');
+      }
+      await choose('revisit', 1);
+      await tap('Ask another way');
+      await choose('witness-question', 0);
+      await tap('Close exchange');
+      assert.deepEqual((await get(key)).witnesses[id], [6, 6, 6, 7]);
+      await tap('Back to Mum');
+    }
   }
   await choose('spot', 2);
   await tap('Oasis');

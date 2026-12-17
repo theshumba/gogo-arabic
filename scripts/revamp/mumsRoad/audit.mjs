@@ -1,11 +1,14 @@
 // The route floor uses only Mum's shared narrative on one uninterrupted pass.
 // Ignore replies, choices, activities, translated text and writing exercises.
+import { tests } from '../../../src/revamp/mumsRoad/pieces.js';
 import { cover, picks } from '../../../src/revamp/mumsRoad/page.js';
 import { invitation } from '../../../src/revamp/mumsRoad/invitation.js';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { stories } from '../../../src/revamp/mumsRoad/stories.js';
-import { ids } from '../../../src/revamp/mumsRoad/archive.js';
+import { wordsAt } from '../../../src/revamp/mumsRoad/witness.js';
+import { accounts } from '../../../src/revamp/mumsRoad/accounts/index.js';
+import { ids, occasions } from '../../../src/revamp/mumsRoad/archive.js';
 import { destinations, where } from '../../../src/revamp/mumsRoad/road.js';
 import { plainWords } from '../../../src/revamp/mumsRoad/script.js';
 import { checkHarakat, checkMechanical, checkVerses, readQuran } from '../check-arabic.mjs';
@@ -309,6 +312,73 @@ for (const s of stories) {
   writing += copy;
 }
 for (const row of [...invitation.parts.flat(), invitation.wait]) add('MUM-CST-4', ...row);
+// Compare these separately from the common route above. Count only new
+// testimony and the four Arabic statements written by the player.
+const subjects = readFileSync(input, 'utf8')
+  .split(/\r?\n/u)
+  .filter((s) => s.startsWith('WIT-'))
+  .map((line) => line.split('\t'));
+assert.equal(subjects.length, 24);
+assert.deepEqual(
+  accounts.map((w) => w.id),
+  Object.keys(occasions)
+);
+let statements = 0,
+  handwritten = 0;
+const notes = new Set();
+for (const [id, t] of Object.entries(tests)) {
+  assert(
+    accounts.some((w) => w.id === id),
+    id
+  );
+  add(id, ...t.end);
+  if (t.inside) add(id, ...t.inside);
+  for (const entry of [...(t.answers || []), ...t.rows]) add(id, ...entry);
+}
+for (const w of accounts) {
+  const { id, body } = w;
+  const source = subjects.find(([code]) => id === code);
+  assert(source, id);
+  assert.equal(source[1], destinations[where(occasions[id])]);
+  assert.equal(source[2], w.title);
+  assert.equal(body.length, 4);
+  let sum = 0,
+    copy = 0;
+  for (const [ar, tr, en] of w.words) {
+    assert(tr);
+    add(id, ar, en);
+  }
+  for (const [k, [who, ar, en, q1, q2, ask, note, wrong, heading]] of body.entries()) {
+    assert(who && heading);
+    add(id, ar, en);
+    for (const phrase of ar.split(/[.؟!]+/u).filter((t) => t.trim())) {
+      const key = plainWords(phrase).join(' ');
+      if (!paragraphs.has(key)) sum += count(phrase);
+      paragraphs.add(key);
+    }
+    for (const [q, meaning, answer, reply] of [q1, q2, ask]) {
+      add(id, q, meaning);
+      add(id, answer, reply);
+      const turn = q + ' ' + answer;
+      assert(!dialogues.has(turn), 'Duplicate exchange in ' + id);
+      dialogues.add(turn);
+    }
+    assert(ar.includes(ask[2]));
+    const [a, b] = wordsAt(w, k);
+    assert(a >= 0 && b > a, id + ' ' + k + ' ' + ask[2]);
+    add(id, ...note);
+    add(id, ...wrong);
+    assert(wrong[2]);
+    assert(!notes.has(note[0]), id);
+    notes.add(note[0]);
+    copy += count(note[0]);
+  }
+  console.log(id, 'read', sum, 'copy', copy);
+  assert(sum >= 270 && copy >= 28, id);
+  statements += sum;
+  handwritten += copy;
+}
+console.log({ witnesses: accounts.length, statements, handwritten });
 assert.deepEqual(checkMechanical(texts), []);
 for (const [field, findings] of Object.entries(checkHarakat(texts)))
   assert.deepEqual(findings, [], field);
