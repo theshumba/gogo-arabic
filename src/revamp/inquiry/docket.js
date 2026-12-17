@@ -220,6 +220,13 @@ export const docket = [
     'And then read, also by mistake, to the end.',
     () => import('./matters/HRG-30.js'),
   ],
+  [
+    'HRG-31',
+    'Palace',
+    'A promise to a child',
+    'She has brought it herself, with dates and witnesses.',
+    () => import('./matters/HRG-31.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

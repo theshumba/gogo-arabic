@@ -155,3 +155,7 @@ Smoke adds 1,176 words of draft reading and 258 model words. Choose the view the
 ## An apple tree and two Hasans
 
 The tree that fell and The letter opened by mistake add 2,479 draft reading words, 526 model words and four illustrated problems. Put a loose stone back in time, separate the cost of the broken wheel from the handles, hide a trade with three turns of wool and pick a card for the paper seller.
+
+## A spoon and a fleet of boats
+
+A promise to a child adds 1,288 Arabic reading words and 262 model words. Both endings leave something for the player beside the fountain in the Palace gardens. The dry season is part of the story. Neither ending needs water.

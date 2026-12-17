@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-31': [
+    {
+      title: 'The last yellow sail',
+      clue: both(
+        'أَعِدْ تَرْتِيبَ الْقَوَارِبِ كَمَا تَرَكَتْهَا مَهَا حِينَ رَفَعَتْ رَأْسَهَا.',
+        'Arrange the boats as Maha left them when she looked up.'
+      ),
+      action: 'What were the visitors looking at on the twentieth?',
+      moves: ['Use the pool', 'Fill the row', 'Keep only Maha’s'],
+      captions: [
+        'Four boats stand in a dry basin.',
+        'Seven boats in one row on the grass. The one at the right has a yellow sail.',
+        'One boat on the grass with a yellow sail.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'Only Ruba had her boat in her hands when she arrived. There were eight children altogether.',
+      found: both(
+        'وَقَفَ النَّاسُ أَمَامَ الْقَوَارِبِ السَّبْعَةِ وَهُمْ يَحْسَبُونَ أَنَّ الْعَرْضَ قَدْ بَدَأَ.',
+        'People stopped in front of the seven boats thinking the exhibition had begun.'
+      ),
+    },
+    {
+      title: 'The clerk needs his desk',
+      clue: both(
+        'اِجْعَلِ الْقَوَارِبَ فِي صَفَّيْنِ عَنْ يَمِينِ الْخَيْطِ وَاتْرُكِ الْوَرَقَةَ عَنْ يَسَارِهِ.',
+        'Put two rows of boats to the right of the string. Leave the sheet to its left.'
+      ),
+      action: 'Can Ruba open the exhibition without moving the clerk’s things from the left?',
+      moves: ['One long row', 'Two on the right', 'Two on the left'],
+      captions: [
+        'One long row crosses the sheet on the left and the string in the middle.',
+        'Two rows of four on the right. The ink, spoon and paper remain on the left.',
+        'Two rows of four on the left. The clerk has moved everything to the right.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'Ruba needs only half. The spoon and the page have to stay where they began.',
+      found: both(
+        'وَجَدَ الْكَاتِبُ مَكَانًا لِلْكِتَابَةِ وَوَجَدَ الصِّغَارُ مَكَانًا لِقَوَارِبِهِمْ.',
+        'There was room for the clerk to write and for the children to show their boats.'
+      ),
+    },
+  ],
   'HRG-30': [
     {
       title: 'The name that remained',

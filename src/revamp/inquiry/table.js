@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'palace-gardens|fountain',
+    [
+      'HRG-31',
+      'Beside the quiet fountain is a ticket for the exhibition. The clerk made it so long that it had to be folded into the shape of a boat before Ruba could take it home to her father.',
+      'There is a little picture of a boat beside the fountain. On the inside of its sail two numbers are written next to each other, seven and eight. Maha has folded the answer into the name.',
+      'In the Palace gardens, visit the fountain.',
+    ],
+  ],
+  [
     'courier-desk|letters',
     [
       'HRG-30',

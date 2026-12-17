@@ -25,6 +25,7 @@ import { paintOnionPans } from './onionPans.js';
 import { paintWindPath } from './windPath.js';
 import { paintAppleGate } from './appleGate.js';
 import { paintHasanString } from './hasanString.js';
+import { paintPaperFleet } from './paperFleet.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -316,6 +317,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'HRG-28') return paintWindPath(plot, part, position, take);
   if (id === 'HRG-29') return paintAppleGate(plot, part, position, take);
   if (id === 'HRG-30') return paintHasanString(plot, part, position, take);
+  if (id === 'HRG-31') return paintPaperFleet(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

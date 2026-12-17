@@ -4828,4 +4828,10 @@ When did the warning about the orchard wall reach Yahya? What did the binder kno
 
 A retired chair maker expects to give every fallen tree four legs. His daughter makes seats with three. The second hearing let a woman keep every word of her letter to her brother out of the record. Both routes through the two workshops and all four memories ran in a quiet game. There are 30 completed hearings.
 
-Where the story stands, The tree that fell and The letter opened by mistake add 2,479 draft reading words, 526 model words and four illustrated problems. Put a loose stone back in time, separate the cost of the broken wheel from the handles, hide a trade with three turns of wool and pick a card for the paper seller.
+### 628. A spoon and a fleet of boats
+
+Nine-year-old Ruba takes a calendar to the Palace. A postponed show at the fountain matters because she’s moving to the Coast. Count the yellow sail, clear half a desk and see what her mother does with the spoon.
+
+The seven boats and the eighth are drawn at one scale. The player can rearrange the whole exhibition without moving the clerk’s things. The 31st hearing ran quietly through to the desk and both visits back to the fountain.
+
+Where the story stands, A promise to a child adds 1,288 Arabic reading words and 262 model words. Both endings leave something for the player beside the fountain in the Palace gardens. The dry season is part of the story. Neither ending needs water.
