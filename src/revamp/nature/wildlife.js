@@ -1,3 +1,4 @@
+import { onDuty } from './rangers/benefit.js';
 import {licensed} from './benefits.js';
 // Common names from the project's licensed Kenmi animal sheets. The locations,
 // individual behaviour and keeper instructions belong to the game.
@@ -431,13 +432,18 @@ export function harvest(s, i) {
 }
 // Nothing deteriorates off-screen. Each tide acts only on the station the player visits.
 export function tide(s, { rain = false, outing = false } = {}) {
-  const z = zone(s),
-    plots = z.plots.map((p) => p && [p[0], Math.min(2, p[1] + Number(p[2] || rain)), false]);
+  const z = zone(s);
   const localOutings = (z.localOutings ?? 0) + Number(outing);
+  const { quiet, water } = outing ? onDuty(s, localOutings) : {};
+  // Two helpers can cover more days but never grow a bed twice on one tide.
+  const plots = z.plots.map((p) => p && [
+    p[0], Math.min(2, p[1] + Number(!!(p[2] || rain || water))), false,
+  ]);
+  const localTides = (z.localTides ?? 0) + 1;
   const neighbours = outing && !!z.signed && localOutings % 2 === 0;
   const patrol=outing&&localOutings%3===0&&maps[s.site].guests.some(id=>!isDomestic(id)&&s.reserve.badges?.[id]);
-  const pressure = Math.min(8, Math.max(0, z.pressure + (outing ? 1 : -1) - Number(neighbours)-Number(patrol)));
-  return changeZone({ ...s, turn: s.turn + 1 }, { plots, pressure, localOutings });
+  const pressure = Math.min(8, Math.max(0, z.pressure + (outing ? 1 : -1) - Number(neighbours)-Number(patrol)-Number(!!quiet)));
+  return changeZone({ ...s, turn: s.turn + 1 }, { plots, pressure, localOutings, localTides });
 }
 // Survey race. Walking through the four markers in a smart order beats a straight
 // countdown, so players using a keyboard, touch or reduced motion can all race.

@@ -1,3 +1,5 @@
+import Station from './rangers/Station.jsx';
+import { countFinished } from './rangers/patrol.js';
 import { benefit } from './benefits.js';
 import { select as selectPartner } from './keeperJobs.js';
 import { readPerks } from '../careers/links.js';
@@ -79,7 +81,12 @@ export function Portrait({ id, coat }) {
     </svg>
   );
 }
-export default function Sanctuary({ state: s, save, go, house }) {
+export default function Sanctuary(props) {
+  if (props.destination === 'rangers') return <Station {...props} />;
+  return <Companions {...props} />;
+}
+
+function Companions({ state: s, save, go, house }) {
   const [careBonus] = useState(() => readPerks().careBonus);
   const id = leadId(s),
     status = companionCare(s, id),
@@ -100,6 +107,10 @@ export default function Sanctuary({ state: s, save, go, house }) {
   }
   return (
     <>
+      <div className="fg-row">
+        <button onClick={() => go('Sanctuary', 'rangers')}>Ranger station</button>
+        <small>Quiet crossings · {countFinished(s)}/12</small>
+      </div>
       <div className="fg-row">
         <strong>Choose a companion · {available.length}/7</strong>
         <FieldWord id="riaya" />

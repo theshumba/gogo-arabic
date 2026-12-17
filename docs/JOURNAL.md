@@ -4322,4 +4322,12 @@ Lay two versions of the same morning side by side. A word at the well depends on
 
 The six new files carry 1,681 words of draft reading and 187 to write. They have been played in Firefox, including the signed accounts and the folded letter. The older journeys retain the Coast returns they earned. New journeys follow a letter all the way through before the return.
 
-Where the story stands, 56 of the 182 story subjects have dedicated scenes. The local tracker has 1,539 drafts. It also knows how to count the common readings and signed lines in the next published copy. The current game on Pages has 1,524.
+### 531. Keep the little prints clear
+
+The class needs a way across the water. Large prints lead under the palm. Tiny ones go towards the light. Which of three reports says exactly that? Set aside both places and lead the class to the steps of an arch. At the next tide there is a story to bring home.
+
+Six shores now have twelve ranger files. Four go to the patrol. On the older trails a keeper already recognised the four rescues. The new drawings follow the same book and garden. Open a crossing only after the sighting and the restoration. Put the new team on visitor duty or watering duty. The next walk and the next tide each have a consequence. Both teams can do the same job.
+
+A clue about a white sail has gained the word for boat. On a phone the drawing and the clue now open together. All twelve crossings opened in Firefox on a single journey, including the four reports and releases. Another visit followed the two at the reeds through the new phone layout. All 87 checks of the guide and journey copy passed.
+
+Where the story stands, 42 of the 64 milestones are playable here. Two are waiting for publication. Open the Sanctuary in Field guide and take the ranger’s first file. The 1,539 subjects on the harbour count only the returning lists. These twelve original files are extra.

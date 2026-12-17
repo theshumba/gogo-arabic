@@ -43,6 +43,9 @@ export default function Reserve({ onClose, sound, entry, onSection, onActivity }
         shelter: 'Paddock',
         trail: 'Trails',
         sanctuary: 'Sanctuary',
+        rangers: 'Sanctuary',
+        rangerGarden: 'Trails',
+        rangerTrail: 'Trails',
         museum: 'Museum',
         cabinets: 'Museum',
         fossils: 'Museum',
@@ -107,17 +110,19 @@ export default function Reserve({ onClose, sound, entry, onSection, onActivity }
     <section className="fg" role="dialog" aria-modal="true" aria-label="Field guide">
       <div
         className={
-          tab === 'Paddock' && destination === 'shelter'
-            ? 'fg-book fg-shelter'
-            : tab === 'Museum' && destination === 'cabinets'
-              ? 'fg-book fg-curator'
-              : tab === 'League' || tab === 'Gallery'
-                ? 'fg-book fg-circuit'
-                : tab === 'Trails'
-                  ? 'fg-book fg-wide'
-                  : tab === 'Yard' || tab === 'Trials'
-                    ? 'fg-book fg-yard'
-                    : 'fg-book'
+          tab === 'Sanctuary' && destination === 'rangers'
+            ? 'fg-book fg-rangers'
+            : tab === 'Paddock' && destination === 'shelter'
+              ? 'fg-book fg-shelter'
+              : tab === 'Museum' && destination === 'cabinets'
+                ? 'fg-book fg-curator'
+                : tab === 'League' || tab === 'Gallery'
+                  ? 'fg-book fg-circuit'
+                  : tab === 'Trails'
+                    ? 'fg-book fg-wide'
+                    : tab === 'Yard' || tab === 'Trials'
+                      ? 'fg-book fg-yard'
+                      : 'fg-book'
         }
         ref={container}
       >
@@ -138,6 +143,11 @@ export default function Reserve({ onClose, sound, entry, onSection, onActivity }
           (tab === 'Trails' && destination === 'gardenVisit')) && (
           <button className="fg-gold" onClick={() => go('Museum', 'cabinets')}>
             Return to six windows
+          </button>
+        )}
+        {tab === 'Trails' && ['rangerGarden', 'rangerTrail'].includes(destination) && (
+          <button className="fg-gold" onClick={() => go('Sanctuary', 'rangers')}>
+            Back to ranger station
           </button>
         )}
         <Current

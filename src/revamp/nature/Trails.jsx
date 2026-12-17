@@ -8,6 +8,7 @@ import { TrailBoard, Still } from './TrailBoard.jsx';
 import { features, maps, atFeature } from './grounds.js';
 import { snapshot, photograph, pin, photoLimit } from './album.js';
 import { nextTide, restore, sites } from './field.js';
+import { teams } from './rangers/benefit.js';
 import { getTrailBonuses } from './companion.js';
 import {
   aid,
@@ -96,6 +97,7 @@ function Habitat({ s, save, view, back }) {
     [kind, setKind] = useState(0),
     [message, show] = useState('');
   const stats = environment(s);
+  const [guides, gardeners] = teams(s);
   function edit(next, text) {
     save(next);
     show(text);
@@ -129,6 +131,15 @@ function Habitat({ s, save, view, back }) {
             Frequent outings disturb the bank. Rest a tide or clear litter to recover. Clean water
             adds size marks. Reeds widen the net’s ring. Mixed blooms draw insects.
           </p>
+          {guides + gardeners > 0 && (
+            <p className="fg-small">
+              Ranger rota · {z.localOutings ?? 0} outings here.
+              {guides > 0 &&
+                ' Visitors have a guide every ' + (guides === 2 ? 'second' : 'fourth') + ' outing.'}
+              {gardeners > 0 &&
+                ' The beds get water every ' + (gardeners === 2 ? 'second' : 'fourth') + ' outing.'}
+            </p>
+          )}
           <div className="fg-row">
             <button
               disabled={!z.pressure}
@@ -470,6 +481,7 @@ function TrailActions({ s, commit, jump, note, show, open, go, house }) {
             )}
             <button onClick={() => commit(restartTrail(s), '')}>Track again</button>
             <button onClick={() => open('Register')}>Next animal</button>
+            <button onClick={() => go('Sanctuary', 'rangers')}>Ranger station</button>
           </div>
         </>
       )}
@@ -487,7 +499,9 @@ export default function Trails({ state: s, save, go, sound, house, destination }
   const board = useRef(null),
     container = useRef(null);
   const [travelling, setTravelling] = useState(false);
-  const [page, setPage] = useState(destination === 'gardenVisit' ? 'Garden' : 'Walk'),
+  const [page, setPage] = useState(
+      ['gardenVisit', 'rangerGarden'].includes(destination) ? 'Garden' : 'Walk'
+    ),
     [note, show] = useState(''),
     [dir, face] = useState(0);
   const [look] = useState(() => {

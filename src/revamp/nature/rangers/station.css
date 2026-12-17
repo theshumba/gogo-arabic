@@ -1,0 +1,189 @@
+.fg .fg-book.fg-rangers {
+  width: min(1090px, 100%);
+  height: min(907px, 100%);
+}
+.fg .rp {
+  padding-block: 3px 16px;
+}
+.fg .rp-bar,
+.fg .rp-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.fg .rp-bar {
+  justify-content: space-between;
+}
+.fg .rp-bar select {
+  max-width: 100%;
+  flex: 0 1 24em;
+}
+.fg .rp-heading {
+  margin-block: 0 8px;
+  font-size: 1.3em;
+}
+.fg .rp-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.fg .rp-water {
+  position: relative;
+  isolation: isolate;
+  margin: 4px 0 12px;
+  outline: 3px solid var(--surface-frame);
+  background: var(--fg-depth);
+}
+.fg .rp-water canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+.fg .rp-water button {
+  position: absolute;
+  border: none;
+  background: none;
+  box-shadow: none;
+  min-height: 0;
+  padding: 0;
+  touch-action: manipulation;
+}
+.fg .rp-water button:focus-visible,
+.fg .rp-water button:hover {
+  outline: 2px dashed var(--accent-light);
+  outline-offset: -1px;
+}
+.fg .rp-stops {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  margin: 6px 0 12px;
+}
+.fg .rp-stops button {
+  position: relative;
+  min-height: 44px;
+  padding-inline: 3px;
+  line-height: 1.2;
+}
+.fg .rp-stops :is(small, span) {
+  display: block;
+  color: inherit;
+}
+.fg .rp small {
+  font-size: max(0.85em, 13px);
+  line-height: 1.4;
+}
+.fg .rp-copy {
+  border: 2px solid var(--accent-dark);
+  padding: clamp(8px, 1.3vw, 16px);
+  background: var(--surface-panel-light);
+  overflow-wrap: anywhere;
+  scroll-margin: 12px;
+}
+.fg .rp-copy h3 {
+  margin: 3px 0 8px;
+  line-height: 1.3;
+}
+.fg .rp-copy .rp-line {
+  text-align: right;
+  padding: 6px 10px;
+  border-inline-end: 4px solid var(--accent-dark);
+  margin: 10px 0;
+  background: var(--surface-panel);
+}
+.fg .rp .kt-ar {
+  display: block;
+  font: 600 clamp(21px, 2.3vw, 29px)/1.72 var(--font-ar);
+  text-align: right;
+  letter-spacing: 0;
+  color: inherit;
+}
+.fg .rp-words {
+  display: grid;
+  gap: 9px;
+  margin-top: 10px;
+}
+.fg .rp-words button {
+  text-align: left;
+}
+.fg .rp-words .kt-ar {
+  font-size: clamp(20px, 2.1vw, 25px);
+}
+.fg .rp-receipt {
+  border-top: 2px dotted var(--accent-dark);
+  margin-top: 12px;
+  padding-top: 8px;
+}
+.fg .rp .rp-found {
+  padding-inline-start: 1.4em;
+  margin: 6px 0 12px;
+}
+.fg .rp-found li + li {
+  margin-top: 4px;
+}
+.fg .rp .rp-shifts {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+.fg .rp .rp-shifts small {
+  display: block;
+  color: inherit;
+}
+.fg .rp .rp-history {
+  margin-top: 16px;
+}
+.fg .rp summary {
+  padding-block: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.fg .rp .rp-passage {
+  display: grid;
+  gap: 5px;
+  padding: 10px 0;
+  border-top: 1px solid var(--accent-dark);
+}
+.fg .rp [role='status']:not(:empty) {
+  border-inline-start: 4px solid var(--accent-dark);
+  background: var(--surface-panel);
+  margin: 12px 0 0;
+  padding: 7px;
+}
+@media (max-width: 785px) {
+  .fg .rp-stage {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+  }
+  .fg .rp-bar select {
+    flex-grow: 1;
+  }
+  .fg .rp .rp-copy {
+    scroll-margin-block: 6px;
+  }
+  .fg .rp .rp-stops button {
+    padding-bottom: 7px;
+  }
+}
+@media (max-width: 785px) {
+  .fg .rp-scene {
+    display: contents;
+  }
+  .fg .rp-intro {
+    order: 3;
+  }
+  .fg .rp-copy {
+    order: 2;
+  }
+  .fg .rp-stops,
+  .fg .rp-water {
+    margin-block: 2px 3px;
+  }
+  .fg .rp-copy .rp-line {
+    margin-block: 5px;
+  }
+}

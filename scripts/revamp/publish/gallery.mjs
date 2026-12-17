@@ -66,6 +66,7 @@ const places=[
  ['Field-guide','By the water','Pick a fishing spot. Change the bait and keep a record of your finds.'],
  ['cast-rod','Before the tide turns','In Field guide choose Shore and Fish with a rod. Move the marker upstream of the drift. Calm mode gives you time to read at each movement.'],
  ['wildlife','Three signs in the grass','Follow a real animal’s tracks. Keep a picture or help a ranger on the trail.'],
+ ['crossing','A path for visitors','In Sanctuary, open Ranger station. Mark two places to leave quiet and arrange a way across the water for everyone else.'],
  ['paddock','The reed house','Under Field guide, choose Paddock. Refresh the pool and feed the ducks.'],
  ['evening-paddock','Same view as Mum','Choose Night round. Read the note to find Puddle’s favourite place. A youngster will want to sleep opposite its mother.'],
  ['stable','An errand for the keepers','At the yard, read the slip, collect what it asks for and meet the keeper. Follow tomorrow’s news for another job.'],

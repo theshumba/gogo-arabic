@@ -603,6 +603,13 @@ try {
         await btn('Go to sign');
         await page.getByText(/Track 2 of 3/).waitFor();
         await shot('wildlife');
+        await btn(/^Sanctuary$/);
+        await btn(/^Ranger station$/);
+        await page.getByLabel('Ranger file').selectOption('duck');
+        await page.locator('.rp [data-pier="0"]').click();
+        await btn(/^Show meaning$/);
+        await page.waitForTimeout(1430);
+        await shot('crossing');
         await btn('Paddock');
         await page.waitForTimeout(450);
         await shot('paddock');
