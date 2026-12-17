@@ -125,7 +125,7 @@ export const coast = [
       'I tied a blue ribbon around the parcel.',
     ],
     first: [
-      'نَسْتَعْمِلُ الرِّبَاطَ الْأَزْرَقَ لِمَا يَذْهَبُ إِلَى الْجَزِيرَةِ. وَيَدُلُّ عَرْضُهُ عَلَى حَجْمِ الطَّرْدِ وَحْدَهُ، وَلَا عَلاقَةَ لَهُ بِوَقْتِ التَّسْلِيمِ.',
+      'نَسْتَعْمِلُ الرِّبَاطَ الْأَزْرَقَ لِمَا يَذْهَبُ إِلَى الْجَزِيرَةِ. وَيَدُلُّ عَرْضُهُ عَلَى حَجْمِ الطَّرْدِ وَحْدَهُ، وَلَا عَلَاقَةَ لَهُ بِوَقْتِ التَّسْلِيمِ.',
       'We use blue ribbon for island deliveries. Its width tells us only the parcel size and has nothing to do with delivery time.',
     ],
     second: [

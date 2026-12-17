@@ -245,6 +245,24 @@ export async function countDrafts(root, onText) {
       for (const line of [order.call, ...order.lines]) read(line.ar);
     for (const [sentence] of print) read(sentence);
   }
+  if (existsSync(resolve(source, 'study/paths/Paths.jsx'))) {
+    const { visits, places } = await get('study/paths/roads');
+    const { post } = await get('study/paths/mail');
+    const { read, model } = group('Two paths');
+    for (const v of visits) {
+      // Either lane can be completed on this journey without erasing the
+      // other one. Each sealed note, though, allows only one of two replies.
+      read(v.order[0]);
+      read(places[v.destination][0]);
+      read(v.returnLine[0]);
+      model(v.tag.ar);
+      read(v.first[0]);
+      read(v.second[0]);
+      model(v.report[0]);
+      read(v.question[0]);
+    }
+    for (const lane of post) for (const pair of lane) read(pair[0][1]);
+  }
   return rows();
 }
 

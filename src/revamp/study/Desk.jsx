@@ -28,7 +28,9 @@ import {
   record,
 } from './progress.js';
 import { quiet } from '../shell/sound.js';
+import { worldOf } from '../atlas.js';
 import Starting from './Starting.jsx';
+import Paths from './paths/Paths.jsx';
 import Practice, { Arabic } from './Practice.jsx';
 import './study.css';
 
@@ -279,7 +281,17 @@ function Track({ progress, open, review }) {
   );
 }
 
-export default function Desk({ opening, placeId, onClose, entry, onSection, sound, onActivity }) {
+export default function Desk({
+  opening,
+  placeId,
+  onClose,
+  entry,
+  onSection,
+  sound,
+  onActivity,
+  onTravel,
+}) {
+  const [paths, showPaths] = useState(() => entry === 'Two paths');
   const [progress, set] = useState(loadStudy);
   const [starting, change] = useState(readStart);
   const start = starting || fromOpening(opening);
@@ -316,7 +328,7 @@ export default function Desk({ opening, placeId, onClose, entry, onSection, soun
     onClose();
   }
   useEffect(() => {
-    if (setup) return;
+    if (setup || paths) return;
     const onKey = (e) => {
       if (e.code === 'Escape' && !e.repeat && !e.defaultPrevented) {
         e.preventDefault();
@@ -392,6 +404,20 @@ export default function Desk({ opening, placeId, onClose, entry, onSection, soun
     } else if (run.at + 1 >= run.queue.length) go('This morning');
     else startRun(run.queue, false, run.at + 1);
   }
+  if (paths)
+    return (
+      <Paths
+        opening={opening}
+        placeId={placeId}
+        preference={start}
+        onClose={onClose}
+        onTravel={onTravel}
+        onBack={() => {
+          showPaths(false);
+          go(tabs[0]);
+        }}
+      />
+    );
   if (setup)
     return (
       <Starting
@@ -453,9 +479,25 @@ export default function Desk({ opening, placeId, onClose, entry, onSection, soun
                     My Arabic
                   </button>
                 </div>
+                <button
+                  type="button"
+                  className="bp-invite"
+                  onClick={() => {
+                    onSection?.('Two paths');
+                    showPaths(true);
+                  }}
+                >
+                  <strong>Two paths</strong>
+                  <span>
+                    Carry a parcel or compare two accounts in{' '}
+                    {worldOf(placeId)?.en || 'Oasis Village'}.
+                  </span>
+                </button>
                 <p>Choose what you want to do. You can stop after any page.</p>
                 {opening?.facts?.errand && onActivity && (
-                  <button className="desk-inline" onClick={()=>onActivity('reading')}>Take a case in the reading room</button>
+                  <button className="desk-inline" onClick={() => onActivity('reading')}>
+                    Take a case in the reading room
+                  </button>
                 )}
                 <div className="desk-grid">
                   {modes.map((mode) => {

@@ -1,3 +1,4 @@
+import { parcelWords } from './parcelWords.js';
 import { canonical } from '../text.js';
 import { assists } from '../../thread/glossary.js';
 
@@ -258,8 +259,14 @@ export const wordSenses = new Map(
 export function gloss(raw) {
   const word = canonical(raw);
   if (!word || word.includes(' ')) return null;
-  const meaning = wordSenses.get(word);
+  const parcel = parcelWords.get(word);
+  const meaning = wordSenses.get(word) || parcel?.en;
   const registered = assists(word).find((row) => canonical(row.ar) === word);
   if (!meaning && !registered) return null;
-  return { text: word, en: meaning || registered.en, id: registered?.id, tr: registered?.tr };
+  return {
+    text: word,
+    en: meaning || registered.en,
+    id: registered?.id,
+    tr: parcel?.tr || registered?.tr,
+  };
 }

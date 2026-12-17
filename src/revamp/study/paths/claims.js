@@ -260,7 +260,7 @@ export const claims = [
     ],
     [
       1,
-      'وَرِثَتْ عَادِلَةُ الْمِلْعَقَةَ ذَاتَ الْعَلامَةِ الْوَاحِدَةِ.',
+      'وَرِثَتْ عَادِلَةُ الْمِلْعَقَةَ ذَاتَ الْعَلَامَةِ الْوَاحِدَةِ.',
       'Adila inherited the spoon with a single mark.',
       'Only Adila gives the number of marks on the original spoon.',
     ],

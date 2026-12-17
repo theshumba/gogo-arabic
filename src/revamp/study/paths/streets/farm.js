@@ -161,7 +161,7 @@ export const farm = [
       'We keep one sack in every ten for sowing. This field yielded twenty sacks.',
     ],
     second: [
-      'عَدَدْتُ عِنْدَ بَابِ الْمَطْحَنَةِ ثَمَانِيَةَ عَشَرَ كِيسًا تَحْمِلُ عَلامَةَ الْحَقْلِ نَفْسِهِ. وَقَدْ وَصَلَتِ الْعَرَبَتَانِ مَعًا.',
+      'عَدَدْتُ عِنْدَ بَابِ الْمَطْحَنَةِ ثَمَانِيَةَ عَشَرَ كِيسًا تَحْمِلُ عَلَامَةَ الْحَقْلِ نَفْسِهِ. وَقَدْ وَصَلَتِ الْعَرَبَتَانِ مَعًا.',
       'At the mill door I counted eighteen sacks bearing that field’s mark. The two carts arrived together.',
     ],
     report: [

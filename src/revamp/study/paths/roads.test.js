@@ -200,3 +200,22 @@ describe('Two paths', () => {
     expect(store.get(key)).toBe('?');
   });
 });
+it('provides an exact meaning and reading hint for every form on the beginner road', async () => {
+  const { parcelWords } = await import('../slips/parcelWords.js');
+  const { gloss } = await import('../slips/words.js');
+  const words = new Set();
+  for (const v of visits)
+    for (const pair of [v.order, v.returnLine, places[v.destination]]) {
+      for (const word of pair[0].split(/\s+/)) {
+        const k = canonical(word);
+        words.add(k);
+        expect(gloss(word)?.tr, k).toBeTruthy();
+        expect(gloss(word)?.en, k).toBeTruthy();
+        expect(parcelWords.get(k)?.tr, k).toBeTruthy();
+      }
+    }
+  expect(words).toEqual(new Set(parcelWords.keys()));
+  expect(gloss('عَلَى').en).not.toBe(gloss('عَلَا').en);
+  expect(gloss('الحمل')).toBeNull();
+  expect(gloss('الْحَمَلُ').en).toBe('the lamb');
+});

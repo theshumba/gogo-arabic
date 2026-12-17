@@ -4684,4 +4684,10 @@ Seven Mountain stories are on this Mac. At supper the loaf you chose and your or
 
 The three warning ropes, the model pass and Adila’s fog make different demands on a report. There are 77 Arabic replies and 47 written turns. Twenty-one muted routes covered the branches, a half-served table and the return from an earlier promise. The learner keeps a separate practice row. No audio or active hours are inferred from a reply.
 
-Where the story stands, 42 of the 56 district scenes have their own playable stories. The first writing list has 169 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.
+### 601. Two paths through the village
+
+The first window is open in the bedroom. From the long table a new reader can meet three familiar things, recognise an order after the counter changes, deliver it and build a label. The same street offers a stronger reader two accounts, three possible reports and one last question. It is all right to say the evidence is missing. Both paths give all eight worlds a reason to write back. Seven stitches earn a sealed choice and the last reply waits for the manuscript.
+
+The 112 visits and 16 deliveries ran to the Palace in a quiet disposable Firefox journey. First came the bedroom, a deliberate miss, help, an interrupted phone delivery and a return to the same direction. Only then did the fixture supply the main road trials and the final book. Every balcony action used the visible controls. The phone now puts the current task just below the picture and landscape keeps the writing beside it. The first study tile follows the left edge, so the marker no longer tells the reader what to pack.
+
+Where the story stands, 52 of 64 checkpoints are playable on this Mac. The public game is still 766ce7fc. The 269 marked forms on the short road have word hints. Optional readings and practice are separate. This is draft material with no claim of human approval, measured fluency or a new hour total.

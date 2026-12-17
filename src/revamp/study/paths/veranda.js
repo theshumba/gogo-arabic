@@ -132,7 +132,7 @@ function line(b, t, u, at, done, available, frame) {
       y = 104,
       ready = done.includes(i),
       active = i === at,
-      open = available > i;
+      open = Array.isArray(available) ? available.includes(i) : available > i;
     if (ready) {
       oval(x, y, 11, 9, p.straw, 0.11);
       oval(x, y, 8, 8, p.gilt, 0.2);

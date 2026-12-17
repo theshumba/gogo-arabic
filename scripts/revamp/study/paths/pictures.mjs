@@ -47,4 +47,13 @@ for (const [i, world] of WORLDS.entries()) {
   }
 }
 save('all', table, 4, 'All 56 parcel studies', []);
+import { setPlaces } from '../../../../src/revamp/study/paths/landings.js';
+for (const [n, ids] of [
+  ['oasis', ['basket', 'window', 'table']],
+  ['coast', ['shelf', 'door', 'box']],
+]) {
+  const f = surface(...bounds);
+  theatre(f.ctx, { id: n, cast, counter: setPlaces(ids) });
+  save('put-' + n, f, 4, n, []);
+}
 finish();

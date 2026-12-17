@@ -187,21 +187,21 @@ export const mountain = [
     destination: 'table',
     voices: ['Adila', 'The carpenter'],
     order: ['أَحْتَاجُ إِلَى مِلْعَقَةٍ.', 'I need a spoon.'],
-    returnLine: ['عَرَفْتُ مِلْعَقَتِي مِنْ عَلامَتِهَا.', 'I recognised my spoon by its mark.'],
+    returnLine: ['عَرَفْتُ مِلْعَقَتِي مِنْ عَلَامَتِهَا.', 'I recognised my spoon by its mark.'],
     first: [
-      'وَرِثْتُ عَنْ جَدَّتِي مِلْعَقَةً فِي طَرَفِهَا عَلامَةٌ وَاحِدَةٌ. فَطَلَبْتُ مِنَ النَّجَّارِ أَنْ يَصْنَعَ لِي مِثْلَهَا مِنْ غَيْرِ أَنْ يُغَيِّرَ الْقَدِيمَةَ.',
+      'وَرِثْتُ عَنْ جَدَّتِي مِلْعَقَةً فِي طَرَفِهَا عَلَامَةٌ وَاحِدَةٌ. فَطَلَبْتُ مِنَ النَّجَّارِ أَنْ يَصْنَعَ لِي مِثْلَهَا مِنْ غَيْرِ أَنْ يُغَيِّرَ الْقَدِيمَةَ.',
       'I inherited a spoon with one mark at its end from my grandmother. I asked the carpenter to make one like it without altering the old one.',
     ],
     second: [
-      'صَنَعْتُ مِلْعَقَةً وَجَعَلْتُ فِي طَرَفِهَا عَلامَتَيْنِ حَتَّى تُمَيِّزَهَا عَادِلَةُ مِنْ مِلْعَقَةِ جَدَّتِهَا. ثُمَّ أَعَدْتُهُمَا إِلَيْهَا.',
+      'صَنَعْتُ مِلْعَقَةً وَجَعَلْتُ فِي طَرَفِهَا عَلَامَتَيْنِ حَتَّى تُمَيِّزَهَا عَادِلَةُ مِنْ مِلْعَقَةِ جَدَّتِهَا. ثُمَّ أَعَدْتُهُمَا إِلَيْهَا.',
       'I made a spoon with two marks at its end so that Adila could tell it from her grandmother’s spoon. Then I returned both to her.',
     ],
     report: [
-      'لِلْمِلْعَقَةِ الْمَوْرُوثَةِ/عَلامَةٌ وَاحِدَةٌ/وَلِلْجَدِيدَةِ عَلامَتَانِ.',
+      'لِلْمِلْعَقَةِ الْمَوْرُوثَةِ/عَلَامَةٌ وَاحِدَةٌ/وَلِلْجَدِيدَةِ عَلَامَتَانِ.',
       'The inherited spoon has one mark and the new one has two.',
     ],
     extra: [
-      'أَضَافَ النَّجَّارُ عَلامَةً إِلَى مِلْعَقَةِ الْجَدَّةِ لِيُمَيِّزَهَا.',
+      'أَضَافَ النَّجَّارُ عَلَامَةً إِلَى مِلْعَقَةِ الْجَدَّةِ لِيُمَيِّزَهَا.',
       'The carpenter added a mark to the grandmother’s spoon to distinguish it.',
     ],
     mistake: [
