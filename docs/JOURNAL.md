@@ -5030,4 +5030,8 @@ At the jar a reader who always chose the first of three extracts to appear in th
 
 The 1,620 questions have 571 answers first in the paragraph, 542 in the middle and 507 last. The three buttons have 533, 547 and 540 respectively. No single position accounts for more than six out of the fifteen in any sitting. An editor can protect a reviewed set of three. The same choices come back after a reload. A reader still needs to flag any passage where more than one answer makes sense.
 
-Where the story stands, the second of the 24 long questions gives Husna six visits. Its 90 pages and 18 replies in the margin have 4,445 draft Arabic reading words. There are 54 written notes with 448 words in the model lines. The six little models work by touch or by reading their captions. Leave clay samples on the counter or a blank line for a name. Each changes what you find back at the jars.
+### 670. The cupboard that will not turn
+
+In the margin fills twenty-eight sets of printer’s proofs with a family story. To get the cupboard out Hind needs to find the children who helped make it. The second shorter Grade Seven book has 5,359 Arabic reading words and 56 glossary entries.
+
+Where the story stands, the local shelf has 109 books and 19 reading circles across 871 sittings with 399,159 draft Arabic story words. 23 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

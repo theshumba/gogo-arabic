@@ -9,3 +9,9 @@ Every short edition keeps the twenty-eight sittings in RETURN. Its proposed 1,40
 An old keeper writes in defence of a reader’s right to put down a borrowed book. At the tool cupboard Huda finds a reason to disagree. Four sequences of essays follow a blue cloth square, the name on an old stencil and a woman who asks the keeper to lend her the hour before he opens his door.
 
 Library · 5,137 Arabic words · 56 glossary entries
+
+## In the margin · SHE-7-02
+
+Hind has fourteen days to move her printing shop. Her father has written a practical book about moving house. His biggest cupboard is just too long for his own instructions. A novel in the handwritten margins of a set of printing proofs.
+
+Library · 5,359 Arabic words · 56 glossary entries

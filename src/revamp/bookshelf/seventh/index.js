@@ -6,8 +6,15 @@ export const editions = [
     true,
     () => import('./borrow.js'),
   ],
+  [
+    'SHE-7-02|Library|In the margin|فِي الْهَامِشِ|Hind|House|My father sent me a book to print. By the time his cabinet had to turn a corner I’d run out of room for corrections. Start at the top of the first sheet.',
+    5359,
+    true,
+    () => import('./margin.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
     'Pin the sentence about the unopened case in essay nine. Which hands did it leave out?',
+  'SHE-7-02': 'Keep a note of the span everyone uses and the words the cabinet prints backwards.',
 };
