@@ -242,4 +242,10 @@ export const editions = [
     false,
     () => import('./stories/plait.js'),
   ],
+  [
+    'CIR-13|Palace|Half an apology|نِصْفُ اعْتِذَارٍ|Abeer|Pen|On Monday the whole street reads six words. On Tuesday a boy offers six different ones for the same offence. Who gets to choose between them?',
+    3513,
+    false,
+    () => import('./stories/six.js'),
+  ],
 ];

@@ -1,6 +1,8 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-13':
+    'Pin Monday’s six words and Tuesday’s six. Which words could you keep if the whole street has to learn who drew the map?',
   'SHE-5-09':
     'Pin where one witness sits, what the captain forgets and what a girl cuts out of her dress. Who can see the whole pull?',
   'CIR-12':

@@ -4674,4 +4674,8 @@ The isolated source passed 1,343 checks in 219 files. Twenty-one local screens o
 
 The full Mountain novel adds 10,840 draft story words in twelve sittings. Find The rope on the long shelf. The shelf has 5,993 passages and 192 repairs. Fourteen shelf checks passed. The next reading circle is separate.
 
-Where the story stands, the local shelf has 89 books and 12 reading circles across 468 sittings with 240,935 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still 766ce7fc. Teacher review and measured study time remain open.
+### 599. Half an apology
+
+Half an apology adds 3,513 draft words, one more restoration and five sittings. The full reading and all twelve sittings of The rope reached their closing pages in muted Firefox. The long shelf has 6,074 passages and 193 repairs.
+
+Where the story stands, the local shelf has 89 books and 13 reading circles across 473 sittings with 244,448 draft Arabic story words. 9 books and one circle are shorter editions. The public game is 766ce7fc. Teacher review and direct timing remain open.
