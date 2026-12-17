@@ -1,5 +1,6 @@
 import { useRef, useEffect, useState } from 'react';
 import { CAST_URL, readLook } from '../shell/looks.js';
+import { traveller } from '../character/traveller.js';
 import { districtReport } from './district.js';
 import { sceneSize, drawRoom } from './rooms.js';
 
@@ -14,7 +15,7 @@ function loadCast() {
 }
 function selectedLook() {
   try {
-    return readLook().row;
+    return traveller(readLook().row);
   } catch {
     return 0;
   }

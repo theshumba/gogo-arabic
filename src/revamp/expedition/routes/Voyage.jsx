@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { readSettings } from '../../shell/settings.js';
 import { readLook } from '../../shell/looks.js';
+import { traveller } from '../../character/traveller.js';
 import { stopWord } from '../../shell/sound.js';
 import { loadArt } from '../fieldPaint.js';
 import { Order } from '../FieldWords.jsx';
@@ -13,7 +14,7 @@ const show = (n) => (n > 0 ? '+' + n : String(n));
 function Ribbon({ sheet, state, flag }) {
   const ref = useRef(null);
   const [art, ready] = useState(null);
-  const [row] = useState(() => readLook().row);
+  const [row] = useState(() => traveller(readLook().row));
   const [slow] = useState(() => readSettings().reducedMotion);
   const sky = useMemo(() => scenery(sheet), [sheet]);
   const last = useRef(state.i);

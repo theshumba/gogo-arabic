@@ -1,5 +1,6 @@
 // The counter is a close view of the same 16px lane, with the same 16×24
 // residents and props. Interactive zones stay fixed while the market works.
+import { drawPerson } from '../character/traveller.js';
 import { inks, tools } from './pixels.js';
 import { byRecipe, seedBank } from './catalog.js';
 import { colours } from './mealPixels.js';
@@ -53,7 +54,7 @@ function prop(g, art, index, x, y) {
 }
 function person(g, t, art, row, x, y, pose = 0) {
   t.oval(x + 1, y + 22, 9, 3, shade);
-  g.drawImage(art[6], pose, row * 24, 16, 24, x - 8, y, 16, 24);
+  drawPerson(g, art[6], row, x - 8, y, pose / 64);
 }
 function outlines(t, x, y, w, h, colour) {
   t.r(x + 1, y, w - 2, h, ink);

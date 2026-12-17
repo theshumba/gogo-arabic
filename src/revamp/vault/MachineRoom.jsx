@@ -3,6 +3,7 @@ import { WORDS } from '../../data/opening/learning.js';
 import { store } from '../../store/store.js';
 import { hearOpeningWord } from '../../store/slices/openingSlice.js';
 import { CAST_URL, readLook } from '../shell/looks.js';
+import { traveller } from '../character/traveller.js';
 import { quiet, playWord, stopWord, voiceFor } from '../shell/sound.js';
 import { useSettings } from '../shell/settings.js';
 import { neighbours } from '../town/town.js';
@@ -79,10 +80,16 @@ export function Word({ id }) {
   );
 }
 const frame = (1000 * 16) / 60;
-export function RoomImage({ run, move, paused = false, draw = renderWorks }) {
+export function RoomImage({
+  run,
+  move,
+  paused = false,
+  draw = renderWorks,
+  wear = draw === renderWorks,
+}) {
   const ref = useRef(null),
     current = useRef(run);
-  const [row] = useState(() => readLook().row);
+  const [row] = useState(() => (wear ? traveller(readLook().row) : readLook().row));
   const [cast] = useState(() => new Image());
   const { reducedMotion } = useSettings();
   const [loaded, ready] = useState(false);

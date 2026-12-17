@@ -15,7 +15,9 @@ const compare=[
 ];
 const places=[
  ['offline','Take it with you','In Settings choose Offline play, then Keep offline. Wait for Ready before closing the game. Removing the download keeps your save.'],
+ ['my-story','Before you set out','In My story, choose a family, then pick one of the two memories. Find the object it mentions and visit your family’s harbour stall.'],
  ['room','Wake up','Take the stairs and speak to Mum. Leave the knot for Sakina or inspect it at home.'],
+ ['handwriting','Ink or water?','In Letters by hand, find a shape in the words on the rack. Write it, turn the model over, then send a label to the right person.'],
  ['long-table','Sit at the long table','Choose your own starting point. Listen, read or put the letters back in their places.'],
  ['school-board','Where does the L go?','Look for the board beside Tasnim in the Script court. Sort the slips, write six lines and read the note that comes back.'],
  ['little-hens','Three hens','Open The long shelf after Mum’s first errand. Sit with a book, hide a line and uncover the word you need.'],

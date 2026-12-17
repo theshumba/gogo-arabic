@@ -4380,4 +4380,10 @@ There are six balconies, 24 family hangings and two childhood memories per famil
 
 The six old looks still start a game immediately. My story keeps a draft through the family, outfit, colours, fit and My Arabic screens. Begin carries it into the bedroom. The Wardrobe can change it afterwards. Older saves start with empty memories. For six matching early replies, choose the player, the teacher or your own quiet reading. Both voice options use existing V4 files.
 
-Where the story stands, all 48 memory choices reached their objects in the eight worlds. The Arabic is draft text. No time is credited for character creation.
+### 542. The porter arrives at the grove
+
+The same clothes now travel through the field, inside the outpost and along the quay. The walker keeps a chosen support at the Palace, in the grove, on the classroom rug and at the workshop. A farm work outfit still has priority at the shop. On a horse or camel, loose equipment travels with the saddle until the rider gets down.
+
+The public journey now starts from a custom family memory in the release exercise. It also opens the Library sheets. Those pictures join the December gallery.
+
+Where the story stands, 43 of 64 milestones are playable here and 40 are on the public pier. The tracker counts 1,601 of the 1,850 subjects as local drafts.

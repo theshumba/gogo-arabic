@@ -1,6 +1,7 @@
 import { useEffect, useState, useRef } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { CAST_URL, readLook } from '../shell/looks.js';
+import { traveller } from '../character/traveller.js';
 import { quiet, voiceFor, playWord, stopWord } from '../shell/sound.js';
 import {
   trials,
@@ -45,7 +46,7 @@ const load = () => {
 };
 function Room({ game }) {
   const ref = useRef(null),
-    [row] = useState(() => readLook().row),
+    [row] = useState(() => traveller(readLook().row)),
     [image] = useState(() => new Image());
   useEffect(() => {
     image.src = CAST_URL;

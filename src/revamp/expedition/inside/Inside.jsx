@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { readLook } from '../../shell/looks.js';
+import { traveller } from '../../character/traveller.js';
 import { readSettings } from '../../shell/settings.js';
 import { stopWord } from '../../shell/sound.js';
 import { directions } from '../walk.js';
@@ -38,7 +39,7 @@ function interpolate(at, motion, dir, time) {
   };
 }
 function Picture({ board, data, at, motion, dir, focus, reduced, aim }) {
-  const [row] = useState(() => readLook().row);
+  const [row] = useState(() => traveller(readLook().row));
   const [art, setArt] = useState(null);
   const canvas = useRef(null);
   useEffect(() => {

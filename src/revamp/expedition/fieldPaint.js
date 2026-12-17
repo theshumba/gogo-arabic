@@ -5,7 +5,8 @@ import { fieldStation, fieldHouse, streetscape } from './ports/buildings.js';
 export const regionalPaint = true;
 // Everything is drawn at 16 native pixels per square. Ground and object
 // rows are cached separately so the walker can pass behind the treetops.
-import { CAST_URL, frameRect } from '../shell/looks.js';
+import { drawPerson } from '../character/traveller.js';
+import { CAST_URL } from '../shell/looks.js';
 import { WIDTH, HEIGHT, col } from './country.js';
 import { mix, weatherAt } from './routes.js';
 const artRoot = import.meta.env.BASE_URL + 'assets/opening/';
@@ -787,8 +788,16 @@ function avatar(ctx, art, view) {
       mode === 'camel' ? 14 : mode === 'horse' ? 9 : mode === 'ship' || mode === 'ferry' ? 6 : 2;
   } else oval(x + 1, y, 7, 2, shadow);
   if (art.cast) {
-    const f = frameRect(view.row || 0, view.dir, mode ? 0 : view.slot || 0);
-    ctx.drawImage(art.cast, f.x, f.y, 16, 24, x - 8, yy - 24, 16, 24);
+    drawPerson(
+      ctx,
+      art.cast,
+      view.row || 0,
+      x - 8,
+      yy - 24,
+      view.dir,
+      mode ? 0 : view.slot || 0,
+      mode === 'horse' || mode === 'camel'
+    );
   } else {
     r(x - 4, yy - 18, 9, 17, ink);
     r(x - 3, yy - 14, 7, 10, clay);

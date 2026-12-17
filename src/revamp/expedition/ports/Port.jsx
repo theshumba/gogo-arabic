@@ -1,6 +1,7 @@
 import { changeShift, commuters } from './shift.js';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { readLook } from '../../shell/looks.js';
+import { traveller } from '../../character/traveller.js';
 import { readSettings } from '../../shell/settings.js';
 import { loadArt } from '../fieldPaint.js';
 import { directions } from '../walk.js';
@@ -31,7 +32,7 @@ function Street({ town, motion, goal, onTile, reduced }) {
     camera = useRef(null),
     former = useRef(staff),
     routes = useRef([]);
-  const [row] = useState(() => readLook().row);
+  const [row] = useState(() => traveller(readLook().row));
   const appearance = data.project ? data.choice : 0;
   const scene = useMemo(
     () => art && makeScene(board, art, appearance, count),

@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useMemo } from 'react';
 import { readLook } from '../../shell/looks.js';
+import { traveller } from '../../character/traveller.js';
 import { readSettings } from '../../shell/settings.js';
 import { stopWord } from '../../shell/sound.js';
 import { connectFieldPad } from '../fieldPad.js';
@@ -38,7 +39,7 @@ const atTime = (m, time, slow) => {
 function Canvas({ q, walk: motion, slow, aim, mini }) {
   const ref = useRef(null),
     cam = useRef(null);
-  const [row] = useState(() => readLook().row);
+  const [row] = useState(() => traveller(readLook().row));
   const [art, load] = useState(null);
   const { world, data, today, board, aim: goal, stamp, shift } = q;
   const { air, care } = board;

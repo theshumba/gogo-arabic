@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { drawStall, stallSprites, frontage, trayLeft } from './shopFront.js';
 import { lookById, readLook, PLAYER_LOOKS } from '../shell/looks.js';
+import { traveller } from '../character/traveller.js';
 let loaded;
 function getStoreArt() {
   if (!loaded)
@@ -22,7 +23,7 @@ const spot = (x, y, w, h) => ({
 });
 function keeper(farm) {
   try {
-    return (farm.outfit ? lookById(farm.outfit) : readLook()).row;
+    return farm.outfit ? lookById(farm.outfit).row : traveller(readLook().row);
   } catch {
     return PLAYER_LOOKS[0].row;
   }

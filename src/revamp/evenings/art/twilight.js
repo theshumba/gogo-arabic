@@ -4,7 +4,8 @@ import { paint as p, threads, workbench } from '../../art/craft/pixel.js';
 import { braid, textile, fronds, thread, letter } from '../../art/craft/details.js';
 import { flysheet, post, ochre, hemp } from '../../art/craft/canvaswork.js';
 import { cupola } from '../../art/craft/stone.js';
-import { frameRect, CAST_URL } from '../../shell/looks.js';
+import { drawPerson, traveller } from '../../character/traveller.js';
+import { CAST_URL } from '../../shell/looks.js';
 
 const ink = p.ink;
 const twilight = {
@@ -626,10 +627,10 @@ export function paint(canvas, background, art, seats) {
   g.imageSmoothingEnabled = false;
   g.drawImage(background, 0, 0);
   for (const a of seats) {
-    const f = frameRect(a.row, a.dir, 0);
+    const who = a.role === 'Traveller' ? traveller(a.row) : a.row;
     g.fillStyle = p.shade;
     g.fillRect(a.x - 6, a.y - 2, 12, 3);
-    if (art) g.drawImage(art, f.x, f.y, 16, 24, a.x - 8, a.y - 24, 16, 24);
+    if (art) drawPerson(g, art, who, a.x - 8, a.y - 24, a.dir);
   }
 }
 // Shared native brushes for the sitting places beyond the Oasis.

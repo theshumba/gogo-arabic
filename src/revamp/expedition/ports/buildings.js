@@ -3,7 +3,7 @@ import { paint as p, threads, workbench } from '../../art/craft/pixel.js';
 import { post as upright, flags, flysheet } from '../../art/craft/canvaswork.js';
 import { braid, letter, rolls, fronds } from '../../art/craft/details.js';
 import { cupola } from '../../art/craft/stone.js';
-import { frameRect } from '../../shell/looks.js';
+import { drawPerson } from '../../character/traveller.js';
 
 const post = (b, x, base, h, t) => upright(b, x, base - h, h, t);
 const pairs = [
@@ -371,8 +371,7 @@ export function person(ctx, art, row, x, y, dir = 'down', step = 0) {
     ctx.fillRect(x - 6, y - 22, 12, 7);
     return;
   }
-  const f = frameRect(row, dir, step);
-  ctx.drawImage(art.cast, f.x, f.y, 16, 24, x - 8, y - 24, 16, 24);
+  drawPerson(ctx, art.cast, row, x - 8, y - 24, dir, step);
 }
 
 // A standing desk shares the landmark with the district, even at the

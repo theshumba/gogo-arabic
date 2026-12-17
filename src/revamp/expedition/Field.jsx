@@ -3,6 +3,7 @@ import { fieldRequest } from './ports/ledger.js';
 import { useState, useRef, useMemo, useEffect } from 'react';
 import { readSettings } from '../shell/settings.js';
 import { readLook } from '../shell/looks.js';
+import { traveller } from '../character/traveller.js';
 import { stopWord } from '../shell/sound.js';
 import { countMarks, surveyed, weatherAt } from './routes.js';
 import { directions } from './walk.js';
@@ -60,7 +61,7 @@ function Vista({ board, motion, st, route, ride, cache, claimed, flags, onTap, s
   const canvas = useRef(null),
     frame = useRef(null);
   const [scene, stage] = useState(null);
-  const [row] = useState(() => readLook().row);
+  const [row] = useState(() => traveller(readLook().row));
   const restored = Boolean(job(st).mask);
   useEffect(() => {
     let alive = true;

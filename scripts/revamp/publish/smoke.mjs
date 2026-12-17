@@ -37,11 +37,20 @@ try {
     await page.goto(base + 'play/?build=' + Date.now());
     await btn('Skip');
     await btn(/new game/i);
+    await btn(/^My story/);
+    await btn('Try family clothes');
+    await btn('I fetched a rope.');
+    await shot('my-story');
+    await btn('Keep story');
     await btn(/Begin/i);
     await page.locator('canvas').first().waitFor();
     await page.waitForFunction(() => localStorage.getItem('gogo-revamp:place'));
     await page.waitForTimeout(850);
     await shot('room');
+    await page.waitForFunction(() => {
+      const p = JSON.parse(localStorage.getItem('gogo-revamp:character-v1'));
+      return p?.enabled && p.history[0] === '1';
+    });
     await page.evaluate(() => {
       const key = 'gogo-revamp:story-v1';
       const o = JSON.parse(localStorage.getItem(key)) || {
@@ -82,6 +91,7 @@ try {
       'Manuscript',
       'The way home',
       'The long table',
+      'Letters by hand',
       'The reading room',
       'The long shelf',
       'Writing room',
@@ -120,6 +130,12 @@ try {
         await page.waitForTimeout(1100);
         await shot('last-reader');
         await btn('Back to the book');
+      }
+      if (label === 'Letters by hand') {
+        await btn(/^All sheets$/);
+        await page.locator('[data-sheet="HAN-01"]').waitFor();
+        await shot('handwriting');
+        await btn(/^Back to desk$/);
       }
       if (label === 'The long table') {
         await btn(/^Reading/);
@@ -694,6 +710,7 @@ try {
           'Writing room',
           'The long shelf',
           'The inquiry desk',
+          'Letters by hand',
         ].includes(label)
       )
         await btn(/^Close$/);

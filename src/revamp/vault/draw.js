@@ -1,5 +1,5 @@
 import { mix } from '../expedition/routes.js';
-import { frameRect } from '../shell/looks.js';
+import { drawPerson } from '../character/traveller.js';
 import { warning, pos } from './engine.js';
 const ink = '#19152a',
   purple = '#4b354b',
@@ -154,8 +154,7 @@ export function paint(canvas, cast, s, row) {
         circle(x, py - 3, 10, deep);
       }
       box(x - 7, py + 6, 14, 3, shadow);
-      const f = frameRect(row, r.dir, r.turn % 4);
-      if (cast.naturalWidth) g.drawImage(cast, f.x, f.y, 16, 24, x - 8, py - 15, 16, 24);
+      if (cast.naturalWidth) drawPerson(g, cast, row, x - 8, py - 15, r.dir, r.turn % 4);
       else box(x - 3, py - 6, 7, 10, gold);
       box(x - 2, py - 20, 5, 2, flame);
       dot(x, py - 18, flame);

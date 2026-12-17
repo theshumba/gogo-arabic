@@ -1,6 +1,6 @@
 import { paint as p, threads, workbench } from '../../art/craft/pixel.js';
 import { plots } from './season.js';
-import { frameRect } from '../../shell/looks.js';
+import { drawPerson } from '../../character/traveller.js';
 import { W, H, S, n, xy, delta, chance, label } from './land.js';
 import { colours, sprites } from './objects.js';
 import { model, playback, beam, plates } from './works.js';
@@ -436,8 +436,7 @@ export function draw(canvas, scene, panels, view) {
       v = Math.round(b * S);
     rect(u + 2, v + 13, 12, 3, p.shade);
     if (art.cast) {
-      const f = frameRect(row, dir, step);
-      ctx.drawImage(art.cast, f.x, f.y, 16, 24, u, v - 9, 16, 24);
+      drawPerson(ctx, art.cast, row, u, v - 9, dir, step);
     }
   };
   let drawn = false;

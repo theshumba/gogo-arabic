@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef } from 'react';
 import { CAST_URL, readLook } from '../shell/looks.js';
+import { traveller, drawPerson } from '../character/traveller.js';
 import { drawRoom, size } from './scene.js';
 export function Scene({ room = 'school', phase = 0 }) {
   const ref = useRef(null);
@@ -16,10 +17,10 @@ export function Scene({ room = 'school', phase = 0 }) {
         room,
         phase,
         (row, dir, x, y) => {
-          if (ready) c.drawImage(image, dir * 64, row * 24, 16, 24, x, y, 16, 24);
+          if (ready) drawPerson(c, image, row, x, y, dir);
         },
         undefined,
-        readLook().row
+        traveller(readLook().row)
       );
     image.onload = () => draw(true);
     image.src = CAST_URL;

@@ -16,3 +16,8 @@ Fit also offers the player, the teacher or quiet reading for the six opening rep
 - `scripts/revamp/character/recollections.mjs` opens the actual rooms using an earned-route fixture. With no arguments it visits both answers for all 24 backgrounds. Supply zero-based indices for specific families.
 
 The editor and the English notes add no credited learning time. A saved history is a string of 24 digits, one per family. Zero means no answer. Invalid or older records return to the blank history and original player voice.
+## In other rooms
+
+The traveller in the inquiry desk, the evening seats, the trade counter, the market stall, expedition fields, quarters, interiors and routes, the first cistern, the crew rooms and the cup uses the chosen character. A shop outfit chosen at the farm still takes precedence at the stall. A walking stick, loose crutch or wheelchair travels with the saddle on a horse or camel and returns when the rider dismounts. Fitted supports stay on the rider.
+
+The player uses a separate cached drawing per direction and walking frame. Other people keep their original rows. The three pairs made by `scripts/revamp/character/travel-study.mjs` use the classroom, grove and Palace artwork.

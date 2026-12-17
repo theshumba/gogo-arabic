@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useMemo } from 'react';
 import { readLook } from '../../shell/looks.js';
+import { traveller } from '../../character/traveller.js';
 import { readSettings } from '../../shell/settings.js';
 import { directions } from '../walk.js';
 import { connectFieldPad } from '../fieldPad.js';
@@ -36,7 +37,7 @@ function Country({ q, move, goal, still, tap, facing }) {
   const { land, r, weather } = q,
     canvas = useRef(null),
     offset = useRef(null);
-  const [row] = useState(() => readLook().row),
+  const [row] = useState(() => traveller(readLook().row)),
     [art, ready] = useState(null);
   useEffect(() => {
     let mounted = true;

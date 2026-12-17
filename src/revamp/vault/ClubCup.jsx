@@ -65,7 +65,7 @@ export function ClubCup({ office, save }) {
       </div>
       <div className="op-layout">
         <section>
-          <RoomImage run={race} draw={renderRace} />
+          <RoomImage wear run={race} draw={renderRace} />
           <div className="op-line op-status">
             {clubs.map((team, i) => (
               <span key={team.name}>
@@ -254,7 +254,7 @@ export function CupRace({ office, save, close, sound, resumed }) {
       </div>
       <div className="op-layout">
         <section>
-          <RoomImage run={r} move={move} draw={renderRace} paused={paused} />
+          <RoomImage wear run={r} move={move} draw={renderRace} paused={paused} />
           {!r.done && (
             <div className="op-line op-status">
               <span>

@@ -4,7 +4,7 @@ import { exhibitions, pinLevel } from './exhibitions.js';
 import { inks, tools, ornament, swatch } from '../life/pixels.js';
 import { designByShape, pieceName } from '../life/furnishings.js';
 import { drawPiece } from '../life/fittings.js';
-import { frameRect } from '../shell/looks.js';
+import { drawPerson } from '../character/traveller.js';
 
 const {
   ink,
@@ -408,9 +408,8 @@ export function drawRoom(g, job, book, people, row, tick = 0, completed = 0) {
   furniture(g, specShelf, 138, 66, id + 3, trims[d] + 1, utensils[d].slice(0, 2));
   const { r, box, shadow, dot } = t;
   if (people) {
-    const f = frameRect(row, 'down', 0);
     shadow(88, 72, 13);
-    g.drawImage(people, f.x, f.y, f.w, f.h, 88, 50, 16, 24);
+    drawPerson(g, people, row, 88, 50);
   }
   const list = utensils[d];
   const details = [list[focus], list[(focus + 1) % 3], list[(focus + 2) % 3]];

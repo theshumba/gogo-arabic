@@ -1,4 +1,4 @@
-import { frameRect } from '../shell/looks.js';
+import { drawPerson } from '../character/traveller.js';
 import { neighbours } from '../town/town.js';
 import { mix } from '../expedition/routes.js';
 import {
@@ -103,9 +103,7 @@ export function tools(canvas, cast) {
   }
   function person(x, y, row, dir, step = 0) {
     disc(x + 8, y + 14, 7, 'shadow', 2);
-    const f = frameRect(row, dir, step);
-    if (cast?.naturalWidth)
-      g.drawImage(cast, f.x, f.y, 16, 24, Math.round(x), Math.round(y - 8), 16, 24);
+    if (cast?.naturalWidth) drawPerson(g, cast, row, Math.round(x), Math.round(y - 8), dir, step);
   }
   return { g, box, edge, disc, line, glow, person };
 }
