@@ -4450,4 +4450,8 @@ The final bread hearing takes you into the Palace. Open the teaching road and pu
 
 Nura and Zayd have both bought seat twelve on the island ship. Each wants the other to take it. The ship sets off with a leather case in the seat. Fit the paper together at Sadiqa’s table and open the ticket chest.
 
-Where the story stands, the eighteenth Palace hearing follows two fares, a squeaking chair and a little boy who knows how to measure things with wool. Read six accounts over two sittings. There are 30 extracts and 24 written lines. Return to the gangway on the departure quay after the final decision. These are draft captions with no new speech.
+### 556. Two reasons to visit the bakery
+
+At the trays of bread you can read about the loaf meant for someone else. Once you have bound the manuscript you can also name a price for the merchant. The two invitations share a place on the street. E still opens the earlier case. T opens the second invitation. On a phone, touch either.
+
+Where the story stands, both choices work at the bakery, the order desk, the woodpile and the council hall. The first invitation stays available before the manuscript. The next update has 1,618 writing subjects in playable draft form. The public game is still ec646e87.

@@ -4,6 +4,8 @@ import { activeIn } from '../PlaceScene.js';
 import { caseAt } from './kept.js';
 import { books } from './catalogue.js';
 import { stopAt } from '../story/activities.js';
+import { choicesAt } from '../story/offers.js';
+import { panelFor } from '../shell/panels/index.js';
 import { storyFor } from '../story/opening.js';
 import { resultFor } from './compose.js';
 import { canonical } from '../study/text.js';
@@ -42,11 +44,22 @@ test('a paper can be found at the object in the street, after the opening and be
     expect(offer({ ...live, trial: { status: 'active' } }, null)).toBeUndefined();
     expect(offer(live, null)).toMatchObject({ id: 'reading', entry: id });
     expect(offer(live, act(restoreLog(), id, 0, 'open', 0)).label).toContain('Carry on');
-    if (
-      storyFor('look', place, object)?.length ||
-      (stopAt(place, object)?.id && stopAt(place, object).entry !== id)
-    )
+    const blank = { getItem: () => null };
+    const invites = (o) => choicesAt(place, object, o, panelFor, blank);
+    const after = invites(live);
+    const side = stopAt(place, object);
+    // Inspect the same choices a player sees, including both sides of shared objects.
+    if (storyFor('look', place, object)?.length || after[0]?.entry !== id)
       exceptions.push([place, object]);
+    expect(after[0]?.id, id).toBe('reading');
+    expect(after.length, id).toBeLessThanOrEqual(2);
+    expect(invites({ ...live, trial: { status: 'active' } })).toEqual([]);
+    if (side?.entry && side.entry !== id) {
+      expect(after[1]).toEqual(side);
+      expect(side.id).toBe('threeRoads');
+      const earlier = { facts: { ...live.facts, boundManuscript: false } };
+      if (offer(earlier, null)) expect(invites(earlier)).toEqual([after[0]]);
+    }
     for (const l of b.letters) {
       for (const alt of l.forms || []) {
         expect(canonical(l.report.ar)).not.toBe(canonical(alt));

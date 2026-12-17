@@ -24,6 +24,8 @@ const places=[
  ['first-guest','Someone is late for supper','In Writing room, make eight pages from a single meal. Your own paragraph can stay in a local copy.'],
  ['first-leaf','The page from Nabil','Earn your first page and reopen Manuscript. Try a line, turn on meanings and look for a detail in the picture.'],
  ['last-reader','After the Library closes','Turn the page to see the ribbon on a reader’s desk. The text changes when you solve the mystery of the lending slip.'],
+ ['three-roads','The long loaf','After binding the manuscript open Three roads. Set a price at the Oasis bakery and carry the story of two loaves to the Palace.'],
+ ['class-day','A cushion by the door','Choose The second circle on the teaching road. Who needs a place before they can begin to read?'],
  ['The-way-home','When you come back','Mum has kept a place for you. Follow the knots in the basket or correct Adil’s memory.'],
  ['case-notes','Three witnesses','In The reading room, a ladder has gone missing. Read all three accounts before deciding where to look.'],
  ['letter','A message for Omar','Type what happened or build a reply with the word tray. Continue brings you back to the task. Your draft stays private.'],

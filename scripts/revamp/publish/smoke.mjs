@@ -745,6 +745,37 @@ try {
       await pane.waitFor({ state: 'hidden' });
       await page.waitForTimeout(290);
     }
+    // The next three roads open only after the binding. Keep the opening
+    // checks above on an earlier save, then advance this disposable copy.
+    await page.evaluate(() => {
+      const key = 'gogo-revamp:story-v1';
+      const copy = JSON.parse(localStorage.getItem(key));
+      copy.facts.boundManuscript = true;
+      copy.facts.heardMumRoad = true;
+      localStorage.setItem(key, JSON.stringify(copy));
+    });
+    await page.reload();
+    await btn('Skip');
+    await btn(/continue/i);
+    await page.locator('.menu-btn').first().click();
+    await page.getByRole('menuitem', { name: 'Three roads', exact: true }).click();
+    const panel = page.getByRole('dialog', { name: 'Three roads' });
+    await panel.locator('[data-roads="ROA-TRD-1"]').waitFor();
+    await page.waitForFunction(
+      () =>
+        document.querySelector('.tr-place canvas')?.getContext('2d').getImageData(12, 12, 1, 1)
+          .data[3]
+    );
+    await page.waitForTimeout(850);
+    await shot('three-roads');
+    await panel.locator('[data-index]').click();
+    await panel.locator('[data-story="ROA-TEA-1"]').click();
+    await panel.locator('[data-roads="ROA-TEA-1"]').waitFor();
+    await page.waitForTimeout(850);
+    await shot('class-day');
+    await btn(/^Close$/);
+    await panel.waitFor({ state: 'hidden' });
+    console.log('Three roads', errors.slice(0, 4));
     assert.deepEqual(errors, []);
   } catch (e) {
     await shot('error');

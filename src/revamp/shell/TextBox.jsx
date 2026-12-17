@@ -56,6 +56,11 @@ export function TextBox({ pages, onDone, onTrip }) {
   useEffect(() => {
     const onKey = (event) => {
       if (event.target?.matches?.('button') && ['Space','Enter'].includes(event.code)) return;
+      if (event.code === 'KeyT' && finished && page.secondTrip) {
+        event.preventDefault();
+        if (!event.repeat) onTrip(page.secondTrip.id, page.secondTrip.entry);
+        return;
+      }
       if (event.code === 'KeyE' && finished && page.trip) {
         event.preventDefault();
         if (!event.repeat) onTrip(page.trip.id);
@@ -87,8 +92,12 @@ export function TextBox({ pages, onDone, onTrip }) {
           {en && <div className="en-line">{enShown}</div>}
         </>
       )}
-      {finished && page.trip && <button type="button" className="tb-trip" onPointerDown={e => e.stopPropagation()}
-        onClick={() => onTrip(page.trip.id)}>{page.trip.label}<kbd aria-hidden="true">E</kbd></button>}
+      {finished && page.trip && <div className={page.secondTrip ? 'tb-pair' : undefined}>
+        <button type="button" className="tb-trip" onPointerDown={e => e.stopPropagation()}
+          onClick={() => onTrip(page.trip.id)}>{page.trip.label}<kbd aria-hidden="true">E</kbd></button>
+        {page.secondTrip && <button type="button" className="tb-trip" onPointerDown={e => e.stopPropagation()}
+          onClick={() => onTrip(page.secondTrip.id, page.secondTrip.entry)}>{page.secondTrip.label}<kbd aria-hidden="true">T</kbd></button>}
+      </div>}
       {finished && <div className="more" aria-hidden="true" />}
     </div>
   );

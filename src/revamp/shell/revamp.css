@@ -375,6 +375,15 @@
 .tb-trip { display:inline-flex;align-items:center;gap:14px;margin-top:10px;min-height:40px;max-width:100%;
   background:var(--surface-frame);color:var(--ink-on-dark);border:2px solid var(--surface-frame-deep);
   padding:6px 12px;font:calc(14 * var(--t))/1.35 var(--font-ui);cursor:pointer; }
+.tb-pair { display:flex;flex-wrap:wrap;column-gap:12px;justify-content:flex-start; }
+.tb-is-word .tb-pair { justify-content:center; }
+.tb-pair .tb-trip { min-height:44px;overflow-wrap:anywhere; }
+@media(max-width:540px) {
+ .tb.tb-is-word:has(.tb-pair) { padding-inline:16px; }
+ .tb-is-word:has(.tb-pair) .tb-play { top:16px;bottom:auto; }
+ .tb-pair { padding-bottom:12px; }
+ .tb-pair .tb-trip { width:100%;justify-content:space-between; }
+}
 .tb-trip:hover,.tb-trip:focus-visible { outline:3px solid var(--accent-dark);outline-offset:2px; }
 .tb-trip kbd { font:inherit;border:1px solid currentColor;padding:0 5px; }
 @media(pointer:coarse) { .tb-trip kbd {display:none} }

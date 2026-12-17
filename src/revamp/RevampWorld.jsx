@@ -17,8 +17,9 @@ import { loadTrailBonuses } from './nature/companion.js';
 import { readCharacter, writeCharacter } from './character/profile.js';
 import { childhood } from './character/yesterday.js';
 import { fieldNote } from './inquiry/table.js';
-import { caseAt, memoryAt } from './reading/kept.js';
-import { stopAt, tripAvailable, rememberTrip, lastTrip } from './story/activities.js';
+import { choicesAt } from './story/offers.js';
+import { memoryAt } from './reading/kept.js';
+import { tripAvailable, rememberTrip, lastTrip } from './story/activities.js';
 import { readyForHome } from './returning/road.js';
 import { resumeTrial } from './story/resume.js';
 import { supperProgress } from './story/supper.js';
@@ -115,9 +116,12 @@ function World({ soundScape, playerRow, onQuit }) {
     if (oldMemory) next.push(oldMemory);
     const trace = type === 'look' && fieldNote(placeId.current, detail.name);
     if (trace) next.push({ en: trace });
-    const trip = offer || (type === 'look' && stopAt(placeId.current, detail.name)) ||
-      (type === 'look' && caseAt(placeId.current,detail.name,openingState()));
-    if (trip && tripAvailable(trip.id, openingState(), panelFor)) next.at(-1).trip = trip;
+    if (offer && tripAvailable(offer.id, openingState(), panelFor)) next.at(-1).trip = offer;
+    else if (type === 'look') {
+      const [trip, second] = choicesAt(placeId.current, detail.name, openingState(), panelFor);
+      if (trip) next.at(-1).trip = trip;
+      if (second) next.at(-1).secondTrip = second;
+    }
     setPages(next);
   }, []);
 
