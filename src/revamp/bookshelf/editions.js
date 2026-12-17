@@ -272,4 +272,10 @@ export const editions = [
     false,
     () => import('./stories/seat.js'),
   ],
+  [
+    'SHE-5-12|Coast|A passenger complains|شَكْوَى رَاكِبٍ|Isam|Wave|I was invited to write a few words about the crossing. To save space I have put them all on one sheet. Start unrolling.',
+    10920,
+    false,
+    () => import('./stories/grumble.js'),
+  ],
 ];

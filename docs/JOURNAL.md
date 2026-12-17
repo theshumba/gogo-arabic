@@ -4846,4 +4846,8 @@ Salwa distinguishes things she saw under the water from things she brought back.
 
 The new readings cover another 48 nights, with 432 replies and eight longer recaps. Both stories start from invitations on the Coast. Their notebooks let you match 24 entries and compare 24 retellings. Both ran from the first invitation through to a final reply, including an interruption and the trip back to the right page.
 
-Where the story stands, the local shelf has 216 evenings and 40 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 631. A passenger starts unrolling his complaint
+
+The twelfth Grade Five book brings Isam to the quay with a complaint on a single sheet of paper. Its length is a matter of some surprise. Across twelve sittings there are 207 passages and 10,920 Arabic story words.
+
+Where the story stands, the local shelf has 94 books and 15 reading circles across 559 sittings with 293,042 draft Arabic story words. 11 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

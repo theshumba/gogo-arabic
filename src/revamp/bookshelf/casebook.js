@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'SHE-5-12':
+    'Keep a finger on Hisham’s pocket. What does his father suppose is in there, and when does he wait long enough to find out?',
   'CIR-15':
     'Who lost a turn, and who never had one to lose? Keep a slip for each of Bashir’s reasons for sitting by the jar.',
   'SHE-5-11':
