@@ -4498,4 +4498,8 @@ Put each pupil’s correction back on the right sheet. If you leave the desk, yo
 
 The water court has twelve hearings in Farmland. In The shortest will a retiring clerk leaves seven words on a card. The ninth circle asks how much space to give the person who takes his place.
 
-Where the story stands, the local shelf has 85 books and 9 reading circles across 405 sittings with 186,918 draft Arabic story words. 9 books and one circle are shorter editions. The public game bea22212 carries 84 books and eight circles. The latest circle still awaits its complete Firefox reading.
+### 567. A word in three pieces
+
+Set three brass blocks in order from the right to make the Arabic word for a pen. Take the watch at the harbour and hang three lamps on the launch. There are seven lights on the workshop counter now.
+
+Where the story stands, the wind, clock, letter and lamp rooms bring the workshop to 112 different repairs. All 112 finished as gold in a disposable silent Firefox save. The 6,089 reachable positions include jams. The shortest solutions total 848 moves. The reset control can lose focus after a tap, so keyboard moves are now received anywhere on the open puzzle outside text fields.

@@ -2,6 +2,10 @@
 // Every marker uses both a position and a number. Moving the handle
 // never moves its label, even when a second gauge changes on the same pull.
 import { lens, beds, moulds, trolley } from './workshop.js';
+import { rose, pennant, fan } from './roofs.js';
+import { clock, hourglass } from './tower.js';
+import { tympan, folios, typeblock } from './typecases.js';
+import { bar, ledgerPage } from './watch.js';
 import { shutter, skiff } from './lockside.js';
 const digits = [
   '75557',
@@ -414,9 +418,47 @@ function cart(g, x, fill) {
   oval(a, 94, 4, 5, 'deep');
   oval(a, 93, 3, 3, 'gold');
 }
-export function make(g, x, key, n, max, t) {
+export function make(g, x, key, n, max, t, partner) {
   const f = n / max;
   switch (key) {
+    case 'bar':
+      bar(g, x, n, max, t);
+      break;
+    case 'log':
+      ledgerPage(g, x, Math.round(n), max);
+      break;
+    case 'press':
+      tympan(g, x, f, t);
+      break;
+    case 'block':
+      typeblock(g, x, n);
+      break;
+    case 'book':
+    case 'papers':
+      folios(g, x, Math.round(n), max, key === 'book');
+      break;
+    case 'hour':
+      clock(g, x, n, 12, partner);
+      break;
+    case 'quarter':
+      clock(g, x, n, 4, partner);
+      break;
+    case 'minute':
+      clock(g, x, n, 60);
+      break;
+    case 'sandclock':
+      hourglass(g, x, f, t);
+      break;
+    case 'vane':
+      rose(g, x, n);
+      break;
+    case 'fan':
+      fan(g, x, n, t);
+      break;
+    case 'flag':
+    case 'blueflag':
+      pennant(g, x, f, t, key === 'blueflag');
+      break;
     case 'mint':
       beds(g, x, f);
       break;
@@ -437,6 +479,22 @@ export function make(g, x, key, n, max, t) {
     case 'shade':
       shutter(g, x, f, key === 'shade');
       break;
+    case 'ferry': {
+      skiff(g, x, 0.5, t);
+      g.line(x - 5, 52, x + 24, 64, 'ink', 2);
+      g.line(x - 5, 52, x + 24, 64, 'gold');
+      for (let i = 0; i < 3; i++) {
+        const a = x + i * 9,
+          v = 60 + i * 4,
+          lit = i < Math.round(n);
+        g.r(a, v - 7, 1, 6, 'night');
+        g.r(a - 3, v - 4, 7, 10, 'ink');
+        g.r(a - 2, v - 3, 5, 8, lit ? 'saffron' : 'bank');
+        g.r(a - 1, v - 2, 3, 6, lit ? 'paper' : 'deep');
+        g.dot(a, v - 4, 'gold');
+      }
+      break;
+    }
     case 'skiff':
       skiff(g, x, f, t);
       break;

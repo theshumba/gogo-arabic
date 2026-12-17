@@ -5,10 +5,12 @@ import { systems } from '../mechanisms.js';
 import { seals } from '../inspections.js';
 import { commissions } from '../commissions.js';
 import { adjust, cabinets, faults, byId, gauge } from './cabinet.js';
+import { fittings } from './plans.js';
 import { move } from './instrument.js';
 import Gallery from './Gallery.jsx';
 import './lastFault.css';
 
+const typeSlugs = ['', 'قَ', 'لَ', 'مٌ'];
 const steps = (n) => n + ' ' + (n === 1 ? 'move' : 'moves');
 const nameOf = (k) => commissions[k].name;
 const tag = (c, k) =>
@@ -171,6 +173,14 @@ function Result({ view, send, another, back, complete }) {
   return (
     <div className="ff-result">
       <h3 role="status">{!help && tape.length === par ? 'Gold repair' : 'Back in service'}</h3>
+      {panel.id === 5 && (
+        <p>
+          <bdi className="ff-type" dir="rtl" lang="ar">
+            قَلَمٌ
+          </bdi>{' '}
+          A pen
+        </p>
+      )}
       <p>{panel.after}</p>
       <p>
         {steps(tape.length)} · Best possible {par}
@@ -210,16 +220,22 @@ export default function LastFault({ s, save, board, enter }) {
       e.altKey ||
       e.repeat ||
       browsing ||
-      e.target.closest('select,input,textarea')
+      e.target?.closest?.('select,input,textarea,[contenteditable]')
     )
       return;
-    const k = e.key.toLowerCase();
+    const k = e.key?.toLowerCase();
     const code = /^[1-4]$/.test(k) ? Number(k) - 1 : k === 'u' ? 'undo' : k === 'h' ? 'hint' : null;
     if (code !== null && !done) {
       e.preventDefault();
       if (!part.next.rewind || typeof code !== 'number') send(code);
     }
   };
+  // A control can disable itself immediately after a tap. Firefox may then
+  // put focus on the document. Shortcuts still belong to the mounted job.
+  useLayoutEffect(() => {
+    window.addEventListener('keydown', press);
+    return () => window.removeEventListener('keydown', press);
+  });
   useLayoutEffect(() => {
     ref.current.focus({ preventScroll: true });
     ref.current.scrollIntoView({ block: 'start' });
@@ -238,13 +254,7 @@ export default function LastFault({ s, save, board, enter }) {
     look(other.id);
   }
   return (
-    <section
-      className="last-fault"
-      aria-label="The last fault"
-      tabIndex={-1}
-      ref={ref}
-      onKeyDown={press}
-    >
+    <section className="last-fault" aria-label="The last fault" tabIndex={-1} ref={ref}>
       {browsing ? (
         <Directory
           {...{ c, active: id, completed: h.cases, open: look, exit: () => choose(false) }}
@@ -269,6 +279,11 @@ export default function LastFault({ s, save, board, enter }) {
                     key={label}
                     aria-label={label + ' ' + state[i] + ', target ' + panel.last[i]}
                   >
+                    {id === 5 && (
+                      <bdi className="ff-type" dir="rtl" lang="ar">
+                        {typeSlugs[state[i]]}
+                      </bdi>
+                    )}
                     <b>{label}</b> {state[i]} <span aria-hidden="true">→</span>{' '}
                     <strong>{panel.last[i]}</strong>
                   </span>
@@ -285,6 +300,12 @@ export default function LastFault({ s, save, board, enter }) {
                   <details open={help || undefined}>
                     <summary>How it works</summary>
                     <p>{panel.tip}</p>
+                    {fittings(id).some((k) => k === 'vane' || k === 'fan') && (
+                      <p>
+                        North is 0 at the top. Going clockwise, east is 2, south is 4 and west is 6.
+                        The points between them have odd numbers.
+                      </p>
+                    )}
                     <p>
                       Use numbers 1 to {panel.actions.length} or the named controls. H gives a hint.
                       U undoes a move.
@@ -298,6 +319,15 @@ export default function LastFault({ s, save, board, enter }) {
               )}
             </div>
             <div className="ff-note">
+              {id === 5 && (
+                <p>
+                  Title on the order ·{' '}
+                  <bdi dir="rtl" lang="ar">
+                    قَلَمٌ
+                  </bdi>{' '}
+                  · A pen
+                </p>
+              )}
               <p>{job.issue}</p>
               <Label id={seals[id].word} />
               <p>

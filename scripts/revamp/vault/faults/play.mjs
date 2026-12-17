@@ -68,6 +68,10 @@ async function snap(name) {
     });
     assert(count > 20, name + ' painting missing');
   }
+  await part.evaluate(async (el) => {
+    const words = el.querySelector('.ff-ar');
+    if (words) await Promise.all(words.getAnimations({ subtree: true }).map((a) => a.finished));
+  });
   await p.screenshot({ path: out + name + '.png' });
 }
 async function controller(n) {
@@ -145,6 +149,7 @@ try {
   await snap('03-hint');
   await tap('Undo');
   await tap('Reset');
+  await p.evaluate(() => document.activeElement?.blur());
   await finish(10);
   await snap('04-service');
   assert.equal((await saved()).gold[10], 1);
@@ -175,11 +180,52 @@ try {
   for (const [i, rows] of cabinets.entries()) {
     await tap('Book of repairs');
     await p.locator('.ff-selects select').first().selectOption(String(i));
-    const offset = Number(process.env.GOGO_SAMPLE ?? (i ? i : 2));
+    const n = Number(process.env.GOGO_SAMPLE ?? (i === 5 ? 0 : i));
+    const offset = i === 0 ? Math.max(2, n) : n;
     const id = rows[offset].id;
     await p.locator('.ff-catalogue button').nth(offset).tap();
     await snap('08-family-' + i);
+    if (id === 5)
+      assert.deepEqual(await part.locator('.ff-captions bdi').allTextContents(), [
+        'قَ',
+        'لَ',
+        'مٌ',
+      ]);
     await finish(id);
+    if (id === 5) await part.locator('.ff-result .ff-type').waitFor();
+  }
+  if (process.env.GOGO_FAULTS_ALL) {
+    const base = await state();
+    const before = Object.keys(base.headworks.faults.best).length;
+    const left = faults.length - before;
+    const order = new Set();
+    for (let n = 0; n < left; n++) {
+      await tap('Next fault');
+      const active = await saved();
+      const id = active.open;
+      assert(!order.has(id) && !active.best[id]);
+      order.add(id);
+      if (n % 23 === 0) await fit(n % 2 ? 360 : 1220, n % 2 ? 810 : 760);
+      const over = await p.locator('.cis').evaluate((el) => el.scrollWidth - el.clientWidth);
+      assert(over <= 1, id + ' overflow ' + over);
+      await finish(id);
+      if (n % 16 === 15) {
+        console.log('Workshop fixes', n + 1 + before);
+        await open();
+        await part.getByRole('status').waitFor();
+        assert.equal((await saved()).open, id);
+      }
+    }
+    const final = await state();
+    assert.equal(final.bolts, base.bolts + left);
+    assert.equal(Object.keys(final.headworks.faults.gold).length, faults.length);
+    await open();
+    assert.deepEqual((await saved()).gold, final.headworks.faults.gold);
+    await snap('09-finished');
+    await tap('Book of repairs');
+    await p.locator('.ff-selects select').last().selectOption('gold');
+    assert.equal(await p.locator('.ff-catalogue button').count(), 0);
+    await part.locator('.op-line button').first().tap();
   }
   assert.deepEqual(issues, []);
   console.log(

@@ -24,7 +24,7 @@ for (const f of subjects) {
     const mark = ({ label, x, y, width, height }) =>
       things.push(marker(label, name, x, y, width, height));
     const state = unwind(f, prefix);
-    paint(frame.ctx, f, state, state, j * 1.4, null, mark);
+    paint(frame.ctx, f, state, state, j === 1 ? 0.78 : 0, null, mark);
     save('machine-' + f.id + '-' + j, frame, 3, 'From the inner walkway', things);
     plate.ctx.drawImage(frame.png, w * j, 0);
   }

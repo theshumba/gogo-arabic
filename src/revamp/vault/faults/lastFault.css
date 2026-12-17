@@ -222,3 +222,8 @@
     animation: none !important;
   }
 }
+.op .ff-type {
+  display: block;
+  font: 34px/1.5 var(--font-ar);
+  color: var(--accent-light);
+}

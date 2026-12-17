@@ -27,7 +27,21 @@ export function paint(ctx, panel, state, amounts = state, t = 0, bg = null, take
   const instruments = fittings(panel.id);
   instruments.forEach((key, i) => {
     const x = 59 + i * 101;
-    make(g, x, key, Math.max(0, Math.min(panel.caps[i], amounts[i])), panel.caps[i], t);
+    const partner =
+      key === 'hour'
+        ? instruments.indexOf('quarter')
+        : key === 'quarter'
+          ? instruments.indexOf('hour')
+          : -1;
+    make(
+      g,
+      x,
+      key,
+      Math.max(0, Math.min(panel.caps[i], amounts[i])),
+      panel.caps[i],
+      t,
+      amounts[partner]
+    );
     scale(g, x, state[i], panel.caps[i], panel.last[i]);
     g.record(panel.labels[i], x - 38, 18, 77, 113);
     g.record(panel.labels[i] + ' and target', x - 33, 136, 67, 29);

@@ -2,10 +2,14 @@
 // the bench. Save control presses, never a guessed reading or reward.
 import { shutters } from './diagrams/shutters.js';
 import { wheels } from './diagrams/wheels.js';
+import { wind } from './diagrams/wind.js';
+import { clocks } from './diagrams/clocks.js';
+import { press } from './diagrams/press.js';
+import { lamps } from './diagrams/lamps.js';
 import { drums } from './diagrams/drums.js';
 import { move, aligned, unwind, diagram, rescue } from './instrument.js';
 
-export const cabinets = [drums, shutters, wheels];
+export const cabinets = [drums, shutters, wheels, wind, clocks, press, lamps];
 export const faults = cabinets.flat().sort((a, b) => a.id - b.id);
 export const byId = Object.fromEntries(faults.map((p) => [p.id, p]));
 const known = (id) => Number.isInteger(id) && Object.hasOwn(byId, id);
