@@ -1,6 +1,7 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-14': 'Find three places Hanan could have stopped. Who is best placed to choose one?',
   'SHE-5-10':
     'Keep a slip for each question Dawud sends his sister. Can you find what she told him in the letter he writes next?',
   'CIR-13':

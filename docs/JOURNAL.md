@@ -4736,4 +4736,8 @@ An apprentice listens for what each visitor wants or declines. On the bridge, ke
 
 Both stories ran on a phone and a laptop in silent Firefox through 48 evenings, 432 replies and eight summaries. The two extra activities have a separate place in the same evening book. The mountain now has five serials. The evening suite passed all 205 checks.
 
-Where the story stands, the local shelf has 216 evenings and 35 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 610. The place to change voices
+
+The woman who read other people’s letters adds 71 new passages. A reader of sixty-nine and a boy with a borrowed handkerchief will have quite different ideas about where to change voices. All 76 pages opened on a silent journey. This reading is waiting for the next ferry after the one now packed.
+
+Where the story stands, the local shelf has 90 books and 14 reading circles across 490 sittings with 258,803 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still 766ce7fc. Language review and measured study time are open.

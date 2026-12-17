@@ -254,4 +254,10 @@ export const editions = [
     false,
     () => import('./stories/shutter.js'),
   ],
+  [
+    "CIR-14|Palace|The woman who read other people's letters|الْمَرْأَةُ الَّتِي قَرَأَتْ رَسَائِلَ غَيْرِهَا|Jinan|Quiet|I could put a person in a room with one breath in the right place. My first mistake was accepting tea at a house with two front doors.",
+    3508,
+    false,
+    () => import('./stories/voices.js'),
+  ],
 ];
