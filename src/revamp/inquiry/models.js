@@ -3,6 +3,52 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-13': [
+    {
+      title: 'At the edge of the wax',
+      clue: both(
+        'ضَعِ الْمِصْبَاحَ عِنْدَ حَافَّةِ اللَّوْحِ وَانْظُرْ إِلَى الشَّمْعِ قُرْبَ الثُّقْبِ.',
+        'Put the lamp at the edge of the tablet. Look at the wax by the hole.'
+      ),
+      action: 'Move the lamp so the marks throw a shadow.',
+      moves: ['Hang it above', 'Beside the book', 'On the sill'],
+      captions: [
+        'The lamp hangs from its chain high above the table. The wax is bright and even.',
+        'The flame is level with the wax on the left. Dark scratches lead away from a small round hole.',
+        'At the far end of the sill a little pool of light falls on the pens. The wax looks smooth.',
+      ],
+      start: 0,
+      answer: 1,
+      retry:
+        'You want the light to skim the surface of the tablet. The blue book lies on the same desk.',
+      found: both(
+        'نَرَى أَثَرَ الْعُودِ وَلَا نَعْرِفُ مَنْ أَمْسَكَ بِهِ.',
+        'We can see the mark of the stick. We cannot tell who held it.'
+      ),
+    },
+    {
+      title: 'An almond for the crossing',
+      clue: both(
+        'سِرْ مِنْ بَابِ الْمَخْزَنِ نَحْوَ الدَّرَجِ وَضَعِ الْحَبْلَ فِي الْقَارِبِ الَّذِي بَعْدَ الْقَارِبِ ذِي الشِّرَاعِ الْأَحْمَرِ.',
+        'Start at the store door and head for the steps. Put the rope in the boat after the one with the red sail.'
+      ),
+      action: 'Where should the cart stop for the second delivery?',
+      moves: ['By the store', 'In the middle', 'By the steps'],
+      captions: [
+        'The cart stands by the white sail. From here the next sail is red and the last is blue.',
+        'By the red sail, the store and white sail are to the left. The blue sail and the steps are on the right.',
+        'The cart passes the red sail and comes to the blue sail at the foot of the steps.',
+      ],
+      start: 1,
+      answer: 2,
+      retry:
+        'Read beyond the name of the colour. Picture yourself walking from the store on the left towards the steps on the right.',
+      found: both(
+        'وَصَلَتِ اللَّوْزَةُ مَعَ الْحَبْلِ إِلَى الْقَارِبِ الْأَخِيرِ.',
+        'The almond came to the last boat along with the rope.'
+      ),
+    },
+  ],
   'HRG-12': [
     {
       title: 'Two blue gates',

@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'boatyard|work board',
+    [
+      'HRG-13',
+      'A rope hangs from the end of the board. There is a letter on a wooden peg under it. A dozen voices give directions at once. The shipowner walks back to the store and starts again.',
+      'Tiny masts made from reed pens stick out of a bowl below the board. A walnut boat carries a single almond. The only name on the order is Bahija’s.',
+      'In the Coast boatyard, look at the work board.',
+    ],
+  ],
+  [
     'palace-gardens|the young beds',
     [
       'HRG-12',

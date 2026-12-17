@@ -4276,4 +4276,10 @@ Label all five cases and two classes can come to each window. One reads from the
 
 The fourth shelf now has its twenty books. The cat’s biography, the Library’s excuses and the Palace menu close the last three gaps at this level. Each is an eight-part original. The miller and the drawer have been read in the game. Sanaa’s meal still needs a full reading in Firefox.
 
-Where the story stands, the local shelf has 81 books and 2 reading circles across 322 sittings with 118,264 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still daf5cec4. Language review and measured study time are open.
+### 523. The unused book
+
+A father wants a month’s fees back. All the pages are blank. Lower the lamp until its light catches the wax tablet and take a coil of rope to the boat after the one with the red sail.
+
+The boy has been asked to read aloud in front of strangers. Only he has seen what the writer asked of his father in the first line. The distinction between here and anywhere changes what Mansur is willing to tell the court.
+
+Where the story stands, the thirteenth hearing adds 1,192 words of draft reading and 228 to reconstruct. Keep the boy’s name off the notice, then look at the work board in the Coast boatyard.

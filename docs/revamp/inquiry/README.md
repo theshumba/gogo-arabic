@@ -99,3 +99,7 @@ The eleventh hearing has 1,188 words of draft Arabic and 223 to reconstruct. Aft
 ## A year of roses
 
 The twelfth hearing has 1,237 words of draft reading and 240 to reconstruct. Both decisions leave a different trace at the young beds in the Palace gardens.
+
+## The unused book
+
+The thirteenth hearing adds 1,192 words of draft reading and 228 to reconstruct. Keep the boy’s name off the notice, then look at the work board in the Coast boatyard.

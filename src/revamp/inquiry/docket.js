@@ -94,6 +94,13 @@ export const docket = [
     'A school, a bakery and a basket so wide it won’t go through the court door.',
     () => import('./matters/HRG-12.js'),
   ],
+  [
+    'HRG-13',
+    'Palace',
+    'The pupil who learned nothing',
+    'A father wants a month’s fees back. The book is blank. A small hand beckons from the passage.',
+    () => import('./matters/HRG-13.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({
