@@ -32,6 +32,21 @@ A line opens after each pair of moments. Reconstruct it, hide the model or type 
 
 The two women first speak at the Library. The bread, Huda’s tally of warnings and the first little camel leave room for other witnesses. The borrowed book is still upstairs. No inventory item moves. The stars’ names are private jokes about household things. Local references include 03-Library and the WIT rows of 11-List-1-story.
 
+## Marketplace
+
+| Source | Moment | Second activity | Reading | Copy |
+| --- | --- | --- | ---: | ---: |
+| MUM-MKT-1 | Half a stall | Witness rent, sales and a trade of work for storage | 649 | 54 |
+| MUM-MKT-2 | What he meant to say | Move two slips to turn an invitation into a request to wait | 662 | 52 |
+| MUM-MKT-3 | Brass that weighed too little | Load both pans, swap the pieces and use dates to balance the sets | 646 | 51 |
+| MUM-MKT-4 | A young man who was lost in the yard | Work out whose right Kamal means on either side of the table | 659 | 54 |
+| MUM-MKT-5 | The quarrel about money | Rebuild the contents of the purse from a record kept in flour | 657 | 52 |
+| MUM-MKT-6 | One good cloth | Trace six journeys on the original checked cloth, then draw a window | 660 | 48 |
+
+Source anchors include 04-Marketplace, 08-Coast, the checked cloth in the opening kitchen and the brief recollections in the Writing room. Mum credits Sakina for finding the discrepancy, the owner of the brass remains unnamed and Kamal the trader is distinct from the traveller. The cloth stays whole until the two women reach Lubaba. All prices, weights and exchanges belong to this telling only. They never touch household funds.
+
+On the checked cloth, trace adjacent squares with a pointer or finger, use the four buttons or press W A S D while a route button is focused. A backwards step undoes the last stitch. Hints and corrections leave the completed part of each path in place.
+
 The writing brief comes from the local RETURN files, particularly 01-Continuity, 02-Oasis, 10-After-the-manuscript, 11-List-1-story and the MUM section in 11-Time-evidence. This is original prose. The well girl is understood here to be Sakina. The two girls first speak at the Library. Mum draws her flour sack and retraces the embroidered wheat, which outlasts the faint outline. The gate account stands alongside a future recollection from Jaddah. The camel’s kneeling, Sakina’s report and Rashid’s denial remain separate.
 
 The counts above are Arabic words. The read count uses only the uninterrupted common narrative. It excludes questions, replies, alternate routes, duplicate sentences, exercises, English and interface text. The six notebook lines give the copy count. The activities are optional. There is no timing, proficiency or completion credit for rereading. No voice recordings were created.

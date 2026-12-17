@@ -1,4 +1,6 @@
 import { it, expect } from 'vitest';
+import { spot, stitch, cell } from './cloth.js';
+import { games } from './games.js';
 import { ids, isMumsRoad } from './archive.js';
 import {
   start,
@@ -133,4 +135,26 @@ it('allows omitted marks while rejecting wrong vowels, ordered duplicates and a 
       expect(comparison(row + ' ' + row, model)).toBeGreaterThan(1);
     }
   }
+});
+
+it('keeps fingers on checks, allows fast straight strokes, counts out thread and unpicks back to a bend', () => {
+  for (let i = 0; i < 35; i++) expect(cell(...spot(i))).toBe(i);
+  expect(cell(19, 15)).toBe(-1);
+  expect(cell(300, 15)).toBe(-1);
+  expect(cell(90, 212)).toBe(-1);
+  const route = stitch([24], 21, 4).path;
+  expect(route).toEqual([24, 23, 22, 21]);
+  const turn = stitch(route, 14, 4).path;
+  expect(turn).toEqual(games['MUM-MKT-6'].rounds[0][1]);
+  expect(stitch(turn, 7, 4).path).toEqual(turn);
+  expect(stitch(route, 20, 4).path).toEqual(route);
+  expect(stitch(route, 24, 4).path).toEqual([24]);
+  expect(stitch([24, 23, 16, 17], 24, 9).note).toContain('crosses');
+  expect(stitch([24, 23, 16, 17], 21, 9).note).toContain('corner');
+});
+it('preserves the physical findings using either pan and a small date worth two units', () => {
+  const game = games['MUM-MKT-3'];
+  expect(
+    game.rounds.map(([, i, j, n]) => Math.sign(game.measures[i] + 2 * n - game.measures[j]))
+  ).toEqual([0, -1, 1, -1, 0]);
 });

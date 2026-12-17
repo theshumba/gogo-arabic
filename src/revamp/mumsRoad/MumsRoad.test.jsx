@@ -33,6 +33,7 @@ beforeEach(() => {
 });
 afterEach(() => {
   cleanup();
+  vi.restoreAllMocks();
   vi.unstubAllGlobals();
   reloadSettings();
 });
@@ -139,9 +140,16 @@ it.each(Object.keys(games))(
     };
     localStorage.setItem(key, JSON.stringify(state));
     open({ entry: id });
+    if (game.kind === 'thread')
+      vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockImplementation(() => null);
     tap(game.title);
     const sequence = rehearsal(game);
     if (sequence) {
+      if (game.kind === 'thread') {
+        at('step', 1);
+        at('send', 0);
+        tap('Keep the good stitches');
+      }
       if (game.kind === 'relay') {
         at('hand', (game.rounds[0][1] + 1) % game.hands.length);
         at('route', 0);

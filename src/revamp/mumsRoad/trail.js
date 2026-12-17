@@ -1,5 +1,42 @@
 // One line per region story. Moment numbers match the numbers at Mum's table.
 export const trail = {
+  'MUM-MKT-1': [
+    [2, 'سَكِينَةَ', 'Sakīnata', 'Sakina', 'Mum calls her to look at the desk.'],
+    [1, 'الْمَخْزَنِ', 'al-makhzan', 'the storeroom', 'The father sends the boy there.'],
+    [8, 'الْقَلَقِ', 'al-qalaq', 'anxiety', 'Mum checks the knot twice.'],
+  ],
+  'MUM-MKT-2': [
+    [1, 'لِسَكِينَةَ', 'li-Sakīnata', 'to Sakina', 'The comb seller dictates to her.'],
+    [6, 'الْبِئْرِ', 'al-biʾr', 'the well', 'He leaves the comb on the saucer.'],
+    [7, 'بِالْخَجَلِ', 'bi-l-khajal', 'ashamed', 'Mum is busy arranging the bags.'],
+  ],
+  'MUM-MKT-3': [
+    [12, 'إِيمَانُ', 'Īmān', 'Iman', 'She wants to know who spotted it.'],
+    [9, 'الْمَمَرِّ', 'al-mamarr', 'the passage', 'The carts go out this way.'],
+    [7, 'بِالْخَوْفِ', 'bi-l-khawf', 'afraid', 'Mum is thinking of the slip in her pocket.'],
+  ],
+  'MUM-MKT-4': [
+    [2, 'سَكِينَةُ', 'Sakīnah', 'Sakina', 'She looks under the table.'],
+    [3, 'الْخَانِ', 'al-khān', 'the inn', 'It has a very long wall.'],
+    [
+      8,
+      'وَخَجِلْتُ',
+      'wa-khajiltu',
+      'and I felt embarrassed',
+      'Kamal remembers leaving his food behind.',
+    ],
+  ],
+  'MUM-MKT-5': [
+    [1, 'سَكِينَةُ', 'Sakīnah', 'Sakina', 'She folds five slips.'],
+    [3, 'الْخَانِ', 'al-khān', 'the inn', 'Mum was taking the flour there.'],
+    [10, 'بِرَاحَةٍ', 'bi-rāḥah', 'with relief', 'Mum had expected tears.'],
+  ],
+  'MUM-MKT-6': [
+    [1, 'هُدَى', 'Hudā', 'Huda', 'There are two to choose from.'],
+    [3, 'الزُّقَاقُ', 'az-zuqāq', 'the lane', 'It turns into red and white squares.'],
+    [9, 'الْوَحْشَةُ', 'al-waḥshah', 'loneliness', 'The folded town comes out of the bag.'],
+  ],
+
   'MUM-LIB-1': [
     [2, 'رِيمَا', 'Rīmā', 'Rima', 'She knows where the bread basket goes.'],
     [10, 'الرِّوَاقِ', 'ar-riwāq', 'the covered walk', 'Where did they share the loaf?'],

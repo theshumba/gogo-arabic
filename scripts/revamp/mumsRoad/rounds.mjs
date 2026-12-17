@@ -2,7 +2,20 @@
 export function rehearsal(game) {
   const list = [];
   const send = () => list.push(['send', 0]);
-  if (game.kind === 'repair') {
+  if (game.kind === 'thread') {
+    for (const [, path] of game.rounds) {
+      for (let j = 1; j < path.length; j++)
+        list.push(['step', [-1, -7, 7, 1].indexOf(path[j] - path[j - 1])]);
+      send();
+    }
+  } else if (game.kind === 'scales') {
+    for (const [n, [, left, right, dates]] of game.rounds.entries()) {
+      if (n === 2) list.push(['swap', 0]);
+      else if (n < 4) list.push(['load', left], ['load', right]);
+      for (let k = 0; k < dates; k++) list.push(['date', 0]);
+      send();
+    }
+  } else if (game.kind === 'repair') {
     let mask = game.initial;
     for (const [, target, , proof] of game.puzzles) {
       for (let i = 0; i < game.switches.length; i++) {

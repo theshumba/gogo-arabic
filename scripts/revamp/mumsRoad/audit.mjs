@@ -62,7 +62,31 @@ for (const s of stories) {
   const game = games[id];
   if (game) {
     add(id, ...game.ending);
-    if (game.kind === 'repair') {
+    if (game.kind === 'thread') {
+      for (const r of [...game.directions, ...Object.values(game.names)]) add(id, ...r);
+      for (const [cue, path, hint] of game.rounds) {
+        add(id, ...cue);
+        assert(hint && game.names[path[0]] && game.names[path.at(-1)]);
+        assert(new Set(path).size === path.length);
+        for (let i = 1; i < path.length; i++) {
+          const p = path[i - 1],
+            q = path[i];
+          assert(
+            q >= 0 &&
+              q < 35 &&
+              (Math.abs(p - q) === 7 ||
+                (Math.floor(p / 7) === Math.floor(q / 7) && Math.abs(p - q) === 1))
+          );
+        }
+      }
+    } else if (game.kind === 'scales') {
+      for (const r of [...game.loads, ...game.sides, ...game.response]) add(id, ...r);
+      for (const [cue, left, right, n, hint] of game.rounds) {
+        add(id, ...cue);
+        assert(game.loads[left] && game.loads[right] && left !== right && hint);
+        assert(n >= 0 && n <= 4);
+      }
+    } else if (game.kind === 'repair') {
       for (const r of [...game.switches, ...game.options.filter(Boolean), ...(game.proof || [])])
         add(id, ...r);
       for (const [cue, target, hint, proof] of game.puzzles) {

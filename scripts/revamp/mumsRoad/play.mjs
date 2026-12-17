@@ -143,6 +143,41 @@ try {
       if (sequence) {
         await p.setViewportSize(game.kind === 'tally' ? small : phone);
         await shot(w.id + '-table');
+        if (game.kind === 'thread') {
+          const cloth = p.locator('.mr-cloth');
+          await cloth.scrollIntoViewIfNeeded();
+          await tick();
+          const box = await cloth.boundingBox();
+          const at = ([x, y]) => [box.x + (x * box.width) / 320, box.y + (y * box.height) / 224];
+          await p.touchscreen.tap(...at([160, 112])); // a deliberate wrong turn
+          await choose('send', 0);
+          await choose('unpick');
+          await cloth.scrollIntoViewIfNeeded();
+          await d('step', 1).focus();
+          await p.keyboard.press('a');
+          await p.locator('.mr-cloth[aria-label*="Column 3 · Row 4"]').waitFor();
+          await choose('back-stitch');
+          await cloth.scrollIntoViewIfNeeded();
+          await tick();
+          const current = await cloth.boundingBox();
+          const coords = ([x, y]) => [
+            current.x + (x * current.width) / 320,
+            current.y + (y * current.height) / 224,
+          ];
+          for (const pos of [
+            [120, 152],
+            [80, 152],
+            [40, 152],
+            [40, 112],
+          ]) {
+            await p.touchscreen.tap(...coords(pos));
+            await tick();
+          }
+          await p.locator('.mr-cloth[aria-label*="The well"]').waitFor();
+          await shot('well-stitched');
+          await choose('send', 0);
+          sequence.splice(0, 5);
+        }
         for (const [k, v] of sequence) await choose(k, v);
         await p.setViewportSize(desktop);
       } else if (game.kind === 'echo') {
@@ -332,6 +367,34 @@ try {
   assert(await button('Undo stroke').isEnabled(), 'Mouse stroke');
   await button('Undo stroke').click();
   assert(await button('Undo stroke').isDisabled());
+  if (rest.some((w) => w.id === 'MUM-MKT-6')) {
+    await d('spot', 2).click();
+    await button('Marketplace').click();
+    await d('memory', 'MUM-MKT-6').click();
+    await d('stage').click();
+    const cloth = p.locator('.mr-cloth');
+    await cloth.scrollIntoViewIfNeeded();
+    await tick();
+    const current = await cloth.boundingBox();
+    const coords = ([x, y]) => [
+      current.x + (x * current.width) / 320,
+      current.y + (y * current.height) / 224,
+    ];
+    await p.mouse.move(...coords([160, 152]));
+    await p.mouse.down();
+    for (const pos of [
+      [120, 152],
+      [80, 152],
+      [40, 152],
+      [40, 112],
+    ]) {
+      await p.mouse.move(...coords(pos), { steps: 6 });
+      await tick();
+    }
+    await p.mouse.up();
+    await p.locator('.mr-cloth[aria-label*="The well"]').waitFor();
+    await shot('well-desktop');
+  }
   assert.deepEqual(errors, []);
   console.log('Kitchen complete');
 } catch (e) {

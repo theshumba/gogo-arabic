@@ -10,5 +10,30 @@ import lib3 from './stories/lib-3.js';
 import lib4 from './stories/lib-4.js';
 import lib5 from './stories/lib-5.js';
 import lib6 from './stories/lib-6.js';
-export const stories = [oas1, oas2, oas3, oas4, oas5, oas6, lib1, lib2, lib3, lib4, lib5, lib6];
+import mkt1 from './stories/mkt-1.js';
+import mkt2 from './stories/mkt-2.js';
+import mkt3 from './stories/mkt-3.js';
+import mkt4 from './stories/mkt-4.js';
+import mkt5 from './stories/mkt-5.js';
+import mkt6 from './stories/mkt-6.js';
+export const stories = [
+  oas1,
+  oas2,
+  oas3,
+  oas4,
+  oas5,
+  oas6,
+  lib1,
+  lib2,
+  lib3,
+  lib4,
+  lib5,
+  lib6,
+  mkt1,
+  mkt2,
+  mkt3,
+  mkt4,
+  mkt5,
+  mkt6,
+];
 export const catalogue = new Map(stories.map((w) => [w.id, w]));

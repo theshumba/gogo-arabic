@@ -4158,4 +4158,10 @@ The clock on the wall in The man who was always on time tells you when the story
 
 All twenty-four short nights, 216 replies, four recaps and twenty-four appointments went through the game. Put the jobs into order and come back for the next message. The scene clock and practice clock have text readings. The new writing is for language review.
 
-Where the story stands, there are 216 short evenings and five longer serials. The latest one and the new rod are local.
+### 500. The well on the red cloth
+
+Eighteen evenings at Mum’s table. In the new six, one false stitch does not force you to start all over. Move back one square and take the other turn. There are weights to exchange, pans to move and dates to share on the scales.
+
+The eighteen evenings have 11,993 words of common narrative and 894 words to copy. The two replies at each turn can both be read. They do not count as two journeys.
+
+Where the story stands, twenty of the 182 main story subjects have draft scenes. The Marketplace evenings are local.

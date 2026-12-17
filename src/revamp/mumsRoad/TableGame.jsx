@@ -151,7 +151,7 @@ export function TableGame({ story, help, explain, home, Form, draw }) {
       ) : (
         <>
           <p>{game.intro}</p>
-          {['repair', 'relay', 'tally'].includes(game.kind) ? (
+          {['repair', 'relay', 'tally', 'thread', 'scales'].includes(game.kind) ? (
             <Workshop key={at} {...{ game, help, go, at, marks, put }} />
           ) : game.kind === 'arrange' ? (
             <Arrange game={game} help={help} finish={go} />

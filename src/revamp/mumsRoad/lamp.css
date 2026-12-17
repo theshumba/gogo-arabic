@@ -227,6 +227,42 @@
   outline: 2px solid var(--accent-dark);
   cursor: crosshair;
 }
+.mr-panel .mr-cloth {
+  display: block;
+  width: min(100%, 640px);
+  height: auto;
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+  image-rendering: pixelated;
+}
+.mr-panel .mr-route {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 7px;
+}
+.mr-panel .mr-route [data-step] {
+  text-align: center;
+  min-width: min(16%, 44px);
+  font-weight: 700;
+  font-family: var(--font-ui), system-ui, sans-serif;
+}
+.mr-panel .mr-route [data-step][aria-disabled='true'] {
+  opacity: 0.55;
+}
+.mr-panel .mr-pans {
+  display: grid;
+  align-items: stretch;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+}
+.mr-panel .mr-pans button {
+  padding: 6px 8px;
+  text-align: center;
+}
+.mr-panel .mr-pans [lang='ar'] {
+  text-align: center;
+}
 .mr-panel .mr-expand {
   display: none;
 }
