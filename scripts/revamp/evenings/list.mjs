@@ -40,6 +40,8 @@ import {
   SOUP,
   HELM,
   SHORE,
+  DIVER,
+  VOYAGES,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -118,6 +120,8 @@ const titles = {
   [SOUP]: 'The soup house',
   [HELM]: 'The ship with no captain',
   [SHORE]: 'Letters from the far shore',
+  [DIVER]: "The diver's notebook",
+  [VOYAGES]: 'The eleven voyages of Zaki',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',

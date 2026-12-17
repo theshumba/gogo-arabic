@@ -39,11 +39,15 @@ import {
   SOUP,
   HELM,
   SHORE,
+  DIVER,
+  VOYAGES,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { voyages } from './voyages/index.js';
+import { diver } from './diver/index.js';
 import { shore } from './shore/index.js';
 import { helm } from './helm/index.js';
 import { soup } from './soup/index.js';
@@ -118,4 +122,6 @@ export const serials = Object.freeze({
   [SOUP]: soup,
   [HELM]: helm,
   [SHORE]: shore,
+  [DIVER]: diver,
+  [VOYAGES]: voyages,
 });

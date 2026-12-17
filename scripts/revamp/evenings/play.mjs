@@ -24,6 +24,8 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { voyages, nextContradiction } from '../../../src/revamp/evenings/tales/voyages/index.js';
+import { diver, nextTide } from '../../../src/revamp/evenings/tales/diver/index.js';
 import { shore, nextYear } from '../../../src/revamp/evenings/tales/shore/index.js';
 import { helm, nextMotion } from '../../../src/revamp/evenings/tales/helm/index.js';
 import { soup, nextBowl } from '../../../src/revamp/evenings/tales/soup/index.js';
@@ -90,6 +92,10 @@ import {
   SOUP,
   HELM,
   SHORE,
+  DIVER,
+  VOYAGES,
+  STORM_BOOK,
+  PEARL_BOOK,
   BOTTLE_BOOK,
   ONION_BOOK,
   CLOUD_BOOK,
@@ -139,6 +145,8 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inVoyages = mode.includes('voyages') || mode.includes('all');
+const inDiver = mode.includes('diver') || mode.includes('all');
 const inShore = mode.includes('shore') || mode.includes('all');
 const inHelm = mode.includes('helm') || mode.includes('all');
 const inSoup = mode.includes('soup') || mode.includes('all');
@@ -181,7 +189,7 @@ const inFarm = mode.includes('farm') || mode.includes('all');
 const inHome = mode.includes('home') || mode.includes('all');
 const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
-const needsCoast = inCoast || inShore || inHelm;
+const needsCoast = inCoast || inShore || inDiver || inVoyages || inHelm;
 const inMountain = mode.includes('mountain') || mode.includes('all');
 const needsMountain =
   inMountain || inWinters || inGuide || inApprentice || inPromise || inSoup || inMist;
@@ -2388,6 +2396,148 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inVoyages)
+    await playSerial({
+      id: VOYAGES,
+      bookId: STORM_BOOK,
+      title: 'The eleven voyages of Zaki',
+      teller: 'Zaki',
+      first: 'voyages',
+      returnTo: 'Zaki in the great storm',
+      journey: voyages,
+      world: 'Coast',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('voyages-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Zaki');
+          await button('Read with Zaki').scrollIntoViewIfNeeded();
+          await snap('voyages-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextContradiction(await state())) return;
+        await tap(/^Match the details/);
+        for (let w = nextContradiction(await state()); w; w = nextContradiction(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('voyages-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the details/);
+            assert.equal((await state()).crossings, 1);
+            await tap('Meaning');
+            await tap('Ask Zaki');
+            await snap('voyages-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the details/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('voyages-crossings-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).crossings, w.cursor + 1);
+        }
+        await tap('Back to Zaki');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).crossings, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the two accounts/);
+        await tap('Meaning');
+        await snap('voyages-list');
+        await tap('Back to Zaki');
+        await tap('Meaning');
+      },
+    });
+  if (inDiver)
+    await playSerial({
+      id: DIVER,
+      bookId: PEARL_BOOK,
+      title: "The diver's notebook",
+      teller: 'Salwa',
+      first: 'diver',
+      returnTo: 'The pearl that was a button',
+      journey: diver,
+      world: 'Coast',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('diver-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Salwa');
+          await button('Read with Salwa').scrollIntoViewIfNeeded();
+          await snap('diver-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextTide(await state())) return;
+        await tap(/^Match the finds/);
+        for (let w = nextTide(await state()); w; w = nextTide(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('diver-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the finds/);
+            assert.equal((await state()).soundings, 1);
+            await tap('Meaning');
+            await tap('Ask Salwa');
+            await snap('diver-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the finds/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('diver-soundings-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).soundings, w.cursor + 1);
+        }
+        await tap('Back to Salwa');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).soundings, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the shore register/);
+        await tap('Meaning');
+        await snap('diver-list');
+        await tap('Back to Salwa');
+        await tap('Meaning');
       },
     });
   if (inShore)

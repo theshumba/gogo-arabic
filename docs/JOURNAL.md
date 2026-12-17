@@ -4840,4 +4840,10 @@ Two neighbours want to settle what one owes the other. Look under three pairs of
 
 The counting lesson works in words as well as pictures. There are now 32 hearings and a six-visit investigation on the same desk. The new case ran through 56 turns and both return notes at the drying line.
 
-Where the story stands, A debt that nobody wrote down adds 1,333 draft Arabic reading words and 257 model words. The first picture uses the little darn on the thinner middle piece. The blue lines at the beginning and end of each piece meet the yellow seams in the second picture. Return to the red cloth in the weavers’ court at Camp for the result.
+### 630. A diver’s notebook and eleven voyages
+
+Salwa distinguishes things she saw under the water from things she brought back. Zaki can remember every detail of a voyage he never made. Spot the one detail he changes when he tells it again.
+
+The new readings cover another 48 nights, with 432 replies and eight longer recaps. Both stories start from invitations on the Coast. Their notebooks let you match 24 entries and compare 24 retellings. Both ran from the first invitation through to a final reply, including an interruption and the trip back to the right page.
+
+Where the story stands, the local shelf has 216 evenings and 40 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

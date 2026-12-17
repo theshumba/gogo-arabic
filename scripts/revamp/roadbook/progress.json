@@ -1,14 +1,14 @@
 {
-  "stamp": "2026-12-17T19:43:38Z",
+  "stamp": "2026-12-17T19:46:31Z",
   "release": "8599e78d",
   "next": ["2026-12-17T20:30:00Z", "2026-12-17T21:15:00Z"],
-  "note": "Two neighbours want to settle what one owes the other. Look under three pairs of knots, then move a patch along a school curtain until the blue lines are where the teacher remembers.",
+  "note": "Salwa distinguishes things she saw under the water from things she brought back. Zaki can remember every detail of a voyage he never made. Spot the one detail he changes when he tells it again.",
   "recent": "Open The long table and choose Two paths. Try packing a parcel for Fatima or reading both sides of a story in the Witness book. Mountain and Coast each have seven District stories. There are five more serials, three more readings and four Palace hearings.",
-  "headline": "Three pieces, five benches",
+  "headline": "A diver’s notebook and eleven voyages",
   "writing": [
     ["Story scenes", 176, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 251, 254, 264, "216 single evenings and 38 shorter serials of 24 nights. Each complete serial counts once."],
+    ["Evenings", 251, 256, 264, "216 single evenings and 40 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
     ["Books and circles", 103, 108, 176, "93 books, including 11 shorter editions. 15 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
@@ -17,13 +17,13 @@
     ["Inquiries", 143, 153, 192, "120 language patterns, 32 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T19:43:38Z", "8599e78d", "Three pieces, five benches", "Two neighbours want to settle what one owes the other. Look under three pairs of knots, then move a patch along a school curtain until the blue lines are where the teacher remembers.", 54, 1733, 1709],
     ["2026-12-17T19:36:16Z", "8599e78d", "A spoon and a fleet of boats", "Nine-year-old Ruba takes a calendar to the Palace. A postponed show at the fountain matters because she’s moving to the Coast. Count the yellow sail, clear half a desk and see what her mother does with the spoon.", 54, 1732, 1709],
     ["2026-12-17T19:31:08Z", "8599e78d", "An apple tree and two Hasans", "When did the warning about the orchard wall reach Yahya? What did the binder know when he read past the first line? Walk to the apple tree in Farmland or to the letters at the Library courier desk after hearing both sides.", 54, 1731, 1709],
     ["2026-12-17T19:25:40Z", "8599e78d", "Manal’s third line", "On the Library shelf, The interpreter’s notebook follows a visiting theatre company and a local sewing room. Manal writes what she heard, then what she said. Her daughter fills in the third line.", 54, 1729, 1709],
     ["2026-12-17T19:16:31Z", "8599e78d", "Knots at the rail and letters from the shore", "On the Coast, Safiya’s crew vote by tying knots. Match the wishes of 24 crew members to their proposals. Help Nisrin put letters from both shores back in order by looking at the landmarks and the handwriting.", 54, 1728, 1709],
     ["2026-12-17T19:14:09Z", "8599e78d", "The oven between two fingers", "The dates on a long bread peel and in a picture of an orchard seem to disagree. Bring a single word back to a letter. One day an entire oven fits between a woman’s fingers.", 54, 1726, 1709],
-    ["2026-12-17T19:06:09Z", "8599e78d", "The best seat in the courtyard", "Maryam wants to keep an old man out of the shade. Read a poem about seven doors in the Palace circle and work out what a child gave up when she offered him her place.", 54, 1725, 1709],
-    ["2026-12-17T19:03:47Z", "8599e78d", "Two afternoons and one basket", "Help the keeper make a rest visible to anyone who calls for Filfil the donkey. At the weigh house fit two baskets into one window and balance six white onions against the ones Rana points to.", 54, 1724, 1709]
+    ["2026-12-17T19:06:09Z", "8599e78d", "The best seat in the courtyard", "Maryam wants to keep an old man out of the shade. Read a poem about seven doors in the Palace circle and work out what a child gave up when she offered him her place.", 54, 1725, 1709]
   ],
   "work": [11,2,0,15,32,1],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
