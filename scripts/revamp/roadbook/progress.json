@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-17T18:43:17Z",
+  "stamp": "2026-12-17T18:43:29Z",
   "release": "8599e78d",
   "next": ["2026-12-17T20:30:00Z", "2026-12-17T21:15:00Z"],
-  "note": "Every district can write to you when you bring the manuscript home. Open a drawer, remember the words you chose and reply. Mum stitches a small picture of your answer into the cloth. At the last stitch she sets out tea.",
+  "note": "Three siblings own their father’s chair. Before you sit down, look for the two old nails, find the jar of white flowers on Salwa’s plan and see who needed the support of the chair back.",
   "recent": "Open The long table and choose Two paths. Try packing a parcel for Fatima or reading both sides of a story in the Witness book. Mountain and Coast each have seven District stories. There are five more serials, three more readings and four Palace hearings.",
-  "headline": "Tea by the lamp",
+  "headline": "The reader’s chair",
   "writing": [
     ["Story scenes", 176, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -14,16 +14,16 @@
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
-    ["Inquiries", 143, 145, 192, "120 language patterns, 24 Palace hearings and a six-visit investigation in the grove."]
+    ["Inquiries", 143, 146, 192, "120 language patterns, 25 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T18:43:17Z", "8599e78d", "Tea by the lamp", "Every district can write to you when you bring the manuscript home. Open a drawer, remember the words you chose and reply. Mum stitches a small picture of your answer into the cloth. At the last stitch she sets out tea.", 54, 1718, 1709],
     ["2026-12-17T18:38:39Z", "8599e78d", "The missing hour and the blue cord", "The watchman and the keeper of the cloth chest have each come to the Palace. Was it a quiet hour if nobody was watching? What do you copy when a key on a fraying cord comes with a request for another one like it?", 53, 1718, 1709],
     ["2026-12-17T18:37:01Z", "8599e78d", "Two paths are open in all eight worlds", "The two bookmarks and 26 drafts have arrived. There are 1,709 playable writing subjects on the public pier. The Palace districts and a circle at the reading table are here for the next crossing.", 53, 1716, 1709],
     ["2026-12-17T18:32:49Z", "766ce7fc", "The ferry has left the pier", "Twenty-six additions and Two paths are on their way to the public game. Waiting here for the next trip are the last seven district scenes, including a new telling of Faris’s account, and a reading circle about the right place to change voices.", 53, 1716, 1683],
     ["2026-12-17T18:29:29Z", "766ce7fc", "Faris remembers your first morning", "All 56 district stories are now here. In the Palace, compare two children’s accounts, reply to a letter with three possible meanings and ask Faris what he remembers about your trip for bread.", 53, 1716, 1683],
     ["2026-12-17T18:22:15Z", "766ce7fc", "The place to change voices", "A woman can call a whole family to supper with three words. In the Palace reading circle, take turns reading nine years of tiny letters from one envelope.", 52, 1710, 1683],
-    ["2026-12-17T18:17:31Z", "766ce7fc", "Twenty-six drafts are packed for the crossing", "The ferry carries seven district stories each for Mountain and Coast, five more serials, three new shelf readings and four Palace hearings. Parcel rounds and Witness book will open beside each other at the long table.", 52, 1709, 1683],
-    ["2026-12-17T18:17:06Z", "766ce7fc", "Anwar listens and Imad remembers", "An apprentice listens for what each visitor wants or declines. On the bridge, keep track of who made each promise. Twenty-three pairs of neighbours lead back to the very first promise.", 52, 1709, 1683]
+    ["2026-12-17T18:17:31Z", "766ce7fc", "Twenty-six drafts are packed for the crossing", "The ferry carries seven district stories each for Mountain and Coast, five more serials, three new shelf readings and four Palace hearings. Parcel rounds and Witness book will open beside each other at the long table.", 52, 1709, 1683]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["8599e78d",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",16935,309],["Handwriting",348,0],["Cases",13024,6219],["Evenings",102091,0],["Long letters",6030,2572],["Long shelf",255116,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",31182,5453],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],

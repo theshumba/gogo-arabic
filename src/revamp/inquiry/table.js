@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'library-welcome|chair',
+    [
+      'HRG-25',
+      'An envelope rests on the chair. Beside the first word is another with the same letter in the middle. The reader and her visitor have worked out the old name together.',
+      'A child has climbed onto the seat to read out the titles on his shelf. The last is a book he is making about two nails. He has not quite decided what to call it.',
+      'In the Ancient Library, look at the chair in the welcome reading room.',
+    ],
+  ],
+  [
     'smith-workshop|keys',
     [
       'HRG-24',

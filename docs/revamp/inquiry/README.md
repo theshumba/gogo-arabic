@@ -139,3 +139,7 @@ Hamid’s hearing adds 1,188 draft Arabic words to read and 252 in the model lin
 ## The missing hour and the blue cord
 
 Twenty-four hearings and the grove investigation now span 54 sittings. Rafi’s story has 1,201 Arabic reading words and 252 in the written replies. The key has 1,220 reading words and 252 in the replies. Choices carry through to the Pass gate in Mountain and the keys in the smith’s workshop in Oasis Village. The Arabic remains a draft.
+
+## The reader’s chair
+
+The twenty-fifth hearing has 1,260 Arabic reading words and 246 words in the models. The clerk’s envelope and a boy’s bookshelf travel to the chair in the welcome reading room at the Ancient Library. Language review is open.

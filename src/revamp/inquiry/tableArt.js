@@ -19,6 +19,7 @@ import { paintSixBells } from './sixBells.js';
 import { paintFrame } from './emptyFrame.js';
 import { paintWatch } from './nightWatch.js';
 import { paintBlueCord } from './blueCord.js';
+import { paintReaderSeat } from './readerSeat.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -304,6 +305,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'HRG-22') return paintFrame(plot, part, position, take);
   if (id === 'HRG-23') return paintWatch(plot, part, position, take);
   if (id === 'HRG-24') return paintBlueCord(plot, part, position, take);
+  if (id === 'HRG-25') return paintReaderSeat(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

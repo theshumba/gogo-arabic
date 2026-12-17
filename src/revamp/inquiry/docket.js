@@ -178,6 +178,13 @@ export const docket = [
     'By somebody who was only trying to be useful.',
     () => import('./matters/HRG-24.js'),
   ],
+  [
+    'HRG-25',
+    'Palace',
+    'One chair, three heirs',
+    'Nobody wants to sit on it.',
+    () => import('./matters/HRG-25.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

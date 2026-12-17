@@ -3,6 +3,52 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-25': [
+    {
+      title: 'Two bright nails',
+      clue: both(
+        'رُدَّ الْمَقْعَدَ الصَّغِيرَ إِلَى مَكَانِهِ بَيْنَ ظَهْرِ الْكُرْسِيِّ وَالْمَائِدَةِ.',
+        'Put the bench back between the back of the chair and the table.'
+      ),
+      action: 'Where did Salwa put it after she washed the floor?',
+      moves: ['In the doorway', 'By the ink pot', 'Behind the chair'],
+      captions: [
+        'The little bench sits in the pool of light in front of the door.',
+        'Two nail heads shine in front of the table below the ink pot.',
+        'The small seat is in the gap between the table and the back of the big chair.',
+      ],
+      start: 0,
+      answer: 2,
+      retry:
+        'Nada remembered the chair facing away from the table. There was a gap about an arm’s length wide.',
+      found: both(
+        'عَادَ الْمَقْعَدُ ذُو الْمِسْمَارَيْنِ إِلَى الْفَسْحَةِ الَّتِي وَصَفَتْهَا نَدَى.',
+        'The bench with two nails is back in the space Nada described.'
+      ),
+    },
+    {
+      title: 'A hand raised',
+      clue: both(
+        'تَرَكَتِ الْكَاتِبَةُ أَخْبَارَ الْمِينَاءِ وَرَفَعَ الْجَدُّ يَدَهُ فَأَغْلِقِ الْبَابَ وَادْفَعِ الْمِزْلَاجَ.',
+        'The writer has finished her news of the port. Grandfather raises his hand. Close the door and slide the bolt.'
+      ),
+      action: 'What could Iyad see from the yard once his grandfather gave the signal?',
+      moves: ['Slide it shut', 'Leave a gap', 'Open it wide'],
+      captions: [
+        'The bolt slides home. No light comes in under the door.',
+        'Sunlight still reaches the floor through a narrow opening.',
+        'The yard is in full view. Sunlight spreads across the floor.',
+      ],
+      start: 2,
+      answer: 0,
+      retry:
+        'A sound told him that the family news would be private. Could the bolt slide home yet?',
+      found: both(
+        'أُغْلِقَ الْبَابُ وَبَقِيَتْ أَخْبَارُ الْبَيْتِ بَيْنَ الرَّجُلَيْنِ.',
+        'The door is closed. The family news stays between the two men.'
+      ),
+    },
+  ],
   'HRG-24': [
     {
       title: 'What did it refer to?',
