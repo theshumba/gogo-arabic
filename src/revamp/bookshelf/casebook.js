@@ -1,6 +1,12 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-04':
+    'Keep the sound at the window, the last turn of the jar and the line Mother wants to change. Which detail belongs to which woman?',
+  'CIR-05':
+    'Keep both versions of the notice, the minute that counts and the extra line on the proof. Whose time went unseen?',
+  'CIR-03':
+    'Save the line under the paper wall, the promise and the question in the cart. Who needed an answer?',
   'SHE-4-20':
     'Which changes actually matter to the people eating here? Compare the two names, the two serving times and the number of dishes left to wash.',
   'SHE-4-19':

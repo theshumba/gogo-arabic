@@ -134,6 +134,9 @@ it('checks the complete text, attached glossary, answers and evidence on every p
     if (
       (t.grade > 0 && t.grade <= 3) ||
       t.id === 'CIR-02' ||
+      t.id === 'CIR-03' ||
+      t.id === 'CIR-04' ||
+      t.id === 'CIR-05' ||
       t.id === 'SHE-5-01' ||
       [
         'SHE-4-01',

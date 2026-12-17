@@ -4312,4 +4312,8 @@ There are seven homes behind the paddock door. Each has eight spaces, four views
 
 The first family reached the lamp control but its name included the list of settings. The control has its own name now. The next visit kept the new colours, a correct and an incorrect move, the answer to the morning story, the family and the individual beds. A single missing animal picture now gets a second try without taking down the rest of the field guide. All 83 checks for the guide and the saved journey passed.
 
-Where the story stands, the harbour has moved to 41 of 64 milestones here, 40 published. Open Field guide, Paddock, Night round. The 28 mornings are original draft readings outside the 1,530 returned subjects. The public game remains at 25ce0a9a.
+### 529. Six extra minutes
+
+A pupil has had six extra minutes. A good turn for one writer could change another writer’s chance at the apprenticeship. The readers can take the test themselves before making up their minds. In another room a market woman has heard her childhood told by a friend and can no longer pick out the parts her friend improved. A third group is listening to a child who learned his teacher’s mistake perfectly. Each group meets over five evenings.
+
+Where the story stands, the local shelf has 81 books and 5 reading circles across 337 sittings with 128,962 draft Arabic story words. 9 books and one circle are shorter editions. The local copy now includes 1,533 adapted subjects. The public game is still 25ce0a9a. Language review and measured study time are open.

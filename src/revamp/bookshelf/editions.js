@@ -134,4 +134,22 @@ export const editions = [
     false,
     () => import('./stories/council.js'),
   ],
+  [
+    "CIR-03|Palace|The teacher's mistake|خَطَأُ الْمُعَلِّمِ|Abeer|Sandal|A small red correction. The teacher knew by supper that the boy had been right. Why did he wait a year to tell the class? Shakir wants us to walk the route before we decide.",
+    3574,
+    false,
+    () => import('./stories/teacher.js'),
+  ],
+  [
+    'CIR-04|Palace|Whose story is it?|لِمَنْ هَذِهِ الْحِكَايَةُ؟|Abeer|Jar|One woman lived it. Her friend can tell it so well that even the first woman asks for it again. We have room for one line above the story in the Palace programme. What should it say?',
+    3582,
+    false,
+    () => import('./stories/jarVoice.js'),
+  ],
+  [
+    'CIR-05|Palace|An unfair kindness|مَعْرُوفٌ فِيهِ ظُلْمٌ|Abeer|Cup|Eleven pens came off the paper. One kept going. By supper everybody in the school knew about those extra minutes. Afaf says we should start the clock again and see what each minute bought.',
+    3542,
+    false,
+    () => import('./stories/apron.js'),
+  ],
 ];
