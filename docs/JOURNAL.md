@@ -5068,4 +5068,8 @@ In What a thing is worth Nadir has three different offers to consider and six pe
 
 Yunus, Ruqayya, Majid and Dunya take turns remembering the river crossing. A split bag of sesame matters again after the river has changed course twice. The fourth short Grade Seven book adds 5,161 Arabic words and 56 word guides.
 
-Where the story stands, the local shelf has 113 books and 20 reading circles across 964 sittings with 428,871 draft Arabic story words. 26 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 679. The seal and The spring
+
+A clerk’s stamp says more than she meant it to. A traveller takes a long detour for a drink the inn may not have. These two shorter editions add 9,642 draft Arabic story words and 40 sittings to the shelf.
+
+Where the story stands, the local shelf has 115 books and 20 reading circles across 1004 sittings with 438,513 draft Arabic story words. 28 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

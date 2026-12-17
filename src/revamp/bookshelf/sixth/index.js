@@ -78,6 +78,18 @@ export const editions = [
     true,
     () => import('./theGreenChair.js'),
   ],
+  [
+    'SHE-6-14|Palace|The seal|الْخَتْمُ|Kawthar|Mark|For nine years the Palace has had a piece of bronze do the work of a verb. Now a woman has come to claim forty tables from a school that never had room for four.',
+    4825,
+    true,
+    () => import('./aVerbOfBronze.js'),
+  ],
+  [
+    'SHE-6-15|Oasis|The spring|الْعَيْنُ|Sumayya|Jug|The first visitor wants the water that tastes of pears. By nightfall the whole village knows its spring is famous. But what do you say to the next visitor who asks for snow?',
+    4817,
+    true,
+    () => import('./theHourOfPears.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -106,4 +118,8 @@ export const opening = {
     'Keep the two women’s accounts side by side. Which things on this rock belong to both of them, and which can they carry home alone?',
   'SHE-6-13':
     'Follow the green chair. When an argument starts, who’s capable of making the other person nod? Keep an ear out for a pause that might close an entire market.',
+  'SHE-6-14':
+    'For every object that changes hands, look for two names and a witness. Which part of a loan can nobody see when they stand in front of a table?',
+  'SHE-6-15':
+    'Keep a list of flavours and the order in which people ask for them. Listen for the word that changes between the roofs and the street.',
 };

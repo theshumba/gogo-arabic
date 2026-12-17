@@ -1,31 +1,31 @@
 {
-  "stamp": "2026-12-17T23:22:54Z",
+  "stamp": "2026-12-17T23:27:46Z",
   "release": "52f3e409",
   "next": ["2026-12-18T00:30:00Z", "2026-12-18T01:15:00Z"],
-  "note": "In Four generations of scales, the weigh house is crowded. Dunya has to explain why a bench should stay where nobody has sat for ten years.",
+  "note": "Two new Grade Six stories. Follow forty school tables from the Palace and a rumour about pear water across the rooftops of the Oasis.",
   "recent": "All 48 serials have playable shorter editions. Sit in Sadiqa’s chair and collect letters after the last of the 48 hearings. Huda is waiting on the Grade Seven shelf.",
-  "headline": "Why keep an empty seat?",
+  "headline": "The seal and The spring",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 264, 264, 264, "216 single evenings and 48 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 125, 133, 176, "113 books, including 26 shorter editions. 20 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 125, 135, 176, "115 books, including 28 shorter editions. 20 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 169, 171, 192, "120 language patterns, 48 Palace hearings and 3 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-17T23:22:54Z", "52f3e409", "Why keep an empty seat?", "In Four generations of scales, the weigh house is crowded. Dunya has to explain why a bench should stay where nobody has sat for ten years.", 55, 1786, 1776],
     ["2026-12-17T23:16:28Z", "52f3e409", "The value of shade", "A nursery buys a patched awning. Seven market stalls find out what the shade was worth.", 55, 1785, 1776],
     ["2026-12-17T23:12:04Z", "52f3e409", "What you left in the Oasis", "Keep your map by Omar’s window, leave three white pebbles, or find your own choice at Husna’s counter and Nabil’s desk. Each saved investigation now remembers a different picture.", 55, 1784, 1776],
     ["2026-12-17T23:08:21Z", "52f3e409", "The road that the stones remember", "Look at Nabil’s desk on the Caravan Road. Turn a pencil mark towards the rising sun, retrace the water carrier’s steps and find out how a cart could carry a road.", 55, 1784, 1776],
     ["2026-12-17T23:00:14Z", "52f3e409", "Read the back of the door", "Abeer would like a summer by the river. Her grandmother would like a word about the keys.", 55, 1783, 1776],
     ["2026-12-17T22:56:16Z", "52f3e409", "The waiting room", "Twenty people are waiting for a door to open. Each knows a different part of the story of a thousand loaves.", 55, 1782, 1776],
-    ["2026-12-17T22:53:14Z", "52f3e409", "Asim has one job left", "On the morning Asim means to retire, his apprentice brings him an old pair of sandals.", 55, 1781, 1776],
-    ["2026-12-17T22:46:14Z", "52f3e409", "The cupboard that will not turn", "Hind has two weeks to move the printing shop. Her father wrote a book on moving house. His cupboard will not go round the corner.", 55, 1780, 1776]
+    ["2026-12-17T22:53:14Z", "52f3e409", "Asim has one job left", "On the morning Asim means to retire, his apprentice brings him an old pair of sandals.", 55, 1781, 1776]
   ],
-  "work": [16,13,4,20,48,3],
+  "work": [16,15,4,20,48,3],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["52f3e409",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",132717,0],["Long letters",6027,2572],["Long shelf",383801,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",64927,11805],["The green thread",773,0],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [

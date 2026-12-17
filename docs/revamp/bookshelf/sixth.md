@@ -81,3 +81,15 @@ Coast · 4,842 Arabic story words in 152 captioned passages · 20 sittings of 24
 A door opens exactly once in each sitting. Collect twenty people in a waiting room and follow the fortunes of a thousand loaves through two very different readings of the same announcement. A retired lettuce seller, a copyist, a joiner and a woman with a box of cherry ice all have a use for a public voice. Keep track of who has to nod before a speaker can answer.
 
 Palace · 4,847 Arabic story words in 166 captioned passages · 20 sittings of 240 to 275 words · 38 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The seal · SHE-6-14
+
+A former Palace clerk who talked the office into using a verb of bronze gets her first visitor in the brass shop. Follow a school’s forty small tables, distinguish two deliveries that match in number alone and find out why being right about the date of a wedding makes such a poor defence. Watch what turns up in a grammar class across the road.
+
+Palace · 4,825 Arabic story words in 177 captioned passages · 20 sittings of 240 to 250 words · 43 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The spring · SHE-6-15
+
+A Wednesday visitor has come two hours out of her way looking for pear water. Another wants snow. Go to the roofs with Sumayya and her brother to hear how far the story travels and count what a tin, two right sandals and the last jug in the line can tell you about the seven flavours. The inn has seventy guests due on Saturday.
+
+Oasis · 4,817 Arabic story words in 163 captioned passages · 20 sittings of 240 to 244 words · 43 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
