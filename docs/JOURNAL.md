@@ -4192,8 +4192,12 @@ Both fresh Firefox runs completed all twelve paths, a rest, Undo and restoration
 
 ### 506. The old wheel
 
-Six more of Mum’s evenings take us to Farmland. The field paths meet at the mill. Count thirty marks from the wheat to the crescent, or retrace them one at a time. Listen in words to the four calls before setting them in order.
+Six more of Mum’s evenings take us to Farmland. The field paths meet at the mill. Count thirty marks from the wheat to the crescent, or retrace them one at a time. Read the four calls before setting them in order.
 
 Across the twenty-four kitchen stories there are 15,957 shared narrative words and 1,203 words for the notebook. The readings remain drafts. The view through the wooden arch fits a phone as well as the larger table.
 
-Where the story stands, twenty-six of the main story subjects now have playable scenes.
+### 507. A railway clerk reads the sky
+
+The diary of a man who hated weather gives Nabil eight days at the station. Compare his first impressions with his notes. On Tuesday, the vowel marks matter.
+
+Where the story stands, the local shelf holds 74 books and two circles across 266 sittings. The new diary has 1,179 words of draft Arabic and counts as a short edition.

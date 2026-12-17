@@ -86,4 +86,10 @@ export const editions = [
     false,
     () => import('./stories/unfinished.js'),
   ],
+  [
+    'SHE-4-13|Mountain|The diary of a man who hated weather|يَوْمِيَّاتُ رَجُلٍ يَكْرَهُ الطَّقْسَ|Nabil|Sky|I thought I had a desk job. Our weather clerk has left me a pair of boots and eight pages torn from his own diary.',
+    1179,
+    true,
+    () => import('./stories/weather.js'),
+  ],
 ];

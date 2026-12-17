@@ -1,6 +1,8 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'SHE-4-13':
+    'Take the same measurements twice. What changes when he goes outside, and what only looks like a change in the weather?',
   'SHE-5-01':
     'Which details travel from the lodging to the village? Keep a page about the horse, the teacher’s puzzle or the little boat and watch what happens in the hands of the next writer.',
   'CIR-01':
