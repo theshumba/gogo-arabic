@@ -78,6 +78,20 @@ try {
     await p.evaluate(() => window.scrollTo(0, 0));
     await shot('mobile-' + target);
     await p.locator('#pocket').tap();
+    const originals = globalThis.harbourForecast(state);
+    if (originals?.count) {
+      assert(await p.locator('#draftMeter').isVisible());
+      assert.equal(
+        await p.locator('#deskLeft').textContent(),
+        originals.count.toLocaleString('en-GB') + ' left'
+      );
+      assert.equal(
+        Number(await p.locator('#deskTrack').getAttribute('aria-valuemax')) -
+          Number(await p.locator('#deskTrack').getAttribute('aria-valuenow')),
+        originals.count
+      );
+      assert((await p.locator('#deskTime').textContent()).startsWith('Est. '));
+    }
     assert(await p.locator('footer').isHidden());
     assert.equal(
       await p.locator('#pocketTime').textContent(),
@@ -127,6 +141,7 @@ try {
     }
     await p.setViewportSize({ width: 320, height: 684 });
     await shot('hours-' + target);
+    assert(await p.locator('#draftMeter').isHidden());
     await p.locator('[data-mode=game]').tap();
     await shot('narrow-' + target);
     const cargo = state.writing

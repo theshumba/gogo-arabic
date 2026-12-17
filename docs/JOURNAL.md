@@ -4876,4 +4876,8 @@ Muna’s loaf weighs less at home. Help Iman watch two others through the bakery
 
 A ruler from The case of the light loaf returns in Iman’s hands. A visit to the watchmaker and a folded recipe explain a misunderstanding without laying blame on the child or the baker.
 
-Where the story stands, there are now 36 hearings and one longer investigation. This hearing has 1,323 Arabic reading words and 228 words in 24 notes. The kitchen and Souk balances each show three weights. The figures are part of the story. Only the bread on the boards can be compared. The two endings leave different traces among the loaves at Fatima’s in Oasis Village.
+### 637. A second bar for the writing
+
+The harbour shows the original drafts left and the estimated working hours in both full and Pocket view. In a week when Amal has not moved to another milestone, it is still possible to see work landing on the desks. Open What’s left to see the allowances for each queue.
+
+Where the story stands, 95 originals remain from 1,838 and the estimate is 13 to 26 working hours with the current four desks. The 12 classical selections sit separately, inside the 1,850 total. The time for the whole game remains open. The local and standalone copies both fit a pocket of 320 by 400 pixels.

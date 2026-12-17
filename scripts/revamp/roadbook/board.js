@@ -154,6 +154,20 @@
   function refresh() {
     if (!current) return;
     const { steps, writing, estimates } = current;
+    const plan = globalThis.harbourForecast(current);
+    $('draftMeter').hidden = mode !== 'game' || !plan || !plan.count;
+    if (plan && plan.count) {
+      const total = writing.reduce((n, row) => n + row[3], 0) - 12;
+      const ready = total - plan.count;
+      const track = $('deskTrack');
+      const label = fmt(ready) + ' of ' + fmt(total);
+      insert('deskLeft', fmt(plan.count) + ' left');
+      track.setAttribute('aria-valuemax', total);
+      track.setAttribute('aria-valuenow', ready);
+      track.setAttribute('aria-valuetext', label + ' original drafts');
+      track.firstElementChild.style.width = (ready / total) * 100 + '%';
+      insert('deskTime', 'Est. ' + forecastRange(plan.low, plan.high, true));
+    }
     const content = $('content');
     const open = Array.from(content.querySelectorAll('details')).map((d) => d.open);
     let total = 0,
@@ -346,16 +360,17 @@
       })
       .join('');
   }
+  function forecastRange(a, b, short = false) {
+    if (!b) return 'Ready';
+    if (a < 60) return a + ' to ' + b + ' min';
+    return Math.floor(a / 60) + ' to ' + Math.ceil(b / 60) + (short ? ' hr' : ' working hours');
+  }
   function showForecast(d) {
     const view = globalThis.harbourForecast(d);
     $('forecast').hidden = !view;
     if (!view) return;
     const { lanes, low, high, count, classics } = view;
-    const range = (a, b, short = false) => {
-      if (!b) return 'Ready';
-      if (a < 60) return a + ' to ' + b + ' min';
-      return Math.floor(a / 60) + ' to ' + Math.ceil(b / 60) + (short ? ' hr' : ' working hours');
-    };
+    const range = forecastRange;
     insert('draftHours', range(low, high));
     insert(
       'workLeft',

@@ -1147,3 +1147,78 @@ th {
     gap: 6px;
   }
 }
+#draftMeter:not([hidden]) {
+  display: grid;
+  grid-template-columns: auto minmax(55px, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 2px 0;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--edge);
+  color: var(--body);
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+}
+#draftMeter + #pocketNews + .status {
+  margin-top: 18px;
+}
+#deskTrack {
+  margin: 0;
+  height: 6px;
+}
+#deskLeft,
+.estimateLabel {
+  margin-left: 8px;
+}
+#deskTime {
+  color: var(--gold-lite);
+}
+@media (max-width: 720px) {
+  #draftMeter:not([hidden]) {
+    grid-template-columns: 1fr auto;
+    gap: 7px 5px;
+    font-size: 12px;
+    margin-top: 19px;
+  }
+  #deskTrack {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  #draftMeter .eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.05em;
+  }
+  .estimateLabel {
+    display: none;
+  }
+}
+.pocket #draftMeter:not([hidden]) {
+  grid-template-columns: 1fr auto;
+  gap: 5px;
+  font-size: 11px;
+  margin-top: 11px;
+  padding: 0;
+  border: 0;
+}
+.pocket #deskTrack {
+  grid-column: 1/-1;
+  grid-row: 2;
+  height: 4px;
+}
+.pocket #draftMeter .eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+.pocket #pocketNews:not([hidden]) {
+  margin-top: 11px;
+  gap: 5px;
+}
+.pocket .estimateLabel {
+  display: none;
+}
+.pocket #pocketTitle {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}

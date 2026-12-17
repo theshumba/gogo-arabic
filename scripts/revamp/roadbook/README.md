@@ -10,6 +10,8 @@ Eight areas each contain eight milestones taken from the brief. This is a practi
 
 The second view counts distinct adapted subjects in the nine writing lists. The 1,850 rows with non-zero units count once each. Routes, possible readings and alternate endings never multiply the total. A short adaptation can count as a playable draft before its text reaches the proposed length. The first list is conservative. Existing district trials alone do not stand in for their proposed stories. The three hour figures are writing estimates from the time file. They never change by tracking a player or reading a save.
 
+The thin gold bar beneath the pier tracks the 1,838 original subjects. Its clock estimates work on the remaining original drafts with all four desks active. The 12 classical selections appear only in the full writing total of 1,850. Once the original drafts are complete, the thin bar disappears.
+
 Open What’s left under the full game estimate to see each remaining milestone. Work in progress stays visible here until it is playable. The overall percentage counts checkpoints and cannot predict a finish date.
 
 **Original drafts** shows a rough range of working hours for the remaining adaptations that can be written here. Each of four desks works down its own list. The longest low and longest high determine the overall range. How we estimate shows the time allowed per draft. The gold line covers the lower end and stripes extend to the upper end. The lengths rescale to the longest estimate. No time comes off just for leaving the screen open. Classical selections need a suitable edition and review. Neither the classical selections nor recording, teacher review and playthroughs are part of the drafting estimate.
