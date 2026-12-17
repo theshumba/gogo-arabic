@@ -164,6 +164,20 @@ export const docket = [
     'It is a good likeness. That is what he minds.',
     () => import('./matters/HRG-22.js'),
   ],
+  [
+    'HRG-23',
+    'Palace',
+    'The watchman who fell asleep',
+    'Nothing happened. Does that matter?',
+    () => import('./matters/HRG-23.js'),
+  ],
+  [
+    'HRG-24',
+    'Palace',
+    'The key that was copied',
+    'By somebody who was only trying to be useful.',
+    () => import('./matters/HRG-24.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

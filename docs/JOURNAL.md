@@ -4756,4 +4756,10 @@ An early reader can label a parcel and send it on to the next world. A confident
 
 The public game is 8599e78d. The snapshot of 0352f0c1 passed 1,396 checks across 227 files. A missing file did not cost the player a save. After the film, Continue worked. Both copies made the trip through the menu and back after closing. A cold offline return reopened the desk and the last world, including a partial request for a registered recording. The 1,862 assets include 543 V4 takes.
 
-Where the story stands, 52 of 64 milestones and 1,709 of 1,850 draft subjects are live. There are 538,060 reading words and 35,232 model words in 22 selected groups after repeated sentences are set aside. The next crossing is pencilled in for 20:30 to 21:15 UK time. No teacher review, timing or voice count is inferred from the length of the shelf.
+### 614. The missing hour and the blue cord
+
+The watchman and the keeper of the cloth chest have each come to the Palace. Was it a quiet hour if nobody was watching? What do you copy when a key on a fraying cord comes with a request for another one like it?
+
+The label for the new picture of the cord overlapped with a hay rope. The new drawing has its own name now. Both hearings passed all 56 turns each on a silent journey through the game. Each ending left its own sign in the right room.
+
+Where the story stands, Twenty-four hearings and the grove investigation now span 54 sittings. Rafi’s story has 1,201 Arabic reading words and 252 in the written replies. The key has 1,220 reading words and 252 in the replies. Choices carry through to the Pass gate in Mountain and the keys in the smith’s workshop in Oasis Village. The Arabic remains a draft.

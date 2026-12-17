@@ -31,6 +31,24 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'smith-workshop|keys',
+    [
+      'HRG-24',
+      'Beside the keys is a loop of thread with a little tag. Fadil has brought the scissors to the workshop. He opens them to see whether the loop is wide enough.',
+      'A sheet with six names hangs beside the keys. Below it, Suhayb has attached a ring and a short length of blue cord. The instruction has been read aloud twice.',
+      'In Oasis Village, look at the keys in the smith’s workshop off the Souk.',
+    ],
+  ],
+  [
+    'pass-gate|register board',
+    [
+      'HRG-23',
+      'Someone has pinned up an inn card with a pair of empty boxes. Beside each one, Badr has written a little mīm. The explanation is in his own careful hand.',
+      'The board has a fresh line in two hands. Up at the windows there are two lamps. A traveller on the far bank has just asked the men to speak one at a time.',
+      'In Mountain, look at the register board by the Pass gate.',
+    ],
+  ],
+  [
     'gallery-court|passage board',
     [
       'HRG-22',

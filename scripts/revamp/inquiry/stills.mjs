@@ -16,6 +16,8 @@ import { paintThreshold } from '../../../src/revamp/inquiry/threshold.js';
 import { paintSunThread } from '../../../src/revamp/inquiry/sunThread.js';
 import { paintSixBells } from '../../../src/revamp/inquiry/sixBells.js';
 import { paintFrame } from '../../../src/revamp/inquiry/emptyFrame.js';
+import { paintWatch } from '../../../src/revamp/inquiry/nightWatch.js';
+import { paintBlueCord } from '../../../src/revamp/inquiry/blueCord.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -229,6 +231,19 @@ for (let j = 0; j < 2; j++)
   for (let pos = 0; pos < 3; pos++)
     sheet('portrait-' + j + '-' + pos, 'Hamid’s workroom', ...size, (plot, _paste, _actor, take) =>
       paintFrame(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'night-' + j + '-' + pos,
+      'An hour without a line',
+      ...size,
+      (plot, _paste, _actor, take) => paintWatch(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('cord-' + j + '-' + pos, 'Make me another one', ...size, (plot, _paste, _actor, take) =>
+      paintBlueCord(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

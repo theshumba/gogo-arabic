@@ -3,6 +3,94 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-24': [
+    {
+      title: 'What did it refer to?',
+      clue: both(
+        'ضَعْ أَمَامِي مَا أَرَادَتْ لَمِيسُ أَنْ تَسْتَبْدِلَ بِهِ شَيْئًا جَدِيدًا وَحْدَهُ.',
+        'Show just the thing Lamis wanted replaced.'
+      ),
+      action: 'When she wrote “one like it”, which object did she have in mind?',
+      moves: ['Brass only', 'Both together', 'Wool only'],
+      captions: [
+        'A single brass key lies on the linen.',
+        'The key lies beside a loop of blue wool tied to the ring.',
+        'A blue woollen cord with three mends, very thin in the middle, lies on its own.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'What did Lamis fear would break before Thursday?',
+      found: both(
+        'أَرَادَتْ لَمِيسُ رِبَاطًا جَدِيدًا لِلْمِفْتَاحِ الْقَدِيمِ.',
+        'Lamis wanted a new cord for the old key.'
+      ),
+    },
+    {
+      title: 'Read the order back',
+      clue: both(
+        'قِسْ لِي مَا بَيْنَ الْعُقْدَتَيْنِ وَاتْرُكِ الطَّرَفَيْنِ خَارِجَ الْمِقْيَاسِ.',
+        'Measure between the knots for me. Leave both loose ends outside the measure.'
+      ),
+      action: 'Where should the two red pointers go?',
+      moves: ['Both loose ends', 'Knot to knot', 'Left end to knot'],
+      captions: [
+        'The two red pointers reach the loose ends of the cord.',
+        'There is a red pointer directly under each knot, with thread sticking out on both sides.',
+        'The left pointer reaches the end and the right pointer sits under the nearer knot.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'A little wool should stick out beyond the measure on the left and on the right.',
+      found: both(
+        'وَقَفَ كُلُّ طَرَفٍ مِنَ الْمِقْيَاسِ عِنْدَ عُقْدَةٍ.',
+        'Each end of the measure stops at a knot.'
+      ),
+    },
+  ],
+  'HRG-23': [
+    {
+      title: 'The innkeeper’s proof',
+      clue: both(
+        'صُبَّ الْمَاءَ حَتَّى يَذْهَبَ آخِرُ أَثَرٍ لِلْقَدَمِ عَنِ الْحَصِيرَةِ.',
+        'Pour until the last footprint disappears from the mat.'
+      ),
+      action: 'Can you still tell whether the clerk walked here?',
+      moves: ['Leave it dry', 'Pour halfway', 'Tip the jug'],
+      captions: [
+        'Seven dark footprints cross a dusty mat.',
+        'A blue pool covers the left end. Three complete prints are still visible on the right.',
+        'Water has reached the far end and the pattern of footprints has vanished.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'The clerk walked all the way across. Check the dry end of the mat.',
+      found: both(
+        'مَشَى الْكَاتِبُ عَلَى الْحَصِيرَةِ وَمَعَ ذَلِكَ لَا نَرَى أَثَرًا لِقَدَمِهِ.',
+        'The clerk walked on this mat and yet we can see no sign of his foot.'
+      ),
+    },
+    {
+      title: 'One line at midnight',
+      clue: both(
+        'أَرِنِي النَّافِذَتَيْنِ حِينَ يَقْرَأُ الْحَارِسَانِ مَعًا آخِرَ سَطْرٍ فِي الدَّفْتَرِ.',
+        'Show me the windows while the watchmen read the last entry together.'
+      ),
+      action: 'Where should the light fall when one man takes over from the other?',
+      moves: ['Village side', 'Both sides', 'Mountain side'],
+      captions: [
+        'Only the window on the left, facing the village, is lit.',
+        'Two separate pools of lamplight reach the path to the crossing.',
+        'Only the window on the right, facing the mountain, is lit.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Rafi keeps his light in place until his companion has heard who is waiting to cross.',
+      found: both(
+        'يَجْتَمِعُ الضَّوْءَانِ عِنْدَ الْمَمَرِّ حَتَّى يَفْرُغَ الرَّجُلَانِ مِنَ الْقِرَاءَةِ.',
+        'Both lights shine at the pass until the two men finish reading.'
+      ),
+    },
+  ],
   'HRG-22': [
     {
       title: 'A piece of blue paper',
