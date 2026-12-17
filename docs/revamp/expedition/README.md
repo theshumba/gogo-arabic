@@ -2,6 +2,8 @@
 
 Finish the first errand. Open Pause, Expeditions. The chart, full field walk, regional port, neighbourhood and interiors keep their existing progress. Choose **Quarter** to visit the local keeper. The Logbook wall album tracks replies and unfinished care routes.
 
+Choose [Basket line](basket-line.md) to carry two parcels up the valley. You can take as long as you want to read, plan or write back. Send a message for each of three households to stock the caravan in this cluster.
+
 ## Offline tables
 
 In **Expeditions → Logbook**, select Worlds CSV, Biomes CSV or Travel CSV. Each is a UTF-8 file with a header. The browser builds these from the game files already in memory. There is no export server. In a spreadsheet keep the **Site ID** column as text, or join on **Site key** to preserve values like 1.10.

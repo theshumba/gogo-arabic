@@ -1,3 +1,7 @@
+import BasketLine from './baskets/BasketLine.jsx';
+import { send } from './baskets/dispatch.js';
+import { reached, stocked } from './baskets/ledger.js';
+import { readOperator } from './baskets/crew.js';
 import Voyage, { resume } from './routes/Voyage.jsx';
 import { voyage } from './routes/legs.js';
 import Album from './quarters/Album.jsx';
@@ -112,11 +116,21 @@ const activities = {
   room: insideMove,
   port: portMove,
 };
-const sections = ['Chart', 'Field', 'Quarter', 'Port', 'Post road', 'Travel', 'Logbook'];
+const sections = [
+  'Chart',
+  'Field',
+  'Quarter',
+  'Port',
+  'Basket line',
+  'Post road',
+  'Travel',
+  'Logbook',
+];
 export default function Expedition({ entry, onSection, onClose, onActivity, sound, trail }) {
   const [walk, walkTo] = useState(null);
   const actions = useRef(null);
   const [st, set] = useState(loadState);
+  const [crew] = useState(() => readOperator());
   const [perks] = useState(() => readPerks());
   const [page, show] = useState(sections.includes(entry) ? entry : 'Chart');
   useEffect(() => onSection?.(page), [page, onSection]);
@@ -211,13 +225,15 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
   function change(action) {
     const activity = activities[action.type];
     const result =
-      action.type === 'voyage'
-        ? voyage(st, action, perks)
-        : activity
-          ? activity(st, action)
-          : action.type === 'field'
-            ? fieldMove(st, action, trail)
-            : move(st, action, perks);
+      action.type === 'basket'
+        ? send(st, action, crew)
+        : action.type === 'voyage'
+          ? voyage(st, action, perks)
+          : activity
+            ? activity(st, action)
+            : action.type === 'field'
+              ? fieldMove(st, action, trail)
+              : move(st, action, perks);
     if (result === st) return;
     const next =
       result.site !== st.site && (result.below || result.backcountry)
@@ -361,6 +377,16 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
             <p role="alert">
               Your browser could not save this trip. Progress will last until this panel closes.
             </p>
+          )}
+          {page === 'Basket line' && (
+            <BasketLine
+              st={st}
+              crew={crew}
+              change={change}
+              key={st.site}
+              close={() => show('Chart')}
+              travel={() => show('Travel')}
+            />
           )}
           {page === 'Quarter' && (
             <Quarter
@@ -712,6 +738,12 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                         </select>
                       </label>
                       <p>
+                        {mode === 0 && stocked(st, target.c) && (
+                          <span>The basket line has stocked this caravan. </span>
+                        )}
+                        {reached(st, target) && (
+                          <span>Basket line · a fare off this destination. </span>
+                        )}
                         {perks.travelDiscount > 0 && (
                           <span>Riding · save up to {perks.travelDiscount} fares. </span>
                         )}
@@ -720,7 +752,7 @@ export default function Expedition({ entry, onSection, onClose, onActivity, soun
                             ' ' +
                             (mode ? 'day' : 'days') +
                             ' · Arrive with ' +
-                            arrivalSupplies(mode) +
+                            arrivalSupplies(mode, st, target) +
                             ' provisions.'}
                       </p>
                       <p>

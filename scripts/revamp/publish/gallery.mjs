@@ -76,6 +76,7 @@ const places=[
  ['brush','The stone tray','In Field guide choose Museum, then Fossils. Brush a square and count across and down. Turn the four pieces of the rubbing to take it to its window.'],
  ['museum','A room of your own','In Museum choose Six windows. Select a case to start a collection, invite a class or turn the lights down for a picture.'],
  ['projection','A seat by the glass','Open Gallery. Follow the current to focus on your own records, or try the practice glass.'],
+ ['basket-line','Apples before honey','Read Salma’s order in Expeditions. Send two parcels to her window and leave a note for the next caravan. Headwinds matter. Reading speed does not.'],
  ['survey','The path beyond the outpost','Enter the Field under Expeditions and look beyond the outpost. Your readings at the landmark matter again inside the vault.'],
  ['paths','Cross the islands','Open Expeditions and choose Explore on foot. Follow a path to a marker.'],
  ['port','Take an order','In Expeditions, visit Port and walk to the work yard. Find the reply someone needs and bring it back.'],

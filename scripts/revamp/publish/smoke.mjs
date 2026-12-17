@@ -585,6 +585,17 @@ try {
         await btn('Back outside');
       }
       if (label === 'Expeditions') {
+        await btn(/^Basket line$/);
+        await btn(/^Show meanings$/);
+        for (const level of [2, 1, 2]) await page.locator('[data-height="' + level + '"]').click();
+        await page.waitForTimeout(1250);
+        await shot('basket-line');
+        for (const level of [2, 1, 0]) await page.locator('[data-height="' + level + '"]').click();
+        await btn(/^Write to the next driver$/);
+        await page.getByLabel('Message for the driver').fill('يكفي نصف ملعقة من العسل');
+        await btn(/^Send line$/);
+        await page.getByText('Message filed').waitFor();
+        await btn(/^To chart$/);
         await btn('Explore on foot');
         await btn('Beyond the outpost');
         await page.locator('.erx .ef-country').waitFor();

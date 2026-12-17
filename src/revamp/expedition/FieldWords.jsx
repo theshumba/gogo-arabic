@@ -3,7 +3,7 @@ import { WORDS } from '../../data/opening/learning.js';
 import { voiceFor, playWord, quiet, stopWord } from '../shell/sound.js';
 import { instrument, shuffle } from './fieldProgress.js';
 
-function Listen({ id }) {
+export function Listen({ id }) {
   const w = WORDS[id];
   const [failed, flag] = useState(false);
   const voice = !quiet() && voiceFor(id, w.ar);

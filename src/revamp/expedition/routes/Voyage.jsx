@@ -158,7 +158,8 @@ export default function Voyage({ st, mode, dest, route, send, back, land }) {
         <>
           <p>
             All four signals reached. Arrive on day {st.turn + travelDays(mode) + 1} with{' '}
-            {arrivalSupplies(mode)} provisions. Expect {arrival.weather.toLowerCase()} weather.
+            {arrivalSupplies(mode, st, world)} provisions. Expect {arrival.weather.toLowerCase()}{' '}
+            weather.
           </p>
           <button
             className="primary"

@@ -177,6 +177,17 @@ export async function countDrafts(root) {
         }
     }
   }
+  if (present('expedition/baskets/returns')) {
+    const { loads } = await get('expedition/baskets/orders');
+    const { returns } = await get('expedition/baskets/returns');
+    const { read, model } = group('Basket line');
+    for (const [i, cluster] of loads.entries()) {
+      for (const [j, order] of cluster.entries()) {
+        read(order[3]);
+        model(returns[i][j][0]);
+      }
+    }
+  }
   return rows();
 }
 

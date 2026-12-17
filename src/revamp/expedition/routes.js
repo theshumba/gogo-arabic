@@ -1,3 +1,4 @@
+import { reached, stocked } from './baskets/ledger.js';
 import { air } from './rounds/climate.js';
 import { bonus } from '../progress/trades.js';
 import { orders } from './dispatches.js';
@@ -235,7 +236,8 @@ export function loadState() {
 }
 export const cooldownDays = 2;
 export const travelDays = (mode) => (mode === 0 ? 2 : 1);
-export const arrivalSupplies = (mode) => (mode === 0 ? 4 : 6);
+export const arrivalSupplies = (mode, st, world) =>
+  mode === 0 && !(st && world && stocked(st, world.c)) ? 4 : 6;
 export function network(w) {
   return [
     true,
@@ -257,7 +259,7 @@ export function transit(st, dest, index, perks) {
   opts[7] = st.visited[dest.id] && st.turn - st.lastJump >= cooldownDays;
   opts[8] = st.ship;
   const [name, standard, rule] = travel[index];
-  const cost = Math.max(0, standard - bonus(perks?.travelDiscount));
+  const cost = Math.max(0, standard - bonus(perks?.travelDiscount) - Number(reached(st, w)));
   const why = !opts[index]
     ? index === 7 && st.visited[dest.id]
       ? 'Gate recharges on day ' +
@@ -318,7 +320,7 @@ export function move(st, action, perks) {
       visited: { ...st.visited, [dest.id]: true },
       lastJump: action.mode === 7 ? st.turn + 1 : st.lastJump,
       position: -1,
-      supplies: arrivalSupplies(action.mode),
+      supplies: arrivalSupplies(action.mode, st, worlds[dest.world]),
     };
   }
   if (action.type === 'survey') {
