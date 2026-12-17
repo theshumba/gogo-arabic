@@ -3,6 +3,7 @@ import { paintCart } from '../../../src/revamp/inquiry/cart.js';
 import { paintCord } from '../../../src/revamp/inquiry/cord.js';
 import { paintDial } from '../../../src/revamp/inquiry/dial.js';
 import { paintHem } from '../../../src/revamp/inquiry/hem.js';
+import { paintDryWell } from '../../../src/revamp/inquiry/dryWell.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -136,6 +137,14 @@ for (let j = 0; j < 2; j++)
   for (let pos = 0; pos < 3; pos++)
     sheet('HRG-09-' + j + '-' + pos, 'Two doors', ...size, (plot, _paste, _actor, take) =>
       paintHem(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'HRG-10-' + j + '-' + pos,
+      'Plans for a dry well',
+      ...size,
+      (plot, _paste, _actor, take) => paintDryWell(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

@@ -73,6 +73,13 @@ export const docket = [
     'A letter went missing between two sewing rooms. Naima has plans for the white cotton.',
     () => import('./matters/HRG-09.js'),
   ],
+  [
+    'HRG-10',
+    'Palace',
+    'A well with no water in it',
+    'Four days, three fish and a circle on an old drawing. Whose mistake was it?',
+    () => import('./matters/HRG-10.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

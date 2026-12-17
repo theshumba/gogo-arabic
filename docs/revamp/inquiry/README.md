@@ -87,3 +87,7 @@ A sundial in the shade has 1,247 draft reading words and 215 to reconstruct. Bot
 ## A thread you can pull
 
 The dress nobody will wear has 1,286 words of draft Arabic to read and 220 to reconstruct. The pattern board at the Weavers court in Camp shows how the school used the cotton. Both outcomes keep the embroidered band with Naima.
+
+## Two doorsteps
+
+the tenth hearing, A well with no water in it, has 1,188 words of draft reading and 239 to reconstruct. The letters on the old sheet hide a story about a bucket. Look at the trough in Farmland for Rafi’s answer.

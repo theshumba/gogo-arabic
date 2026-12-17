@@ -4204,4 +4204,8 @@ The diary of a man who hated weather gives Nabil eight days at the station. Comp
 
 Khalaf remembered the number of loaves and forgot how many reels to look for above the door. Find his letter, then lift the flowers from Naima’s dress without undoing her grandmother’s work.
 
-Where the story stands, The dress nobody will wear has 1,286 words of draft Arabic to read and 220 to reconstruct. The pattern board at the Weavers court in Camp shows how the school used the cotton. Both outcomes keep the embroidered band with Naima.
+### 509. Two doorsteps
+
+Turn Wafa’s old family drawing to find the well. Her sister has kept a record of four days’ work on a string and a separate promise in a drawing of three fish.
+
+Where the story stands, the tenth hearing, A well with no water in it, has 1,188 words of draft reading and 239 to reconstruct. The letters on the old sheet hide a story about a bucket. Look at the trough in Farmland for Rafi’s answer.

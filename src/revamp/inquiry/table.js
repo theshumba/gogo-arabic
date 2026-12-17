@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'farm-square|trough',
+    [
+      'HRG-10',
+      'Rafi’s cart has stopped here. Two full jars are tucked in beside a book. A strip of blue cloth marks the page where a bucket reappears, brimming with small red fruit.',
+      'A new drawing is tied to the rail. By the table under the pomegranate tree, the sisters have found space for a fifth chair. It has two long ears sticking up behind it.',
+      'In the Farm square in Farmland, look at the trough.',
+    ],
+  ],
+  [
     'weavers-court|pattern board',
     [
       'HRG-09',

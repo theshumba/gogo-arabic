@@ -3,6 +3,50 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-10': [
+    {
+      title: 'The old drawing',
+      clue: both(
+        'جَلَسَتْ وَفَاءُ مُقَابِلَ الْمَطْبَخِ وَكَانَ خَالُهَا قَدْ جَلَسَ عِنْدَ بَابِهِ.',
+        'Wafa sat opposite the kitchen. Her uncle had sat at its door.'
+      ),
+      action: 'Turn the left plan until the kitchen key and window agree with Wafa’s drawing.',
+      moves: ['Leave it', 'Quarter turn', 'Half turn'],
+      captions: [
+        'Left sheet, key at the bottom and window on the left. Right sheet, key at the top and window on the right.',
+        'The old key is on the left. Its window is at the top. Wafa’s key is at the top and her window is on the right.',
+        'Both keys are at the top, both windows on the right. The ink circle falls where the well is, by the tree without fruit.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'The two steps face each other. Align the kitchen keys first, then check the windows.',
+      found: both(
+        'وَقَعَتِ الدَّائِرَةُ فِي مَوْضِعِ الْبِئْرِ إِلَى جَانِبِ الشَّجَرَةِ الَّتِي لَا ثَمَرَ عَلَيْهَا.',
+        'The circle fell on the well beside the tree without any fruit.'
+      ),
+    },
+    {
+      title: 'Hind’s four tokens',
+      clue: both(
+        'دِرْهَمَانِ عَنْ كُلِّ يَوْمٍ وَقَدْ أَخَذَ الْأَخَوَانِ ثَلَاثَةَ دَرَاهِمَ.',
+        'Two dirhams for each day. The brothers have already taken three dirhams.'
+      ),
+      action: 'Give the brothers the rest of their pay for four days at the dry well.',
+      moves: ['Give three', 'Give eight', 'Give five'],
+      captions: [
+        'The wood shows three ink dots and three new coins. Two empty spaces on the fourth piece. Three empty spaces by the fish.',
+        'Three ink dots and five coins together fill the wood. Three more coins sit beside the fish.',
+        'The four wooden pieces are full. Three ink dots, then five coins. No coins beside the fish.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'Ink means already paid. The three fish only count if the brothers found water.',
+      found: both(
+        'ثَلَاثَةٌ وَخَمْسَةٌ تِلْكَ ثَمَانِيَةُ دَرَاهِمَ عَنْ أَرْبَعَةِ أَيَّامٍ.',
+        'Three and five make eight dirhams for four days.'
+      ),
+    },
+  ],
   'HRG-09': [
     {
       title: 'Two brown boxes',
