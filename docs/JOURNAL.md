@@ -5046,4 +5046,8 @@ The next short Grade Six book takes place in a single room at the Palace. A door
 
 A pupil first sees Suhayb’s name with a ṣād on the road. The return journey with Rashid and the short evening about Sami’s pebbles now use the same spelling. The review copy of the next investigation follows the same guide.
 
-Where the story stands, 360 local story and evening checks passed. No change to save keys or speakers.
+### 674. Read the back of the door
+
+An honest advertisement, the twentieth reading circle, brings forty visitors to a shop door. The invitation is on one side and the family’s confession on the other. Five readings, one restoration and 55 ways the pages can come apart. Firefox play is still due for this circle.
+
+Where the story stands, the local shelf has 111 books and 20 reading circles across 908 sittings with 418,397 draft Arabic story words. 24 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

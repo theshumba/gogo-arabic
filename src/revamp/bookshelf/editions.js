@@ -326,4 +326,10 @@ export const editions = [
     false,
     () => import('./stories/setter.js'),
   ],
+  [
+    'CIR-20|Palace|An honest advertisement|إِعْلَانٌ صَادِقٌ|Abeer|House|A summer by the river in return for three months under our grandmother’s roof. She’s asked me to mention the keys.',
+    3532,
+    false,
+    () => import('./stories/brass.js'),
+  ],
 ];

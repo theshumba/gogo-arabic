@@ -1,31 +1,31 @@
 {
-  "stamp": "2026-12-17T22:56:16Z",
+  "stamp": "2026-12-17T23:00:14Z",
   "release": "52f3e409",
   "next": ["2026-12-18T00:30:00Z", "2026-12-18T01:15:00Z"],
-  "note": "Twenty people are waiting for a door to open. Each knows a different part of the story of a thousand loaves.",
+  "note": "Abeer would like a summer by the river. Her grandmother would like a word about the keys.",
   "recent": "All 48 serials have playable shorter editions. Sit in Sadiqa’s chair and collect letters after the last of the 48 hearings. Huda is waiting on the Grade Seven shelf.",
-  "headline": "The waiting room",
+  "headline": "Read the back of the door",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 264, 264, 264, "216 single evenings and 48 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 125, 130, 176, "111 books, including 24 shorter editions. 19 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 125, 131, 176, "111 books, including 24 shorter editions. 20 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 169, 170, 192, "120 language patterns, 48 Palace hearings and 2 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-17T22:56:16Z", "52f3e409", "The waiting room", "Twenty people are waiting for a door to open. Each knows a different part of the story of a thousand loaves.", 55, 1782, 1776],
     ["2026-12-17T22:53:14Z", "52f3e409", "Asim has one job left", "On the morning Asim means to retire, his apprentice brings him an old pair of sandals.", 55, 1781, 1776],
     ["2026-12-17T22:46:14Z", "52f3e409", "The cupboard that will not turn", "Hind has two weeks to move the printing shop. Her father wrote a book on moving house. His cupboard will not go round the corner.", 55, 1780, 1776],
     ["2026-12-17T22:39:17Z", "52f3e409", "The language on the old jar", "Go to the storage jars at Husna’s date store. You can still ask about the ladder. Read the old rim opens a second invitation. Try moving the lamp and then read with your hands.", 55, 1779, 1776],
     ["2026-12-17T22:36:37Z", "52f3e409", "Husna has a question", "Two more Grade Six books are ready on the Coast. At the date store a handwritten order and a broken clay boat have turned up in a story about a jar.", 55, 1778, 1776],
     ["2026-12-17T22:33:01Z", "0afabe4c", "The Palace ferry has sailed", "The 31 new subjects include the final six Palace serials, twelve hearings, ten books and three circles. Husna is putting the date store in order for the next trip.", 55, 1778, 1745],
-    ["2026-12-17T22:29:36Z", "0afabe4c", "The harbour ledger and the lamp", "Two new Grade Six stories are ready on the Coast. Find a space for a missing passenger and help Suad decide what to print in her school paper.", 55, 1778, 1745],
-    ["2026-12-17T22:21:47Z", "0afabe4c", "Two arrivals before the ferry leaves", "On borrowing and The day the rule was right join the Palace stories. The ferry carries 31 new subjects, including the first Grade Seven book.", 55, 1776, 1745]
+    ["2026-12-17T22:29:36Z", "0afabe4c", "The harbour ledger and the lamp", "Two new Grade Six stories are ready on the Coast. Find a space for a missing passenger and help Suad decide what to print in her school paper.", 55, 1778, 1745]
   ],
-  "work": [16,13,2,19,48,2],
+  "work": [16,13,2,20,48,2],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["52f3e409",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",132717,0],["Long letters",6027,2572],["Long shelf",383801,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",64927,11805],["The green thread",773,0],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [
