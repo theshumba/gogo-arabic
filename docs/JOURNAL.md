@@ -4780,4 +4780,8 @@ The last Mountain serial brings you to the soup house for 24 nights. Remember wh
 
 From the kitchen table the player can reach Harun through A cloud in the kitchen. A silent visit on a small phone went from a wrong answer through a saved return to all 216 replies, four longer summaries and the optional game about bowls. The 209 checks passed. The next six series have 36 new places to read on the Coast. The night comparisons put a ship’s wheel between the sails, laundry lines of letters across the quay and lanterns over the water.
 
-Where the story stands, the local shelf has 216 evenings and 36 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 618. The pilot sails out
+
+The pilot has 10,853 draft Arabic story words in twelve sittings. A grandmother’s bakery and an exhibition both have clues. The new book has 224 passages and three restorations. All 236 pages and questions ran through the quiet game. The sixteen shelf checks passed.
+
+Where the story stands, the local shelf has 91 books and 14 reading circles across 502 sittings with 269,656 draft Arabic story words. 9 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

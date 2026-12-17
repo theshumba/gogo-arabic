@@ -260,4 +260,10 @@ export const editions = [
     false,
     () => import('./stories/voices.js'),
   ],
+  [
+    'SHE-5-11|Coast|The pilot|مُرْشِدُ السُّفُنِ|Rima|Wave|The first thing everyone sees coming home is a pair of little white loaves. Father’s brought three thousand ships home. He’s yet to see the bread.',
+    10853,
+    false,
+    () => import('./stories/pilot.js'),
+  ],
 ];

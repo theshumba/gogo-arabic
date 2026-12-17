@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'SHE-5-11':
+    'Which pictures show the port as a visitor sees it? Save a clue for the missing loaf and a different one for the pilot’s long stay at home.',
   'CIR-14': 'Find three places Hanan could have stopped. Who is best placed to choose one?',
   'SHE-5-10':
     'Keep a slip for each question Dawud sends his sister. Can you find what she told him in the letter he writes next?',
