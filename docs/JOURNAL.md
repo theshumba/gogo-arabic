@@ -4558,4 +4558,10 @@ The borrowed loom was one sentence in Saad’s old captain book. It now opens a 
 
 Every meeting has its own three letters and three pitches. The signed terms change the actual stakes on the field for both teams. The first reading is kept apart from changes negotiated afterwards. A match came out 83 to 100 instead of 107 to 106. Calling a teammate applies to a single order. The button now says so and the rehearsal makes a fresh call each time. A single muted Firefox journey then reached all four season cups, eight caps, 72 points and the last table. The first misread kept the reading count at 23 of 24. Leaving during play, renegotiating and returning to the meal with bread already served all worked. The arena and coast checks passed 71 cases together.
 
-Where the story stands, 48 of the 64 milestones are built here, with 47 published. The 24 letters and six requests at the table add 305 draft words before any further cross-room duplicates. The local game has 1,646 writing subjects, the public game 1,637. The coast is the next stop.
+### 579. A tide on a slate
+
+A boat needs light, a school has a tide chart and a letter has torn in half. Each of the six columns on the Lantern Coast chart now has a journey from its ridge to its quay and back into its fields. The people waiting behind the old flags almost disappeared in the first pictures. We lowered the flags onto the rails, kept a white mark for each stop and set palms, lighthouses and cottages on the banks. Melusi can compare the old races with the new journeys.
+
+The watch has 30 draft calls. Send the rope on to another crew and the keeper can hold a lock open longer. Send the windscreen and the boat stays on course. The move rules, tide table, records and council changes run together in the local simulation. All 648 combinations of start, target, kit and season had a safe crossing without help from the district workshops.
+
+Where the story stands, the controls and the new page in Lantern Coast still have to go in. The pier shows the 18 maps drawn and keeps the game at 48 milestones.

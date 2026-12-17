@@ -1,3 +1,4 @@
+import { departure, current, trip, resultOf, signedWatch } from '../watch/service.js';
 import { seasons } from './mandates.js';
 import { signed, signLetter } from './letters.js';
 import { clubs, districts } from './coast.js';
@@ -173,7 +174,7 @@ export function request(s, mode, project = 0) {
   const bracket = mode === 'cup',
     next = bracket ? leg(s) : null;
   if (!s.clubJoined) return 'Choose your club first.';
-  if (s.active) return 'Finish your current run.';
+  if (s.active || current(s)) return 'Finish your current run.';
   if (bracket && !next) return 'Sign up for the cup first.';
   if (s.week >= weeks && !bracket && mode !== 'redress') return 'Open the next season first.';
   if (!['works', 'redress', 'aid', 'race', 'relay', 'cup'].includes(mode)) return 'Choose a run.';
@@ -279,13 +280,13 @@ export function replaceBoards(s) {
 function describe(a) {
   return a.owner < 0 ? 'open' : clubs[a.owner][0] + ' · ' + a.strength + ' hold';
 }
-function advanceWeek(s, game, log) {
+function advanceWeek(s, game, log, held = []) {
   const rival = prediction(s);
   if (rival) {
     const a = s.areas[rival.district],
       name = districts[rival.district].name,
       club = clubs[rival.club][0];
-    if (game.district === rival.district) {
+    if (game.district === rival.district || held.includes(rival.district)) {
       log.push(club + ' left ' + name + ' to your crew this week.');
     } else {
       block(a, 1, rival.club);
@@ -425,7 +426,7 @@ export function fileResult(state, gesture = 0, award = 0) {
   return s;
 }
 export function rollover(s, keep = -1) {
-  if (s.week < weeks || s.active) return s;
+  if (s.week < weeks || s.active || current(s)) return s;
   const areas = makeAreas().map((fresh, i) => {
     const a = s.areas[i],
       carry = keep === i && a.owner === s.club && fresh.owner < 0;
@@ -453,4 +454,88 @@ export function rollover(s, keep = -1) {
     cup: null,
     message: 'The routes have reopened. Your crew experience and workshops carry over.',
   };
+}
+// An invitation concerns exactly one named district. Other crossings receive
+// aid irrespective of the result. The club has to opt in at Council and again
+// on the rescue board. Local truces stay intact and away races cost one pass.
+export function watchInvite(s, id) {
+  if (!s.contest) return 'District races are off. You can opt in at Council.';
+  if (s.debt !== null) return 'Repair the lane at ' + districts[s.debt].name + ' before racing.';
+  if (s.areas[id].peace) return 'A truce protects this district.';
+  if (!reachable(s, id) && s.travel === 0) return 'Earn a pass to race away from home.';
+  return '';
+}
+export function openWatch(s, col, id = -1) {
+  if (!s.clubJoined || s.active || current(s) || s.week >= weeks) return s;
+  if (id !== -1 && (!trip(col).includes(id) || watchInvite(s, id))) return s;
+  return departure(s, col, id === -1 ? -1 : invitation(s, id), id);
+}
+export function fileWatch(state) {
+  const entry = resultOf(state);
+  if (!entry || state.week >= weeks || state.active) return state;
+  const { col, opponent, district, won } = entry;
+  if (opponent !== -1 && watchInvite(state, district)) return state;
+  const ids = trip(col),
+    first = !state.watch.records[col],
+    away = district !== -1 && !reachable(state, district);
+  const s = {
+    ...state,
+    areas: state.areas.map((a) => ({ ...a })),
+    xp: { ...state.xp },
+    selected: district === -1 ? col : district,
+  };
+  const log = [];
+  const pay = ids.includes(s.news) ? 4 : 3;
+  // No scheduled fixture can run on any of the three lanes in service.
+  advanceWeek(s, { district }, log, ids);
+  for (const i of ids) {
+    const a = s.areas[i];
+    a.rescues++;
+    a.visits++;
+    if (i !== district) a.peace = Math.max(1, a.peace);
+  }
+  s.boards += pay;
+  s.favour++;
+  for (let j = 0; j < 3; j++) {
+    const id = s.picks[j];
+    s.xp[id] = (s.xp[id] || 0) + 1;
+  }
+  log.push(
+    'Three crews home. Earned ' + pay + ' boards, one favour and one experience point per pilot.'
+  );
+  if (first) {
+    s.travel++;
+    log.push('First crossing here. The ferry gave you a travel pass.');
+  }
+  if (district !== -1) {
+    if (away) {
+      s.travel--;
+      log.push('Used one pass for the away fixture.');
+    }
+    const a = s.areas[district];
+    a.relay++;
+    if (won !== 0) block(a, won === 1 ? 2 : 1, won === 1 ? s.club : opponent);
+    if (won === 1) s.wins++;
+    log.push(
+      (won === 1
+        ? 'Your crew won. '
+        : won === -1
+          ? clubs[opponent][0] + ' won. '
+          : 'Even finish. ') +
+        districts[district].name +
+        ' is now ' +
+        describe(a) +
+        '.'
+    );
+  }
+  if (first && s.watch.records.filter(Boolean).length === 5) {
+    for (const a of s.areas) a.peace = Math.max(2, a.peace);
+    s.favour += 2;
+    log.push(
+      'All six routes linked. Every district has two weeks of quiet. Two more favours earned.'
+    );
+  }
+  s.message = log.join(' ');
+  s.watch = signedWatch(s, entry, s.message);
+  return s;
 }

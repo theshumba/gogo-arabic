@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-17T09:00:52Z",
+  "stamp": "2026-12-17T09:18:06Z",
   "release": "b673b17d",
   "next": ["2026-12-17T10:30:00Z", "2026-12-17T12:30:00Z"],
-  "note": "In Beacon trials, choose Team arena and The borrowed sash. A weaver, a bookbinder and six other captains send 24 letters. Each changes a rule. Finish the last race to share the fourth loaf at the winter table.",
+  "note": "The harbour now has 18 rescue maps and 30 draft calls. I’m fitting them into Lantern Coast. You can already play all eight meetings in The borrowed sash on this Mac.",
   "recent": "Look at the pool at Khadija’s Spring or choose Glasshouse in Cisterns. Read the keeper’s message to ring the bells. At Headworks, repair the Last fault. Three roads now reaches all eighteen stops.",
-  "headline": "A year on the quay",
+  "headline": "The tide on a slate",
   "writing": [
     ["Story scenes", 128, 135, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 7 district scenes."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -17,16 +17,16 @@
     ["Inquiries", 139, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T09:00:52Z", "b673b17d", "A year on the quay", "In Beacon trials, choose Team arena and The borrowed sash. A weaver, a bookbinder and six other captains send 24 letters. Each changes a rule. Finish the last race to share the fourth loaf at the winter table.", 48, 1646, 1637],
     ["2026-12-17T08:58:44Z", "b673b17d", "A pebble at every basket", "After you take the bread home, look at Fatima’s oven. At the counting bench there are ten stones and eight baskets. In the market a rumour changes all three prices. Find a stranger at the end of the road and set out the same breakfast for someone else.", 47, 1646, 1637],
     ["2026-12-17T08:47:39Z", "b673b17d", "Sixty years on either side of a fence", "At Farm Square, Salih asks you to sort out six family lunches, a decade apart. In the seed room Rafa has an old school map. You can put her story in order without giving Iman’s answer away.", 47, 1639, 1637],
     ["2026-12-17T08:39:57Z", "b673b17d", "The borrowed sash", "A weaver brings his first sash back to the quay. The next solo campaign follows a series of rival captains through four seasons. The first new Oasis story scenes are taking shape too.", 47, 1637, 1637],
     ["2026-12-17T08:32:08Z", "bea22212", "Three bells above the water", "Look at the pool at Khadija’s Spring. In the first glasshouse, put heat on the dry grass, read the message and ring the three bells in order. All fourteen rooms have three different letters and three ways to play.", 47, 1637, 1621],
     ["2026-12-17T08:28:30Z", "bea22212", "At the edge of the map", "All three roads now reach their last stop. Sort ten orders under Bassam’s lamp, settle a water measure between two towns and take Mum’s blue thread to Sakina’s sister.", 46, 1637, 1621],
-    ["2026-12-17T08:25:24Z", "bea22212", "An onion at the council", "Spend twelve days on a small farm, then take your seat at a council interrupted by an onion.", 46, 1634, 1621],
-    ["2026-12-17T08:04:18Z", "bea22212", "Ten lamps on the workshop pier", "Every one of the 160 jobs now has its own last repair. Open the note from the person who wrote to you and answer a question about something that happened after the work. The seal opens on a little print of your repair.", 46, 1632, 1621]
+    ["2026-12-17T08:25:24Z", "bea22212", "An onion at the council", "Spend twelve days on a small farm, then take your seat at a council interrupted by an onion.", 46, 1634, 1621]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
-  "batch": ["Rival meetings",8,8,1],
+  "batch": ["Harbour routes drawn",18,18,1],
   "inventory": ["b673b17d",["Mum’s road",38216,3142],["Three roads",27204,1275],["Handwriting",348,0],["Cases",13024,6219],["Evenings",73069,0],["Long letters",6039,2577],["Long shelf",201184,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6823],["Patterns",15292,5177],["Inquiries",26552,4457],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0]],
   "steps": [
     ["The eight worlds", [

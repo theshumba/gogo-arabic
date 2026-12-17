@@ -1,5 +1,6 @@
 // Keep the territory ledger separate from the released time trials and arena.
 // The current beat is stored directly so even a half-steered run resumes paused.
+import { validWatch } from '../watch/service.js';
 import { register, weeks, projects } from './council.js';
 import { missions } from './briefing.js';
 import { course } from './coast.js';
@@ -162,7 +163,8 @@ export function valid(s) {
     list(s.ribbons, 18, island) &&
     unique(s.ribbons) &&
     text(s.message) &&
-    validRun(s.active, s)
+    validRun(s.active, s) &&
+    validWatch(s, weeks)
   );
 }
 export function readCoast(leader, size, storage) {
