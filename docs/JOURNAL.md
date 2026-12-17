@@ -4104,4 +4104,10 @@ The handshake is about a loan of a long table. Each of two friends thinks the ot
 
 The fifth hearing played through both sittings, a changed time and the choice of a place to read. The wager in the original title and premise is out. No money or prize changes hands.
 
-Where the story stands, the small court has five cases. All ten sittings have a model and a route through the accounts without needing the picture.
+### 490. The things that travel home
+
+After deciding who feeds the dog, try the well back in the village. Either a muddy paw has come down hard on Huda’s drawing or a wet nose has nearly pushed the paper into the water. All five decisions now travel to other streets. A clue in the kept file shows where to go.
+
+Replay the models without rewriting the file. The boat and the classroom both played again. All ten returns opened on their own objects. The grove invitation run stopped before opening the tree, so its route now tries the closest palm first. The longer replay there is still to run.
+
+Where the story stands, five court cases and the row of palms have two endings apiece and a way to play with their models after filing the report.

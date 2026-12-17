@@ -63,3 +63,9 @@ Three knots in a handle give Harun’s sister a reason to speak at the hearing. 
 ## The handshake
 
 A carpenter promises to bring a table after the lesson. The pupils never see it. Change the time of day between the school and the workshop, then steer a paper boat on the travellers’ map. Both friends give back what they understood. The original wager premise is replaced by a loan of furniture with no money, stake or prize. The fifth case has 1,276 words in its accounts and acknowledgements, 30 questions and 212 words to write.
+
+## At the end of a case
+
+Open a kept file and choose Play with the models. Move back and forth between the objects, test a position and unfold the original decision. This practice keeps the same file, without new time, marks or choices. Each file with a memory has directions below its last reply. The first five court decisions leave traces on the village well, the garden office, the Souk oven, the farm basket and the school house. Other people can still use these objects for older stories.
+
+Run `node scripts/revamp/inquiry/returns.mjs` with the local game running for both outcomes at each object. The fixture supplies a completed hearing. The longer run in `hearing.mjs` uses the real decisions, rehearses the models and checks that the file does not change.

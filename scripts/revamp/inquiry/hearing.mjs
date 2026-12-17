@@ -90,7 +90,15 @@ try {
     const findClue = async () => {
       await p.evaluate((target) => {
         const s = window.__gogoRevamp.scene();
-        s.tap(...s.looks.find((o) => o.name === target).squares[0]);
+        const { x, y } = s.walker.position;
+        const distance = ([a, b]) => Math.abs(a - x) + Math.abs(b - y);
+        const choices = s.looks.find((o) => o.name === target).squares;
+        const nearest = [...choices].sort((a, b) => distance(a) - distance(b));
+        for (const square of nearest) {
+          s.tap(...square);
+          if (s.pendingFace || s.pendingStand || s.frozen) return;
+        }
+        throw Error('No way to approach ' + target + ' from ' + x + ',' + y);
       }, clue);
       await p.locator('.tb').waitFor({ timeout: 35000 });
       for (let i = 0; i < 6 && !(await p.locator('.tb-trip').count()); i++) {
@@ -221,6 +229,29 @@ try {
         await btn(book.parts[0].sources[0].pages[0].labels[0]).tap();
         await btn('Try every page again').waitFor();
         await p.setViewportSize({ width: 390, height: 828 });
+      }
+      if (book.parts.every((_, n) => exhibit(id, n))) {
+        const save = () => p.evaluate((k) => localStorage.getItem(k), deskKey);
+        const original = await save();
+        await btn('Play with the models').tap();
+        for (const [n, part] of book.parts.entries()) {
+          const mat = exhibit(id, n);
+          const board = panel.locator('[data-workbench]');
+          if (n === 1) {
+            await btn('Previous model').tap();
+            await btn('Next model').tap();
+          }
+          assert((await board.innerText()).includes(mat.title));
+          await btn(mat.moves[mat.answer]).tap();
+          await btn(book.court ? 'Show Sadiqa' : 'Show Omar').tap();
+          await btn('What you chose').tap();
+          assert((await panel.textContent()).includes(part.ways[choices[n]].after));
+          await fits();
+          if (n === 0) await shot(id + '-replay');
+          await btn(n + 1 < book.parts.length ? 'Next model' : 'Finish playing').tap();
+        }
+        await btn('Try every page again').waitFor();
+        assert.equal(await save(), original);
       }
       await btn('All files').click();
       console.log(id, book.goal, choices.join(''));

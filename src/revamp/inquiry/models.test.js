@@ -1,6 +1,6 @@
 import { it, expect } from 'vitest';
 import { matching, size, stillEvidence } from './tableArt.js';
-import { deskLooks } from './table.js';
+import { deskLooks, fieldNote, trailFor } from './table.js';
 import { readFileSync } from 'node:fs';
 import { exhibit } from './models.js';
 it('lets the player distinguish the evidence by its description and its painted state', () => {
@@ -42,4 +42,35 @@ it('keeps every edge of the hearing table off the door, seats and existing invit
   expect(deskLooks(palace, [offer])).toEqual([]);
   expect(deskLooks({ ...palace, objects: [] })).toEqual([]);
   expect(deskLooks({ ...palace, id: 'consultation-court' })).toEqual([]);
+});
+
+it('leaves a clue on an existing object only once the last reply is kept', () => {
+  const notes = new Set();
+  for (const [id, place, name] of [
+    ['HRG-01', 'village-corner', 'well'],
+    ['HRG-02', 'palace-gate', 'the garden office'],
+    ['HRG-03', 'souk-bakery', 'oven'],
+    ['HRG-04', 'farm-square', 'basket'],
+    ['HRG-05', 'script-court', 'the school house'],
+  ]) {
+    const obj = JSON.parse(
+      readFileSync('public/revamp/places/' + place + '/place.json')
+    ).looks.find((l) => l.name === name);
+    expect(obj.squares.length).toBeGreaterThan(0);
+    expect(trailFor(id)).toContain(name);
+    const note = (choices, length = 56) =>
+      fieldNote(place, name, {
+        getItem: () =>
+          JSON.stringify({ v: 1, files: { [id]: { marks: '0'.repeat(length), choices, now: 0 } } }),
+      });
+    expect(note('1', 55)).toBeUndefined();
+    expect(note('2', 55)).toBeUndefined();
+    for (const pick of ['0', '1']) {
+      const clue = note('0' + pick);
+      expect(clue.length).toBeGreaterThan(30);
+      expect(note('1' + pick)).toBe(clue);
+      expect(notes.has(clue)).toBe(false);
+      notes.add(clue);
+    }
+  }
 });

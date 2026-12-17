@@ -20,7 +20,7 @@ function SmallScene({ id, part, position }) {
   }, [id, part, position]);
   return <canvas width={size[0]} height={size[1]} aria-hidden="true" ref={ref} />;
 }
-export function Model({ id, part, item, finish }) {
+export function Model({ id, part, item, finish, replayLabel }) {
   const field = id === 'INQ-01';
   const [pos, move] = useState(item.start);
   const [meaning, meaningShown] = useState(false);
@@ -74,7 +74,7 @@ export function Model({ id, part, item, finish }) {
               <p>{item.found.en}</p>
             </div>
             <button type="button" data-nav className="pbtn primary" ref={message} onClick={finish}>
-              {field ? 'Take this to the map' : 'Take this to the sitting'}
+              {replayLabel || (field ? 'Take this to the map' : 'Take this to the sitting')}
             </button>
             <Button flat onClick={() => go(item.start)}>
               Try another position
@@ -100,7 +100,7 @@ export function Model({ id, part, item, finish }) {
                 {field ? 'Show Omar' : 'Show Sadiqa'}
               </Button>
               <Button flat onClick={finish}>
-                Use the written accounts
+                {replayLabel || 'Use the written accounts'}
               </Button>
             </div>
           </>

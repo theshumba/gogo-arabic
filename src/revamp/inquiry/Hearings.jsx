@@ -10,6 +10,7 @@ import { response } from './catalogue.js';
 import { Scene } from './Scene.jsx';
 import { Model } from './Model.jsx';
 import { exhibit } from './models.js';
+import { trailFor } from './table.js';
 
 const roomFor = (court) => (court ? 'court' : 'grove');
 const recordName = (court) => (court ? 'Both sittings' : 'All six steps');
@@ -238,21 +239,76 @@ function ReadBack({ part, through = 3, inkOnly = false, chosen }) {
 }
 function KeptFile({ book, file, practise, open }) {
   const [see, setSee] = useState(-1);
+  const [replay, show] = useState(-1);
+  const focus = useRef(null);
+  const back = useRef(null);
+  const hadReplay = useRef(false);
+  useLayoutEffect(() => {
+    if (replay >= 0) hadReplay.current = true;
+    else if (hadReplay.current) back.current?.querySelector('button')?.focus();
+  }, [replay]);
   const points = Array.from(file.marks, (_, i) => i).filter((i) => (i + 1) % turns(book.id) !== 0);
   const difficult = points.filter((i) => file.marks[i] !== '0');
   const last = book.parts.at(-1).ways[file.choices.at(-1)];
   const next = docket[docket.findIndex((x) => x.id === book.id) + 1];
+  const models = book.parts.map((_, i) => exhibit(book.id, i));
+  if (replay >= 0 && models[replay]) {
+    const part = book.parts[replay];
+    const chosen = part.ways[file.choices[replay]];
+    const more = replay + 1 < models.length;
+    return (
+      <Focus node={focus} rev={replay}>
+        <div className="rr-row">
+          <span className="rr-by">
+            Model {replay + 1} / {models.length} · {part.name}
+          </span>
+          <Button flat onClick={() => show(-1)}>
+            Back to your file
+          </Button>
+        </div>
+        <div className="iq-work">
+          <Model
+            key={replay}
+            id={book.id}
+            part={replay}
+            item={models[replay]}
+            finish={() => show(more ? replay + 1 : -1)}
+            replayLabel={more ? 'Next model' : 'Finish playing'}
+          />
+        </div>
+        {replay > 0 && (
+          <Button flat onClick={() => show(replay - 1)}>
+            Previous model
+          </Button>
+        )}
+        <Fold key={replay} label="What you chose">
+          <Quotation row={chosen} translate />
+          <p>{chosen.after}</p>
+        </Fold>
+      </Focus>
+    );
+  }
   return (
     <>
       <Scene phase={3} room={roomFor(book.court)} />
       <Quotation row={last} translate />
       <p>{last.after}</p>
+      {trailFor(book.id) && (
+        <p className="rr-quote">
+          <strong>On your way back</strong> · {trailFor(book.id)}
+        </p>
+      )}
       <span className="rr-by">
         {recordName(book.court)} kept · {points.length - difficult.length} / {points.length} first
         time without help
       </span>
       <p>You can go back to the words. The choices in your file will stay the same.</p>
       <div className="rr-row">
+        {models.every(Boolean) && (
+          <span ref={back}>
+            <Button onClick={() => show(0)}>Play with the models</Button>
+          </span>
+        )}
         {difficult.length > 0 && (
           <Button main first onClick={() => practise(difficult)}>
             Try the tricky parts · {difficult.length}

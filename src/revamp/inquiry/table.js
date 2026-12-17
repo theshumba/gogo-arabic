@@ -31,14 +31,62 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'village-corner|well',
+    [
+      'HRG-01',
+      'Huda has left the basket maker a sheet in a dry crack above the bucket. Two careful rings on the front. A small, muddy paw on the back.',
+      'Two names under a pebble. The lower one is Huda’s this week. A wet nose has pushed the pebble to the edge of the paper.',
+      'In Oasis, look at the well on the village corner.',
+    ],
+  ],
+  [
+    'palace-gate|the garden office',
+    [
+      'HRG-02',
+      'The gardener has pinned up two yellow samples from Nada’s yard. Hold them together and there is a line as fine as the vein of a mint leaf.',
+      'A strip of bare wood leans against the lemon tree. A mint leaf on the bottom, a little lemon above. The garden has ordered a strip just like Muna’s.',
+      'In the Petition court at the Palace, look at the garden office.',
+    ],
+  ],
+  [
+    'souk-bakery|oven',
+    [
+      'HRG-03',
+      'Beside the oven is the new card for Rim’s cakes. Under Zayd’s name someone has hung a drawing almost as big as the door. Salwa’s brother has signed it in red.',
+      'A second card hangs beside the oven. Under the two lines about Rim and Zayd there is a picture of a cup. Two small hands have signed the drawing.',
+      'In the Marketplace, look at the oven in the Souk bakery.',
+    ],
+  ],
+  [
+    'farm-square|basket',
+    [
+      'HRG-04',
+      'The basket smells faintly of figs. Under the handle is a label from the school roof. The child who wrote Wednesday has added a picture of his chair.',
+      'A green loop holds the handle together. Beside it is a scrap of cloth with six knots. Lubna has mended every school basket and started on the farm’s.',
+      'In Farmland, look at the basket in the farm square.',
+    ],
+  ],
+  [
+    'script-court|the school house',
+    [
+      'HRG-05',
+      'A wooden block comes sliding out under the school door. Rafi follows it on his knees. Without the block, he says, the boat will sail straight past the village.',
+      'Somebody has left a trail of flour along the paper river in the school window. A little boat rests in it. The captain has come back from the bakery.',
+      'At the Script School in the Library, look at the school house.',
+    ],
+  ],
+  [
     'palm-groves|date palm',
     [
       'INQ-01',
       'Through the hut window you can see your map hanging beside Omar’s seat. The space for a name is still there. A fine line of green ink follows the bend.',
       'Three white pebbles, each with Salim’s blue line, mark the path by the old washing steps. The tracks of two pairs of sandals go past them in opposite directions.',
+      'In Oasis, look at the date palm in the palm groves.',
     ],
   ],
 ]);
+const trails = new Map([...memories.values()].map(([id, , , hint]) => [id, hint]));
+export const trailFor = (id) => trails.get(id);
 export function fieldNote(place, name, storage) {
   const row = memories.get(place + '|' + name);
   if (!row) return;
