@@ -44,6 +44,7 @@ import { paintPebbles } from '../../../src/revamp/inquiry/pebbles.js';
 import { paintLastNod } from '../../../src/revamp/inquiry/lastNod.js';
 import { paintRim, paintRimRoom } from '../../../src/revamp/inquiry/fields/rim.js';
 import { paintMarkers, paintMarkersRoom } from '../../../src/revamp/inquiry/fields/markers.js';
+import { paintLeaf, paintLeafRoom } from '../../../src/revamp/inquiry/fields/leaf.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -462,5 +463,17 @@ for (const [id, field] of Object.entries(stations))
     sheet('kept-' + id + '-' + n, field.title, ...size, (plot, _paste, actor, take) =>
       drawRoom(plot, field.scene, n, actor, take)
     );
+for (let j = 0; j < 6; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'leaf-' + j + '-' + pos,
+      'The leaf in the blue pocket',
+      ...size,
+      (plot, _paste, _actor, take) => paintLeaf(plot, j, pos, take)
+    );
+for (let j = 0; j < 4; j++)
+  sheet('leaf-room' + j, 'Basim’s bookstall', ...size, (plot, _paste, actor, take) =>
+    paintLeafRoom(plot, j, actor, take)
+  );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

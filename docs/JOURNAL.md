@@ -5072,4 +5072,10 @@ Yunus, Ruqayya, Majid and Dunya take turns remembering the river crossing. A spl
 
 A clerk’s stamp says more than she meant it to. A traveller takes a long detour for a drink the inn may not have. These two shorter editions add 9,642 draft Arabic story words and 40 sittings to the shelf.
 
-Where the story stands, the local shelf has 115 books and 20 reading circles across 1004 sittings with 438,513 draft Arabic story words. 28 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 680. The book with no first page
+
+Open the small book at Basim’s bookstall in the Library. A letter in the first line, a stain from Rima’s tea and the spacing of three knocks lead you to a story with more beginnings than endings.
+
+The wide red book and the old copy keep their existing stories. Basim’s little blue volume starts at page three. A separate drawing appears above the saved account for a paper window or a drawer of invented beginnings.
+
+Where the story stands, the fourth investigation has 4,735 Arabic reading words and 452 in the 54 model answers. The reader solves six physical puzzles including the choice of which work belongs to the original author. Firefox completed the 150 turns and the two return visits to the small blue book. The draft needs teacher review.

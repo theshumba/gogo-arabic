@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'bookstall|small book',
+    [
+      'INQ-04',
+      'A paper window with a little thumbprint frames the fruit stall in the market picture. The corner of a round white dish is just coming into view.',
+      'The drawer slides out. The two names on the paper with the orange flowers are joined by a small round spot. Even the ink smells of blossom.',
+      'In the Library, look at the small book at Basim’s bookstall.',
+    ],
+  ],
+  [
     "caravan-road|Nabil's desk",
     [
       'INQ-03',

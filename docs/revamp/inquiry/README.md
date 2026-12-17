@@ -225,3 +225,7 @@ The second of the 24 long questions gives Husna six visits. Its 90 pages and 18 
 ## The road that the stones remember
 
 The third investigation has 4,661 draft Arabic reading words and 461 in 54 sample answers. The six visits have 90 reading questions, six interactive scenes, twelve decisions in pairs and a return to the map. Both possible traces at the desk appeared in fresh Firefox saves. A reader still needs to review the text.
+
+## The book with no first page
+
+The fourth investigation has 4,735 Arabic reading words and 452 in the 54 model answers. The reader solves six physical puzzles including the choice of which work belongs to the original author. Firefox completed the 150 turns and the two return visits to the small blue book. The draft needs teacher review.

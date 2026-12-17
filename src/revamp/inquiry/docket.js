@@ -360,6 +360,13 @@ export const docket = [
     "Three of Nabil's markers point to nothing. They agree with each other.",
     () => import('./matters/INQ-03.js'),
   ],
+  [
+    'INQ-04',
+    'Library',
+    'The book with no first page',
+    'Everybody who has read it has imagined one. Is the real one anywhere?',
+    () => import('./matters/INQ-04.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

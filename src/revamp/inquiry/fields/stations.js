@@ -28,4 +28,12 @@ export const stations = {
     take: 'Take this to the desk',
     invite: 'Read the stones',
   },
+  'INQ-04': {
+    world: 'Library',
+    scene: 'leaf',
+    title: 'Basim’s bookstall',
+    host: 'Basim',
+    take: 'Take this to Basim',
+    invite: 'Open at page three',
+  },
 };

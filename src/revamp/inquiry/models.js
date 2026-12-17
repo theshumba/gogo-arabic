@@ -3,6 +3,137 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'INQ-04': [
+    {
+      title: 'Two sides to one leaf',
+      clue: both(
+        'الْأُولَى عَلَى وَجْهِ الْوَرَقَةِ. قَلَبَتْهَا لِينٌ إِلَى الْيَمِينِ.',
+        'Page one is on the front. Leen has turned the leaf to the right.'
+      ),
+      action: 'What number faces the three on the left?',
+      moves: ['One', 'Two', 'Four'],
+      captions: [
+        'Three on the left. One on the right, still showing the front.',
+        'Three on the left faces two on the back of Leen’s leaf.',
+        'Three on the left faces four on the right.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Turn the first leaf over. What is on the back of page one?',
+      found: both(
+        'وَرَقَةٌ وَاحِدَةٌ تَحْمِلُ الصَّفْحَتَيْنِ الْأُولَى وَالثَّانِيَةَ.',
+        'The missing first leaf carries pages one and two.'
+      ),
+    },
+    {
+      title: 'A circle at tea time',
+      clue: both(
+        'بَقِيَ عِنْدَ بَاسِمٍ نِصْفُ الْحَلْقَةِ وَعِنْدَ رِيمَا نِصْفُهَا الْآخَرُ.',
+        'Basim has one half of the ring. Rima has the other.'
+      ),
+      action: 'Move the mark on Rima’s bill until both ends meet the lower half.',
+      moves: ['Middle', 'Left', 'Right'],
+      captions: [
+        'The two halves join in a single circle with a fine line on one side.',
+        'The upper half sits left of the lower half. Only the two ends in the middle come close.',
+        'The upper half sits right of the lower half. There is a gap on either side.',
+      ],
+      start: 1,
+      answer: 0,
+      retry:
+        'Match the ends by the flowers. The short diagonal line came from the crack in the cup.',
+      found: both(
+        'يَجْتَمِعُ النِّصْفَانِ تَحْتَ قَاعِ الْفِنْجَانِ.',
+        'The two halves meet under the base of the cup.'
+      ),
+    },
+    {
+      title: 'A knock from the inn',
+      clue: both(
+        'دَقَّةٌ وَاحِدَةٌ ثُمَّ سُكُوتٌ قَلِيلٌ ثُمَّ دَقَّتَانِ مُتَقَارِبَتَانِ.',
+        'One knock, a little silence and two knocks close together.'
+      ),
+      action: 'Read from left to right along the strip of wood. Leave a space for the silence.',
+      moves: ['Two then one', 'Even spaces', 'One then two'],
+      captions: [
+        'Two circles sit close together on the left. The last stands well apart.',
+        'All three circles are evenly spaced along the wood.',
+        'A long gap follows the first circle. The last two are close.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'One knock was enough to bring the girls to the stairs before the other two came.',
+      found: both(
+        'هٰكَذَا عَرَفَتْ رُبَى مَنْ يَقِفُ وَرَاءَ الْبَابِ.',
+        'This is how Ruba knew who was at the door.'
+      ),
+    },
+    {
+      title: 'The binder’s paper',
+      clue: both(
+        'أُرِيدُ قِطْعَةً تَبْلُغُ الْحَافَّتَيْنِ وَيَقَعُ ثَقْبَاهَا عَلَى الزِّرَّيْنِ.',
+        'I want a pattern that comes to the edges with its holes over the buttons.'
+      ),
+      action: 'Choose a pattern for the blue pocket. The two raised lines mark its width.',
+      moves: ['Narrow', 'Wide', 'Middle size'],
+      captions: [
+        'There is space along each edge. The holes are closer than the buttons on the left.',
+        'The paper sticks out past both lines. Its holes lie too far apart.',
+        'Both edges and the two holes match the measurements on the left.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'Use both edges. A pattern of the right height can still be too narrow or too wide.',
+      found: both(
+        'وَافَقَتِ الْقِطْعَةُ جَيْبَ الْكِتَابِ وَقَدْ تَصْلُحُ لِجَيْبٍ آخَرَ.',
+        'The pattern fits this book. It might also fit another.'
+      ),
+    },
+    {
+      title: 'From above',
+      clue: both(
+        'إِذَا رَأَيْتَ طَائِرَتَكَ مِنْ فَوْقُ فَانْزِلْ إِلَيَّ.',
+        'When you see your kite from above, come down to me.'
+      ),
+      action: 'Move Leen’s frame to the red parasol the boy might recognise.',
+      moves: ['By the gate', 'In the middle', 'By the fruit'],
+      captions: [
+        'A plain red parasol is near the two columns of the gate.',
+        'The red cloth inside the frame has a blue patch like a little paper kite.',
+        'A red parasol with eight straight ribs stands beside the oranges. No patch.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'His mother mended the red cloth with a little piece of sky that rain could never spoil.',
+      found: both(
+        'تَصْلُحُ الْهَاءُ لِلْمِظَلَّةِ وَتَصْلُحُ لِلرُّقْعَةِ الَّتِي عَلَيْهَا.',
+        'The hā could refer to the parasol or to the patch on it.'
+      ),
+    },
+    {
+      title: 'On the way out',
+      clue: both(
+        'لِهِنْدٍ جَيْبُ الْكِتَابِ وَلِلْقُرَّاءِ دُرْجُ بَاسِمٍ.',
+        'The book pocket is for Hind. Basim’s drawer is for the readers.'
+      ),
+      action: 'Tuck the picture and the two written beginnings away for the night.',
+      moves: ['Picture inside', 'Pages inside', 'All inside'],
+      captions: [
+        'The picture is in the blue pocket. The two written slips are in the wooden drawer.',
+        'The written slips are tucked into the book. The picture sits in the drawer.',
+        'All three are together in the book and the drawer is empty.',
+      ],
+      start: 2,
+      answer: 0,
+      retry:
+        'Keep the author’s own work with the story she wrote. The other beginnings can be borrowed separately.',
+      found: both(
+        'لِكُلِّ بِدَايَةٍ اسْمُ صَاحِبِهَا وَمَكَانٌ فِي الدُّكَّانِ.',
+        'Every beginning has a name and a place in the shop.'
+      ),
+    },
+  ],
   'INQ-03': [
     {
       title: 'Little tails in the morning',
