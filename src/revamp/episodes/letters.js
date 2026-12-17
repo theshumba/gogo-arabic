@@ -38,6 +38,36 @@ const road = {
     'You wrote four sacks of salt.',
     'Fadila signed the order.',
   ],
+  'STO-FRM-2': [
+    'FRM-1',
+    'You watched for the water’s first touch.',
+    'You watched the shadow on the step.',
+    'You left the two gates shut.',
+  ],
+  'STO-FRM-3': [
+    'FRM-3',
+    'You wrote what each fruit was for.',
+    'You drew a sun and a pot.',
+    'Dalia put the same word on all the jars.',
+  ],
+  'STO-FRM-5': [
+    'FRM-4',
+    'You measured the oven with string.',
+    'You used Imran’s hand.',
+    'Nuh included the chimney.',
+  ],
+  'STO-FRM-6': [
+    'FRM-5',
+    'At supper you asked Munawar to show you.',
+    'You let Munawar’s word stand.',
+    'Someone else ruled it out.',
+  ],
+  'MAS-FRM': [
+    'FRM-2',
+    'You stretched a string between the pegs.',
+    'You followed the old wall.',
+    'Akram planted on his own.',
+  ],
 };
 export function original(s, j) {
   const info = road[s.active];
@@ -189,6 +219,137 @@ export const letters = [
       [
         'تَرَكْنَا الرَّقْمَ وَحْدَهُ. لَمْ يَبْقَ لَنَا إِلَّا أَنْ نَسْأَلَ نَعِيمًا عِنْدَ وُصُولِ الْعَرَبَةِ.',
         'We left the numeral on its own. We can only ask Naim when the cart arrives.',
+      ],
+    ],
+  ],
+  [
+    'STO-FRM-1',
+    0,
+    'STO-MKT-6',
+    4,
+    'Rim · at the gate',
+    [
+      [
+        'سَأَلْتِ فِي الْمَجْلِسِ. عِنْدَمَا تَصِلُ الْعَرَبَةُ الْأُولَى اِنْتَظِرِي الثَّلَاثَ الْبَاقِيَاتِ.',
+        'You asked in council. When the first cart arrives wait for the other three.',
+      ],
+      [
+        'سَمِعْتُ مَا قُلْتِهِ فِي أُذُنِي. جَمَعْنَا مِنَ السُّوقِ أَرْبَعَ عَرَبَاتٍ.',
+        'I heard what you whispered. We found four carts at the market.',
+      ],
+      [
+        'تَرَكْنَا الْعَدَدَ وَحْدَهُ. عَلَى عَرَبَةِ سُهَيْلٍ أَرْبَعَةُ أَكْيَاسٍ مِنَ الْمِلْحِ.',
+        'We left the number on its own. On Suhayl’s cart there are four sacks of salt.',
+      ],
+    ],
+  ],
+  [
+    'STO-FRM-2',
+    1,
+    'STO-FRM-1',
+    4,
+    'Naim · between the pages',
+    [
+      [
+        'شَكَرْتُهَا لِأَنَّهَا ذَكَرَتْ لِي مَا جَرَى فِي الْمَجْلِسِ.',
+        'I thanked her for telling me what happened in council.',
+      ],
+      [
+        'مَا زِلْتُ أَقْرَأُ وَجْهَيِ الْوَرَقَةِ. وَجْهٌ عَلَيْهِ اسْمُهَا وَوَجْهٌ بِلَا اسْمٍ.',
+        'I’m still reading both sides of the sheet. Her name on one side, no name on the other.',
+      ],
+      [
+        'وَضَعْتُ مِعْزَقَتَهَا عِنْدَ الْبَابِ. لَنْ أَنْسَى يَوْمَ الْعَمَلِ هَذَا.',
+        'I left her hoe at the gate. I won’t forget this day’s work.',
+      ],
+    ],
+  ],
+  [
+    'STO-FRM-3',
+    3,
+    'STO-FRM-2',
+    10,
+    'Husam · inside a fruit basket',
+    [
+      [
+        'جَاءَنِي الْمَاءُ مِنْ جِهَتَيْنِ. تَفَضَّلِي، هَذِهِ أَوَّلُ ثَمَرَةٍ مِنْ آخِرِ شَجَرَةٍ.',
+        'The water came from two sides. Here, the first fruit from the last tree.',
+      ],
+      [
+        'بَقِيَ عِنْدِي صَفٌّ بِلَا مَاءٍ. هَذِهِ ثَمَرَةٌ مِنْ أَوَّلِ الْبُسْتَانِ.',
+        'I still have a dry row. This piece of fruit comes from the beginning of the orchard.',
+      ],
+    ],
+  ],
+  [
+    'STO-FRM-4',
+    5,
+    'STO-FRM-3',
+    6,
+    'Asma · on a folded label',
+    [
+      [
+        'كَلِمَتَانِ عَلَى الْغِطَاءِ. رُمَّانٌ حَامِضٌ. لَمْ يَسْأَلْنِي أَحَدٌ عَنْهُ.',
+        'Two words on the lid. Sour pomegranate. Nobody had to ask me.',
+      ],
+      [
+        'أَعْجَبَتْهُمُ الْجُمْلَةُ الطَّوِيلَةُ، فَوَضَعُوا الْغِطَاءَ عَلَى رَفِّ الْمَطْبَخِ.',
+        'They liked the long sentence, so they put the lid up on the kitchen shelf.',
+      ],
+      [
+        'أَعَادَ الْمُسَافِرُ الْغِطَاءَ إِلَيْنَا وَعَلَيْهِ كَلِمَةٌ وَاحِدَةٌ. حَامِضٌ.',
+        'The traveller sent the lid back with just one word on it. Sour.',
+      ],
+    ],
+  ],
+  [
+    'STO-FRM-5',
+    4,
+    'STO-FRM-4',
+    9,
+    'Yahya · back of a tally',
+    [
+      [
+        'ثَلَاثٌ وَثَلَاثٌ وَثَلَاثٌ. أَسْتَطِيعُ أَنْ أَعُدَّهَا فِي الظَّلَامِ بِيَدِي.',
+        'Three, three, three. I can count them by touch in the dark.',
+      ],
+      [
+        'تَرَكْتُ الْعَلَامَاتِ كُلَّهَا فِي صَفٍّ وَاحِدٍ، وَوَضَعْتُ أُصْبُعِي عَلَى التَّاسِعَةِ.',
+        'I left all the marks in one row and rested a finger on the ninth.',
+      ],
+    ],
+  ],
+  [
+    'STO-FRM-6',
+    6,
+    'STO-FRM-5',
+    6,
+    'Samah · waiting for flour',
+    [
+      [
+        'جَاءَتِ الصِّينِيَّةُ عَلَى قَدْرِ الْفَتْحَةِ. أَنْتَظِرُ الْقَمْحَ الْآنَ.',
+        'The tray was just the size of the opening. Now I’m waiting for wheat.',
+      ],
+      [
+        'أَرْسِلُوا مَعَ الدَّقِيقِ رَجُلَيْنِ لِيَحْمِلَا الرَّغِيفَ الطَّوِيلَ إِلَى السَّاحَةِ.',
+        'Send two men along with the flour to carry the long loaf to the green.',
+      ],
+    ],
+  ],
+  [
+    'MAS-FRM',
+    2,
+    'STO-FRM-6',
+    7,
+    'Fathi · one last instruction',
+    [
+      [
+        'أَحْسَنْتِ حِينَ ذَكَرْتِ الْأَسْمَاءَ. وَالْيَوْمَ يَكْفِيكِ اسْمٌ وَاحِدٌ، نُوحٌ.',
+        'It helped when you named everyone. Today you need just one name, Nuh.',
+      ],
+      [
+        'تَذَكَّرِي الْبَصَلَةَ. إِذَا أَرَدْتِ شَيْئًا مِنْ نُوحٍ فَقُولِي لَهُ مَا هُوَ.',
+        'Remember the onion. If you want something of Nuh, tell him what it is.',
       ],
     ],
   ],

@@ -4640,4 +4640,10 @@ Through a new wooden frame, the street on each manuscript page becomes a balcony
 
 The earlier desk and the eight studies are together in GoGo-Arabic-Window.html on the Desktop. GoGo-Arabic-Parcels.html includes the miniatures. A missing height on a measuring mark in the first pass is fixed. Both comparisons are shown before the new buttons go in.
 
-Where the story stands, these are drawings only. The earlier table still plays. The local shelf has a hundred readings. 51 of 64 milestones are built and 50 are public. The public game is c0fd1439.
+### 593. The row behind the shutters
+
+Meet Naim on the farm, work the two canal gates or return wheat from the wrong harvest. Seven new District stories end with a garden hidden behind shutters. Can you plant a row from the instructions alone?
+
+Farmland brings 24 planting layouts, with a separate patch for practice beside the first row. The 25 quiet Firefox routes included every choice at each fork. There are 75 Arabic replies and 43 written turns. The words remain drafts and none of this adds learner hours by itself.
+
+Where the story stands, 28 of the 56 district scenes have their own playable stories. The first writing list has 155 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.

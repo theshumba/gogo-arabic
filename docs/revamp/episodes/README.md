@@ -59,3 +59,19 @@ RETURN 04 and List 1 provide the situations and the questions behind these seven
 Minimum across paths adds 2,074 draft Arabic words in dialogue, 404 on paper, 75 replies and 43 words to write. Puzzle clues, returned messages, alternative replies and corrections remain outside these counts. Captions are silent. The market custom of a third witness belongs to this fictional square.
 
 To exercise scene bounds in memory, pass the zero-based world in `GOGO_STORY` to `scripts/revamp/episodes/poses.mjs`. It plays four sample paths, paints the stages and checks hit areas. It opens no browser and writes no files.
+
+## Farmland
+
+RETURN 05 and List 1. The first field belongs to the player’s first telling. Akram keeps a spare strip of ground for a second attempt. That second strip disappears when the player returns to the first path. The direction, gaps, bend round the tether and last step determine the layout. The first row grows leaves after the player reaches the first Camp district or the bound manuscript. The archive already holds the choices needed for these drawings.
+
+| Story | Where to find it | What changes |
+| --- | --- | --- |
+| STO-FRM-1 | Carrot bed | Suhayl brings carts or sacks. The council’s message follows him. Naim asks whose name is on the back. Pick the three carrots, give Hajar an instruction and send Rim an exact inventory. |
+| STO-FRM-2 | Sluice | Pick the signal, correct two misheard words, arrange the stones and turn the wheel together. The last row dries out unless someone shares water with Husam. |
+| STO-FRM-3 | Sorting bench | Match each taste with a jar. The word on the lid decides which person gets the pomegranate. Send Yahya a spoon or a covered cup. |
+| STO-FRM-4 | Trough | Find the drops, loose gate and tracks. Wait until the report is in to mend the gate. Give Yahya room to explain what he does with the list. |
+| STO-FRM-5 | Delivery bench | Four ways to measure. Compare three boards with the thread. See the loaf with or without a pale end. Leave Imran a sign. |
+| STO-FRM-6 | Season board | Call from the cart or teach three people in the shade. Find the right doors. If the wind takes the names, divide the wheat again before breakfast. |
+| MAS-FRM | Seed library | Take the place of Nuh’s eyes, with a voice or a written note. Count the steps on the sill, work round the goat and open the shutters. No animals drawn. |
+
+Across the seven, at least 2,039 draft Arabic words in captions, 382 on the papers, 75 replies and 43 words to write. Optional messages from earlier decisions, repeated text and alternatives aren’t added to the totals. No new audio or measured hours.

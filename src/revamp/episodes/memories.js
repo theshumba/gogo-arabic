@@ -143,6 +143,65 @@ export function memories(s, o) {
           ? 'At Nabil’s table you had to find out what the stranger meant. Now you are the hungry one.'
           : '',
       ].filter(Boolean);
+    case 'STO-FRM-1': {
+      const order = route('STO-MKT-6')[4];
+      return [
+        order
+          ? order === '2'
+            ? 'Your council left the number alone. There were four sacks on Suhayl’s cart.'
+            : 'You helped the council. Suhayl went looking for four salt carts.'
+          : 'How did the council read the salt order? Choose either telling.',
+        route('STO-MKT-1')[6] === '1'
+          ? 'Sanaa’s little cup rode here on the edge of a salt sack.'
+          : '',
+      ].filter(Boolean);
+    }
+    case 'STO-FRM-2':
+      return [
+        route('STO-FRM-1')[4] === '2'
+          ? 'You took the hoe with your name on it to help with the morning shift.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-FRM-3':
+      return [
+        route('STO-FRM-2')[10] === '0'
+          ? 'You saw where the water used to go. A strip of green runs to the end of Husam’s orchard.'
+          : route('STO-FRM-2')[10] === '1'
+            ? 'You kept two shares. The last row of Husam’s orchard is turning brown.'
+            : '',
+      ].filter(Boolean);
+    case 'STO-FRM-4':
+      return [
+        route('STO-FRM-3')[6] === '2'
+          ? 'The ink is still wet on the wrong label. Yahya tells you what he saw, slowly.'
+          : '',
+        route('STO-OAS-3').length ? 'Yahya counted fish the first time you met him.' : '',
+      ].filter(Boolean);
+    case 'STO-FRM-5':
+      return [
+        route('STO-FRM-1')[7]
+          ? 'Samah remembers three carrots in a basket, all from the same bed.'
+          : '',
+        route('STO-MKT-1')[6] === '1'
+          ? 'Samah shows you the cup Sanaa sent. The same little question on the lid.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-FRM-6':
+      return [
+        route('STO-FRM-5')[6] === '1' ? 'They’ve cut the long loaf in two to carry it here.' : '',
+        route('STO-FRM-2')[7]
+          ? 'Hanan and Shafi still count to three before they move together.'
+          : '',
+      ].filter(Boolean);
+    case 'MAS-FRM':
+      return [
+        route('STO-FRM-6')[11] === '1'
+          ? 'Nuh brushes the crumbs of your last meal together from his pocket.'
+          : '',
+        route('STO-FRM-6')[1] === '1'
+          ? 'Nuh remembers how to repeat instructions before he sets out.'
+          : '',
+      ].filter(Boolean);
     default:
       return [];
   }

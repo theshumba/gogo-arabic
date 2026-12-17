@@ -9,6 +9,7 @@ import { done, ids, ready, blank } from './archive.js';
 import { loadJournal } from '../thread/journal.js';
 import { original as firstJourney, carried } from './letters.js';
 import { memories } from './memories.js';
+import { turnFor } from './text.js';
 import { site } from './locations.js';
 import { available, read, page, step, write, follow } from './walk.js';
 import '../mumsRoad/lamp.css';
@@ -88,11 +89,19 @@ function End({ s, o, p, help, go, visit, browse, again }) {
           {go ? 'Other stories' : 'Return to my path'}
         </Action>
       </div>
+      {story.id === 'MAS-FRM' && (
+        <p>
+          {go
+            ? 'Your first row stays in the field. Try another path to plant the empty strip beside it.'
+            : 'The plants behind Nuh are from your first visit. The nearer row is this practice plot.'}
+        </p>
+      )}
       <strong>What happened here</strong>
       {notes.map((text) => (
         <p key={text}>{text}</p>
       ))}
       {story.turns
+        .map((_, i) => turnFor(story, i, route))
         .filter((t) => t.kind === 'line')
         .map((t) => (
           <div className="mr-strip" key={t.speaker}>
@@ -270,6 +279,16 @@ function Room({ opening: o, entry, onSection, onClose }) {
           <div className="mr-window">
             <Picture
               p={receipt?.before ?? p}
+              delivery={s.records['STO-MKT-6']?.route?.[4]}
+              firstRow={second && id === 'MAS-FRM' ? first.current.records[id]?.route : null}
+              spring={
+                id === 'MAS-FRM' &&
+                !!(
+                  o.facts?.boundManuscript ||
+                  o.facts?.[WORLDS[4].districts[0].fact] ||
+                  s.records['STO-CMP-1']?.route
+                )
+              }
               dispatch={dispatch}
               swap={swap}
               enabled={!list && !receipt && !view && !end}

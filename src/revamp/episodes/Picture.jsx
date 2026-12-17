@@ -7,7 +7,8 @@ import { paint as oasis } from './art/oasis.js';
 
 import { paint as library } from './art/library.js';
 import { paint as market } from './art/market.js';
-const render = [oasis, library, market];
+import { paint as farm } from './art/farm.js';
+const render = [oasis, library, market, farm];
 function getKit() {
   try {
     const p = readCharacter();
@@ -16,6 +17,7 @@ function getKit() {
     return { look: 0 };
   }
 }
+import { planting } from './farm.js';
 let cast;
 function image() {
   return (cast ??= new Promise((resolve) => {
@@ -25,7 +27,7 @@ function image() {
     im.src = CAST_URL;
   }));
 }
-export function Picture({ p, dispatch, swap, enabled }) {
+export function Picture({ p, dispatch, swap, enabled, firstRow, delivery, spring }) {
   const [kit] = useState(getKit),
     surface = useRef(null);
   const calm = useSettings().reducedMotion;
@@ -41,6 +43,15 @@ export function Picture({ p, dispatch, swap, enabled }) {
     image().then((people) => {
       if (!alive) return;
       const s = sceneState(story, route, at, stage, swap);
+      if (id === 'STO-FRM-1' && s.sacks === null && delivery !== undefined)
+        s.sacks = delivery === '2';
+      if (id === 'MAS-FRM') {
+        if (firstRow) {
+          s.other = s.row;
+          s.row = planting(firstRow);
+        }
+        s.grown = !!firstRow || (spring && at === story.turns.length);
+      }
       function draw() {
         if (!alive) return;
         const tick = calm ? 0 : Math.floor(performance.now() / 182);
@@ -53,13 +64,24 @@ export function Picture({ p, dispatch, swap, enabled }) {
       alive = false;
       clearTimeout(frame);
     };
-  }, [story, route, at, stage, swap, kit, calm, id]);
+  }, [story, route, at, stage, swap, kit, calm, id, firstRow, delivery, spring]);
   return (
     <div className="mr-art ep-art">
       <canvas
         width={320}
         height={192}
         ref={surface}
+        data-plots={
+          id === 'MAS-FRM'
+            ? state.closed
+              ? 'closed'
+              : firstRow
+                ? 'two'
+                : spring && at === story.turns.length
+                  ? 'leaf'
+                  : 'sown'
+            : undefined
+        }
         aria-label={story.title + ' · ' + story.world}
       />
       {spots.map(([x, y, w, h], i) => (

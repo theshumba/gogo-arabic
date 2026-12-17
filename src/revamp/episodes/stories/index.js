@@ -19,6 +19,13 @@ import { change } from './change.js';
 import { dusk } from './dusk.js';
 import { salt } from './salt.js';
 import { literal } from './literal.js';
+import { four } from './four.js';
+import { canal } from './canal.js';
+import { orchard } from './orchard.js';
+import { herd } from './herd.js';
+import { tray } from './tray.js';
+import { caller } from './caller.js';
+import { shutters } from './shutters.js';
 export const stories = [
   basket,
   dates,
@@ -41,5 +48,12 @@ export const stories = [
   dusk,
   salt,
   literal,
+  four,
+  canal,
+  orchard,
+  herd,
+  tray,
+  caller,
+  shutters,
 ];
 export const books = Object.fromEntries(stories.map((s) => [s.id, s]));

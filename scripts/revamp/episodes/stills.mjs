@@ -95,6 +95,43 @@ for (const e of locations.filter((s) => s.chapter === chapter)) {
     save(e.id + '-' + kind, [room, now], 2, zoom, [...offset(before), ...offset(after, 326)]);
   }
   gallery.push({ now, after });
+  if (e.id === 'MAS-FRM') {
+    const earlier = [
+      [62, 0],
+      [83, 0],
+      [104, 0],
+      [125, 0],
+      [146, -8],
+      [167, -8],
+      [188, 0],
+      [209, 0],
+      [230, 0],
+    ];
+    const next = [
+      [230, 0],
+      [188, 0],
+      [146, 8],
+      [104, 0],
+      [62, 0],
+    ];
+    for (const [name, s] of [
+      ['closed', { closed: true, count: 3 }],
+      ['return', { other: next, row: earlier, count: 10, worker: 35 }],
+    ]) {
+      const g = surface(320, 192);
+      const list = paint(g, art.people, { id: e.id, i: e.i, at: 8, look: 0, ...s }, 4);
+      if (g.clips) throw Error('field clipping');
+      for (const [kind, zoom] of [
+        ['phone', 1],
+        ['laptop', 2],
+        ['monitor', 4],
+      ])
+        save(e.id + '-' + name + '-' + kind, [room, g], 2, zoom, [
+          ...offset(before),
+          ...offset(list, 326),
+        ]);
+    }
+  }
 }
 save(
   source,

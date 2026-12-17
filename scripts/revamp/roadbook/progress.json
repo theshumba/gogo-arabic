@@ -1,12 +1,12 @@
 {
-  "stamp": "2026-12-17T10:56:04Z",
+  "stamp": "2026-12-17T10:57:19Z",
   "release": "c0fd1439",
   "next": ["2026-12-17T12:30:00Z", "2026-12-17T14:30:00Z"],
-  "note": "All 56 miniatures are drawn for the new balcony at the long table. Each stop will offer a picture errand for new readers and a case for experienced readers. The lamps count stops with both scripts written, before they go into play.",
+  "note": "Meet Naim on the farm, work the two canal gates or return wheat from the wrong harvest. Seven new District stories end with a garden hidden behind shutters. Can you plant a row from the instructions alone?",
   "recent": "Choose Expeditions, Quarter and Year market to step out into Pear Steps. Join the Harbour Watch at Lantern Coast or meet eight captains in The borrowed sash. District stories now reaches the Marketplace.",
-  "headline": "What goes in the parcel?",
+  "headline": "The row behind the shutters",
   "writing": [
-    ["Story scenes", 148, 148, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 21 district scenes. Sentences also has a district retelling and counts once."],
+    ["Story scenes", 148, 155, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 28 district scenes. Sentences also has a district retelling and counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 242, 246, 264, "216 single evenings and 30 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
@@ -17,13 +17,13 @@
     ["Inquiries", 139, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T10:56:04Z", "c0fd1439", "What goes in the parcel?", "All 56 miniatures are drawn for the new balcony at the long table. Each stop will offer a picture errand for new readers and a case for experienced readers. The lamps count stops with both scripts written, before they go into play.", 51, 1669, 1663],
     ["2026-12-17T10:51:05Z", "c0fd1439", "A hundred readings at the long shelf", "In Twelve evenings with my uncle, Nabih makes letters you can move on a loaf. Then take a seat in The road sign and work out whose name belongs on a thank you note.", 51, 1669, 1663],
     ["2026-12-17T10:47:07Z", "c0fd1439", "The lost spoon", "At Camp, find Ashes on the council tent table and follow one spoon back through 24 hosts. Four new serials add 96 nights. Read in steps is now available in all nine writing collections, including the serials.", 51, 1667, 1663],
     ["2026-12-17T10:46:52Z", "c0fd1439", "The ladder in Omar’s note", "Try The borrowed ladder at the reading room. Open a note and choose Read in steps. Follow each letter inside a word, read the passage in smaller pieces or cover a line and put the words back in order.", 50, 1663, 1663],
     ["2026-12-17T10:44:18Z", "c0fd1439", "Keep your place on the road", "If the connection flickers while keeping an offline copy, the local game now tries the missing part again, up to twice. Earlier parts stay in place. This goes into the next public update.", 50, 1663, 1663],
     ["2026-12-17T10:35:39Z", "c0fd1439", "A winter crossing", "You can step into the market in the public game now. I’m making a reading guide that follows the line in front of you, from individual letters to rebuilding a sentence from memory.", 50, 1663, 1663],
-    ["2026-12-17T10:11:29Z", "b673b17d", "Spring at Pear Steps", "Choose Expeditions, Quarter, then Year market. A different seasonal puzzle awaits in each of 12 workshops. Complete all four jobs to widen the bridges. Each of the 300 towns also has a hidden word and a stamp.", 50, 1663, 1637],
-    ["2026-12-17T10:01:41Z", "b673b17d", "A light on every bridge", "All 300 clues are drafted. I’m connecting the bridges to each town wall and giving the 48 seasonal errands their own workshop puzzles. Seven more District stories are already playable in the Marketplace.", 49, 1663, 1637]
+    ["2026-12-17T10:11:29Z", "b673b17d", "Spring at Pear Steps", "Choose Expeditions, Quarter, then Year market. A different seasonal puzzle awaits in each of 12 workshops. Complete all four jobs to widen the bridges. Each of the 300 towns also has a hidden word and a stamp.", 50, 1663, 1637]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "batch": ["Paired stops written",0,56,7],

@@ -185,6 +185,8 @@ try {
         if (
           (action.mask && (stage === 3 || (stage === 1 && id === 'STO-MKT-4'))) ||
           (id === 'STO-MKT-1' && stage === 1) ||
+          (id === 'MAS-FRM' && stage === 2) ||
+          (id === 'STO-FRM-6' && at === 9 && stage === 1) ||
           (id === 'STO-LIB-5' && stage === 1)
         ) {
           const before = await save();
@@ -265,12 +267,48 @@ try {
       }
     }
     await pick('end').waitFor();
+    if (id === 'MAS-FRM') await pick('plots', 'leaf').waitFor();
     await shot(id + '-end');
     const data = await save();
+    if (id === 'STO-FRM-1' || id === 'MAS-FRM') {
+      const last = page(data, data.records[id].route.length - 1);
+      assert.equal(last.turn.kind, 'line');
+      assert(
+        (await p.locator('.ep-panel .mr-strip').last().textContent()).includes(last.turn.text[0])
+      );
+    }
     await tap('again');
     await pick('at', 0).waitFor();
     await tap('choice', 0);
     await tap('continue');
+    if (id === 'MAS-FRM' && !second) {
+      const home = data.records[id].route;
+      const record = { ...data, records: { ...data.records, [id]: { stage: 0, route: '0' } } };
+      await pick('plots', 'closed').waitFor();
+      while (record.records[id].route.length < 14) {
+        const r = record.records[id];
+        const { at, turn, action, answers } = page(record);
+        await pick('at', at).waitFor();
+        if (action && !action.ready) {
+          await tap('item', action.next);
+          r.stage++;
+          continue;
+        }
+        if (turn.kind === 'paper') {
+          await tap('paper');
+          r.route += '0';
+        } else {
+          const choice = answers.findLastIndex((a) => a.ok);
+          await tap('choice', choice);
+          await tap('continue');
+          r.route += choice;
+        }
+        r.stage = 0;
+      }
+      await pick('plots', 'two').waitFor();
+      await shot(id + '-second-row');
+      assert.equal((await save()).records[id].route, home);
+    }
     await tap('original');
     await pick('end').waitFor();
     assert.deepEqual(await save(), data);

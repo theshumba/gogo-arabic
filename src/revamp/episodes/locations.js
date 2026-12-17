@@ -60,6 +60,24 @@ const worlds = [
       ['contract-room', 'contracts', 'A man of his word', 'Ask Tahir for bread'],
     ],
   ],
+  [
+    'FRM',
+    'Farmland',
+    [
+      ['farm-square', 'carrot bed', 'The other end of four', 'Read the back of Naim’s agreement'],
+      ['canal-junction', 'sluice', 'When does first end?', 'Set the rule for both gates'],
+      ['sorting-yard', 'sorting bench', 'Labels for strangers', 'Taste three jars'],
+      ['keepers-yard', 'trough', 'What the fisherman sees', 'Read Yahya’s tally'],
+      [
+        'workshop-court',
+        'delivery bench',
+        'The tray and the oven',
+        'Measure the opening for Imran',
+      ],
+      ['harvest-green', 'season board', 'The caller', 'Send a sentence across the field'],
+      ['seed-library', 'seeds', 'Through the shutters', 'Guide Nuh along a row'],
+    ],
+  ],
 ];
 export const locations = worlds.flatMap(([code, world, rows], chapter) =>
   rows.map(([place, object, title, label], i) => ({
