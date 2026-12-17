@@ -1,29 +1,29 @@
 {
-  "stamp": "2026-12-17T05:09:41Z",
+  "stamp": "2026-12-17T05:27:29Z",
   "release": "ec646e87",
   "next": ["2026-12-17T06:45:00Z", "2026-12-17T08:00:00Z"],
-  "note": "A basket has to cross a valley. Two neighbours send instructions in Arabic. The new line will carry orders between workshops in all twelve clusters.",
+  "note": "At nine, Badriya lent the town a cup of lentils until Thursday. The town has paid her back. Eleven years have gone by.",
   "recent": "Choose My story or keep your journey and visit Origins in the Wardrobe. Try 36 handwriting sheets, 24 witness files and 16 Palace hearings. Look for the night round and Ranger station in Field guide.",
-  "headline": "Over the orchard",
+  "headline": "Until next Thursday",
   "writing": [
     ["Story scenes", 110, 110, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files and 36 handwriting lessons in the Library."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 230, 230, 264, "216 single evenings and 14 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 88, 88, 176, "82 books, including 9 shorter editions. 6 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 88, 90, 176, "83 books, including 9 shorter editions. 7 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 137, 137, 192, "120 language patterns, 16 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T05:09:41Z", "ec646e87", "Over the orchard", "A basket has to cross a valley. Two neighbours send instructions in Arabic. The new line will carry orders between workshops in all twelve clusters.", 43, 1601, 1601],
     ["2026-12-17T05:00:43Z", "25ce0a9a", "Where you grew up", "Choose My story before you begin, or visit Origins in the wardrobe. Remember fetching a rope for the quay porters. Look at the crate on the Arrival quay to see what happened next.", 43, 1601, 1524],
     ["2026-12-17T04:58:45Z", "25ce0a9a", "What will you dip the rag in?", "The slate needs washing. Choose water, ink or tea and see what Salim does. All 36 Library sheets are open, from a single alif to the six letters that let go.", 42, 1601, 1524],
     ["2026-12-17T04:51:23Z", "25ce0a9a", "The house without a mirror", "They keep their portraits inside the cupboard door. Four people live here. The visitor finds a fifth.", 42, 1565, 1524],
     ["2026-12-17T04:46:33Z", "25ce0a9a", "Forty days a shopkeeper", "The second shift has five parcels and two customers. Follow Bashir’s shop for forty days, help Sabir settle a wage or look for a missing number on a torn page.", 42, 1563, 1524],
     ["2026-12-17T04:37:22Z", "25ce0a9a", "A second drawer", "Mum says she wrote now and then. Sakina has filled two drawers. All 24 witness files are now at the table, including the day a blot in the register settled an argument about the weather.", 42, 1560, 1524],
-    ["2026-12-17T04:33:58Z", "25ce0a9a", "One thumb short", "Zubayda wants her present back. It was a very good pan. Slide a drawing under the copper, then work out where the thumb of a left-handed cook will rest.", 42, 1554, 1524],
-    ["2026-12-17T04:27:46Z", "25ce0a9a", "A cup before sunrise", "Harith can see the taps his father can hardly hear. Move a cup from one stool to another and put it back on the shelf. Then divide six blankets between two carts before the bridge closes.", 42, 1553, 1524]
+    ["2026-12-17T04:33:58Z", "25ce0a9a", "One thumb short", "Zubayda wants her present back. It was a very good pan. Slide a drawing under the copper, then work out where the thumb of a left-handed cook will rest.", 42, 1554, 1524]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["ec646e87",["Mum’s road",38216,3142],["Handwriting",348,0],["Cases",13024,6219],["Evenings",54345,0],["Long letters",6045,2578],["Long shelf",143437,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6827],["Patterns",15292,5177],["Inquiries",24164,3981]],

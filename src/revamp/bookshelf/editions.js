@@ -164,4 +164,16 @@ export const editions = [
     false,
     () => import('./stories/mirror.js'),
   ],
+  [
+    'SHE-5-03|Marketplace|The measure|الْمِكْيَالُ|Badriya|Cup|I was nine when they asked me to lend the whole town a cup of lentils until next Thursday. Yesterday I got them back. I’m twenty.',
+    10931,
+    false,
+    () => import('./stories/measure.js'),
+  ],
+  [
+    'CIR-07|Palace|The promise on the bridge|الْوَعْدُ عَلَى الْجِسْرِ|Yasmin|Wave|Naim promised to wait at the bridge. Isa went past underneath. One man remembers every word. The other remembers a brown sleeve and the last six plums of summer.',
+    3535,
+    false,
+    () => import('./stories/plums.js'),
+  ],
 ];

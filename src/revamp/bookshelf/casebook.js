@@ -1,6 +1,10 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-07':
+    'Hold the missing plum, a sentence on the back of a letter and the lamplighter’s invitation up against one another. Who heard a promise and who expected one?',
+  'SHE-5-03':
+    'Keep the words on the yellow slip, the number on a jar and the mark on a cup. What can Badriya promise the potter when a cup has so many meanings?',
   'CIR-06':
     'Keep a hand on the curtain, a book up a sleeve and an empty chair by the door. How much of someone else would you find in a portrait of yourself?',
   'SHE-5-02':

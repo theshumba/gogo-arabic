@@ -4396,4 +4396,8 @@ The [December game](https://theshumba.github.io/gogo-arabic/play/?v=ec646e87&qui
 
 Source a96498b3 passed 1,075 checks. The Pages build ec646e87 opened 20 activities from the menu in Firefox and carried a new family into Continue. The offline set has 1,807 files. With networking disabled, a fresh tab reached the Palace gate and served part of a recording. The gallery and the harbour show the same public copy.
 
-Where the story stands, 1,601 of 1,850 subjects have public drafts. A first path through eleven collections has 316,474 reading words and 31,484 model words after removing repeated sentences. These counts leave open length, practice time, teacher review, complete speech and the remaining 21 milestones.
+### 545. Until next Thursday
+
+Badriya keeps the cup while the market changes around her in The measure. For the seventh reading circle, Naim has promised to wait on a bridge. Isa passes unseen in the boat below. Can a promise hold if the other person never heard it?
+
+Where the story stands, the local shelf has 83 books and 7 reading circles across 371 sittings with 158,011 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still ec646e87. Language review and measured study time are open.
