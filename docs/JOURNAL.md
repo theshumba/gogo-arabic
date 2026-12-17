@@ -5012,4 +5012,10 @@ The inquiry desk uses 74 short words to recognise an unfinished quotation. The A
 
 The harbour book opens at arrivals and closes at departures. Between those two lists there is room for Ribhi’s father. In The lamp on the rock the two keepers of a light get to decide which parts of a winter’s story to make public. These shorter Coast books add 9,700 draft Arabic story words over 40 sittings with 76 glossary entries.
 
-Where the story stands, the local shelf has 108 books and 19 reading circles across 843 sittings with 393,800 draft Arabic story words. 22 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 667. The keeper of the last seat
+
+Ferry 29 brings 31 more subjects into the solo game. There are six more shorter serials in the Palace, twelve hearings, ten books and three reading circles. The first Grade Seven story arrived in time. At the last hearing you sit in Sadiqa’s seat. There is a place on the bench for the letters from all 48 cases. A different outcome leaves a different letter.
+
+The public release 52f3e409 comes from 2a647de9. In the isolated copy, 1,486 checks across 247 files passed. The opening, return and offline pack ran in quiet Firefox with new saves. The pack contains 1,925 assets and 543 registered V4 recordings. Current content includes the shorter editions of 20 books, one circle and all 48 serials.
+
+Where the story stands, 1,776 of the 1,850 subjects have a public draft. The first route through 24 collections contains 735,914 Arabic reading words and 41,635 words of example replies. These counts cover different material. Neither measures time with a learner. Teacher review, recording gaps, the twelve classical selections and the three 2,200-hour journeys remain open.

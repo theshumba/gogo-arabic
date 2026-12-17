@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=0afabe4c). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=0afabe4c&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=52f3e409). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=52f3e409&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -58,6 +58,12 @@ For **The dress nobody will wear**, compare the boxes in the weavers’ lane and
 
 In **The pupil who learned nothing**, move a lamp down to the edge of a wax tablet. Send a cart one boat further. Keep the last decision and look at the work board in the Coast boatyard.
 
+## A place in the shade
+
+At Sadiqa’s table search for **A story that was sold**. Find the chipped tile. When you return to the Evening Market, look at the cushions in the story room. Then try **The question that nobody asked**. Keep count by moving ten pebbles and borrow a vase to see the water inside.
+
+In **The council against itself** the three nods matter more than ever. Read the marks from right to left and speak up in Sadiqa’s chair. Open **Letters in the shade** and read the first one. Match the next letter to one of your hearings. If you have only one letter, finish another hearing. Use **Return to the bench** in the small court to pick up the bundle again.
+
 ## Write a label for Salim
 
 Choose **Letters by hand** or use the slate in the Library script class. Find the standing alif, copy a word and turn the model over. Najwa wants to wash a slate. Work out which label she needs. [Inside the classroom](hands/README.md).
@@ -81,6 +87,12 @@ Finish one of the seven **District stories** in any world. After you bind the ma
 At the Palace, read **Smoke** in the small council room after helping Lina with both petitions. Look for the washing on the roof. When the clerk has put his papers away, go to Fatima’s bakery in the Oasis and look at the sign.
 
 At the Library, try **The interpreter’s notebook** in Grade 6 of **The long shelf**. Find out what Manal’s daughter writes on the third line. On the Coast, look for **The ship with no captain** in Evening stories. Who can speak for a deck full of people?
+
+## An empty chair and a block of ice
+
+At the Palace, look at the entrance to the manuscript room in the Royal court. In **A cup in the manuscript room**, ask Rashida about the chair. In Evening stories, follow **The empty chair** across 24 nights.
+
+Find **Flour** in Grade 5 on The long shelf. Mum has until morning to trace one loaf to its field. In Grade 6 try **The pass** on the Mountain. Account for the weight of a block of ice, the money you spent and the hour you owe a school. In Grade 7 open **On borrowing** and find the ninth essay. Huda thinks the keeper left someone out.
 
 ## Two paths in the same street
 

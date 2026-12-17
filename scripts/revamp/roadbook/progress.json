@@ -1,34 +1,33 @@
 {
-  "stamp": "2026-12-17T22:29:36Z",
-  "release": "0afabe4c",
-  "next": ["2026-12-17T22:30:00Z", "2026-12-17T23:15:00Z"],
-  "note": "Two new Grade Six stories are ready on the Coast. Find a space for a missing passenger and help Suad decide what to print in her school paper.",
-  "recent": "Look at the lamp downstairs after binding the manuscript. The eight drawers hold letters from all 56 District stories. The Palace has 14 more hearings, including the loaf in the Souk. Try four new Grade Six books and finish the last Coast serials.",
-  "headline": "The harbour ledger and the lamp",
+  "stamp": "2026-12-17T22:36:37Z",
+  "release": "52f3e409",
+  "next": ["2026-12-18T00:30:00Z", "2026-12-18T01:15:00Z"],
+  "note": "Two more Grade Six books are ready on the Coast. At the date store a handwritten order and a broken clay boat have turned up in a story about a jar.",
+  "recent": "All 48 serials have playable shorter editions. Sit in Sadiqa’s chair and collect letters after the last of the 48 hearings. Huda is waiting on the Grade Seven shelf.",
+  "headline": "Husna has a question",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 258, 264, 264, "216 single evenings and 48 shorter serials of 24 nights. Each complete serial counts once."],
+    ["Evenings", 264, 264, 264, "216 single evenings and 48 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 112, 127, 176, "108 books, including 22 shorter editions. 19 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 125, 127, 176, "108 books, including 22 shorter editions. 19 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
-    ["Inquiries", 157, 169, 192, "120 language patterns, 48 Palace hearings and a six-visit investigation in the grove."]
+    ["Inquiries", 169, 169, 192, "120 language patterns, 48 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T22:33:01Z", "0afabe4c", "The Palace ferry has sailed", "The 31 new subjects include the final six Palace serials, twelve hearings, ten books and three circles. Husna is putting the date store in order for the next trip.", 55, 1778, 1745],
+    ["2026-12-17T22:29:36Z", "0afabe4c", "The harbour ledger and the lamp", "Two new Grade Six stories are ready on the Coast. Find a space for a missing passenger and help Suad decide what to print in her school paper.", 55, 1778, 1745],
     ["2026-12-17T22:21:47Z", "0afabe4c", "Two arrivals before the ferry leaves", "On borrowing and The day the rule was right join the Palace stories. The ferry carries 31 new subjects, including the first Grade Seven book.", 55, 1776, 1745],
     ["2026-12-17T22:20:54Z", "0afabe4c", "An echo for Azza", "The nineteenth reading circle is ready here. Azza reads notices to a bare nail. The children in the square hear something quite different.", 55, 1776, 1745],
     ["2026-12-17T22:19:29Z", "0afabe4c", "Huda and the ninth essay", "Grade Seven opens in the Library. Huda and a retired keeper disagree about what it costs to lend something. Keep an eye out for a square of blue cloth.", 55, 1775, 1745],
     ["2026-12-17T22:16:37Z", "0afabe4c", "The next ferry is packed", "A place on the shaded bench, six Palace serials, twelve hearings, nine books and two reading circles are on board. There are 29 new subjects.", 55, 1774, 1745],
-    ["2026-12-17T22:04:42Z", "0afabe4c", "Letters in the shade", "Sadiqa has put aside a place on the bench. Every hearing leaves a letter here after The council against itself. Match letters to the stories you remember.", 55, 1774, 1745],
-    ["2026-12-17T22:04:13Z", "0afabe4c", "A field for Amal’s loaf", "In Flour, Mum has until morning to trace a loaf of bread back to its field. Amal needs it on the school map. Mum only finds out why on the way home from the mill.", 55, 1774, 1745],
-    ["2026-12-17T22:01:09Z", "0afabe4c", "The last two hearings", "At Safiya’s tent the tenth cup of water costs Ayub two mornings at school. In the Palace, Sadiqa gives up her seat and asks you to hear a case against the council itself.", 55, 1773, 1745]
+    ["2026-12-17T22:04:42Z", "0afabe4c", "Letters in the shade", "Sadiqa has put aside a place on the bench. Every hearing leaves a letter here after The council against itself. Match letters to the stories you remember.", 55, 1774, 1745]
   ],
   "work": [15,12,1,19,48,1],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
-  "boat": {"base":"0afabe4c","stage":1,"counts":[182,160,264,180,125,256,248,192,169],"features":["Tell 216 evenings and finish 48 serials"]},
-  "inventory": ["0afabe4c",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",118210,0],["Long letters",6027,2572],["Long shelf",306103,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",48887,8959],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
+  "inventory": ["52f3e409",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",132717,0],["Long letters",6027,2572],["Long shelf",383801,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",64927,11805],["The green thread",773,0],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [
     ["The eight worlds", [
       "P Begin at home, skip the film or continue a save",
@@ -52,7 +51,7 @@
     ]],
     ["Stories and books", [
       "P Send replies across all 160 cases",
-      "B Tell 216 evenings and finish 48 serials",
+      "P Tell 216 evenings and finish 48 serials",
       "P Exchange 180 long letters",
       "W Finish all 176 books and reading circles",
       "P Take all 256 requests at work",
