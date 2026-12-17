@@ -4724,4 +4724,10 @@ A child knows her grandfather by the red thread on a stool in an empty room. Wor
 
 Two uncovered pixels below the sill failed the first rendering check. The wall now meets the floor and all nineteen tests pass. Hamid’s two sittings ran to the last question. Both endings left their note at the actual board in a muted game.
 
-Where the story stands, Hamid’s hearing adds 1,188 draft Arabic words to read and 252 in the model lines. A child who spots her grandfather in the picture and a learner whose writing has slipped into view both have a claim on the page. The painting contains no person. After the case inspect the passage board outside the Reading gallery.
+### 608. The ferry has a departure board
+
+Under the next update window, a second boat shows the journey from the workshop to the public game. It lists the four groups of drafts waiting on the pier and the new milestone. Its four positions come from release records. A later draft stays ashore once a copy is packed.
+
+A disposable Desktop copy loaded, packed, sailed and landed with a late addition waiting for the next crossing. Comparing the stage name alone had caught the previous list before the new list arrived. The exercise now also waits for a fresh headline. Both versions passed on the narrow phone and the laptop. The panels share a keyboard exit and honour reduced motion.
+
+Where the story stands, 52 of 64 milestones and 1,707 of 1,850 adaptations are here. The public build remains 766ce7fc until the next crossing. The date is still a window for the next update. The final language, voice and learner time decisions have no date.

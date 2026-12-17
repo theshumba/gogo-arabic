@@ -29,7 +29,8 @@
        <p><span id="pocketFresh"></span>Full game estimate · Months, including Arabic review</p>
      </section>
    <section class="status">
-     <div><div class="eyebrow">Next playable update</div><b id="when"></b><div id="window"></div></div>
+     <div><div class="eyebrow">Next playable update</div><b id="when"></b><div id="window"></div>
+       <button type="button" id="lookOut" aria-controls="crossing" aria-expanded="false">Departure board</button></div>
      <div><div class="eyebrow">Full game estimate</div><b>Months</b><div>No fixed date yet. Arabic review, recording and play time are still open.</div>
        <button type="button" id="lookAhead" aria-controls="horizon" aria-expanded="false">What’s left?</button></div>
      <div class="making"><div class="eyebrow">In the workshop</div><b id="now"></b><div id="note"></div>
@@ -39,6 +40,27 @@
        </div>
        <button type="button" id="lookBack" aria-controls="harbour" aria-expanded="false" hidden>Open harbour log</button></div>
    </section>
+   <section id="crossing" tabindex="-1" hidden aria-label="Departure board">
+     <div class="line"><h2>Departure board</h2><span id="travelStatus" class="eyebrow"></span></div>
+     <div class="voyage">
+       <svg id="ferry" width="42" height="24" viewBox="0 0 42 24" aria-hidden="true" shape-rendering="crispEdges">
+         <path fill="var(--brass)" d="M18 1h4v7h-4zM29 0h1v12h-1z"/>
+         <path fill="var(--gold)" d="M30 0h8v1h-2v2h2v1h-8zM17 1h6v1h-6z"/>
+         <path fill="var(--gold-lite)" d="M6 8h21v7H6z"/>
+         <path fill="var(--mint)" d="M4 8h2V6h20v1h2v2H4z"/>
+         <path fill="var(--lake)" d="M8 10h3v3H8zM13 10h3v3h-3zM18 10h3v3h-3zM23 10h2v3h-2z"/>
+         <path fill="var(--brass)" d="M2 15h36v2h-2v2h-3v2H7v-2H4v-2H2z"/>
+         <path fill="var(--gold)" d="M2 14h37v2H2zM8 18h4v1H8zM25 18h6v1h-6z"/>
+         <path fill="var(--text)" d="M1 21h12v1H1zM17 21h19v1H17zM7 23h15v1H7z"/>
+       </svg>
+       <ol id="stations"><li>Loading</li><li>Packed</li><li>At sea</li><li>Live</li></ol>
+     </div>
+     <p id="manifest"></p>
+     <ul id="cargo"></ul>
+     <div id="onBoard"></div>
+     <p id="ashore"></p>
+     <div class="line"><button id="leavePier" type="button">Close board</button><span class="eyebrow" id="docked"></span></div>
+   </section>
    <section id="horizon" tabindex="-1" hidden aria-label="What remains">
      <div class="line"><h2>Beyond the pier</h2><span class="eyebrow" id="pending"></span></div>
      <p id="balance"></p>
@@ -46,7 +68,7 @@
      <p class="timing">One short story can be ready in a morning. Finishing the recordings, reviewing the Arabic with teachers and measuring three full journeys will take much longer. That’s why the bar can’t predict a finish date.</p>
      <button id="foldUp" type="button">Close list</button>
    </section>
-   <section id="harbour" hidden aria-label="Harbour log">
+   <section id="harbour" tabindex="-1" hidden aria-label="Harbour log">
      <div class="line"><h2>Harbour log</h2><span class="eyebrow">Newest first</span></div>
      <ol id="arrivals"></ol>
      <button id="rollUp" type="button">Close log</button>

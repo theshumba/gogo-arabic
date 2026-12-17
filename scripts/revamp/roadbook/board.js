@@ -35,6 +35,7 @@
     canvas = document.querySelector('canvas');
   function art() {
     paint = seafront(canvas, cast, still);
+    $('crossing').classList.toggle('sail', !still);
     insert('move', still ? 'Play motion' : 'Pause motion');
   }
   function animate(t) {
@@ -391,34 +392,93 @@
       )
       .join('');
   }
-  const ahead = $('lookAhead');
-  function horizon(show) {
-    if (show && !$('harbour').hidden) roll(false);
-    $('horizon').hidden = !show;
-    ahead.setAttribute('aria-expanded', String(show));
-    ahead.textContent = show ? 'Close list' : 'What’s left?';
-    if (show) {
-      $('horizon').focus({ preventScroll: true });
-      $('horizon').scrollIntoView({ block: 'start', behavior: still ? 'instant' : 'smooth' });
-    } else ahead.focus();
+  // Once a copy is packed, later chapters wait for the following boat.
+  // Only the published inventory can move the last marker to Live.
+  function departure(d) {
+    const sailing = d.boat?.base === d.release ? d.boat : null;
+    const steps = d.steps
+      .flatMap((row) => row[1])
+      .filter((s) => s[0] === 'B')
+      .map((s) => s.slice(2));
+    const features = sailing?.features || steps;
+    const amounts = d.writing.map((r, i) => Math.max(0, (sailing?.counts[i] ?? r[2]) - r[1]));
+    const count = amounts.reduce((a, b) => a + b, 0);
+    const after = d.writing.reduce((a, r) => a + r[2] - r[1], 0) - count;
+    const stage = sailing?.stage ?? (count || features.length ? 0 : 3);
+    const noun = (n, label) => fmt(n) + ' ' + label + (n === 1 ? '' : 's');
+    const labels = ['Loading here', 'Packed on this Mac', 'Travelling to the site', 'Live now'];
+    const descriptions = [
+      'These additions are playable on this Mac. The next build can still change.',
+      'This copy has been set aside for the next release. Anything finished later stays on the pier.',
+      'The copy has been sent. The public tally changes once it opens from the site and works offline.',
+      'The latest copy is live. This board will fill up when the next additions are ready.',
+    ];
+    insert('travelStatus', labels[stage]);
+    const cross = $('crossing');
+    cross.style.setProperty('--dock', stage * 25 + 12.5 + '%');
+    cross.classList.toggle('sail', !still);
+    [...$('stations').children].forEach((li, i) => {
+      li.classList.toggle('passed', i < stage);
+      if (i === stage) li.setAttribute('aria-current', 'step');
+      else li.removeAttribute('aria-current');
+    });
+    insert('manifest', (count ? noun(count, 'new draft') + '. ' : '') + descriptions[stage]);
+    $('cargo').innerHTML = d.writing
+      .map(([k], i) =>
+        amounts[i] ? '<li><span>' + esc(k) + '</span><b>+' + fmt(amounts[i]) + '</b></li>' : ''
+      )
+      .join('');
+    const names = new Map([
+      [
+        d.steps[1][1][5].slice(2),
+        'Two paths in all eight worlds · Parcel rounds and the Witness book',
+      ],
+      [d.steps[0][1][6].slice(2), 'All 182 subjects from the first story list'],
+      [d.steps[0][1][7].slice(2), 'Letters home that remember what you did along the way'],
+      [d.steps[2][1][1].slice(2), 'All 216 evenings and 48 serials'],
+      [d.steps[2][1][3].slice(2), 'The complete shelf of 176 books and circles'],
+      [d.steps[2][1][7].slice(2), 'All 192 language puzzles, hearings and inquiries'],
+    ]);
+    $('onBoard').innerHTML = features.map((s) => '<p>' + esc(names.get(s) || s) + '</p>').join('');
+    insert('docked', 'Last arrival · ' + d.release);
+    insert(
+      'ashore',
+      after > 0
+        ? noun(after, 'later draft') + (after === 1 ? ' is' : ' are') + ' waiting for another trip.'
+        : ''
+    );
+    insert('lookOut', $('crossing').hidden ? 'Departure board' : 'Close board');
   }
-  ahead.onclick = () => horizon($('horizon').hidden);
-  $('foldUp').onclick = () => horizon(false);
-  const look = $('lookBack');
-  function roll(show) {
-    if (show && !$('horizon').hidden) {
-      horizon(false);
-      look.focus({ preventScroll: true });
+  const boards = [
+    ['lookOut', 'crossing', 'leavePier', 'Departure board', 'Close board'],
+    ['lookAhead', 'horizon', 'foldUp', 'What’s left?', 'Close list'],
+    ['lookBack', 'harbour', 'rollUp', 'Open harbour log', 'Close harbour log'],
+  ];
+  function drawer(active) {
+    for (const [button, panel, , open, close] of boards) {
+      const visible = panel === active;
+      $(panel).hidden = !visible;
+      $(button).setAttribute('aria-expanded', String(visible));
+      insert(button, visible ? close : open);
     }
-    $('harbour').hidden = !show;
-    look.setAttribute('aria-expanded', String(show));
-    look.textContent = show ? 'Close harbour log' : 'Open harbour log';
-    if (show)
-      $('harbour').scrollIntoView({ block: 'start', behavior: still ? 'instant' : 'smooth' });
-    else look.focus();
+    if (!active) return;
+    $(active).focus({ preventScroll: true });
+    $(active).scrollIntoView({ block: 'start', behavior: still ? 'instant' : 'smooth' });
   }
-  look.onclick = () => roll($('harbour').hidden);
-  $('rollUp').onclick = () => roll(false);
+  for (const [button, panel, fold] of boards) {
+    const shut = () => {
+      drawer(null);
+      $(button).focus();
+    };
+    $(button).onclick = () => ($(panel).hidden ? drawer(panel) : shut());
+    $(fold).onclick = shut;
+    $(panel).addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        shut();
+      }
+    });
+  }
   function lights(batch) {
     const box = $('batch');
     box.hidden = true;
@@ -470,6 +530,7 @@
       lights(d.batch);
       arrivals(d);
       beyond(d);
+      departure(d);
       insert('version', 'Published · ' + d.release);
       $('play').href = 'https://theshumba.github.io/gogo-arabic/play/?v=' + d.release + '&quiet';
       refresh();

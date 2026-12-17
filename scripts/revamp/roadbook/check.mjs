@@ -128,6 +128,20 @@ try {
     await shot('hours-' + target);
     await p.locator('[data-mode=game]').tap();
     await shot('narrow-' + target);
+    const cargo = state.writing
+      .map((r, i) => (state.boat?.counts[i] ?? r[2]) - r[1])
+      .filter((n) => n > 0);
+    await p.locator('#lookOut').tap();
+    await p.waitForTimeout(490);
+    assert.deepEqual(
+      (await p.locator('#cargo b').allTextContents()).map((t) => Number(t.replaceAll(',', ''))),
+      cargo
+    );
+    assert.equal(await p.locator('#stations li[aria-current=step]').count(), 1);
+    await shot('boat-phone-' + target);
+    await p.keyboard.press('Escape');
+    assert(await p.locator('#crossing').isHidden());
+    assert(await p.locator('#lookOut').evaluate((el) => document.activeElement === el));
     await p.locator('#lookAhead').tap();
     assert.equal(await p.locator('#stillOpen li').count(), states.length - built);
     const pending = state.writing.reduce((a, row) => a + row[3] - row[2], 0);
@@ -159,13 +173,71 @@ try {
     await p.setViewportSize({ width: 1280, height: 720 });
     await p.evaluate(() => window.scrollTo(0, 0));
     await shot('laptop-' + target);
+    await p.locator('#lookOut').click();
+    await p.waitForTimeout(550);
+    await shot('boat-' + target);
     await p.locator('#lookAhead').click();
+    assert(await p.locator('#crossing').isHidden());
     await p.waitForTimeout(550);
     await shot('desktop-pending-' + target);
     if (state.trail.length) {
       await p.locator('#lookBack').click();
       assert(await p.locator('#horizon').isHidden());
       assert(await p.locator('#harbour').isVisible());
+    }
+    if (target === 'standalone') {
+      // All fixtures are confined to the disposable copy of the tracker.
+      // New work after packing must stay out of the sailing totals.
+      const example = structuredClone(state);
+      for (const r of example.writing) r[1] = r[2];
+      example.writing[0][1] -= 3;
+      const raw = JSON.stringify(state).replaceAll('<', '\\u003c');
+      assert(html.includes(raw));
+      await p.locator('#lookOut').click();
+      for (const [i, label] of ['Loading', 'Packed', 'At sea', 'Live'].entries()) {
+        example.stamp = new Date(Date.parse(state.stamp) + 5000 + i * 1000).toISOString();
+        example.headline = 'Test cargo ' + i;
+        example.boat = null;
+        if (i === 1 || i === 2)
+          example.boat = {
+            base: example.release,
+            stage: i,
+            counts: example.writing.map((r, k) => r[2] - (k === 0 ? 1 : 0)),
+            features: [],
+          };
+        if (i === 3) {
+          example.writing[0][1] += 3;
+          example.steps = example.steps.map(([k, row]) => [
+            k,
+            row.map((s) => s.replace(/^B /, 'P ')),
+          ]);
+        }
+        const replacement = JSON.stringify(example).replaceAll('<', '\\u003c');
+        writeFileSync(
+          file,
+          html.replace(raw, () => replacement)
+        );
+        await p.locator('#sync').click();
+        await p.waitForFunction(
+          (headline) => document.getElementById('now').textContent === headline,
+          example.headline
+        );
+        await p.waitForFunction(
+          (stamp) =>
+            document.getElementById('stations').querySelector('[aria-current]').textContent ===
+            stamp,
+          label
+        );
+        assert.equal(
+          (await p.locator('#cargo b').allTextContents()).join(''),
+          i === 0 ? '+3' : i === 3 ? '' : '+2'
+        );
+        assert.equal(
+          (await p.locator('#ashore').textContent()).includes('1 later draft'),
+          i === 1 || i === 2
+        );
+        assert.equal(await p.locator('#stations .passed').count(), i);
+      }
     }
     assert.equal(await p.locator('audio').count(), 0);
     assert.deepEqual(requests, []);

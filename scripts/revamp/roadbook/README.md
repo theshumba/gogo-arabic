@@ -14,11 +14,15 @@ Open What’s left under the full game estimate to see each remaining milestone.
 
 The lamps under the news show how far the current job has come. A lit lamp represents one complete group. A single lit wick means that a group has started. A lamp does not move the overall milestone count.
 
+Choose **Departure board** to see what changed since the public release. The ferry starts at Loading when there are new drafts or milestones. Packed uses a copy of the counts at the point the build was set aside. At sea means the upload has gone to Pages. The public totals only move once the new build can be played and the offline copy opens. Work added after packing waits for another crossing. Tap a different harbour panel or press Escape to put this one away.
+
 Open the harbour log under the latest news to read the last eight checkpoints. Each line compares its tally with the one below. The oldest shows its totals. None of this needs a visitor or a save to stay open.
 
 ## Updating the record
 
 Keep up to seven preceding checkpoints in the trail array, newest first. Each entry contains time, release, title, report, milestone count, playable draft count and published draft count. Update the UTC date, next release window, details and confirmed counts in progress.json at a checkpoint. Choose a future window only when a release is in preparation. Use null between releases. Writing rows hold published, playable including published, then proposed counts. Keep the published counts at the exact snapshot used to build the Pages copy.
+
+An optional boat record contains the current public revision in base, the nine packed totals in counts, and the text of the packed milestones in features. Set stage to 1 when the snapshot is frozen and 2 when sent to the public site. Clear the record on a fresh publication. The clock never changes the ferry’s progress.
 
 An optional batch row holds the job name, built count, total and units per lamp. For the Headworks, ten lamps each represent sixteen different faults. Remove the row between jobs.
 

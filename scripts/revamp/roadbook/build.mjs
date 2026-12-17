@@ -76,6 +76,19 @@ for (const [i, [key, live, done, total]] of state.writing.entries()) {
       key + ' is ahead of the local catalogue'
     );
 }
+if (state.boat) {
+  const ship = state.boat;
+  assert(ship.base === state.release && [1, 2].includes(ship.stage));
+  assert(ship.counts.length === state.writing.length);
+  ship.counts.forEach((n, i) =>
+    assert(Number.isInteger(n) && n >= state.writing[i][1] && n <= state.writing[i][2])
+  );
+  const waiting = state.steps
+    .flatMap((row) => row[1])
+    .filter((s) => s[0] === 'B')
+    .map((s) => s.slice(2));
+  assert(ship.features.every((t) => waiting.includes(t)));
+}
 if (state.batch) {
   const [name, done, total, step] = state.batch;
   assert(name && [done, total, step].every(Number.isSafeInteger));

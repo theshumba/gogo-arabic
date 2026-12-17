@@ -547,6 +547,8 @@ th {
     font-size: 9px;
   }
 }
+#lookOut,
+#leavePier,
 #foldUp,
 #lookAhead,
 #lookBack,
@@ -557,6 +559,7 @@ th {
   text-underline-offset: 4px;
   padding: 10px 0;
 }
+#crossing,
 #horizon,
 #harbour {
   scroll-margin: 14px;
@@ -566,6 +569,7 @@ th {
   border-top: 2px solid var(--brass);
   box-shadow: 0 4px var(--shadow);
 }
+#crossing h2,
 #horizon h2,
 #harbour h2 {
   margin: 0;
@@ -801,7 +805,7 @@ th {
   max-width: 520px;
   padding: 5px 0 12px;
 }
-.pocket :is(.status, footer, nav, #content, #horizon, #harbour, .foot, #legend, #cap) {
+.pocket :is(.status, footer, nav, #content, #crossing, #horizon, #harbour, .foot, #legend, #cap) {
   display: none;
 }
 .pocket header {
@@ -933,5 +937,119 @@ th {
   }
   #when {
     font-size: 14px;
+  }
+}
+#crossing .line {
+  flex-wrap: wrap;
+}
+.voyage {
+  position: relative;
+  padding-top: 50px;
+  margin-top: 12px;
+}
+#stations {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  font: clamp(12px, 1.4vw, 15px)/1.4 var(--pix);
+  text-align: center;
+  color: var(--body);
+}
+#stations li {
+  position: relative;
+  padding: 21px 0 0;
+}
+#stations li::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: calc(50% - 5px);
+  width: 9px;
+  height: 9px;
+  background: var(--plum);
+  border: 2px solid var(--brass);
+  transform: rotate(45deg);
+  box-shadow: 0 0 0 2px var(--ink);
+}
+#stations li.passed::after {
+  background: var(--mint);
+}
+#stations li[aria-current] {
+  color: var(--gold-lite);
+}
+#stations li[aria-current]::after {
+  background: var(--gold);
+}
+#stations::before {
+  content: '';
+  position: absolute;
+  left: 12.5%;
+  right: 12.5%;
+  top: 56px;
+  height: 4px;
+  background: var(--lake);
+  border-top: 1px dashed var(--mint);
+}
+#ferry {
+  position: absolute;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 40px;
+  top: 4px;
+  left: var(--dock, 12.5%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sail #ferry {
+    transition: left 1.4s steps(45);
+  }
+}
+#manifest {
+  max-width: 71ch;
+  color: var(--body);
+}
+#cargo {
+  list-style: none;
+  display: grid;
+  gap: 6px 26px;
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  margin: 0;
+  padding: 0;
+}
+#cargo li {
+  display: flex;
+  gap: 7px;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--edge);
+  color: var(--text);
+}
+#cargo b {
+  font: 16px var(--pix);
+  color: var(--mint);
+}
+#onBoard p {
+  margin: 14px 0 3px;
+  max-width: 70ch;
+}
+#ashore {
+  font-size: 14px;
+  color: var(--body);
+  margin-bottom: 0;
+}
+#ashore:empty {
+  display: none;
+}
+@media (max-width: 480px) {
+  #stations {
+    margin-inline: -10px;
+  }
+  #ferry {
+    width: 54px;
+  }
+  #crossing .line {
+    gap: 6px;
   }
 }
