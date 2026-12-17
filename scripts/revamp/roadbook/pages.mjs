@@ -223,7 +223,16 @@ export async function countDrafts(root) {
     const { slips, supper } = await get('beacons/pennant/letters');
     const { read } = group('The borrowed sash');
     for (const slip of slips) read(slip.ar);
-    for (const [,request] of supper) read(request);
+    for (const [, request] of supper) read(request);
+  }
+  if (present('beacons/watch/calls')) {
+    const { logs, aids, wrong, kits } = await get('beacons/watch/calls');
+    const { read } = group('Harbour Watch');
+    for (const l of logs) for (const call of [...l.steps.flat(), ...l.thanks, l.end]) read(call.ar);
+    for (const row of [...aids, ...wrong, ...kits.slice(1)]) read(row.ar);
+    const { notes } = await get('beacons/watch/after');
+    for (const row of notes)
+      for (const sentence of [row.need, ...row.items, row.thanks]) read(sentence.ar);
   }
   return rows();
 }

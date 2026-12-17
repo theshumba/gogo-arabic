@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { banner, coastChart } from './harbour.js';
+import { Post } from '../watch/Post.jsx';
 import { chart } from './signals.js';
 import { districts, clubs, regions } from './coast.js';
 import {
@@ -191,6 +192,7 @@ export function Brief({ s, set }) {
             {s.message}
           </p>
         )}
+        <Post key={d.id} s={s} set={set} id={d.id} />
         <Steward s={s} d={d} />
         <SeasonCard s={s} set={set} compact />
       </div>

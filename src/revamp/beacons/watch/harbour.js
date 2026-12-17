@@ -148,7 +148,7 @@ function peaks(w, b, tick) {
   }
 }
 function water(w, b, tick) {
-  const { r, l, d, oval, rand } = w,
+  const { r, d, oval, rand } = w,
     t = bays[b.season];
   r(0, 0, 400, 240, t[1]);
   for (let k = 0; k < 5; k++) {
@@ -351,7 +351,7 @@ function island(w, b, n, x, y) {
     oval(x, y - 2, 10, 8, p.gilt);
     for (let j = 0; j < 6; j++) d(x + rand(14) - 7, y + rand(11) - 7, p.cedar);
     if (!up && (n + b.col) % 5 === 0) {
-      tower(w, x, y + 5, trim(b), n % 2);
+      tower(w, x, y + 5, trim(b));
       return;
     }
     if ((n + b.col) % 3 === 0) {
@@ -430,7 +430,7 @@ function hut(w, x, y, t) {
   r(x + 4, y - 20, 4, 3, p.walnut);
   r(x + 4, y - 20, 4, 1, p.oak);
 }
-function tower(w, x, y, t, k) {
+function tower(w, x, y, t) {
   const { r, oval, d } = w;
   oval(x, y, 9, 3, p.cedar);
   r(x - 6, y - 12, 13, 13, p.ink);
@@ -451,7 +451,7 @@ function tower(w, x, y, t, k) {
   d(x, y - 24, p.gilt);
 }
 function palm(w, x, y) {
-  const { l, r, d, oval } = w,
+  const { r, d, oval } = w,
     g = trees[1];
   oval(x + 1, y, 7, 2, p.cedar);
   for (let j = 0; j < 12; j++) {

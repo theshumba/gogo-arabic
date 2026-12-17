@@ -61,7 +61,7 @@ function memorial(w, x, y, b) {
   d(x - 12, y - 15, p.oak);
 }
 function direction(w, x, y, dir, tint) {
-  const { r, l } = w;
+  const { l } = w;
   for (const off of [1, 0]) {
     const c = off ? p.ink : tint;
     const dx = [1, 0, -1, 0][dir],
@@ -80,7 +80,7 @@ function direction(w, x, y, dir, tint) {
   }
 }
 function span(w, x, y, b, g, tick) {
-  const { r, d, l, oval } = w;
+  const { r, l, oval } = w;
   const open = passes(b, g, b.mask.indexOf('=')),
     tone = open ? threads.lagoon : threads.brick;
   if (b.stage === 0) {

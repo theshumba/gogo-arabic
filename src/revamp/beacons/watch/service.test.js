@@ -1,3 +1,4 @@
+import { deliver, orderFor, notes } from './after.js';
 import { describe, expect, it } from 'vitest';
 import { readCoast, valid, saveCoast } from '../straits/logbook.js';
 import {
@@ -191,4 +192,26 @@ describe('three districts per rescue', () => {
     lineOf(current(badD)).tape += '4';
     expect(readCoast(0, 3, { getItem: () => JSON.stringify(badD) }).failed).toBe(true);
   });
+});
+it('brings a supply back once to the actual district and keeps an assisted reading separate', () => {
+  const s = harbour();
+  expect(deliver(s, 0, 0)).toBe(s);
+  let after = fileWatch(finish(openWatch(s, 2)));
+  expect(deliver(after, 1, 0)).toBe(after);
+  const a = deliver(after, 8, 2);
+  expect(a.watch.after[8]).toBe(0);
+  const b = deliver(a, 8, 0);
+  expect(b.boards).toBe(after.boards + 1);
+  expect(b.watch.after[8]).toBe(4);
+  expect(deliver(b, 8, 0)).toBe(b);
+  const c = deliver(deliver(b, 14, 3), 14, 0);
+  expect(c.watch.after[14]).toBe(6);
+  const d = deliver(c, 2, 0);
+  expect(d.watch.after[2]).toBe(3);
+  expect(valid(d)).toBe(true);
+  expect(notes).toHaveLength(18);
+  for (let i = 0; i < notes.length; i++) {
+    expect([...orderFor(i)].sort()).toEqual([0, 1, 2]);
+    expect(new Set(notes[i].items.map((t) => t.ar)).size).toBe(3);
+  }
 });

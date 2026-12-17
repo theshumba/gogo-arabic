@@ -4580,4 +4580,10 @@ All seven Library stories are now in the local game. Hand back a catalogue card 
 
 Ilyas can now read six versions of a restored letter, depending on which of three things the reader hands him. The lost book called Sentences already had a place on the road. This retelling opens the cabinet and counts the same subject once. These seven rooms have 1,943 shared draft words of dialogue, 368 on paper, 75 replies and 47 words to write. Fifty checks passed. The visits ran in quiet Firefox on desktop, phone and a 320 pixel screen, with touch, controller, keyboard, writing, a return during the sky puzzle and an alternate rehearsal.
 
-Where the story stands, 14 of the 56 district scenes have their own playable stories. The first writing list has 141 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.
+### 583. All six crews home
+
+The first crew went to the wrong flag, followed a hint at sea and found the fig pickers by reading for themselves. Their first record still shows the three different readings. In the race for Pearl Slip a rival took 81 beats to cross all three districts. The player took 74. After the sixth crossing every club agreed to two weeks of quiet. On the way back to Cloud Steps the neighbours asked for a pillow. The travellers left their map on it.
+
+A return after saving once opened the map after filing the last result. Now the Watch stays open on the next choice. A gallery wait for text in a closed page was removed too. All six trips, assisted steering and hand steering, a corrected pickup, a real save and return, an opt-out, a race and a later delivery worked in silent Firefox. The routes were played with keyboard, touch and a simulated controller across compact phones and a laptop. There were 29 focused checks. The 18 requests and the rescue letters together add 852 draft words before further comparisons with other shelves.
+
+Where the story stands, all eight solo trial milestones have a playable version on this Mac. The pier counts 49 of 64 overall and 47 published. The public game is still b673b17d.

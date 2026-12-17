@@ -1,0 +1,245 @@
+.lc .hw-play {
+  --hw-edge: var(--lc-rim);
+  --hw-ink: var(--lc-night);
+  --hw-key: var(--lc-route);
+  --hw-light: var(--lc-sail);
+}
+.lc .hw-static {
+  cursor: default;
+}
+.lc .hw-play .hw-painted,
+.lc .hw-office .hw-painted {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  border: 2px solid var(--lc-night);
+}
+.lc .hw-tabs,
+.lc .hw-path,
+.lc .hw-controls,
+.lc .hw-kit {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  margin: 5px 0;
+}
+.lc .hw-begin {
+  width: 100%;
+  margin: 4px 0;
+}
+.lc .hw-office .hw-tabs button {
+  padding: 4px;
+}
+.lc .hw-cards button {
+  font-size: 0.97em;
+  line-height: 1.3;
+  padding: 9px 8px;
+  min-height: 50px;
+}
+.lc .hw-cards small {
+  display: block;
+  font-weight: 400;
+  margin-top: 4px;
+}
+.lc .hw-paper {
+  background: var(--lc-paper);
+  margin: 5px 0;
+  border-top: 4px solid var(--hw-edge);
+}
+.lc .hw-receiver {
+  outline: 0;
+}
+.lc .hw-play .hw-title h3 {
+  margin: 0;
+}
+.lc .hw-play .hw-title {
+  margin: 0 0 4px;
+}
+.lc .hw-path {
+  border: 1px solid var(--lc-night);
+  background: var(--lc-wash);
+  gap: 0;
+  margin: 5px 0 0;
+}
+.lc .hw-path span {
+  text-align: center;
+  font-weight: 600;
+  padding: 4px 3px;
+  font-size: 0.9em;
+}
+.lc .hw-now {
+  background: var(--lc-night);
+  color: var(--hw-light);
+}
+.lc .hw-gauges {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2px 9px;
+}
+.lc .hw-play .lc-order {
+  margin: 5px 0;
+  min-height: 2.8em;
+  line-height: 1.36;
+}
+.lc .hw-pad {
+  display: grid;
+  grid-template-areas: '. a .' 'b c d' '. e .';
+  grid-template-columns: 1fr minmax(38%, 1.1fr) 1fr;
+  gap: 3px;
+}
+.lc .hw-d3 {
+  grid-area: a;
+}
+.lc .hw-d2 {
+  grid-area: b;
+}
+.lc .hw-d4 {
+  grid-area: c;
+}
+.lc .hw-d0 {
+  grid-area: d;
+}
+.lc .hw-d1 {
+  grid-area: e;
+}
+.lc .hw-pad button,
+.lc .hw-controls button {
+  min-height: 40px;
+  padding: 4px;
+  line-height: 1.2;
+  font-size: 0.92em;
+  touch-action: manipulation;
+}
+.lc .hw-kit {
+  grid-template-columns: 1fr;
+}
+.lc .hw-kit button {
+  padding: 6px 13px;
+}
+.lc .hw-kit button span,
+.lc .hw-kit button strong {
+  display: block;
+}
+.lc .hw-voice {
+  padding-bottom: 4px;
+}
+.lc .hw-guide {
+  padding-top: 10px;
+}
+.lc .hw-support {
+  display: inline-block;
+  color: var(--lc-focus);
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  border: 0;
+  box-shadow: none;
+}
+.lc .hw-paper [lang='ar'],
+.lc .hw-voice [lang='ar'] {
+  text-align: right;
+  font-size: clamp(23px, 2.15vw, 30px);
+  line-height: 1.68;
+  display: block;
+  padding: 4px 0;
+}
+.lc .hw-paper .hw-kit .hw-words {
+  text-align: center;
+}
+.lc .hw-paper .hw-words > span,
+.lc .hw-voice .hw-words > span {
+  display: inline;
+  animation-duration: 110ms;
+  animation-fill-mode: both;
+}
+.lc .hw-prompt {
+  color: var(--lc-focus);
+  font-weight: bold;
+  margin: 6px 0;
+}
+@keyframes hw-ink {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (max-width: 840px) {
+  .lc .hw-play .lc-split {
+    gap: 5px;
+  }
+  .lc .hw-cards button {
+    font-size: 0.94em;
+  }
+  .lc .hw-play .hw-title h3 {
+    font-size: 1.15em;
+  }
+  .lc .hw-paper button:not(.hw-support) {
+    min-height: 42px;
+  }
+  .lc .hw-pad button,
+  .lc .hw-controls button {
+    min-height: 44px;
+  }
+  .lc .hw-gauges {
+    font-size: 0.89em;
+  }
+}
+@media (max-width: 500px) {
+  .lc .hw-title b {
+    display: none;
+  }
+  .lc .hw-paper .hw-words {
+    font-size: 23px;
+  }
+  .lc .hw-play .lc-order {
+    font-size: 0.95em;
+  }
+  .lc .hw-tabs button,
+  .lc .hw-office .hw-tabs button {
+    padding: 4px 2px;
+    line-height: 1.2;
+    font-size: 0.9em;
+  }
+  .lc .hw-paper .lc-line button {
+    padding: 5px 7px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lc .hw-words span {
+    animation: none !important;
+  }
+}
+.lc .hw-notice .hw-words {
+  display: block;
+  text-align: right;
+  font-size: clamp(22px, 2.2vw, 29px);
+  line-height: 1.72;
+  margin: 5px 0;
+}
+.lc .hw-notice .hw-words > span {
+  animation-duration: 110ms;
+  animation-fill-mode: both;
+}
+.lc .hw-deliver {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  margin-bottom: 8px;
+}
+.lc .hw-deliver .hw-words {
+  text-align: center;
+  padding: 1px;
+  margin: 0;
+}
+.lc .hw-deliver button {
+  padding: 5px;
+}
+@media (max-width: 660px) {
+  .lc .hw-deliver {
+    grid-template-columns: 1fr;
+  }
+}

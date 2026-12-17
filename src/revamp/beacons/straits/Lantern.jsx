@@ -6,34 +6,39 @@ import { Harbour, Banner, Brief, Council, Trophy, Roster, Book, SeasonEnd } from
 import { Helm, Guide, Signal, Huddle, Finish } from './Helm.jsx';
 import { Postmaster } from './Dispatch.jsx';
 import './lantern.css';
+import { Watch } from '../watch/Watch.jsx';
 
-const pages = ['Map', 'Crew', 'Council', 'Cup', 'Journal'];
+const pages = ['Map', 'Watch', 'Crew', 'Council', 'Cup', 'Journal'];
 export default function Lantern({ leader, size, back, onClose }) {
   const [initial] = useState(() => readCoast(leader, size));
   const [s, set] = useState(initial.state),
     [failed, warn] = useState(initial.failed);
-  const [tab, show] = useState('Map'),
+  const [tab, show] = useState(initial.state.watch?.active ? 'Watch' : 'Map'),
     [paused, pause] = useState(true);
   const shell = useRef(null),
-    g = s.active;
+    g = s.active,
+    underWay = !!s.watch?.active;
   const screen = !s.clubJoined
     ? 'Join'
-    : g
-      ? g.finished
-        ? 'Finish'
+    : underWay
+      ? 'Watch'
+      : g
+        ? g.finished
+          ? 'Finish'
+          : pages.includes(tab)
+            ? 'Route'
+            : tab
         : pages.includes(tab)
-          ? 'Route'
-          : tab
-      : pages.includes(tab)
-        ? tab
-        : 'Map';
+          ? tab
+          : 'Map';
   function go(next) {
     pause(true);
     show(next);
   }
   const aux = g && !['Route', 'Finish'].includes(screen);
   function leave() {
-    if (aux) go('Route');
+    if (underWay) back();
+    else if (aux) go('Route');
     else if (!g && pages.includes(screen) && screen !== 'Map') go('Map');
     else back();
   }
@@ -57,7 +62,7 @@ export default function Lantern({ leader, size, back, onClose }) {
       node.scrollTop = 0;
       node.focus({ preventScroll: true });
     }
-  }, [screen]);
+  }, [screen, underWay]);
   function retire() {
     const game = { ...g, retired: true, finished: true, winner: 1 };
     set({ ...s, active: game });
@@ -74,8 +79,8 @@ export default function Lantern({ leader, size, back, onClose }) {
       <div className="relay-card">
         <header>
           <b>Lantern Coast</b>
-          {g && <button onClick={back}>Save and leave</button>}
-          {!g && <button onClick={back}>Beacon trials</button>}
+          {(g || underWay) && <button onClick={back}>Save and leave</button>}
+          {!g && !underWay && <button onClick={back}>Beacon trials</button>}
           <button onClick={onClose}>Close</button>
         </header>
         {failed && (
@@ -84,7 +89,7 @@ export default function Lantern({ leader, size, back, onClose }) {
             is open.
           </p>
         )}
-        {!g && s.clubJoined && (
+        {!g && !underWay && s.clubJoined && (
           <>
             <div className="lc-line lc-tally">
               <b>
@@ -115,6 +120,7 @@ export default function Lantern({ leader, size, back, onClose }) {
           ) : (
             <Brief key={s.selected} s={s} set={set} />
           ))}
+        {screen === 'Watch' && <Watch s={s} set={set} go={go} />}
         {screen === 'Crew' && <Roster s={s} set={set} />}
         {screen === 'Journal' && <Book s={s} set={set} go={go} />}
         {screen === 'Council' && <Council s={s} set={set} />}

@@ -125,7 +125,7 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .lc nav {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   margin-bottom: 12px;
 }
 .lc .lc-word {
@@ -282,6 +282,11 @@
   .lc .lc-posts button,
   .lc nav button {
     padding: 4px 2px;
+  }
+}
+@media (max-width: 540px) {
+  .lc nav {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 @media (max-width: 480px) {

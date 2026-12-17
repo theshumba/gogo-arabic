@@ -54,6 +54,7 @@ export function auxiliary(s, action) {
     };
   if (action === 'withdraw')
     return change({ ...s, contest: false }, { opponent: -1, district: -1 });
+  if (action === 'route') return replace(s, { pilot: true });
   if (action === 'read') return replace(s, { read: true }, 2);
   if (action === 'pilot') return replace(s, { pilot: true }, 2);
   if (action === 'sail' && !['finish', 'limit'].includes(q.dialog))
@@ -209,6 +210,12 @@ export function validWatch(s, weeks) {
           whole(r.clothing, 1, 15) &&
           whole(r.journeys, 1))
     ) ||
+    (w.after !== undefined &&
+      !list(
+        w.after,
+        18,
+        (n, id) => [-1, 0, 2, 3, 4, 6].includes(n) && (n === -1 || !!w.records[id % 6])
+      )) ||
     !list(w.answers, 30, (n) => whole(n, -1, 2)) ||
     !Array.isArray(w.history) ||
     w.history.length > 24 ||
