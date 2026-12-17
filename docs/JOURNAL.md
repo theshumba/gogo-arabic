@@ -4952,4 +4952,8 @@ Badia keeps finding messages at a door she painted on a wall. Wafiq sits in the 
 
 The three shorter Palace editions add 72 nights, 648 replies and twelve recaps. The record keeps Badia’s messages, Wafiq’s decisions and Naima’s garden plots on saves which use them. Their scenes are in the game on phones and larger screens.
 
-Where the story stands, the local shelf has 216 evenings and 45 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 653. A gardener’s book of mistakes
+
+The fourteenth Grade Five book brings 10,890 draft Arabic words, 209 passages and four restorations. Across twelve sittings the pupil has 185 groups of loose pages to put back. The book and the three earlier files survived their return in Firefox, including the second reading circle.
+
+Where the story stands, the local shelf has 101 books and 17 reading circles across 693 sittings with 346,306 draft Arabic story words. 16 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

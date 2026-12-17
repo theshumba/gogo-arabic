@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'SHE-5-14':
+    'Pin a measurement, a welcome and a reason to keep a page blank. What does Wajdi learn from the other side of the gate?',
   'CIR-17':
     'Which words were meant for the person who heard them? Trace the fingers, pens and pins as well as both colours of line.',
   'SHE-5-13':

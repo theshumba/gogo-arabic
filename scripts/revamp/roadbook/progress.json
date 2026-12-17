@@ -1,31 +1,31 @@
 {
-  "stamp": "2026-12-17T21:18:18Z",
+  "stamp": "2026-12-17T21:21:29Z",
   "release": "0afabe4c",
   "next": ["2026-12-17T22:30:00Z", "2026-12-17T23:15:00Z"],
-  "note": "Badia keeps finding messages at a door she painted on a wall. Wafiq sits in the wrong chair. Naima needs all the gardeners to see a word between the beds.",
+  "note": "Wajdi keeps a page for each side of a mistake. The same walk to the bench has two lengths, and someone has been keeping count since he was a boy.",
   "recent": "Look at the lamp downstairs after binding the manuscript. The eight drawers hold letters from all 56 District stories. The Palace has 14 more hearings, including the loaf in the Souk. Try four new Grade Six books and finish the last Coast serials.",
-  "headline": "A painted door and a garden you can read",
+  "headline": "A gardener’s book of mistakes",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 258, 261, 264, "216 single evenings and 45 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 112, 117, 176, "100 books, including 16 shorter editions. 17 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 112, 118, 176, "101 books, including 16 shorter editions. 17 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 157, 164, 192, "120 language patterns, 43 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T21:18:18Z", "0afabe4c", "A painted door and a garden you can read", "Badia keeps finding messages at a door she painted on a wall. Wafiq sits in the wrong chair. Naima needs all the gardeners to see a word between the beds.", 54, 1760, 1745],
     ["2026-12-17T21:14:24Z", "0afabe4c", "The last of twelve", "Walid has all twelve cups and everyone has left the room. The light goes out. Someone still has two steps left. Stand at the keeper’s window, then take Razan’s lantern down to the square.", 54, 1757, 1745],
     ["2026-12-17T21:08:03Z", "0afabe4c", "A whole year of names", "At the pottery Rabab wants the story of a crack. She is about to put the first signature of every child in her class into one pot, right down to the name that has to be folded twice.", 54, 1756, 1745],
     ["2026-12-17T21:01:13Z", "0afabe4c", "Nuha’s ribbon and Kamal’s comb", "Can you tell whether a bar has fallen into its hook just by the sound? Take a new look at the gate in Farmland. On the Coast a young carpenter finds a way to carry the curve of a boat up a flight of steps.", 54, 1755, 1745],
     ["2026-12-17T20:56:33Z", "0afabe4c", "The camp at the end of the map", "Marwan lays out two maps and a dinner invitation kept for twenty years. Two parties bring boats to opposite sides of the same mountain.", 54, 1753, 1745],
     ["2026-12-17T20:53:21Z", "0afabe4c", "Three passages of equal length", "In the small court and the grove, all three answers now have the same number of words. You have to find the words that actually answer the question.", 54, 1752, 1745],
-    ["2026-12-17T20:42:52Z", "0afabe4c", "The language of the house", "Iman maps who hears each sentence in Arabic and Swahili. One line belongs to neither language.", 54, 1752, 1745],
-    ["2026-12-17T20:42:51Z", "0afabe4c", "First on the steps", "Jalal found the wax box. He lost it too. Two children have been promised first place. See who gets to choose the seal and who takes the first bookmark home.", 54, 1751, 1745]
+    ["2026-12-17T20:42:52Z", "0afabe4c", "The language of the house", "Iman maps who hears each sentence in Arabic and Swahili. One line belongs to neither language.", 54, 1752, 1745]
   ],
-  "work": [13,7,0,17,43,1],
+  "work": [14,7,0,17,43,1],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["0afabe4c",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",118210,0],["Long letters",6027,2572],["Long shelf",306103,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",48887,8959],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [

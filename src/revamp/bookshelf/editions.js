@@ -296,4 +296,10 @@ export const editions = [
     false,
     () => import('./stories/familyMap.js'),
   ],
+  [
+    "SHE-5-14|Palace|A gardener's book of mistakes|أَخْطَاءُ بُسْتَانِيٍّ|Wajdi|Palm|Zuhair says his book will fit my pocket. It turns out to fit the garden. He even has the right number of steps up to my bench.",
+    10890,
+    false,
+    () => import('./stories/sundial.js'),
+  ],
 ];
