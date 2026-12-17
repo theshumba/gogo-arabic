@@ -39,3 +39,9 @@ Farmland · 4,869 Arabic story words in 140 captioned passages · 20 sittings of
 Three sisters want a month with the mill key. Their apprentice has orders to time their silences in sacks of flour. The rules seem simple until a customer brings half a sack, a school coat turns up in conversation and Grandmother asks someone to read the underside of a chair. Follow five acts through one morning and its aftermath. Try both ways to say the last letter of the word for mill.
 
 Farmland · 4,881 Arabic story words in 168 captioned passages · 20 sittings of 240 to 269 words · 32 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The camp at the end of the map · SHE-6-07
+
+A city mapmaker and six children’s aunt come to opposite sides of a mountain. Both bring boats. The question is where to find the sea. Follow two editions of a map, read what a wheel missed on a stone, and compare two market days to find out why a dinner invitation has stood for twenty years.
+
+Camp · 4,964 Arabic story words in 169 captioned passages · 20 sittings of 240 to 282 words · 35 glossary entries · 20 restorations · 20 evidence questions · two recommendations.

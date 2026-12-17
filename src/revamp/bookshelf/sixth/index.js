@@ -36,6 +36,12 @@ export const editions = [
     true,
     () => import('./sisters.js'),
   ],
+  [
+    'SHE-6-07|Camp|The camp at the end of the map|الْمُخَيَّمُ عِنْدَ طَرَفِ الْخَرِيطَةِ|Marwan|Sky|Look for my camp on your chart before you spread it open. Another party got there first.',
+    4964,
+    true,
+    () => import('./folds.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -50,4 +56,6 @@ export const opening = {
     'Count the journeys of the empty cart. Pin the first place where an old path disappears and the first place it turns up again.',
   'SHE-6-06':
     'Mark the moment the stones start turning and keep an eye on the window over the river. Which reply can the witness actually count?',
+  'SHE-6-07':
+    'Keep both parties in view at the first fold. Is the edge in the country or on the sheet?',
 };

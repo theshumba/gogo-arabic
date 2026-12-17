@@ -4928,4 +4928,8 @@ At the inquiry desk the longest quotation by word count won 91.28% of a mechanic
 
 The author keeps the exact answer and can specify the two other extracts in full. The page about Sulayman now includes the initial conjunction of the word marked in the source. Saved positions, help and the quiet reading path are unchanged. The extracts belong in language review.
 
-Where the story stands, these settings have been shown beside the streets and rooms the player knows. They have no entry on the long table until their own evenings are ready.
+### 648. The camp at the end of the map
+
+The seventh shorter Grade Six book adds 4,964 draft Arabic words in 169 captioned passages. Readers can keep their place through twenty visits, each with a restoration and an evidence question.
+
+Where the story stands, the local shelf has 100 books and 17 reading circles across 681 sittings with 335,416 draft Arabic story words. 16 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
