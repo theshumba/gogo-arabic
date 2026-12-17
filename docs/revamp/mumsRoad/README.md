@@ -156,6 +156,12 @@ Each investigation has four accounts. Ask a question or build one, pick the word
 | WIT-MTN-1 | MUM-MTN-1 | Compare three clocks on the mountain as the shelf fills with bowls | 276 | 29 |
 | WIT-MTN-2 | MUM-MTN-3 | Perform the other ending of the traveller’s joke with Khadija | 278 | 29 |
 | WIT-MTN-3 | MUM-MTN-5 | Sort the knocks by who was inside and outside. Leave one unanswered | 274 | 29 |
+| WIT-CST-1 | MUM-CST-4 | Match rain and sun to the right windows without guessing where the blot came from | 271 | 30 |
+| WIT-CST-2 | MUM-CST-3 | Trace the original edge of each piece before rejoining the neighbours’ windows | 272 | 30 |
+| WIT-CST-3 | MUM-CST-5 | Separate the words heard from the words supplied and honour Fadil’s silence | 271 | 29 |
+| WIT-PAL-1 | MUM-PAL-2 | Sort the post into two drawers, then mark a place for a third hand | 273 | 30 |
+| WIT-PAL-2 | MUM-PAL-4 | Follow a woollen measure from the basket to the change of rooms | 277 | 30 |
+| WIT-PAL-3 | MUM-PAL-3 | Choose what Mum and Amal send in a reply about the garden. Leave room for Sakina’s answer | 275 | 31 |
 
 The same kitchen save can carry an optional `witnesses` object keyed by the exact case ID. One small number per account encodes the question and the last task reached. Opening a completed exchange lets you change the question without erasing the written lines. A downloaded text copy includes the statements and chosen exchanges. The little games after the lines do not change these records.
 

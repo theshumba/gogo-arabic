@@ -4,11 +4,11 @@ import { Action, Pair } from './Line.jsx';
 import { tests } from './pieces.js';
 import { chosenLines, quoted } from './page.js';
 
+import { MyEnvelope } from './Palace.jsx';
 import { roundCount, Workshop } from './Exercises.jsx';
 
-function Further({ game, help, finish }) {
+function Further({ game, help, finish, marks, put }) {
   const [at, set] = useState(0);
-  const [marks, put] = useState(game.initial);
   const root = useRef(null);
   useLayoutEffect(() => {
     const first = root.current.querySelector('[data-nav-first]:enabled');
@@ -78,7 +78,15 @@ export function OnTable({ w, s, help, bind }) {
         <div className="mr-stack" style={open ? undefined : { display: 'none' }}>
           <p>{brief}</p>
           {kind === 'workshop' ? (
-            !done && <Further help={help} game={t.game} finish={() => settle(true)} />
+            !done && (
+              <Further
+                help={help}
+                game={t.game}
+                marks={picks}
+                put={pick}
+                finish={() => settle(true)}
+              />
+            )
           ) : kind === 'fold' ? (
             <>
               {rows.slice(0, n).map((r, k) => (
@@ -162,6 +170,9 @@ export function OnTable({ w, s, help, bind }) {
           )}
           {done && (
             <>
+              {t.game?.kind === 'twoSides' && (
+                <MyEnvelope game={t.game} help={help} marks={picks} />
+              )}
               <Pair row={end} help={help} />
               <Action
                 data-retry-case

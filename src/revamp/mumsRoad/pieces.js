@@ -2,7 +2,9 @@
 // re-use the evidence without adding any new marks to the save.
 import { fieldChecks } from './fieldChecks.js';
 import { hillChecks } from './hillChecks.js';
+import { harbourChecks } from './harbourChecks.js';
 export const tests = {
+  ...harbourChecks,
   ...hillChecks,
   ...fieldChecks,
   'WIT-OAS-1': {

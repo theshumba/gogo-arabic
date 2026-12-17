@@ -49,6 +49,12 @@ export const occasions = {
   'WIT-MTN-1': 'MUM-MTN-1',
   'WIT-MTN-2': 'MUM-MTN-3',
   'WIT-MTN-3': 'MUM-MTN-5',
+  'WIT-CST-1': 'MUM-CST-4',
+  'WIT-CST-2': 'MUM-CST-3',
+  'WIT-CST-3': 'MUM-CST-5',
+  'WIT-PAL-1': 'MUM-PAL-2',
+  'WIT-PAL-2': 'MUM-PAL-4',
+  'WIT-PAL-3': 'MUM-PAL-3',
 };
 function witnessEntries(data) {
   if (data.witnesses === undefined) return true;

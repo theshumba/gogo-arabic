@@ -340,13 +340,20 @@ for (const [id, t] of Object.entries(tests)) {
     for (const pair of [
       ...(game.hands || []),
       ...(game.routes || []),
+      ...(game.sides || []),
       ...(game.marks || []),
       ...(game.moves || []),
     ])
       add(id, ...pair);
     for (const [cue, ...args] of game.rounds) {
       add(id, ...cue);
-      if (game.kind === 'relay') add(id, ...args.slice(-2));
+      if (game.kind === 'twoSides') {
+        assert(args.length === 4);
+        for (const p of args) add(id, ...p);
+      } else if (game.kind === 'folds') {
+        assert(game.sides[args[0]] && args[1]);
+        add(id, ...args.at(-1));
+      } else if (game.kind === 'relay') add(id, ...args.slice(-2));
       else if (game.kind === 'count') add(id, ...args.at(-1));
       else if (game.kind === 'rocks') {
         const [orders, echoes, goal, hint] = args;

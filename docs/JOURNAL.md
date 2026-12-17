@@ -4352,4 +4352,10 @@ Both the loose Desktop page and the copy on port 3131 opened the same list at ph
 
 Zubayda wants her present back. It was a very good pan. Slide a drawing under the copper, then work out where the thumb of a left-handed cook will rest.
 
-Where the story stands, the sixteenth hearing has 1,213 words of draft reading and 224 to reconstruct. Firefox reached both endings and all 56 steps. In the shared kitchen in the Marketplace, look in the basket for Akram’s folded paper or two splendid moustaches made of raisins.
+### 537. A second drawer
+
+Mum says she wrote now and then. Sakina has filled two drawers. At the Coast there is a scrap of cloth to piece together and a blot in Fadil’s register. At the Palace there is an invitation to find on the last line of a letter.
+
+All six last witnesses have follow-ups at the table. The file called A few letters now has a corrected vowelled verb. The six files opened in quiet Firefox and the 158 checks of the road passed.
+
+Where the story stands, all 48 of Mum’s evenings and her 24 witnesses are here. The witnesses together have 6,653 words of draft Arabic and 722 to copy. The public update will also bring all sixteen hearings.
