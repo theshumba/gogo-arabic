@@ -215,7 +215,21 @@ export function HandsOn({ job, finish, help, toggle }) {
                       ? 'Ready to check'
                       : 'Turn ' + (n + 1) + ' of ' + job.target.length}
                   </strong>
-                  {job.steps[n] && <Pair row={job.steps[n]} help={help} />}
+                  {job.clues?.[n] && (
+                    <bdi className="tr-mark" aria-hidden="true">
+                      {job.clues[n]}
+                    </bdi>
+                  )}
+                  {job.marks && picked.length > 0 && (
+                    <div className="tr-row" aria-hidden="true" dir="ltr">
+                      {picked.map((q, i) => (
+                        <bdi key={i} className="tr-mark">
+                          {job.marks[q]}
+                        </bdi>
+                      ))}
+                    </div>
+                  )}
+                  {job.steps[n] && <Pair key={n} row={job.steps[n]} help={help} />}
                   {n > 0 && (
                     <details>
                       <summary>{n} turns given</summary>
@@ -251,22 +265,38 @@ export function HandsOn({ job, finish, help, toggle }) {
           {job.perspective && (
             <div className="mr-row">
               <Action data-swap aria-pressed={other} onClick={() => reverse(!other)}>
-                {other ? 'Return to the start' : 'See from the far end'}
+                {job.fromRight
+                  ? other
+                    ? 'Stand with Rashida'
+                    : 'Turn to face Rashida'
+                  : other
+                    ? 'Return to the start'
+                    : 'See from the far end'}
               </Action>
               <small>
                 {other
                   ? 'Checking from the far side. Your row is still in place.'
-                  : 'Choose from nearest to farthest. Tap a choice again to take it out.'}
+                  : job.fromRight
+                    ? 'Choose left to right. Tap a stall again to take it out.'
+                    : 'Choose from nearest to farthest. Tap a choice again to take it out.'}
               </small>
             </div>
           )}
           {order && (
-            <div className="tr-notice" data-picked dir="rtl">
+            <div className="tr-notice" data-picked dir={job.fromRight ? 'ltr' : 'rtl'}>
               {n > 0 ? (
-                <Arabic
-                  text={view.map((i) => job.options[i][0]).join(job.perspective ? '  ·  ' : ' ')}
-                  instant
-                />
+                job.fromRight ? (
+                  view.map((i) => (
+                    <bdi key={i} lang="ar" dir="rtl">
+                      {job.options[i][0]}
+                    </bdi>
+                  ))
+                ) : (
+                  <Arabic
+                    text={view.map((i) => job.options[i][0]).join(job.perspective ? '  ·  ' : ' ')}
+                    instant
+                  />
+                )
               ) : (
                 '…'
               )}
@@ -282,6 +312,11 @@ export function HandsOn({ job, finish, help, toggle }) {
                 disabled={(job.perspective && other) || (relay && n === job.target.length)}
                 onClick={() => change(i)}
               >
+                {job.marks && (
+                  <bdi className="tr-mark" aria-hidden="true">
+                    {job.marks[i]}
+                  </bdi>
+                )}
                 <Pair row={job.options[i]} help={help} />
                 {dispatch && !relay && (
                   <b>

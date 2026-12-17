@@ -4,6 +4,7 @@ import { readCharacter } from '../character/profile.js';
 import { useSettings } from '../shell/settings.js';
 import { longLoaf, spots } from './bread.js';
 import { secondCircle } from './circle.js';
+import { mailbag } from './mailbag.js';
 import { cross } from './route.js';
 
 function clothes() {
@@ -53,7 +54,7 @@ export function Chamber({ p, visit }) {
         if (elapsed - last > (actor.moving ? 30 : 200) || last < 0) {
           last = elapsed;
           point.current = actor;
-          const paint = story.road === 1 ? secondCircle : longLoaf;
+          const paint = [longLoaf, secondCircle, mailbag][story.road];
           paint(
             g,
             cast,

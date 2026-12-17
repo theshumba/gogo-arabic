@@ -1152,4 +1152,258 @@ export const orders = {
       'I saw Hanan smoothing the fold with a fingertip. I was on my way before she read the first word.',
     ],
   },
+  'ROA-TRV-1': {
+    name: 'A dry place in the bag',
+    goal: 'Adil hands over the Camp mail. Settle the round and take a question from the people at the fountain.',
+    rounds: [
+      {
+        who: 'Adil',
+        ar: 'عَلَى غِلَافِ الْجَوَابِ رَسْمُ نَخْلَةٍ. أَمَعَكِ يَذْهَبُ أَمْ مَعَ صَاحِبِي؟',
+        en: 'A palm on the reply. Does it go with you or with my friend?',
+        task: 'Keep the two routes separate.',
+        choices: [
+          ['مَعِي إِلَى الْمُخَيَّمِ.', 'With me to Camp.', 'You’d take it the wrong way.'],
+          [
+            'مَعَ صَاحِبِكَ إِلَى الْجَبَلِ.',
+            'With your friend to the mountain.',
+            'He slips the reply into the mountain pouch.',
+          ],
+          ['مَعَكَ إِلَى النَّافُورَةِ.', 'With you to the fountain.', 'You’re already there.'],
+        ],
+        right: 1,
+      },
+      {
+        who: 'The other courier',
+        ar: 'لِمَنْ أَكْتُبُ عَلَى رِسَالَةِ الْمُخَيَّمِ؟',
+        en: 'How shall I address the Camp letter?',
+        task: 'Name the mapmaker and give her work.',
+        choices: [
+          [
+            'إِلَى سِهَامَ الَّتِي تَرْسُمُ الْخَرَائِطَ.',
+            'To Siham who draws maps.',
+            'He reads back the name and the little word that follows it.',
+          ],
+          [
+            'إِلَى سِهَامَ الَّذِي يَرْسُمُ الْخَرَائِطَ.',
+            'To Siham with the masculine form.',
+            'Remember the needle seller’s question.',
+          ],
+          [
+            'إِلَى نَبِيلٍ الَّذِي يَجْلِسُ هُنَاكَ.',
+            'To Nabil who sits there.',
+            'You’ve already delivered his letter.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'A passer-by',
+        ar: 'يَقُولُ رَجُلٌ إِنَّ مَاءَ النَّافُورَةِ بَلَغَ سَطْحَ الْخَانِ. أَتَكْتُبِينَ أَنَّكِ رَأَيْتِ ذٰلِكَ؟',
+        en: 'A man says fountain water reached the inn roof. Will you sign that you saw it?',
+        task: 'Put only your own evidence on the page.',
+        choices: [
+          ['بَلَغَ الْمَاءُ السَّطْحَ.', 'The water reached the roof.', 'That was the claim.'],
+          ['مَا وَقَعَ شَيْءٌ.', 'Nothing happened.', 'You don’t know that either.'],
+          [
+            'سَمِعْتُ بِذٰلِكَ وَلَمْ أَرَهُ.',
+            'I heard the story. I didn’t see it.',
+            'He goes to ask the first teller.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Adil',
+        ar: 'مَضَى الْيَوْمُ الْأَوَّلُ. كَمْ يَوْمًا بَقِيَ لَنَا مِنَ الْأُسْبُوعِ؟',
+        en: 'One day gone. How many left of our week?',
+        task: 'Count from the first stroke beneath the buckle.',
+        choices: [
+          ['سَبْعَةُ أَيَّامٍ.', 'Seven days.', 'Today was one of them.'],
+          [
+            'سِتَّةُ أَيَّامٍ.',
+            'Six days.',
+            'Adil closes the bag and the other courier takes the mountain road.',
+          ],
+          ['خَمْسَةُ أَيَّامٍ.', 'Five days.', 'The second day starts tomorrow.'],
+        ],
+        right: 1,
+      },
+    ],
+    ending: [
+      'أَخَذْتُ رِسَالَةَ سِهَامَ وَنَظَرْتُ إِلَى النَّافُورَةِ. لَمْ يَبْلُغْ رَشَاشُهَا مَوْضِعَ قَدَمَيْ عَادِلٍ.',
+      'I took Siham’s letter and looked at the fountain. The spray didn’t reach Adil’s feet.',
+    ],
+  },
+  'ROA-TRV-2': {
+    name: 'On the blank strip',
+    goal: 'Give Siham only the turns your witnesses support. The chart faces north.',
+    rounds: [
+      {
+        who: 'Siham',
+        ar: 'أَخْرُجُ مِنَ الْوَادِي إِلَى الشَّجَرَةِ. مِنْ أَيِّ جِهَةٍ جَاءَتْنَا صَاحِبَةُ الدَّلْوَيْنِ؟',
+        en: 'Out of the valley towards the tree. Which side of us did the bucket carrier come from?',
+        task: 'She walked east to the valley. You’ll be walking her road back.',
+        choices: [
+          ['مِنَ الْغَرْبِ.', 'From the west.', 'Your first arrow points west.'],
+          ['مِنَ الشَّرْقِ.', 'From the east.', 'That’s where she was going.'],
+          [
+            'مِنَ الْجَنُوبِ.',
+            'From the south.',
+            'She came up from the south on a different stretch.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Siham',
+        ar: 'هَا أَنَا عِنْدَ الشَّجَرَةِ أَنْظُرُ إِلَى الْغَرْبِ. أَيْنَ تَقَعُ الصَّخْرَةُ؟',
+        en: 'At the tree facing west. Where is the rock?',
+        task: 'Use the carter’s drawing and your direction of travel.',
+        choices: [
+          [
+            'عَنْ يَمِينِكِ شَمَالًا.',
+            'Right, north.',
+            'The carter put the rock below the tree with north up.',
+          ],
+          ['أَمَامَكِ غَرْبًا.', 'Straight ahead, west.', 'That’s the old road across the sand.'],
+          ['عَنْ يَسَارِكِ جَنُوبًا.', 'Left, south.', 'She bends your arrow down the sheet.'],
+        ],
+        right: 2,
+      },
+      {
+        who: 'The runner',
+        ar: 'إِذَا بَلَغْتِ الصَّخْرَةَ مِنَ الشَّجَرَةِ فَإِلَى أَيْنَ تَنْعَطِفِينَ لِتَجِدِي الْبِئْرَ؟',
+        en: 'At the rock coming from the tree, which way to the well?',
+        task: 'You are looking south. The last direction is west.',
+        choices: [
+          ['إِلَى الْيَسَارِ.', 'To the left.', 'East. Back towards the valley.'],
+          ['إِلَى الْيَمِينِ.', 'To the right.', 'One westward stroke meets the red dot.'],
+          ['أَعُودُ إِلَى الشَّجَرَةِ.', 'Back to the tree.', 'You’d have to come down again.'],
+        ],
+        right: 1,
+      },
+      {
+        who: 'Siham',
+        ar: 'بِأَيِّ اسْمٍ أَكْتُبُهَا لِمَنْ لَا يَعْرِفُ الْخَيَّاطِينَ؟',
+        en: 'What shall I write for people who don’t know the tailors?',
+        task: 'Leave a way of recognising it even while the handles are away.',
+        choices: [
+          [
+            'بِئْرُ الدَّلْوَيْنِ عِنْدَ حَجَرِ الْإِبْرَةِ.',
+            'Well of Two Buckets by the needle stone.',
+            'Siham puts both names beside a single red dot.',
+          ],
+          [
+            'الْبِئْرُ الَّتِي عَلَيْهَا دَلْوَانِ الْيَوْمَ.',
+            'The well with two buckets today.',
+            'The runner saw only one there.',
+          ],
+          [
+            'بِئْرُ الْخَيَّاطِينَ فَقَطْ.',
+            'Just Tailors’ Well.',
+            'That was the name that brought blank looks.',
+          ],
+        ],
+        right: 0,
+      },
+    ],
+    ending: [
+      'وَصَلَ الصَّبِيُّ عِنْدَ الْمَسَاءِ. وَقَفَ عِنْدَ الْخَرِيطَةِ وَوَضَعَ إِصْبَعَهُ عَلَى الْبِئْرِ. قَالَ مِنْ هُنَا بَدَأْتُ.',
+      'The boy arrived at dusk. He stood at the chart and put his finger on the well. I started here, he said.',
+    ],
+  },
+  'ROA-TRV-3': {
+    name: 'How deep was the water?',
+    goal: 'Enter only what you can sign for on the clerk’s page. Leave the next courier a way to ask Labib.',
+    rounds: [
+      {
+        who: 'Village clerk',
+        ar: 'جَاءَنِي خَبَرٌ يَقُولُ إِنَّ الْمَاءَ فَاضَ وَفِي آخِرِهِ اِسْمُكِ. مَا عِلْمُكِ بِهٰذَا الْخَبَرِ؟',
+        en: 'I have a report about flooding with your name at the bottom. What do you know of it?',
+        task: 'You saw the entry today. You cannot attest to its depth.',
+        choices: [
+          [
+            'رَأَيْتُ اِسْمِي وَلَمْ أَقِسْ عُمْقَ الْمَاءِ.',
+            'I saw my name. I didn’t measure the water.',
+            'The clerk leaves the depth blank.',
+          ],
+          ['بَلَغَ الْمَاءُ رُكْبَتَيَّ.', 'It came to my knees.', 'Could you sign that?'],
+          [
+            'كَانَ عُمْقُهُ ذِرَاعَيْنِ.',
+            'Two cubits deep.',
+            'Where did that measurement come from?',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Village clerk',
+        ar: 'فِي سِجِلِّي رَجُلٌ نَقَلَ عَنْ رَجُلٍ. كَمْ شَاهِدًا رَأَى الْمَاءَ مِنْهُمَا؟',
+        en: 'One man reporting another. How many of them saw the water?',
+        task: 'Use the limits of the document.',
+        choices: [
+          ['شَاهِدَانِ.', 'Two witnesses.', 'Two tellers, certainly.'],
+          ['وَاحِدٌ عَلَى الْأَقَلِّ.', 'At least one.', 'Neither says he saw.'],
+          [
+            'لَا نَعْرِفُ مِنَ السَّطْرِ وَحْدَهُ.',
+            'We can’t tell from that line alone.',
+            'He adds a separate place for what people saw.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Village clerk',
+        ar: 'أَأَقْرَأُ عَلَيْهِمْ جَوَابَكِ؟',
+        en: 'May I read your answer to them?',
+        task: 'Give permission for the answer alone. Keep the letter and the guide’s own notes out of it.',
+        choices: [
+          [
+            'اِقْرَأْ مَا عَلَى لَوْحِ لَبِيبٍ كُلَّهُ.',
+            'Read the whole slate.',
+            'Only Labib can allow that.',
+          ],
+          [
+            'نَعَمْ، جَوَابِي وَحْدَهُ.',
+            'Yes. Just my answer.',
+            'Your answer stays beside the question.',
+          ],
+          [
+            'اِقْرَأْ رِسَالَةَ بُرْهَانَ مَعَهُ.',
+            'Read Burhan’s letter as well.',
+            'You carried it. You don’t own it.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'The next courier',
+        ar: 'كَيْفَ أُفَاهِمُ لَبِيبًا غَدًا إِذَا لَقِيتُهُ؟',
+        en: 'If I meet Labib tomorrow how do I talk to him?',
+        task: 'The two of you had your own agreement.',
+        choices: [
+          [
+            'اِبْدَأْ بِإِصْبَعَيْنِ كَمَا فَعَلْنَا.',
+            'Start with two fingers like us.',
+            'You made an agreement for today.',
+          ],
+          [
+            'لَا تَسْأَلْهُ عَنْ شَيْءٍ.',
+            'Ask him nothing.',
+            'He knows these roads better than anybody.',
+          ],
+          [
+            'اِسْأَلْهُ كَيْفَ يُحِبُّ أَنْ تَتَفَاهَمَا.',
+            'Ask him what suits the two of you.',
+            'The courier takes a fresh piece of chalk.',
+          ],
+        ],
+        right: 2,
+      },
+    ],
+    ending: [
+      'عِنْدَ مُنْعَطَفِ الطَّرِيقِ رَفَعَ لَبِيبٌ كَتِفَيْهِ. هٰذِهِ الْمَرَّةَ رَفَعْتُ كَتِفَيَّ أَنَا أَيْضًا وَضَحِكْنَا حَتَّى جَلَسْنَا عَلَى الْأَرْضِ.',
+      'At the bend Labib shrugged. This time I shrugged too. We laughed till we sat down on the ground.',
+    ],
+  },
 };

@@ -54,6 +54,122 @@ const grateful = [
   'Three free loaves lie on the travellers’ platter. Each bears a circle. Someone has tied Rida’s little spoon beside them.',
 ];
 export const versions = {
+  'ROA-TRV-3': {
+    0: {
+      replace: {
+        0: {
+          ...orders['ROA-TRV-3'].rounds[0],
+          ar: 'وَصَلَتْنَا رِوَايَاتُ النَّافُورَةِ الْأَرْبَعُ وَفِي الْوَسَطِ فَرَاغٌ. مَا الَّذِي سَقَطَ مِنَ النُّسْخَةِ؟',
+          en: 'We received four accounts of the fountain with a gap between. What went missing when it was copied?',
+          task: 'Explain the gap in the register.',
+          choices: [
+            [
+              'لَمْ يَسْقُطْ شَيْءٌ. تَرَكْتُ مَوْضِعِي فَارِغًا لِأَنِّي لَمْ أَشْهَدْ ذٰلِكَ.',
+              'Nothing. I left my place blank. I didn’t see it.',
+              'The clerk will leave it blank too.',
+            ],
+            ['سَقَطَ قِيَاسُ الْعُمْقِ.', 'The depth measurement.', 'No measurement was taken.'],
+            [
+              'سَقَطَ اِسْمُ الشَّاهِدِ الْخَامِسِ.',
+              'The fifth witness’s name.',
+              'There was no fifth witness.',
+            ],
+          ],
+        },
+      },
+      ending: [
+        'تَرَكَ الْكَاتِبُ بَيَاضًا فِي وَسَطِ الْوَرَقَةِ وَرَسَمَ لَبِيبٌ فِي الْهَامِشِ دَائِرَةً صَغِيرَةً لِي وَحْدِي.',
+        'The clerk left a space at the centre. Labib drew a small circle in the margin for me alone.',
+      ],
+    },
+    1: {
+      replace: {
+        0: {
+          ...orders['ROA-TRV-3'].rounds[0],
+          ar: 'فِي النُّسْخَةِ عِنْدِي حِذَاءٌ وَمَرْكَبٌ. أَيَّهُمَا رَأَيْتِ أَنْتِ يَوْمَئِذٍ عِنْدَ عَادِلٍ؟',
+          en: 'My copy has a shoe and a boat. Which did you see that day with Adil?',
+          task: 'Remember the small detail you gave to the Archives.',
+          choices: [
+            [
+              'رَأَيْتُ الْبَلَلَ عَلَى حِذَائِهِ.',
+              'I saw his shoes were wet.',
+              'A smaller caption even here on the far side of the well.',
+            ],
+            [
+              'رَأَيْتُهُ فِي الْمَرْكَبِ.',
+              'I saw him in the boat.',
+              'Somebody else added the boat later.',
+            ],
+            [
+              'رَأَيْتُهُ يَقِيسُ عُمْقَ الْمَاءِ.',
+              'I saw him measure the depth.',
+              'Your record didn’t mention that.',
+            ],
+          ],
+        },
+      },
+      ending: [
+        'رَسَمَ لَبِيبٌ فِي آخِرِ السَّطْرِ حِذَاءً صَغِيرًا وَنَظَرَ إِلَيَّ. رَسَمْتُ لَهُ دَائِرَةً وَمَضَيْنَا إِلَى السَّاحِلِ.',
+        'Labib drew a little shoe at the end of the line and looked up at me. I gave him a circle and we went on to the Coast.',
+      ],
+    },
+  },
+  'ROA-TRV-2': {
+    0: {
+      replace: {
+        1: {
+          ...orders['ROA-TRV-2'].rounds[1],
+          ar: 'رَسَمْتِ سَهْمًا صَغِيرًا فِي مِثْلِ هٰذَا الْمَوْضِعِ مِنْ قَبْلُ. إِلَى الْغَرْبِ يَتَّجِهُ سَهْمِي عِنْدَ الشَّجَرَةِ. فَأَيْنَ الصَّخْرَةُ؟',
+          en: 'You drew a little arrow like this once. Mine points west at the tree. Where is the rock?',
+        },
+      },
+      ending: [
+        'أَخَذَ الصَّبِيُّ قَلَمِي وَرَسَمَ سَهْمَ الْعَوْدَةِ مِنَ الْبِئْرِ إِلَى الْوَادِي. هٰذَا مَا كُنْتُ أَقْصِدُهُ يَا سِهَامُ.',
+        'The boy took my pencil and drew the return arrow from the well to the valley. That was what I meant, Siham.',
+      ],
+    },
+    1: {
+      replace: {
+        1: {
+          ...orders['ROA-TRV-2'].rounds[1],
+          ar: 'أَتَذْكُرِينَ الرَّسْمَيْنِ اللَّذَيْنِ صَارَ فِيهِمَا التَّلُّ تَلَّيْنِ؟ نَحْنُ الْآنَ عِنْدَ الشَّجَرَةِ نَنْظُرُ إِلَى الْغَرْبِ. أَيْنَ الصَّخْرَةُ؟',
+          en: 'Remember the two sketches that made one hill into two? We face west at the tree. Where’s the rock?',
+        },
+      },
+      ending: [
+        'وَضَعَتْ سِهَامُ رَسْمَ الصَّبِيِّ عَلَى رَسْمِي وَقَرَّبَتْهُمَا مِنَ الْمِصْبَاحِ. ضَحِكَتْ وَقَالَتْ هٰذِهِ الْمَرَّةَ بَقِيَ التَّلُّ وَاحِدًا.',
+        'Siham held the boy’s sketch over mine by the lamp. She laughed. This time we still have only one hill.',
+      ],
+    },
+  },
+  'ROA-TRV-1': {
+    0: {
+      replace: {
+        2: {
+          ...orders['ROA-TRV-1'].rounds[2],
+          ar: 'قَرَأْتُ أَرْبَعَ رِوَايَاتٍ فِي السِّجِلِّ وَبَيْنَهَا بَيَاضٌ. أَأَكْتُبُ فِيهِ أَنَّكِ رَأَيْتِ الْمَاءَ يَبْلُغُ سَطْحَ الْخَانِ؟',
+          en: 'Four reports in the book, a space between them. Shall I put you down as seeing water reach the roof of the inn?',
+        },
+      },
+      ending: [
+        'قَالَ عَادِلٌ إِنَّ الرَّجُلَ أَعَادَ السِّجِلَّ إِلَى مَكَانِهِ. مَا زَالَ بَيْنَ الرِّوَايَاتِ بَيَاضٌ يَسَعُ رِوَايَةً خَامِسَةً.',
+        'Adil said the man put the book back. Between the four reports, room for a fifth.',
+      ],
+    },
+    1: {
+      replace: {
+        2: {
+          ...orders['ROA-TRV-1'].rounds[2],
+          ar: 'رَأَيْتِ الْبَلَلَ عَلَى حِذَاءِ عَادِلٍ. قِيلَ لِي إِنَّ الْمَاءَ بَلَغَ سَطْحَ الْخَانِ. أَرَأَيْتِ ذٰلِكَ أَيْضًا؟',
+          en: 'You saw how wet Adil’s shoes were. Someone told me the water reached the roof of the inn. Did you see that too?',
+        },
+      },
+      ending: [
+        'أَشَارَ عَادِلٌ إِلَى حِذَائِهِ وَقَالَ لَا تَنْسَيْ أَنْ تَذْكُرِي أَنَّهُ جَافٌّ هٰذَا الْمَسَاءَ.',
+        'Adil pointed at his shoes. Remember to put down that they’re dry this evening.',
+      ],
+    },
+  },
   'ROA-TEA-6': {
     0: {
       replace: {

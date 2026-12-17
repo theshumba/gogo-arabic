@@ -4508,4 +4508,8 @@ In Farmland, hang the two halves of Samah’s family notes and find out who help
 
 Seven bad harvests and The miller’s silence are both playable for 24 nights. They keep their own clues when you close the book and come back. The mill opens from the bag of wheat as well as the shelf. The first mill run reported “expected 23 to be 24”. Removing the repeated move let both stories finish. The 150 focused checks passed. These are quiet drafts.
 
-Where the story stands, the local shelf has 216 evenings and 22 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 569. Eight letters in the traveller’s bag
+
+Learn Labib’s signs from both sides of the conversation. Siham remembers what happened in Camp and the road brings you back to a report you left in Oasis.
+
+Where the story stands, the first three traveller chapters open out of the mailbag. The fifteen chapters of Three roads have 14,065 draft caption words, 8,623 in separate readings, 360 replies and 1,064 written words. The new choices and older memories play through in quiet Firefox. The remaining three traveller chapters are still being written.

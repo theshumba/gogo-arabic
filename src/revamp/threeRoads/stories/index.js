@@ -10,6 +10,9 @@ import halves from './halves.js';
 import tea from './tea.js';
 import forty from './forty.js';
 import bench from './bench.js';
+import adil from './adil.js';
+import needle from './needle.js';
+import labib from './labib.js';
 export const stories = [
   price,
   usual,
@@ -23,5 +26,8 @@ export const stories = [
   tea,
   forty,
   bench,
+  adil,
+  needle,
+  labib,
 ];
 export const byId = Object.fromEntries(stories.map((s) => [s.id, s]));

@@ -76,9 +76,14 @@ try {
     await settle();
     await p.screenshot({ path: join(out, name + '.png') });
   }
-  const school = process.env.GOGO_THREE_SCHOOL;
-  if (process.env.GOGO_THREE_MARKET || process.env.GOGO_THREE_OASIS || school) {
+  const school = process.env.GOGO_THREE_SCHOOL,
+    rain = process.env.GOGO_THREE_RAIN;
+  if (process.env.GOGO_THREE_MARKET || process.env.GOGO_THREE_OASIS || school || rain) {
     const records = {};
+    if (rain === '0' || rain === '1') {
+      for (const event of ['OAS-7', 'CMP-3', 'CST-2'])
+        records[event] = { step: 1, pick: Number(rain) };
+    }
     for (const [i, code] of [...(process.env.GOGO_THREE_MARKET || '')].entries()) {
       if (!/[012]/u.test(code)) continue;
       records['MKT-' + (i + 1)] = { step: 1, pick: Number(code) };
@@ -201,6 +206,8 @@ try {
         await tap('undo');
       }
       if (job.kind === 'relay') {
+        if (job.marks || job.clues) await shot(id + '-code-' + k);
+
         await tap('tool', 1 - job.target[0]);
         for (const seq of job.target.slice(1)) await tap('tool', seq);
         await tap('proof');
@@ -296,6 +303,7 @@ try {
       const [a, b, c, d] = [...school].map(Number);
       assert.equal(saved.records[id].witness, [a, (b + 1) * 3 + c, d][Number(id.at(-1)) - 2]);
     }
+    if (rain && /^ROA-TRV-[1-5]$/u.test(id)) assert.equal(saved.records[id].witness, Number(rain));
     await shot(id + '-consequences');
     await tap('again');
     await tap('home');

@@ -1,3 +1,15 @@
+.tr-panel .tr-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.tr-panel .tr-mark {
+  display: inline-block;
+  background: var(--surface-frame);
+  color: var(--surface-panel-light);
+  padding: 3px 10px;
+  font: 700 22px/1.35 sans-serif;
+}
 .tr-panel .tr-paper,
 .tr-panel .tr-paper [aria-live],
 .tr-panel .tr-paper article,
@@ -74,6 +86,25 @@
   border-radius: 50% 55% 4px 3px;
   opacity: 0.5;
 }
+.tr-panel .tr-notice[dir='ltr'] {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.tr-panel .tr-dot i {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+.tr-panel .tr-count.tr-dot i::after {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  transform: none;
+  top: 5px;
+  left: 5px;
+}
 .tr-panel .tr-half i {
   width: 16px;
   border-radius: 70% 0 0 5px;
@@ -131,32 +162,6 @@
   }
   .tr-panel .tr-label {
     display: block;
-  }
-  .tr-panel .tr-paper,
-  .tr-panel .tr-paper [aria-live],
-  .tr-panel .tr-paper article,
-  .tr-panel .tr-paper button[data-tool] {
-    display: grid;
-    gap: 5px;
-  }
-  .tr-panel .tr-paper .tr-pair button[data-tool] {
-    min-width: 0;
-    overflow-wrap: anywhere;
-    text-align: center;
-  }
-  .tr-panel .tr-paper article {
-    padding: 7px;
-    border-top: 1px solid var(--surface-frame);
-  }
-  .tr-panel .tr-paper article bdi:last-of-type {
-    color: var(--accent);
-  }
-  .tr-panel .tr-paper .mr-meaning {
-    display: block;
-  }
-  .tr-panel .tr-paper summary {
-    padding: 9px 2px;
-    cursor: pointer;
   }
   .tr-panel .tr-chips {
     margin: 2px 0 4px;

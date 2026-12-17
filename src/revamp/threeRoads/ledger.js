@@ -1,6 +1,10 @@
 import { loadJournal } from '../thread/journal.js';
 import { done } from './archive.js';
 const memories = {
+  'CMP-3': [
+    'You drew a little arrow on Siham’s chart to show which way you were looking.',
+    'You sketched a bend from memory. Siham laid the drawings together. One hill seemed to be two.',
+  ],
   'PAL-1': [
     'You offered beginners the next session. Abeer put your name on the notice.',
     'You paired a reader with a listener. Afaf went first.',
@@ -59,6 +63,7 @@ const carried = {
   'ROA-TEA-4': ['LIB-2'],
   'ROA-TEA-6': ['OAS-4'],
   'ROA-TRV-1': ['OAS-7'],
+  'ROA-TRV-2': ['CMP-3'],
   'ROA-TRV-3': ['OAS-7'],
   'ROA-TRV-5': ['OAS-7'],
 };
@@ -315,6 +320,69 @@ export function afterword(s, id) {
       picks[23] === '1'
         ? 'You can hear them deciding which aunt it ought to be.'
         : 'By sunset the practice sheet has quite a new fold in it.',
+    ];
+  if (id === 'ROA-TRV-1')
+    return [
+      picks[3] === '1'
+        ? 'The red thread waits on its spool for the next difficult address.'
+        : 'Adil slips the needle seller’s label inside the second pocket.',
+      picks[7] === '1'
+        ? 'Maryam’s map turns smoothly on its stick.'
+        : 'There’s a fresh crease in the cart road.',
+      picks[11] === '1'
+        ? 'The needle box smells faintly of soap.'
+        : 'A square of cloth sits by Maryam’s name.',
+      picks[15] === '1'
+        ? 'The mountain letter carries a sketch of the crossing.'
+        : 'Adil spots the line of green under the blue.',
+      picks[19] === '1'
+        ? 'Khawla’s friend gets a sample of white cloth.'
+        : 'Maryam finds her name on the outside too.',
+      picks[23] === '1'
+        ? 'A blue line and a green door begin your record of the week.'
+        : 'The boy at the crossing takes the first square on your page.',
+    ];
+  if (id === 'ROA-TRV-2')
+    return [
+      picks[3] === '1'
+        ? 'The weight keeps five cards together in the wind.'
+        : 'The leather strip curls up in a neat roll.',
+      picks[7] === '1'
+        ? 'Eye of the Needle sits in a separate book of children’s names.'
+        : 'A tiny needle remains at the edge of the sheet.',
+      picks[11] === '1'
+        ? 'Two turns hold their shape in the little rope.'
+        : 'A notch on Siham’s rock shows the west.',
+      picks[15] === '1'
+        ? 'Burhan fills the waiting line when the boy arrives.'
+        : 'The pebble moves back to the water.',
+      picks[19] === '1'
+        ? 'A faint iron ring runs round the tree on the carter’s sketch.'
+        : 'The carter’s thumbprint stays in the fold.',
+      picks[23] === '1'
+        ? 'Dots of sand on the old road, to be checked after the wind.'
+        : 'Monday’s date is clipped to the new line.',
+    ];
+  if (id === 'ROA-TRV-3')
+    return [
+      picks[3] === '1'
+        ? 'The road in the last letter of your name survives on the other side of the slate.'
+        : 'A bend in your name travels in the book.',
+      picks[7] === '1'
+        ? 'The cloth on Labib’s sleeve shows up well against the hill.'
+        : 'Labib takes the cloth back with a little bow.',
+      picks[11] === '1'
+        ? 'The slate knocks against the brass buckle.'
+        : 'The loop across your palm is still white with chalk.',
+      picks[15] === '1'
+        ? 'He can untie the knot now. Putting it back is another matter.'
+        : 'He rinses the cup and returns it at the next stop.',
+      picks[19] === '1'
+        ? 'A strip of paper folds out towards your answer.'
+        : 'One number on an old page leads to a new one.',
+      picks[23] === '1'
+        ? 'Labib’s cup on the chart has a tiny handle.'
+        : 'The buckle on the map is still absurdly large.',
     ];
   return [];
 }
