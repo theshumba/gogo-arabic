@@ -14,6 +14,7 @@ import { exhibit } from './models.js';
 import { stations, keptPhase } from './fields/stations.js';
 import { trailFor } from './table.js';
 import ThreadPost from './ThreadPost.jsx';
+import FirstPage from './FirstPage.jsx';
 
 const roomFor = (court, id) =>
   id === 'HRG-48' ? 'chairs' : court ? 'court' : stations[id]?.scene || 'grove';
@@ -248,7 +249,7 @@ function ReadBack({ part, through = 3, inkOnly = false, chosen }) {
     </>
   );
 }
-function KeptFile({ book, file, practise, open, log }) {
+function KeptFile({ book, file, practise, open, log, sheet, change }) {
   const [see, setSee] = useState(-1);
   const [replay, show] = useState(-1);
   const focus = useRef(null);
@@ -312,6 +313,7 @@ function KeptFile({ book, file, practise, open, log }) {
       <Quotation row={last} translate />
       <p>{last.after}</p>
       {book.id === 'HRG-48' && <ThreadPost log={log} />}
+      {book.id === 'INQ-04' && <FirstPage sheet={sheet} change={change} />}
       {trailFor(book.id) && (
         <p className="rr-quote">
           <strong>On your way back</strong> · {trailFor(book.id)}
@@ -544,6 +546,7 @@ function HearingTurn({ book, turn, file, at, send, review, style, swap }) {
   );
 }
 export function Hearing({ card, at, file, send, practise, review, style, swap, open, log }) {
+  const [sheet, change] = useState({ start: 0, sign: 2, writing: '' });
   const [book, setBook] = useState(),
     [attempt, retry] = useState(0);
   const focus = useRef(null);
@@ -587,7 +590,7 @@ export function Hearing({ card, at, file, send, practise, review, style, swap, o
           </Button>
         </div>
       ) : complete ? (
-        <KeptFile {...{ book, file, practise, open, log }} />
+        <KeptFile {...{ book, file, practise, open, log, sheet, change }} />
       ) : (
         <HearingTurn
           key={at}

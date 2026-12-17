@@ -236,6 +236,41 @@ try {
       if (book.parts.every((_, n) => exhibit(id, n))) {
         const save = () => p.evaluate((k) => localStorage.getItem(k), deskKey);
         const original = await save();
+        if (id === 'INQ-04') {
+          await btn('Write Basim a beginning').tap();
+          await btn('A promise').tap();
+          await btn('Orange blossom').tap();
+          await btn('Show the meanings').tap();
+          const first = panel.locator('.iq-first');
+          const extra = 'وَأَخَذَ يَعُدُّ الْمَظَلَّاتِ.';
+          await first.locator('textarea').fill(extra);
+          await btn('Turn to page three').tap();
+          await first.getByText(/trust his nose/).waitFor();
+          await fits();
+          await first.locator('h3').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+          await shot(id + '-page');
+          await btn('Change my beginning').tap();
+          await btn('Three knocks').tap();
+          await btn('Turn to page three').tap();
+          await first.getByText(/the last two knocks/).waitFor();
+          const transfer = p.waitForEvent('download');
+          await btn('Download my page').tap();
+          const copy = await transfer;
+          assert.equal(copy.suggestedFilename(), 'My-first-page.txt');
+          const chunks = [];
+          for await (const chunk of await copy.createReadStream()) chunks.push(chunk);
+          const txt = Buffer.concat(chunks).toString();
+          for (const bit of [extra, 'وَعَدَ', 'دَقَّةً', 'وَبِهَا عَرَفَ أُمَّهُ.'])
+            assert(txt.includes(bit), bit);
+          assert(!txt.includes('النَّارَنْجِ'));
+          assert.equal(await save(), original);
+          assert(!(await p.evaluate((s) => JSON.stringify(localStorage).includes(s), extra)));
+          await p.setViewportSize({ width: 1220, height: 860 });
+          await first.locator('h3').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+          await fits();
+          await shot(id + '-turn');
+          await p.setViewportSize({ width: 390, height: 828 });
+        }
         await btn('Play with the models').tap();
         for (const [n, part] of book.parts.entries()) {
           const mat = exhibit(id, n);
@@ -255,6 +290,20 @@ try {
         }
         await btn('Try every page again').waitFor();
         assert.equal(await save(), original);
+        if (id === 'INQ-04') {
+          await btn('Change my beginning').tap();
+          assert(
+            (await panel.locator('.iq-first textarea').inputValue()).includes('الْمَظَلَّاتِ')
+          );
+          await btn(/^Try the tricky parts/).tap();
+          await btn(/^Read the page/).tap();
+          await btn(book.parts[0].sources[0].pages[0].labels[0]).tap();
+          await btn('Try every page again').waitFor();
+          assert(
+            (await panel.locator('.iq-first textarea').inputValue()).includes('الْمَظَلَّاتِ')
+          );
+          await btn('Fold my beginning').tap();
+        }
       }
       await btn('All files').click();
       console.log(id, book.goal, choices.join(''));

@@ -5082,4 +5082,10 @@ The wide red book and the old copy keep their existing stories. Basim’s little
 
 A life of somebody who never existed gives the reader the third margin. Over twelve sittings each of the young biographers has to allow the other to write in their book. Grade Five adds 11,154 Arabic reading words.
 
-Where the story stands, the local shelf has 116 books and 20 reading circles across 1016 sittings with 449,667 draft Arabic story words. 28 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 682. Leave Basim a beginning
+
+Once you know what belongs to Hind, try telling it your way. Any of three openings can meet any of three clues at the top of page three. Add your own line, turn the leaf and read the question Basim would ask about your clue. His question follows the chosen strip. Nobody tries to grade the reader’s writing.
+
+The paper stays in the open file, including on trips back to the puzzles and rehearsals. Download the Arabic copy to keep it after leaving. The 28 inquiry checks passed. Firefox tried the changes on phone and desktop, read back the downloaded copy, went back to a difficult page and played all six models. Private writing stayed out of the save.
+
+Where the story stands, this is a small extra at the bookstall, with no minutes or new subjects claimed.

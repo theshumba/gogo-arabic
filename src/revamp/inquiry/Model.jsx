@@ -4,7 +4,7 @@ import { Line } from '../thread/Reading.jsx';
 import { stations } from './fields/stations.js';
 import { stillEvidence, size } from './tableArt.js';
 
-function SmallScene({ id, part, position }) {
+export function SmallScene({ id, part, position }) {
   const ref = useRef(null);
   useLayoutEffect(() => {
     const c = ref.current.getContext('2d');

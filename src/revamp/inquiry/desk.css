@@ -305,3 +305,55 @@
   white-space: nowrap;
   font-size: 0.9em;
 }
+.iq-first {
+  border-block: 2px solid var(--p-parch-shade);
+  padding: 0.65rem 0;
+  margin-block: 0.75rem;
+}
+.iq-first h3 {
+  scroll-margin-top: 1rem;
+}
+.iq-first .rr-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.iq-first .rr-switch .rr-flat {
+  flex: auto;
+}
+.iq-first canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+  margin-bottom: 0.7rem;
+  border: 2px solid var(--surface-frame);
+  box-sizing: border-box;
+}
+.iq-first textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  box-sizing: border-box;
+  background: var(--surface-panel-shade);
+  color: var(--ink);
+  border: 2px solid var(--surface-frame);
+  font: inherit;
+  line-height: 1.95;
+  padding: 0.5rem 0.7rem;
+  margin: 0.4rem 0 1rem;
+}
+.iq-first textarea:focus-visible {
+  outline: 3px solid var(--accent-dark);
+  outline-offset: 2px;
+}
+.iq-first .iq-own {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.iq-first .iq-task .kt-ar {
+  display: inline;
+}
+.iq-first .iq-task .rr-quote .kt-ar {
+  display: block;
+}

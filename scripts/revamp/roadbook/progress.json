@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-17T23:38:46Z",
+  "stamp": "2026-12-17T23:42:04Z",
   "release": "52f3e409",
   "next": ["2026-12-18T00:30:00Z", "2026-12-18T01:15:00Z"],
-  "note": "Rana says Sabiq keeps every appointment. Bishr says Sabiq left his sister waiting for forty years. Both writers invented him. Which parts of his life can you keep?",
+  "note": "Write a beginning for Basim. Choose the way the story opens and the clue the boy recognises. Add a line of your own and keep the Arabic page.",
   "recent": "All 48 serials have playable shorter editions. Sit in Sadiqa’s chair and collect letters after the last of the 48 hearings. Huda is waiting on the Grade Seven shelf.",
-  "headline": "The third opinion",
+  "headline": "The first page is yours",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -17,13 +17,13 @@
     ["Inquiries", 169, 172, 192, "120 language patterns, 48 Palace hearings and 4 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-17T23:38:46Z", "52f3e409", "The third opinion", "Rana says Sabiq keeps every appointment. Bishr says Sabiq left his sister waiting for forty years. Both writers invented him. Which parts of his life can you keep?", 55, 1790, 1776],
     ["2026-12-17T23:36:10Z", "52f3e409", "The book with no first page", "Open the small book at Basim’s bookstall in the Library. A letter in the first line, a stain from Rima’s tea and the spacing of three knocks lead you to a story with more beginnings than endings.", 55, 1789, 1776],
     ["2026-12-17T23:27:46Z", "52f3e409", "The seal and The spring", "Two new Grade Six stories. Follow forty school tables from the Palace and a rumour about pear water across the rooftops of the Oasis.", 55, 1788, 1776],
     ["2026-12-17T23:22:54Z", "52f3e409", "Why keep an empty seat?", "In Four generations of scales, the weigh house is crowded. Dunya has to explain why a bench should stay where nobody has sat for ten years.", 55, 1786, 1776],
     ["2026-12-17T23:16:28Z", "52f3e409", "The value of shade", "A nursery buys a patched awning. Seven market stalls find out what the shade was worth.", 55, 1785, 1776],
     ["2026-12-17T23:12:04Z", "52f3e409", "What you left in the Oasis", "Keep your map by Omar’s window, leave three white pebbles, or find your own choice at Husna’s counter and Nabil’s desk. Each saved investigation now remembers a different picture.", 55, 1784, 1776],
-    ["2026-12-17T23:08:21Z", "52f3e409", "The road that the stones remember", "Look at Nabil’s desk on the Caravan Road. Turn a pencil mark towards the rising sun, retrace the water carrier’s steps and find out how a cart could carry a road.", 55, 1784, 1776],
-    ["2026-12-17T23:00:14Z", "52f3e409", "Read the back of the door", "Abeer would like a summer by the river. Her grandmother would like a word about the keys.", 55, 1783, 1776]
+    ["2026-12-17T23:08:21Z", "52f3e409", "The road that the stones remember", "Look at Nabil’s desk on the Caravan Road. Turn a pencil mark towards the rising sun, retrace the water carrier’s steps and find out how a cart could carry a road.", 55, 1784, 1776]
   ],
   "work": [17,15,4,20,48,4],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
