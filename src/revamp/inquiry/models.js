@@ -3,6 +3,52 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-14': [
+    {
+      title: 'Where the letter went',
+      clue: both(
+        'عَلِّقِ اللَّوْحَ فِي الْمَوْضِعِ الَّذِي رَأَتْهُ فِيهِ ثُرَيَّا قَبْلَ شِرَاءِ الصَّمْغِ.',
+        'Hang the board where Thurayya saw it before she went to buy glue.'
+      ),
+      action: 'Which door received the order?',
+      moves: ['Striped awning', 'Between the shops', 'Blue awning'],
+      captions: [
+        'The picture of the plane hangs at the left shop above the real plane.',
+        'The picture hangs between the two doors. The alley runs underneath it.',
+        'The sign hangs on the right over the open saw. The tool in the picture is a plane.',
+      ],
+      start: 1,
+      answer: 2,
+      retry:
+        'The builder moved the board to the middle on her way back. Where was it on her way in?',
+      found: both(
+        'دَخَلَ الطَّلَبُ مِنْ بَابِ مَاهِرٍ وَهُوَ مَكْتُوبٌ إِلَى صَالِحٍ.',
+        'The order came in through Mahir’s door, addressed to Salih.'
+      ),
+    },
+    {
+      title: 'Room for the teacher’s knees',
+      clue: both(
+        'حَرِّكِ الرَّكِيزَتَيْنِ مَعًا حَتَّى يَصِيرَ كُلُّ وَتِدٍ تَحْتَ ثُقْبِهِ.',
+        'Move the trestles together until each peg is under its socket.'
+      ),
+      action: 'Slide the joined legs under the suspended board.',
+      moves: ['Far left', 'One step across', 'Far right'],
+      captions: [
+        'Both pairs of pegs are to the left of the holes. Most of the board is on the right.',
+        'Each pair of pegs is directly beneath two sockets. There is extra space at the right end.',
+        'The pegs are too far right. The board projects further past the legs on the left.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'The top hangs still in two straps. Move the legs until the four pale tips line up with the dark notches.',
+      found: both(
+        'اِتَّفَقَتْ مَوَاضِعُ الْأَوْتَادِ وَالثُّقُوبِ وَبَقِيَ عَنِ الْيَمِينِ مَكَانٌ لِلْمُعَلِّمِ.',
+        'The pegs match the holes. There is still room for the teacher on the right.'
+      ),
+    },
+  ],
   'HRG-13': [
     {
       title: 'At the edge of the wax',

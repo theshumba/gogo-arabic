@@ -4330,4 +4330,8 @@ Six shores now have twelve ranger files. Four go to the patrol. On the older tra
 
 A clue about a white sail has gained the word for boat. On a phone the drawing and the clue now open together. All twelve crossings opened in Firefox on a single journey, including the four reports and releases. Another visit followed the two at the reeds through the new phone layout. All 87 checks of the guide and journey copy passed.
 
-Where the story stands, 42 of the 64 milestones are playable here. Two are waiting for publication. Open the Sanctuary in Field guide and take the ranger’s first file. The 1,539 subjects on the harbour count only the returning lists. These twelve original files are extra.
+### 532. Two shops and a single plane
+
+The pupil opens next door. A delivery goes to the wrong shop. Then the school hears that both carpenters have started work on its one table. Hang the sign where Thurayya saw it and slide the pegs into place.
+
+Where the story stands, the fourteenth hearing has 1,212 words of draft reading and 231 to reconstruct. The 56 steps and both returns to the Farmland joinery have run in quiet Firefox. Look at the plank for the mark the children chose or a rabbit with an extra long tail.

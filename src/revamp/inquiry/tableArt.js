@@ -8,6 +8,7 @@ import { paintDryWell } from './dryWell.js';
 import { paintParcel } from './parcel.js';
 import { paintRoses } from './roses.js';
 import { paintPupil } from './pupil.js';
+import { paintMaster } from './master.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -282,6 +283,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'HRG-11') return paintParcel(plot, part, position, take);
   if (id === 'HRG-12') return paintRoses(plot, part, position, take);
   if (id === 'HRG-13') return paintPupil(plot, part, position, take);
+  if (id === 'HRG-14') return paintMaster(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'joinery|plank',
+    [
+      'HRG-14',
+      'Two tiny pictures are carved side by side on the underside of the wood. You have to crouch to see them. A little hand has polished the plane quite smooth.',
+      'Someone has pinned a drawing to the end of the plank. Each pair of table legs has a number. Down in one corner an exceedingly long tail curls around a peg.',
+      'In the Farmland joinery, look at the plank.',
+    ],
+  ],
+  [
     'boatyard|work board',
     [
       'HRG-13',

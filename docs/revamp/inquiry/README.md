@@ -103,3 +103,7 @@ The twelfth hearing has 1,237 words of draft reading and 240 to reconstruct. Bot
 ## The unused book
 
 The thirteenth hearing adds 1,192 words of draft reading and 228 to reconstruct. Keep the boy’s name off the notice, then look at the work board in the Coast boatyard.
+
+## Two shops and a single plane
+
+The fourteenth hearing has 1,212 words of draft reading and 231 to reconstruct. The 56 steps and both returns to the Farmland joinery have run in quiet Firefox. Look at the plank for the mark the children chose or a rabbit with an extra long tail.

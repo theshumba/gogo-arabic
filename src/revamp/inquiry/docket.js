@@ -101,6 +101,13 @@ export const docket = [
     'A father wants a month’s fees back. The book is blank. A small hand beckons from the passage.',
     () => import('./matters/HRG-13.js'),
   ],
+  [
+    'HRG-14',
+    'Palace',
+    'The pupil who learned too much',
+    'A master carpenter and a former pupil both started on a table. The school can pay for one. Look under the sign of the plane.',
+    () => import('./matters/HRG-14.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({
