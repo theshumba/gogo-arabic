@@ -1,0 +1,51 @@
+export const sledge = `5|Seven little repairs
+فِي الْيَوْمِ الْعَاشِرِ عَادَ الْغِطَاءُ إِلَيَّ عَلَى زَلَّاجَةٍ صَغِيرَةٍ مِنَ الْخَشَبِ. تَجُرُّهَا الصُّغْرَى وَتَدْفَعُهَا الْكُبْرَى وَتَمْشِي أُمُّهُمَا خَلْفَهُمَا وَفِي يَدِهَا عُلْبَةُ الْإِبَرِ. تَوَقَّفْنَ عِنْدَ بَابِي وَقُلْنَ: «يَا هَنَاءُ، لَقَدْ أَصْلَحْنَا لَكِ شَيْئًا.»|On the tenth day my blanket came back on a little wooden sledge. The younger daughter pulled, the elder pushed. Their mother walked behind with a needle case. They stopped at my door. “Hana, we’ve mended something for you.”
+رَأَيْتُ فِي طَرَفِ الْغِطَاءِ سَبْعَ نُجُومٍ صَغِيرَةٍ مِنْ صُوفٍ أَبْيَضَ، فِي وَسَطِ كُلِّ وَاحِدَةٍ مِنْهَا زِرٌّ أَزْرَقُ. وَظَنَنْتُ أَنَّ أَحَدَهُمْ ثَقَبَ الْقُمَاشَ فِي سَبْعَةِ مَوَاضِعَ وَاسْتَحْيَا أَنْ يُخْبِرَنِي بِمَا فَعَلَ.|I saw seven little white wool stars along the hem of the blanket. At the centre of each was a blue button. I thought someone had made seven holes in the cloth and been ashamed to tell me.
+قَلَبْتُ الْغِطَاءَ وَرَفَعْتُهُ نَحْوَ الضَّوْءِ. لَمْ أَجِدْ ثَقْبًا وَاحِدًا. قَالَتِ الصُّغْرَى: «الَّذِي أَصْلَحْنَاهُ هُوَ الْعَدَدُ.» وَأَخَذَتْ أُخْتُهَا تَجُرُّ الزَّلَّاجَةَ وَهِيَ تَعُدُّ عَلَى أَصَابِعِهَا أَيَّامَ الشَّهْرِ مِنْ أَوَّلِ يَوْمٍ نَزَلَ فِيهِ الثَّلْجُ.|I turned it over and held it up to the light. Not a hole. “It was the number that we mended,” said the younger girl. Her sister took the sledge and pulled it away, counting off the days on her fingers since the first snowfall.
+مَنْ دَفَعَتِ الزَّلَّاجَةَ أَوَّلًا؟|Who pushed the sledge at first?|الْكُبْرَى|The elder daughter|الصُّغْرَى|The younger|The other daughter pulled.
+مَاذَا حَمَلَتِ الْأُمُّ؟|What did their mother carry?|عُلْبَةَ الْإِبَرِ|A needle case|كِيسَ الدَّقِيقِ|A flour sack|It’s a sewing job.
+كَمْ نَجْمَةً كَانَتْ هُنَاكَ؟|How many stars were there?|سَبْعُ نُجُومٍ|Seven|عَشْرُ نُجُومٍ|Ten|Fewer than the days so far.
+مَا لَوْنُ الزِّرِّ؟|What colour is the button?|أَزْرَقُ|Blue|أَبْيَضُ|White|The same as the stripes.
+كَمْ ثَقْبًا وَجَدَتْ هَنَاءُ؟|How many holes did Hana find?|لَمْ تَجِدْ شَيْئًا|None|سَبْعَةَ ثُقُوبٍ|Seven|She checked against the light.
+مَاذَا أَصْلَحْنَ فِي قَوْلِ الصُّغْرَى؟|What did the younger girl say they mended?|الْعَدَدَ|The number|الزَّلَّاجَةَ|The sledge|Listen to her strange answer.
+أَعُدُّ الْأَزْرَارَ مَعَ الْكُبْرَى.|I’ll count the buttons with the elder girl.|أَخْرَجَتِ الْبِنْتُ زِرًّا ثَامِنًا لِلْغَدِ.|She brought out an eighth button for tomorrow.
+أَلْمِسُ النَّجْمَةَ الْأُولَى.|I’ll feel the first star.|شَعَرْتَ بِعُقْدَةٍ صَغِيرَةٍ عِنْدَ طَرَفِهَا.|You felt a little knot on one point.
+
+6|Tracks up the stairs
+اِنْتَصَفَ الشَّهْرُ وَمَا زَالَ الطَّرِيقُ مُغْلَقًا. فِي الصَّبَاحِ جِئْتُ بِسَلَّةِ الْغَسِيلِ إِلَى مَدْخَلِ الدَّارِ فَاعْتَرَضَتْنِي الزَّلَّاجَةُ الصَّغِيرَةُ. وَكَانَ قَدْ نَبَتَ فِي وَسَطِهَا شَيْءٌ يُشْبِهُ سُلَّمًا قَصِيرًا مِنْ أَرْبَعِ دَرَجَاتٍ، لَهُ طَرَفَانِ مِنَ النُّحَاسِ.|Half the month had passed. The road was still closed. One morning I carried the washing basket to the entrance and the little sledge was in my way. Something like a short ladder of four steps had grown out of the middle of it, brass at either end.
+رَأَيْتُ عَلَى أَوَّلِ دَرَجَةٍ مِنْ دَرَجِ الدَّارِ خَطَّيْنِ مُتَوَازِيَيْنِ مِنَ الْمَاءِ بَيْنَهُمَا قَدْرُ شِبْرٍ. وَظَنَنْتُ أَنَّ الْبِنْتَيْنِ قَدْ صَعِدَتَا بِالزَّلَّاجَةِ إِلَى غُرْفَتِهِمَا. فَوَضَعْتُ السَّلَّةَ وَصَعِدْتُ أَتَتَبَّعُ الْخَطَّيْنِ حَتَّى انْقَطَعَا عِنْدَ بَابِي.|On the first stair I saw two parallel lines of water one handspan apart. I thought the girls had taken their sledge up to their room. I put down the basket and followed the two lines until they stopped at my door.
+دَخَلْتُ فَوَجَدْتُ عَلَى الْأَرْضِ حِذَائِي الْمَبْلُولَ. قِسْتُ مَا بَيْنَ أَثَرَيْهِ بِكَفِّي فَإِذَا هُوَ شِبْرٌ. نَزَلْتُ أَضْحَكُ مِنْ نَفْسِي. فَأَيْنَ ذَهَبَ السُّلَّمُ؟ لَمْ يَبْقَ فِي الزَّلَّاجَةِ شَيْءٌ.|Inside were my own wet boots. I put my hand between the two tracks. One span. I went downstairs laughing at myself. Now where had the ladder gone? The sledge was empty.
+مَتَى كَانَ ذَلِكَ؟|When was this?|فِي مُنْتَصَفِ الشَّهْرِ|Mid-month|فِي أَوَّلِ الشَّهْرِ|At the beginning|Half the month had passed.
+مَا الَّذِي اعْتَرَضَ هَنَاءَ؟|What was in Hana’s way?|الزَّلَّاجَةُ|The sledge|عَرَبَةٌ كَبِيرَةٌ|A big cart|It had delivered the blanket.
+كَمْ بَيْنَ الْخَطَّيْنِ؟|How far apart were the lines?|شِبْرٌ|One handspan|ذِرَاعٌ|A cubit|She measured with one hand.
+أَيْنَ انْقَطَعَا؟|Where did they end?|عِنْدَ بَابِ هَنَاءَ|At Hana’s door|عِنْدَ الْمَطْبَخِ|At the kitchen|It was her own room.
+مَاذَا وَجَدَتْ فِي غُرْفَتِهَا؟|What did she find in her room?|حِذَاءَهَا|Her boots|سُلَّمًا|A ladder|Wet from the snow.
+مَا الَّذِي اخْتَفَى؟|What disappeared?|السُّلَّمُ الصَّغِيرُ|The little ladder|الزَّلَّاجَةُ|The sledge|It had brass ends.
+أَقِيسُ عَرْضَ الزَّلَّاجَةِ.|I’ll measure the width of the sledge.|اِحْتَجْتَ إِلَى ثَلَاثَةِ أَشْبَارٍ.|You needed three handspans.
+أُبْعِدُ السَّلَّةَ عَنِ الطَّرِيقِ.|I’ll move the basket out of the way.|وَجَدْتَ مَكَانَهَا قَطْرَةً وَاحِدَةً.|You found a single drop where it stood.
+
+7|The name at the bottom
+فِي الرَّابِعِ وَالْعِشْرِينَ مِنَ الشَّهْرِ كُنْتُ أَجْمَعُ أَسْمَاءَ الضُّيُوفِ لِأَرُدَّ إِلَى كُلِّ وَاحِدٍ مَا تَرَكَهُ عِنْدِي مِنْ أَثْوَابٍ ثَقِيلَةٍ. كَانَ لِلنَّسَّاجَةِ مِعْطَفٌ وَاحِدٌ وَلِابْنَتَيْهَا مِعْطَفَانِ. وَجَدْتُ مَعَهَا مِئْزَرًا أَبْيَضَ طَوِيلًا ضَاعَ مِنِّي فِي أَوَّلِ الشَّهْرِ.|On the twenty-fourth I collected the guests’ names to return the heavy clothes they’d left with me. One coat for the weaver and two for her daughters. Among them I found a long white apron I’d lost at the start of the month.
+رَأَيْتُ فِي ذَيْلِ الْمِئْزَرِ اسْمِي وَتَحْتَهُ رَقْمُ السَّرِيرِ الرَّابِعِ. ظَنَنْتُ أَنَّ النَّسَّاجَةَ أَخْطَأَتْ فِي قِرَاءَةِ دَفْتَرِي فَجَعَلَتْنِي ضَيْفَةً فِي دَارِي. حَمَلْتُ الْمِئْزَرَ إِلَيْهَا وَأَشَرْتُ إِلَى الرَّقْمِ الْمَكْتُوبِ بِخَطٍّ كَبِيرٍ وَاضِحٍ.|I saw my name on the hem of the apron. Beneath it was the number of the fourth bed. I thought the weaver had misread my register and made me a guest in my own house. I took her the apron and pointed to the number written in a big clear hand.
+قَالَتْ: «أَعِيدِي الْمِئْزَرَ إِلَى مَكَانِهِ وَتَعَالَيْ فِي آخِرِ يَوْمٍ مِنَ الشَّهْرِ بِغَيْرِهِ.» قُلْتُ: «أَأَخْدُمُ النَّاسَ بِغَيْرِ مِئْزَرٍ؟» قَالَتْ: «هَذَا أَوَّلُ سُؤَالٍ تَسْأَلِينَنِي عَنْ نَفْسِكِ يَا هَنَاءُ.»|“Put the apron back. Come without it on the last day of the month.” “How am I to serve people without an apron?” “That’s the first question you’ve asked me about yourself, Hana.”
+لِمَ جَمَعَتِ الْأَسْمَاءَ؟|Why collect the names?|لِرَدِّ الثِّيَابِ|To return clothes|لِتَوْزِيعِ الْخُبْزِ|To give out bread|The weather may change.
+كَمْ مِعْطَفًا لِلْأُسْرَةِ؟|How many coats for the family?|ثَلَاثَةُ مَعَاطِفَ|Three|أَرْبَعَةُ مَعَاطِفَ|Four|One each.
+أَيْنَ رَأَتْ هَنَاءُ اسْمَهَا؟|Where was the name?|فِي ذَيْلِ الْمِئْزَرِ|On the apron hem|عَلَى الْمِعْطَفِ|On the coat|Near the bottom.
+إِلَى أَيِّ سَرِيرٍ يُشِيرُ الرَّقْمُ؟|Which bed did the number refer to?|إِلَى الرَّابِعِ|The fourth|إِلَى الثَّالِثِ|The third|The one with stripes.
+مَتَى دَعَتْهَا النَّسَّاجَةُ؟|When was Hana invited for?|آخِرَ يَوْمٍ|The last day|الْغَدَ|The next day|The month would be ending.
+مَا الَّذِي سَتَتْرُكُهُ هَنَاءُ؟|What should Hana leave behind?|الْمِئْزَرَ|The apron|الْمِعْطَفَ|The coat|Something she works in.
+أُعَلِّقُ الْمِئْزَرَ عَلَى الْبَابِ.|I’ll hang the apron on the door.|رَأَتْ هَنَاءُ اسْمَهَا كُلَّمَا مَرَّتْ.|Hana saw her name each time she passed.
+أَفْتَحُ الدَّفْتَرَ مَعَ هَنَاءَ.|I’ll open the register with Hana.|وَجَدْتُمَا السَّطْرَ الرَّابِعَ خَالِيًا.|You found the fourth line empty.
+
+8|My day off
+فِي صَبَاحِ الْيَوْمِ الثَّلَاثِينَ وَصَلَتْ أَوَّلُ عَرَبَةٍ مِنَ السَّهْلِ. وَعَدْنَا النَّاسَ بِعَشَاءٍ فِي الطَّرِيقِ أَمَامَ الْمَطْبَخِ. خَرَجْتُ بِغَيْرِ مِئْزَرِي، فَكَانَتْ يَدَايَ تَذْهَبَانِ كُلَّ قَلِيلٍ إِلَى مَكَانِ جَيْبِهِ، تَبْحَثَانِ عَنْ مِفْتَاحِ غُرْفَةِ الْأَغْطِيَةِ.|On the morning of day thirty the first cart came up from the plain. We’d promised supper out in the lane by the kitchen. I went out without my apron. My hands kept going to where the pocket had been, looking for the key to the blanket room.
+رَأَيْتُ فَوْزِيًّا وَلُبْنَى جَالِسَيْنِ عَلَى مِقْعَدٍ لَهُ طَرَفَانِ مِنَ النُّحَاسِ. وَظَنَنْتُ أَنَّهُمَا يَنْتَظِرَانِ مِفْتَاحِي. فَقُلْتُ: «لَحْظَةً وَاحِدَةً، أَرْجِعُ فَآتِيكُمَا بِالْغِطَاءِ.» وَقَبْلَ أَنْ أُتِمَّ كَلَامِي أَمْسَكَتْ لُبْنَى بِيَدِي وَأَجْلَسَتْنِي إِلَى جَانِبِهَا.|I saw Fawzi and Lubna sitting on a bench with two brass ends. I thought they were waiting for my key. “One moment, I’ll fetch you the blanket.” Before I’d finished speaking Lubna took my hand and sat me beside her.
+لَا أَذْكُرُ مَا أَكَلْتُ تِلْكَ اللَّيْلَةَ. أَذْكُرُ أَنِّي جَلَسْتُ مَعَهُمَا مِنْ أَوَّلِ الْعَشَاءِ إِلَى آخِرِهِ وَلَمْ أَقُمْ مَرَّةً وَاحِدَةً. هَذَا شِتَائِي أَنَا. وَإِنْ أَرَدْتَ حِسَابَ الطَّعَامِ فَاسْأَلْ فَوْزِيًّا.|I don’t remember what I ate. I remember sitting with them from the first course to the last without getting up once. That’s my winter. If you want the food accounts, ask Fawzi.
+مِنْ أَيْنَ جَاءَتِ الْعَرَبَةُ؟|Where did the cart come from?|مِنَ السَّهْلِ|The plain|مِنَ الْقِمَّةِ|The summit|The road has reopened.
+عَمَّ بَحَثَتْ يَدَاهَا؟|What did her hands search for?|عَنِ الْمِفْتَاحِ|The key|عَنِ الْمِلْحِ|Salt|It belongs in her apron pocket.
+مَنْ أَجْلَسَتْهَا؟|Who sat Hana down?|لُبْنَى|Lubna|النَّسَّاجَةُ|The weaver|She was already sitting by Fawzi.
+مِمَّ صُنِعَ طَرَفَا الْمِقْعَدِ؟|What were the ends of the bench made of?|مِنْ نُحَاسٍ|Brass|مِنْ زُجَاجٍ|Glass|Like the little ladder.
+كَمْ مَرَّةً قَامَتْ أَثْنَاءَ الْعَشَاءِ؟|How often did Hana get up at supper?|لَمْ تَقُمْ|Never|مَرَّةً وَاحِدَةً|Once|She remembers the whole meal seated.
+مَنْ عِنْدَهُ الْحِسَابُ؟|Who keeps the accounts?|فَوْزِيٌّ|Fawzi|لُبْنَى|Lubna|Our next teller.
+أَحْمِلُ قَصْعَتَهَا عَنْهَا.|I’ll take her bowl away.|شَكَرَتْكَ هَنَاءُ وَمَدَّتْ رِجْلَيْهَا.|Hana thanked you and stretched out her legs.
+أَسْأَلُ عَنِ الْمِفْتَاحِ.|I’ll ask about the key.|قَالَتْ إِنَّهُ يَسْتَرِيحُ مِثْلَهَا.|She said it was taking a rest too.`;

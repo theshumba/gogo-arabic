@@ -37,6 +37,10 @@ import {
   DRIFTS,
   EMBERS,
   MIST,
+  WINTERS,
+  GUIDE,
+  PATH_BOOK,
+  LAMP_BOOK,
   BOOTS_BOOK,
   ASH_BOOK,
   SAND_BOOK,
@@ -67,6 +71,8 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { guide } from './tales/guide/index.js';
+import { winters } from './tales/winters/index.js';
 import { mist } from './tales/mist/index.js';
 import { embers } from './tales/embers/index.js';
 import { drifts } from './tales/drifts/index.js';
@@ -114,6 +120,14 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/guide.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The sign with two arms' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/winters.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'A place left warm' }] }),
   scene: () => null,
 }));
 vi.mock('./art/mist.js', () => ({
@@ -782,6 +796,70 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The last guide', () => {
+  it('returns to the invitation between the two pages, with the wrong question corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: PATH_BOOK, placeId: 'mountain-arrival', onSection: section });
+    click('Next line');
+    click('Ask Mariam · The last guide');
+    expect(section).toHaveBeenLastCalledWith(GUIDE);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = guide[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[GUIDE].corrections).toBe(1);
+    click('Your nights');
+    click('A path that moved');
+    expect(section).toHaveBeenLastCalledWith(PATH_BOOK);
+    expect(loadLog().files[PATH_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: GUIDE });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[GUIDE].step).toBe(2);
+    click('Where were we?');
+    for (const q of guide[0].questions) click(q.answer);
+    click(guide[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[GUIDE]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('Three winters', () => {
+  it('returns to the invitation between the two pages, with the wrong assumption corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: LAMP_BOOK, placeId: 'mountain-arrival', onSection: section });
+    click('Next line');
+    click('Ask Hana · Three winters');
+    expect(section).toHaveBeenLastCalledWith(WINTERS);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = winters[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[WINTERS].corrections).toBe(1);
+    click('Your nights');
+    click('Who lights the first lamp?');
+    expect(section).toHaveBeenLastCalledWith(LAMP_BOOK);
+    expect(loadLog().files[LAMP_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: WINTERS });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[WINTERS].step).toBe(2);
+    click('Where were we?');
+    for (const q of winters[0].questions) click(q.answer);
+    click(winters[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[WINTERS]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The village above the cloud', () => {

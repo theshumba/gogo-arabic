@@ -572,6 +572,8 @@ export default function Serial({ tale, title, log, commit, onClose, leave, leave
         file.routes ??
         file.handoffs ??
         file.mail ??
+        file.seasons ??
+        file.guidance ??
         0)
       : view === 'long'
         ? file.long

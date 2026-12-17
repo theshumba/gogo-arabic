@@ -4696,4 +4696,10 @@ The carpenter has seen Hind’s name every Thursday. Does that mean she has been
 
 The first sitting follows the damage to a copper ring. The second follows a transferred ink mark through a folded book and the position of the gate pass under Hind’s hand. Both endings at the workshop door, all 56 turns and the measuring and carrying pictures ran in a quiet copy. The timings remain open.
 
-Where the story stands, The nineteenth hearing takes place between the Palace and the Observatory. It adds 1,128 draft Arabic words to read and 248 to rebuild. After the second decision, inspect the instrument workshop from the courtyard. The model now carries something the size of a bean, or it shows the mark of two wet fingers.
+### 603. Three winters and the last guide
+
+Eight days on the mountain look different through three sets of eyes. Separate what Hana, Fawzi and Lubna saw from what they thought, then help Samir find the questions behind the guide’s answers.
+
+Two new serials keep 48 nights, eight recaps, 24 pairs of memories and 24 questions. On a disposable journey the two serials reached their final pages with 432 story replies, the small phone pages and a return after a wrong answer. Neither the additional questions nor the short recaps give us a time estimate.
+
+Where the story stands, the local shelf has 216 evenings and 33 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

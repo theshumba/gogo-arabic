@@ -33,6 +33,8 @@ import {
   DRIFTS,
   EMBERS,
   MIST,
+  WINTERS,
+  GUIDE,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -104,6 +106,8 @@ const titles = {
   [DRIFTS]: 'The map in the sand',
   [EMBERS]: 'The fire that was never put out',
   [MIST]: 'The village above the cloud',
+  [WINTERS]: 'Three winters',
+  [GUIDE]: 'The last guide',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',

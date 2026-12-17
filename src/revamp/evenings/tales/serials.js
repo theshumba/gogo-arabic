@@ -32,11 +32,15 @@ import {
   DRIFTS,
   EMBERS,
   MIST,
+  WINTERS,
+  GUIDE,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { guide } from './guide/index.js';
+import { winters } from './winters/index.js';
 import { mist } from './mist/index.js';
 import { embers } from './embers/index.js';
 import { drifts } from './drifts/index.js';
@@ -97,4 +101,6 @@ export const serials = Object.freeze({
   [DRIFTS]: drifts,
   [EMBERS]: embers,
   [MIST]: mist,
+  [WINTERS]: winters,
+  [GUIDE]: guide,
 });

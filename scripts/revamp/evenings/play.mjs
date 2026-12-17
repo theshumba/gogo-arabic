@@ -24,6 +24,8 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { guide, nextGuide } from '../../../src/revamp/evenings/tales/guide/index.js';
+import { winters, nextWinter } from '../../../src/revamp/evenings/tales/winters/index.js';
 import { mist, nextMountainPost } from '../../../src/revamp/evenings/tales/mist/index.js';
 import { embers, nextTray } from '../../../src/revamp/evenings/tales/embers/index.js';
 import { drifts, nextTrail } from '../../../src/revamp/evenings/tales/drifts/index.js';
@@ -76,6 +78,10 @@ import {
   DRIFTS,
   EMBERS,
   MIST,
+  WINTERS,
+  GUIDE,
+  PATH_BOOK,
+  LAMP_BOOK,
   BOOTS_BOOK,
   ASH_BOOK,
   SAND_BOOK,
@@ -118,6 +124,8 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inGuide = mode.includes('guide') || mode.includes('all');
+const inWinters = mode.includes('winters') || mode.includes('all');
 const inMist = mode.includes('mist') || mode.includes('all');
 const inEmbers = mode.includes('embers') || mode.includes('all');
 const inDrifts = mode.includes('drifts') || mode.includes('all');
@@ -154,7 +162,7 @@ const inHome = mode.includes('home') || mode.includes('all');
 const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
 const inMountain = mode.includes('mountain') || mode.includes('all');
-const needsMountain = inMountain || inMist;
+const needsMountain = inMountain || inWinters || inGuide || inMist;
 const inCamp = mode.includes('camp') || mode.includes('all');
 const errors = [];
 const browser = await firefox.launch();
@@ -2358,6 +2366,148 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inGuide)
+    await playSerial({
+      id: GUIDE,
+      bookId: PATH_BOOK,
+      title: 'The last guide',
+      teller: 'Mariam',
+      first: 'guide',
+      returnTo: 'A path that moved',
+      journey: guide,
+      world: 'Mountain',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('guide-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Ask Hamid');
+          await button('Ask Hamid').scrollIntoViewIfNeeded();
+          await snap('guide-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextGuide(await state())) return;
+        await tap(/^Match the questions/);
+        for (let w = nextGuide(await state()); w; w = nextGuide(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('guide-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the questions/);
+            assert.equal((await state()).guidance, 1);
+            await tap('Meaning');
+            await tap('Ask Mariam');
+            await snap('guide-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the questions/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('guide-guidance-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).guidance, w.cursor + 1);
+        }
+        await tap('Back to Mariam');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).guidance, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the trail book/);
+        await tap('Meaning');
+        await snap('guide-list');
+        await tap('Back to Mariam');
+        await tap('Meaning');
+      },
+    });
+  if (inWinters)
+    await playSerial({
+      id: WINTERS,
+      bookId: LAMP_BOOK,
+      title: 'Three winters',
+      teller: 'Hana',
+      first: 'winters',
+      returnTo: 'Who lights the first lamp?',
+      journey: winters,
+      world: 'Mountain',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('winters-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Find both verbs');
+          await button('Find both verbs').scrollIntoViewIfNeeded();
+          await snap('winters-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextWinter(await state())) return;
+        await tap(/^Match the memories/);
+        for (let w = nextWinter(await state()); w; w = nextWinter(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('winters-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the memories/);
+            assert.equal((await state()).seasons, 1);
+            await tap('Meaning');
+            await tap('Ask the storyteller');
+            await snap('winters-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the memories/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('winters-seasons-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).seasons, w.cursor + 1);
+        }
+        await tap('Back to the table');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).seasons, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Compare the winters/);
+        await tap('Meaning');
+        await snap('winters-list');
+        await tap('Back to the table');
+        await tap('Meaning');
       },
     });
   if (inMist)

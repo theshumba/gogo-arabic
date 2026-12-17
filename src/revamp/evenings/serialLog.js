@@ -1,5 +1,31 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const GUIDE = 'SER-MTN-3';
+export const PATH_BOOK = 'EVE-MTN-16';
+export const guideLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskMariam(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[GUIDE] ||
+    log.files?.[PATH_BOOK] ||
+    f?.mountainPassPassed ||
+    f?.mountainMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const WINTERS = 'SER-MTN-2';
+export const LAMP_BOOK = 'EVE-MTN-08';
+export const wintersLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskHana(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[WINTERS] ||
+    log.files?.[LAMP_BOOK] ||
+    f?.mountainHearthPassed ||
+    f?.mountainMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const MIST = 'SER-MTN-1';
 export const BOOTS_BOOK = 'EVE-MTN-03';
 export const mistLimit = (file) => 4 * Math.floor(file.marks.length / 4);
@@ -370,6 +396,8 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === GUIDE && k === 'guidance') &&
+        !(id === WINTERS && k === 'seasons') &&
         !(id === MIST && k === 'mail') &&
         !(id === EMBERS && k === 'handoffs') &&
         !(id === DRIFTS && k === 'routes') &&
@@ -415,6 +443,12 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === GUIDE) {
+    if (Object.hasOwn(file, 'guidance') && !indexed(file.guidance, guideLimit(file))) return false;
+  }
+  if (id === WINTERS) {
+    if (Object.hasOwn(file, 'seasons') && !indexed(file.seasons, wintersLimit(file))) return false;
+  }
   if (id === MIST) {
     if (Object.hasOwn(file, 'mail') && !indexed(file.mail, mistLimit(file))) return false;
   }
@@ -605,6 +639,8 @@ export function validSeries(series) {
         DRIFTS,
         EMBERS,
         MIST,
+        WINTERS,
+        GUIDE,
       ].includes(id) && validEpisodeState(file, id)
   );
 }
