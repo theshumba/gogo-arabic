@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=daf5cec4). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=daf5cec4&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=25ce0a9a). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=25ce0a9a&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -52,15 +52,21 @@ Help Lina with both petitions at the Palace. Step inside the small council room 
 
 For **The dress nobody will wear**, compare the boxes in the weavers’ lane and try loosening three threads. Keep the ending and visit the pattern board in Camp. In **A well with no water in it**, turn the drawing until the two keys agree. Read the girls’ record of four days of work, then take a look at the trough in Farmland.
 
-## Twenty-four evenings at home
+In **The pupil who learned nothing**, move a lamp down to the edge of a wax tablet. Send a cart one boat further. Keep the last decision and look at the work board in the Coast boatyard.
+
+## Forty-two evenings at home
 
 After the manuscript, choose **Sit with Mum** at the downstairs table. Return to an earlier question and ask the other one. In the notebook you can rebuild a line, draw something you remember and download a private copy. Try **The seven doors of Husna’s aunt** in Evening stories for another family’s week. Following the key takes twenty-four nights.
 
-Mum now has six evenings for each of the first four worlds. In **The library that moved house** in Evening stories, follow the new reading room through Dima’s 24 nights, four summaries and forty carts.
+Mum now has six evenings for each of the first seven worlds. At the Coast, give her room to decline a question about the sea. Choose your own wording or put a question together from the phrases. In **The library that moved house** in Evening stories, follow the new reading room through Dima’s 24 nights, four summaries and forty carts.
 
 ## A morning on the water
 
 From Pause, open **Field guide**, **Shore**, then **Fish with a rod**. Try Calm mode. Use the wind arrow and the Arabic cue before you cast. Pause a cast and keep it for later or stay with the same fish while you choose a tide. [Tackle and controls](fishing.md).
+
+## A room for the class
+
+Open **Field guide**, then **Museum**. In **Fossils** brush a square and count across and down. Turn the quarters until the rubbing is whole. Take it to **Six windows**, choose an Arabic label and use the other four cases to find what is missing. A class can visit a full room. [See what each window remembers](museum.md).
 
 ## A day in Farmland
 
@@ -68,7 +74,9 @@ Open **Homestead** and **Walk the rows**. Read the row and column in Arabic, or 
 
 In The reading room choose Farmland and find The jar that hisses. Asma’s first two accounts agree on the noise. Look for the difference between hearing something beside a jar and hearing it come from a jar. Complete seven replies, pick a signal and visit the preserving kitchen in the sorting yard.
 
-In Homestead, choose Kitchen. Fit a tray, turn a piece and put it down. Leave the kitchen, come back and resume it. Finish baking and take a dish to the named host. In Town square, choose Visit and Sit and talk. Keep one of the words in the margin and look for a second writer in another lane.
+In **Homestead**, open **Kitchen**. Find **Carrot and tomato soup** and choose **Cook by the window**. Take the jars down from the shelf, follow the steps and come home to serve the meal. There are three cards beside your plate. [Supper by the window](supper.md).
+
+For the bakery, fit a tray, turn a piece and put it down. Leave the kitchen, come back and resume it. Finish baking and take a dish to the named host. In Town square, choose Visit and Sit and talk. Keep one of the words in the margin and look for a second writer in another lane.
 
 A first restoration in Cisterns opens Crew operations. Choose Underways. Start at Copper Stairs and look for a written message from the bank. The launch takes one neighbour at a time. Save and close with a passenger aboard to come back to that crossing.
 

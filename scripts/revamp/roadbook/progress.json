@@ -1,32 +1,32 @@
 {
-  "stamp": "2026-12-17T03:30:00Z",
-  "release": "daf5cec4",
-  "next": ["2026-12-17T03:30:00Z", "2026-12-17T04:30:00Z"],
-  "note": "Choose one line from each world for Mum’s eighth page. A window will take you back to that moment. All 48 evenings are here on this Mac. The next public update goes as far as the Coast.",
-  "recent": "Take a rod to six shores, tend four fields, move Dima’s library and follow twenty-four evenings with Mum. Ten Palace hearings and the crooked row leave traces in eleven places.",
-  "headline": "Eight windows for Mum",
+  "stamp": "2026-12-17T03:37:05Z",
+  "release": "25ce0a9a",
+  "next": ["2026-12-17T05:00:00Z", "2026-12-17T06:00:00Z"],
+  "note": "Behind the paddock door, help a duckling settle across from its mother. For each season there’s a little story to find. The Palace ending to Mum’s book is here on this Mac.",
+  "recent": "Cook supper by the window and open six museum rooms. Mum reaches the Coast. Thirteen hearings, eleven short serials and the miller’s cat are ready to play.",
+  "headline": "A bed with the same view",
   "writing": [
-    ["Story scenes", 26, 50, 182, "Sentences, Faris’s account and 48 evenings with Mum across all eight worlds."],
+    ["Story scenes", 44, 50, 182, "Sentences, Faris’s account and 48 evenings with Mum across all eight worlds."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 223, 227, 264, "216 single evenings and 11 shorter serials of 24 nights. Each complete serial counts once."],
+    ["Evenings", 227, 227, 264, "216 single evenings and 11 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 76, 83, 176, "81 books, including 9 shorter editions. 2 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 83, 83, 176, "81 books, including 9 shorter editions. 2 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
-    ["Inquiries", 131, 134, 192, "120 language patterns, 13 Palace hearings and a six-visit investigation in the grove."]
+    ["Inquiries", 134, 134, 192, "120 language patterns, 13 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T03:30:00Z", "daf5cec4", "Eight windows for Mum", "Choose one line from each world for Mum’s eighth page. A window will take you back to that moment. All 48 evenings are here on this Mac. The next public update goes as far as the Coast.", 40, 1530, 1492],
     ["2026-12-17T03:16:54Z", "daf5cec4", "Who read copy forty-one?", "Twenty-four people left a page in Basim’s rope book. One writer lied. Keep a sheet for your own evidence, or visit Lamis and piece her notes to Hani together.", 40, 1524, 1492],
     ["2026-12-17T03:12:00Z", "daf5cec4", "The unused book", "A father wants a month’s fees back. All the pages are blank. Lower the lamp until its light catches the wax tablet and take a coil of rope to the boat after the one with the red sail.", 40, 1522, 1492],
     ["2026-12-17T03:11:15Z", "daf5cec4", "The miller’s cat", "Six witnesses and a sleeping basket. Is the cat the miller’s or is it the other way round? Dima opens her third drawer in the Library and Sanaa sets seven places for a council of six.", 40, 1521, 1492],
     ["2026-12-17T03:02:28Z", "daf5cec4", "Five cases for Salma’s class", "Follow two tracks through the sand to the stone tray. Fill the museum with rubbings, fish, insects, plant prints and compost. When the miller comes from the right, his class will need a different order.", 40, 1518, 1492],
     ["2026-12-17T02:56:11Z", "daf5cec4", "What Mum said on the quay", "Follow Mum to the Coast. At low tide, look on either side of the arch. Choose how to ask her about the sea, then read a letter and sort the words she said from the ones she kept back.", 39, 1518, 1492],
-    ["2026-12-17T02:46:46Z", "daf5cec4", "A missing day and a missing dictionary", "Farah wants a line that will get Huda back to class. Tasnim needs to put her mother’s dictionary back together. Two more serials on the Library shelf, twenty-four nights each.", 39, 1512, 1492],
-    ["2026-12-17T02:38:47Z", "daf5cec4", "A year of roses", "A right turn takes Adil to a different blue gate when he comes back from buying bread. The school’s water has been going to Yasir’s garden for a year. Carry the jug across a white bridge and make room for the shutters when the girls try twelve little pots at their windows.", 39, 1510, 1492]
+    ["2026-12-17T02:46:46Z", "daf5cec4", "A missing day and a missing dictionary", "Farah wants a line that will get Huda back to class. Tasnim needs to put her mother’s dictionary back together. Two more serials on the Library shelf, twenty-four nights each.", 39, 1512, 1492]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
-  "inventory": ["daf5cec4",["Mum’s road",15957,1203],["Cases",13024,6219],["Evenings",39116,0],["Long letters",6047,2578],["Long shelf",91622,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3388,6827],["Patterns",15292,5177],["Inquiries",16897,2611]],
+  "inventory": ["25ce0a9a",["Mum’s road",27667,2128],["Cases",13024,6219],["Evenings",47749,0],["Long letters",6046,2578],["Long shelf",118199,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6827],["Patterns",15292,5177],["Inquiries",20514,3302]],
   "steps": [
     ["The eight worlds", [
       "P Begin at home, skip the film or continue a save",
@@ -65,7 +65,7 @@
       "P Meet 500 neighbours with schedules and birthdays",
       "P Run a stall and trade in a local co-operative",
       "P Finish irrigation, pollination and pest care across the farms",
-      "B Cook at least 1,000 distinct dishes from start to finish",
+      "P Cook at least 1,000 distinct dishes from start to finish",
       "W Connect every local market and profession to a balanced economy"
     ]],
     ["The living world", [
@@ -74,7 +74,7 @@
       "P Dig for finds and restore a habitat",
       "P Take pictures and join seasonal celebrations",
       "P Deepen fishing with tides, tackle, sizes and weather",
-      "B Complete collecting, compost, fossil galleries and museum exhibits",
+      "P Complete collecting, compost, fossil galleries and museum exhibits",
       "W Give each companion a full life, housing and inherited traits",
       "W Finish conservation, sanctuary, tracking and welfare consequences"
     ]],

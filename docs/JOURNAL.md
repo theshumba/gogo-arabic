@@ -4298,4 +4298,10 @@ In the Palace, find space for the loaves. Decide which words Adil could have hea
 
 All 48 evenings have been through Firefox. The eight windows opened and one led back to the exact moment. The last step expected “Show all now” during a visit where everything was already visible. The script accounts for that now. The file download still needs a fresh run.
 
-Where the story stands, Mum’s local road has 31,563 Arabic words on the shared route and 2,420 notebook words. The release being prepared from 5bf46863 reaches the Coast. The six Palace stories and the new page will follow.
+### 527. Supper, the stone tray and a school visit
+
+Release 25ce0a9a takes Mum as far as the Coast. There are 1,524 playable writing drafts in the public copy. The cook can take any of 2,569 lists to the window. Down at the museum Salma’s class needs help placing five objects in a room. Both rooms move Amal along the pier. Together they bring the public game to forty of the sixty-four milestones.
+
+The static copy came from 5bf46863 with 933 passing checks. The alphabet in Tasnim’s dictionary had held up the first pass. On the public run the server briefly lost one sheep picture. The picture came back. A fresh visit opened all nineteen screens. Firefox then kept the 1,790 files, switched the network off, resumed the journey and reached the Palace. Removing the download left the journey in place.
+
+Where the story stands, the ten selected collections on the public route have 270,094 words of Arabic reading and 29,791 words of model replies after removing repeated sentences. They are drafts, many shorter than planned. No 2,200-hour route has been verified. All 48 evenings with Mum bring the local count to 1,530 subjects.
