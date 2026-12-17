@@ -24,6 +24,8 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { island, nextTicket } from '../../../src/revamp/evenings/tales/island/index.js';
+import { witness, nextDeposition } from '../../../src/revamp/evenings/tales/witness/index.js';
 import { voyages, nextContradiction } from '../../../src/revamp/evenings/tales/voyages/index.js';
 import { diver, nextTide } from '../../../src/revamp/evenings/tales/diver/index.js';
 import { shore, nextYear } from '../../../src/revamp/evenings/tales/shore/index.js';
@@ -94,6 +96,10 @@ import {
   SHORE,
   DIVER,
   VOYAGES,
+  WITNESS,
+  ISLAND,
+  TIDE_BOOK,
+  AMBER_BOOK,
   STORM_BOOK,
   PEARL_BOOK,
   BOTTLE_BOOK,
@@ -145,6 +151,8 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inIsland = mode.includes('island') || mode.includes('all');
+const inWitness = mode.includes('witness') || mode.includes('all');
 const inVoyages = mode.includes('voyages') || mode.includes('all');
 const inDiver = mode.includes('diver') || mode.includes('all');
 const inShore = mode.includes('shore') || mode.includes('all');
@@ -189,7 +197,7 @@ const inFarm = mode.includes('farm') || mode.includes('all');
 const inHome = mode.includes('home') || mode.includes('all');
 const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
-const needsCoast = inCoast || inShore || inDiver || inVoyages || inHelm;
+const needsCoast = inCoast || inShore || inDiver || inVoyages || inWitness || inIsland || inHelm;
 const inMountain = mode.includes('mountain') || mode.includes('all');
 const needsMountain =
   inMountain || inWinters || inGuide || inApprentice || inPromise || inSoup || inMist;
@@ -2396,6 +2404,154 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inIsland)
+    await playSerial({
+      id: ISLAND,
+      bookId: TIDE_BOOK,
+      title: 'The island of lost property',
+      teller: 'Mays',
+      first: 'island',
+      returnTo: 'The highest tide of the year',
+      journey: island,
+      world: 'Coast',
+      streetEntry: true,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('island-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Mays');
+          await button('Read with Mays').scrollIntoViewIfNeeded();
+          await snap('island-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextTicket(await state())) return;
+        await tap(/^Hang the tickets/);
+        for (let w = nextTicket(await state()); w; w = nextTicket(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('island-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Hang the tickets/);
+            assert.equal((await state()).claims, 1);
+            await tap('Meaning');
+            await tap('Ask Mays');
+            await snap('island-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Hang the tickets/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('island-claims-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).claims, w.cursor + 1);
+        }
+        await tap('Back to Mays');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).claims, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the ticket book/);
+        await tap('Meaning');
+        await snap('island-list');
+        await tap('Back to Mays');
+        await tap('Meaning');
+      },
+    });
+  if (inWitness)
+    await playSerial({
+      id: WITNESS,
+      bookId: AMBER_BOOK,
+      title: 'Who moved the lamp?',
+      teller: 'Luay',
+      first: 'witness',
+      returnTo: 'The night of the green lamp',
+      journey: witness,
+      world: 'Coast',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('witness-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Read with Luay');
+          await button('Read with Luay').scrollIntoViewIfNeeded();
+          await snap('witness-order-small');
+          await tap('Meaning');
+        }
+        if (n === 24) {
+          await tap('Meaning');
+          await cards.first().scrollIntoViewIfNeeded();
+          await snap('witness-verdict');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextDeposition(await state())) return;
+        await tap(/^File the evidence/);
+        for (let w = nextDeposition(await state()); w; w = nextDeposition(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('witness-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^File the evidence/);
+            assert.equal((await state()).statements, 1);
+            await tap('Meaning');
+            await tap('Ask Luay');
+            await snap('witness-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^File the evidence/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('witness-statements-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).statements, w.cursor + 1);
+        }
+        await tap('Back to Luay');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).statements, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the case file/);
+        await tap('Meaning');
+        await snap('witness-list');
+        await tap('Back to Luay');
+        await tap('Meaning');
       },
     });
   if (inVoyages)

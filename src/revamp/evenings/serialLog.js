@@ -1,5 +1,24 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const ISLAND = 'SER-CST-6';
+export const TIDE_BOOK = 'EVE-CST-24';
+export const islandLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskMays(_opening, log) {
+  return Boolean(log.series?.[ISLAND] || log.files?.[TIDE_BOOK]);
+}
+export const WITNESS = 'SER-CST-5';
+export const AMBER_BOOK = 'EVE-CST-16';
+export const witnessLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskLuay(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[WITNESS] ||
+    log.files?.[AMBER_BOOK] ||
+    f?.coastalDeliveriesPassed ||
+    f?.coastalMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const VOYAGES = 'SER-CST-4';
 export const STORM_BOOK = 'EVE-CST-02';
 export const voyagesLimit = (file) => 4 * Math.floor(file.marks.length / 4);
@@ -480,6 +499,8 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === ISLAND && k === 'claims') &&
+        !(id === WITNESS && k === 'statements') &&
         !(id === VOYAGES && k === 'crossings') &&
         !(id === DIVER && k === 'soundings') &&
         !(id === SHORE && k === 'postmarks') &&
@@ -534,6 +555,13 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === ISLAND) {
+    if (Object.hasOwn(file, 'claims') && !indexed(file.claims, islandLimit(file))) return false;
+  }
+  if (id === WITNESS) {
+    if (Object.hasOwn(file, 'statements') && !indexed(file.statements, witnessLimit(file)))
+      return false;
+  }
   if (id === VOYAGES) {
     if (Object.hasOwn(file, 'crossings') && !indexed(file.crossings, voyagesLimit(file)))
       return false;
@@ -764,6 +792,8 @@ export function validSeries(series) {
         SHORE,
         DIVER,
         VOYAGES,
+        WITNESS,
+        ISLAND,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

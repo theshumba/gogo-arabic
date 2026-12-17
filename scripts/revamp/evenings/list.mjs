@@ -42,6 +42,8 @@ import {
   SHORE,
   DIVER,
   VOYAGES,
+  WITNESS,
+  ISLAND,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -122,6 +124,8 @@ const titles = {
   [SHORE]: 'Letters from the far shore',
   [DIVER]: "The diver's notebook",
   [VOYAGES]: 'The eleven voyages of Zaki',
+  [WITNESS]: 'Who moved the lamp?',
+  [ISLAND]: 'The island of lost property',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',
@@ -140,7 +144,7 @@ for (const [id, nights] of Object.entries(serials)) {
   assert.equal(source.region, regions[id.split('-')[1]].name);
   assert.equal(
     source.kind,
-    [DOORSTEP, GATE, BARTER, FENCE, EMBERS, SOUP].includes(id) ? 'find' : 'comes'
+    [DOORSTEP, GATE, BARTER, FENCE, EMBERS, SOUP, ISLAND].includes(id) ? 'find' : 'comes'
   );
   assert.equal(source.units, nights.length);
   const lengths = nights.map((b) => length(b.pages));

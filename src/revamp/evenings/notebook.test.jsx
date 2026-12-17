@@ -46,6 +46,10 @@ import {
   SHORE,
   DIVER,
   VOYAGES,
+  WITNESS,
+  ISLAND,
+  TIDE_BOOK,
+  AMBER_BOOK,
   STORM_BOOK,
   PEARL_BOOK,
   BOTTLE_BOOK,
@@ -85,6 +89,8 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { island } from './tales/island/index.js';
+import { witness } from './tales/witness/index.js';
 import { voyages } from './tales/voyages/index.js';
 import { diver } from './tales/diver/index.js';
 import { shore } from './tales/shore/index.js';
@@ -141,6 +147,14 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/island.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Four striped planks' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/witness.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'One lamp on the record' }] }),
   scene: () => null,
 }));
 vi.mock('./art/voyages.js', () => ({
@@ -845,6 +859,70 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The island of lost property', () => {
+  it('returns to the invitation between the two pages, with the wrong claim corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: TIDE_BOOK, placeId: 'delivery-quay', onSection: section });
+    click('Next line');
+    click('Ask Mays · The island of lost property');
+    expect(section).toHaveBeenLastCalledWith(ISLAND);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = island[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[ISLAND].corrections).toBe(1);
+    click('Your nights');
+    click('The highest tide of the year');
+    expect(section).toHaveBeenLastCalledWith(TIDE_BOOK);
+    expect(loadLog().files[TIDE_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: ISLAND });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[ISLAND].step).toBe(2);
+    click('Where were we?');
+    for (const q of island[0].questions) click(q.answer);
+    click(island[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[ISLAND]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('Who moved the lamp?', () => {
+  it('returns to the invitation between the two pages, with the wrong claim corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: AMBER_BOOK, placeId: 'harbour-quay', onSection: section });
+    click('Next line');
+    click('Ask Luay · Who moved the lamp?');
+    expect(section).toHaveBeenLastCalledWith(WITNESS);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = witness[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[WITNESS].corrections).toBe(1);
+    click('Your nights');
+    click('The night of the green lamp');
+    expect(section).toHaveBeenLastCalledWith(AMBER_BOOK);
+    expect(loadLog().files[AMBER_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: WITNESS });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[WITNESS].step).toBe(2);
+    click('Where were we?');
+    for (const q of witness[0].questions) click(q.answer);
+    click(witness[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[WITNESS]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The eleven voyages of Zaki', () => {

@@ -4880,4 +4880,10 @@ A ruler from The case of the light loaf returns in Iman’s hands. A visit to th
 
 The harbour shows the original drafts left and the estimated working hours in both full and Pocket view. In a week when Amal has not moved to another milestone, it is still possible to see work landing on the desks. Open What’s left to see the allowances for each queue.
 
-Where the story stands, 95 originals remain from 1,838 and the estimate is 13 to 26 working hours with the current four desks. The 12 classical selections sit separately, inside the 1,850 total. The time for the whole game remains open. The local and standalone copies both fit a pocket of 320 by 400 pixels.
+### 638. A lamp on the quay and an island of lost property
+
+Luay has 24 accounts of who moved an amber lamp. Mays follows two baskets and a length of rope across the water to return them to their owners.
+
+The last two Coast serials have 48 nights, 432 replies, eight recaps and 48 matches. The officers’ conclusion stays covered until Luay hears your answer. The original district work at the rail is preserved. These shorter readings still need language review.
+
+Where the story stands, the local shelf has 216 evenings and 42 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
