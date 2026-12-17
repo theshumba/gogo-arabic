@@ -4288,4 +4288,8 @@ Twenty-four people left a page in Basim’s rope book. One writer lied. Keep a s
 
 Warda’s yellow pages can be marked for closer inspection. Their references make an index. The last line on the white sheet belongs to the player. Lamis has six timetables to solve. Both stories keep a place on return.
 
-Where the story stands, the local shelf has 216 evenings and 11 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 525. One alphabet in the filing room
+
+Tasnim’s dictionary had two copies of the same alphabet. The long one looked like a single unmarked word to the Arabic checker. Take the initial from each of the 28 letter names, file both hamzas with alif and keep the two-letter ordering on the shelf.
+
+Where the story stands, all 24 entries keep their places. The public game is still daf5cec4. The new kitchen and museum are ready here.

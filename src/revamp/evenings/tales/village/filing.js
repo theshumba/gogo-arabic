@@ -36,12 +36,13 @@ export const letters = [
   ['يَاءٌ', 'yāʾ'],
 ].map(([ar, en], i) => ({ ar, en, number: i + 1 }));
 
+const filingForm = ({ ar }) => canonical(ar, false).replace(/[أإ]/gu, 'ا');
+const alphabet = letters.map((letter) => filingForm(letter)[0]);
 const key = (word) =>
-  canonical(word.ar, false)
-    .replace(/[أإ]/gu, 'ا')
+  filingForm(word)
     .slice(0, 2)
     .split('')
-    .map((c) => 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي'.indexOf(c));
+    .map((c) => alphabet.indexOf(c));
 export function spelling(word) {
   return key(word).map((i) => letters[i]);
 }
