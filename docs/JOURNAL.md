@@ -4172,4 +4172,10 @@ At the rope shop, step sideways until you can see what Faraj saw behind the scal
 
 Move a striped awning to bring back the shadow on a sundial. Then angle Saturday’s register until the missing stamp appears. The stamp tells you about the book. Ask who actually saw the ten workers.
 
-Where the story stands, A sundial in the shade has 1,247 draft reading words and 215 to reconstruct. Both ways of reopening the bindery leave something by the sundial at the Observatory in the Library. The usual weather reports are still there.
+### 503. Who leaves the dates?
+
+At Safiya’s tent, stay for The evening before the caravan and ask about the parcel. Six times over twenty-four nights you can put a guess in your own notebook. You can leave it open when you have too little to go on. Read each clue in the context of its original page.
+
+Dates on the doorstep has 24 short nights, 216 replies, four recaps and 24 notes to sort by evidence. Safiya waits until the last night to tell her part of the story.
+
+Where the story stands, all 216 individual evenings and the first six short serials have draft adaptations.

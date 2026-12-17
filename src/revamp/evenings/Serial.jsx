@@ -67,7 +67,8 @@ function Evening({ tale, book, file, meaning, label, send, open }) {
   const [earlier, move] = useState(null),
     i = earlier ?? file.step;
   const clue = kept(tale, file, file.marks.length - 1);
-  const predict = tale.Forecast && i === 1 && file.step === 1;
+  const predict =
+    tale.Forecast && i === 1 && file.step === 1 && (!tale.askOn || tale.askOn(book.number));
   return (
     <>
       <div className="ev-kicker">
@@ -511,7 +512,7 @@ function Overview({ tale, file, open, meaning, label, review }) {
   );
 }
 
-export default function Serial({ tale, title, log, commit, onClose, leave, Painting }) {
+export default function Serial({ tale, title, log, commit, onClose, leave, leaveLabel, Painting }) {
   const { id, nights } = tale;
   const root = useRef(null),
     file = log.series?.[id] ?? firstEpisode();
@@ -539,7 +540,7 @@ export default function Serial({ tale, title, log, commit, onClose, leave, Paint
     (view === 'overview' && n === 24);
   const step =
     view === 'matching'
-      ? (file.packed ?? file.written ?? file.mapped ?? file.jobs ?? 0)
+      ? (file.packed ?? file.written ?? file.mapped ?? file.jobs ?? file.sorted ?? 0)
       : view === 'long'
         ? file.long
         : view === 'play'
@@ -589,7 +590,9 @@ export default function Serial({ tale, title, log, commit, onClose, leave, Paint
     <div ref={root} role="region" className="ev-room" aria-label={book.teller + '’s long tale'}>
       <div className="ev-bound">
         <header>
-          <Key onClick={back}>{view === 'overview' ? 'Stories' : 'Your nights'}</Key>
+          <Key onClick={back}>
+            {view === 'overview' ? (leaveLabel ?? 'Stories') : 'Your nights'}
+          </Key>
           <h2>{title}</h2>
           <Key onClick={onClose}>Close</Key>
         </header>

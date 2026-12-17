@@ -3,7 +3,14 @@
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { books } from '../../../src/revamp/evenings/catalogue.js';
-import { WELL, CARAVAN, SLATE, DOORS, HOURS } from '../../../src/revamp/evenings/serialLog.js';
+import {
+  WELL,
+  CARAVAN,
+  SLATE,
+  DOORS,
+  HOURS,
+  DOORSTEP,
+} from '../../../src/revamp/evenings/serialLog.js';
 import { serials } from '../../../src/revamp/evenings/tales/serials.js';
 import { pilot } from '../../../src/revamp/evenings/tales/well/index.js';
 import { regions } from '../../../src/revamp/evenings/play.js';
@@ -49,6 +56,7 @@ console.log(books.length + ' of ' + planned + ' single-evening drafts present.')
 const plannedSerials = entries.filter((row) => row[0].startsWith('SER-')).length;
 const length = (rows) => rows.reduce((n, row) => n + row.ar.trim().split(/\s+/u).length, 0);
 const titles = {
+  [DOORSTEP]: 'Dates on the doorstep',
   [HOURS]: 'The man who was always on time',
   [SLATE]: 'The boy who sold questions',
   [DOORS]: "The seven doors of Husna's aunt",
@@ -62,7 +70,7 @@ for (const [id, nights] of Object.entries(serials)) {
   const source = list.get(id);
   assert.equal(source.title, titles[id]);
   assert.equal(source.region, 'Oasis');
-  assert.equal(source.kind, 'comes');
+  assert.equal(source.kind, id === DOORSTEP ? 'find' : 'comes');
   assert.equal(source.units, nights.length);
   const lengths = nights.map((b) => length(b.pages));
   assert.deepEqual(

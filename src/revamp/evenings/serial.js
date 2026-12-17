@@ -1,6 +1,16 @@
 import { mix, compareWritten, canonical } from '../study/text.js';
 import { adjust } from './tales/hours/clock.js';
-import { firstEpisode, recapDue, WELL, longPages, SLATE, DOORS, HOURS } from './serialLog.js';
+import {
+  firstEpisode,
+  recapDue,
+  WELL,
+  longPages,
+  SLATE,
+  DOORS,
+  HOURS,
+  DOORSTEP,
+  guessNights,
+} from './serialLog.js';
 // A stable order across restores. Give both sides four or five right answers
 // and avoid long runs of a single position among the nine questions.
 const orders = mix(
@@ -102,6 +112,12 @@ export function seriesEvent(log, event, series, id = WELL) {
   if (id === DOORS && file.step === 1) {
     if (type !== 'trace' || (value !== 0 && value !== 1)) return log;
     return amend({ step: 2, traces: (file.traces ?? '') + value });
+  }
+  // A private hunch can be revised at the next pause. Choosing to wait
+  // is valid, and the ending is the same regardless of the six guesses.
+  if (id === DOORSTEP && file.step === 1 && guessNights.includes(episode.number)) {
+    if (type !== 'guess' || !Number.isInteger(value) || value < 0 || value > 4) return log;
+    return amend({ step: 2, guesses: (file.guesses ?? '') + value });
   }
   if (id === HOURS && file.step === 1) {
     const { hand: tick = episode.appointment.start, ...position } = file;

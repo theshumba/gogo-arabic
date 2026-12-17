@@ -67,6 +67,9 @@ import {
   canAskTariq,
   canAskHusna,
   canAskKhadija,
+  canAskSafiya,
+  DOORSTEP,
+  SAFIYA_TENT,
   HOURS,
   DOORS,
   WELL,
@@ -109,6 +112,13 @@ const longTales = [
     ready: canAskKhadija,
     hint: 'Visit Khadija at the spring or sit down for The summer the spring stopped.',
     load: () => import('./Hours.jsx'),
+  },
+  {
+    id: DOORSTEP,
+    title: 'Dates on the doorstep',
+    ready: canAskSafiya,
+    hint: 'Find Safiya’s tent on Caravan Road. She has a question for you about a parcel.',
+    load: () => import('./Doorstep.jsx'),
   },
 ].map((t) => ({ ...t, Screen: whenOpened(t.title, t.load) }));
 function Painting({ book, morning, artwork }) {
@@ -1404,6 +1414,10 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
     root.current.scrollTop = 0;
     root.current.querySelector('[data-nav-first]')?.focus({ preventScroll: true });
   }, [id, phase, step, serial]);
+  function enter(t) {
+    setSerial(t);
+    onSection?.(t.id);
+  }
   if (serial)
     return (
       <serial.Screen
@@ -1412,10 +1426,11 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
         log={log}
         commit={commit}
         onClose={onClose}
+        leaveLabel={id === SAFIYA_TENT ? 'Safiya’s tent' : undefined}
         leave={() => {
           setSerial(null);
           chooseWorld('OAS');
-          onSection?.(undefined);
+          onSection?.(id || undefined);
         }}
       />
     );
@@ -1438,10 +1453,7 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
         {!book ? (
           <Invitation
             opening={opening}
-            enter={(t) => {
-              setSerial(t);
-              onSection?.(t.id);
-            }}
+            enter={enter}
             log={log}
             visit={visit}
             world={world}
@@ -1478,6 +1490,14 @@ export default function Evenings({ opening, placeId, entry, onClose, onSection }
                   <Challenge book={book} slate={file.slate} send={send} />
                 ) : (
                   <Goodbye book={book} send={send} />
+                )}
+                {id === SAFIYA_TENT && (
+                  <div className="ev-before">
+                    <small>Safiya has another story. Your place here will be kept.</small>
+                    <Key onClick={() => enter(longTales.find((t) => t.id === DOORSTEP))}>
+                      Ask Safiya · Dates on the doorstep
+                    </Key>
+                  </div>
                 )}
               </section>
             </>

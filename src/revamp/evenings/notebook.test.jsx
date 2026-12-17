@@ -2,10 +2,21 @@ import { afterEach, describe, it, expect, vi } from 'vitest';
 import { act, render, screen, fireEvent, cleanup } from '@testing-library/react';
 import Evenings from './Evenings.jsx';
 import { blank, loadLog, logKey } from './log.js';
-import { firstEpisode, WELL, CARAVAN, SLATE, DOORS, HOURS } from './serialLog.js';
+import {
+  firstEpisode,
+  WELL,
+  CARAVAN,
+  SLATE,
+  DOORS,
+  HOURS,
+  DOORSTEP,
+  SAFIYA_TENT,
+} from './serialLog.js';
 import { well, pilot } from './tales/well/index.js';
 import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
+import { doorstep } from './tales/doorstep/index.js';
+import { friends, labels } from './tales/doorstep/notes.js';
 import { hours } from './tales/hours/index.js';
 import { doors, household } from './tales/doors/index.js';
 import { slate } from './tales/slate/index.js';
@@ -20,6 +31,7 @@ vi.mock('./art/twilight.js', async (importOriginal) => ({
   castArt: async () => null,
 }));
 vi.mock('./art/caravan.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
+vi.mock('./art/doorstep.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/hours.js', () => ({
   composition: () => ({ seats: [] }),
   scene: () => null,
@@ -341,5 +353,66 @@ describe('the folded notebook', () => {
     click(/^Paper clock/);
     expect(screen.queryByText(hours[1].appointment.ar)).toBeNull();
     expect(status().long).toBe(20);
+  });
+});
+
+describe('the tucked note', () => {
+  it('opens the invitation on the tent and keeps the reader’s own place', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const first = show({ entry: SAFIYA_TENT, onSection: section });
+    click('Next line');
+    click('Ask Safiya · Dates on the doorstep');
+    expect(section).toHaveBeenLastCalledWith(DOORSTEP);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    expect(loadLog().series[DOORSTEP].step).toBe(1);
+    click('Your nights');
+    click('Safiya’s tent');
+    expect(section).toHaveBeenLastCalledWith(SAFIYA_TENT);
+    expect(loadLog().files[SAFIYA_TENT].page).toBe(1);
+    click('Stories');
+    click(/^Dates on the doorstep/);
+    click(/^Continue night 1/);
+    click('Meaning');
+    expect(screen.getByText(doorstep[0].pages[1].en)).toBeTruthy();
+    first.unmount();
+    expect(status().long).toBe(21);
+  });
+  it('opens only heard pages, allows uncertainty and persists it before completing the night', async () => {
+    fixture({ long: 21 });
+    localStorage.setItem(
+      logKey,
+      JSON.stringify({
+        ...loadLog(),
+        series: { [DOORSTEP]: { ...firstEpisode(), marks: '110', step: 1 } },
+      })
+    );
+    const first = show({ entry: DOORSTEP });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 4/);
+    expect(screen.queryByText(doorstep[3].pages[2].ar)).toBeNull();
+    click('Reopen a clue');
+    expect(screen.queryByText('Page 3')).toBeNull();
+    click('Page 1');
+    expect(screen.getByText(doorstep[3].pages[0].ar)).toBeTruthy();
+    click(friends[4].ar);
+    expect(loadLog().series[DOORSTEP]).toMatchObject({ guesses: '4', step: 2 });
+    first.unmount();
+    show({ entry: DOORSTEP });
+    click(/^Continue night 4/);
+    expect(screen.getByText(friends[4].ar)).toBeTruthy();
+    expect(screen.queryByText(doorstep[23].pages[0].ar)).toBeNull();
+    click('Where were we?');
+    for (const q of doorstep[3].questions) click(q.answer);
+    click(doorstep[3].keepsakes[0].ar);
+    click(/^Sort Safiya/);
+    click('Open night 1 · Page 3');
+    expect(screen.getByText(doorstep[0].pages[2].ar)).toBeTruthy();
+    click(labels[2].ar);
+    expect(screen.getByRole('status').textContent).toBe(doorstep[0].slip.note);
+    click(labels[0].ar);
+    expect(loadLog().series[DOORSTEP]).toMatchObject({ sorted: 1 });
   });
 });

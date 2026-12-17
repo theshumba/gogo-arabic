@@ -1,14 +1,14 @@
 {
-  "stamp": "2026-12-17T01:05:29Z",
+  "stamp": "2026-12-17T01:16:18Z",
   "release": "d71c8b89",
   "next": ["2026-12-17T02:00:00Z", "2026-12-17T03:00:00Z"],
-  "note": "Move a striped awning to bring back the shadow on a sundial. Then angle Saturday’s register until the missing stamp appears. The stamp tells you about the book. Ask who actually saw the ten workers.",
+  "note": "Stay for The evening before the caravan. Safiya’s story runs for 24 nights. Keep six private guesses, including “I don’t know yet”, and compare them with the clues.",
   "recent": "After Mum’s first errand, visit a date palm and follow the crooked row. The small court has five cases, all 192 writing projects are open to earn and Husna has a key for seven doors.",
-  "headline": "The fourth stamp",
+  "headline": "Who leaves the dates?",
   "writing": [
     ["Story scenes", 8, 20, 182, "Sentences, Faris’s account and Mum’s eighteen evenings across three worlds."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 220, 221, 264, "One evening or one complete serial counts as a title."],
+    ["Evenings", 220, 222, 264, "One evening or one complete serial counts as a title."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
     ["Books and circles", 72, 74, 176, "72 books, including six short editions. Two reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
@@ -17,13 +17,13 @@
     ["Inquiries", 126, 129, 192, "120 language patterns, 8 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T01:05:29Z", "d71c8b89", "The fourth stamp", "Move a striped awning to bring back the shadow on a sundial. Then angle Saturday’s register until the missing stamp appears. The stamp tells you about the book. Ask who actually saw the ten workers.", 37, 1480, 1462],
     ["2026-12-17T00:55:45Z", "d71c8b89", "A word in the fold", "At the rope shop, step sideways until you can see what Faraj saw behind the scales. Cut the paper strip to separate the two pictures. Choose what Maryam takes home.", 37, 1479, 1462],
     ["2026-12-17T00:53:55Z", "d71c8b89", "The well on the red cloth", "Sit with Mum after bringing the book home. Her six new Marketplace evenings let you trace stitches, swap the pans on a set of scales and make the dates balance.", 37, 1478, 1462],
     ["2026-12-17T00:46:28Z", "d71c8b89", "Breakfast at eight", "In Khadija’s story, The man who was always on time, move the hands of Mazin’s paper clock. Find jobs in six places and arrange the morning before the bread gets cold.", 37, 1472, 1462],
     ["2026-12-17T00:43:25Z", "d71c8b89", "Six places to fish", "Open Field guide and choose Fish with a rod. The water moves the float. Read the Arabic, reel in and let out line. Keep a steady pull on the best tide for a gold line.", 37, 1471, 1462],
     ["2026-12-17T00:42:51Z", "d71c8b89", "A fifth chair at the Palace", "Four people are arguing over a letter. In the new Palace reading circle you can pin three earlier pages and read the handwriting teacher’s account beside theirs.", 36, 1471, 1462],
-    ["2026-12-17T00:31:31Z", "d71c8b89", "Above the last house", "Layla’s grandmother has a week to find a sound she can put into a sentence. Follow her from the top stair to the bottom in eight Mountain readings.", 36, 1470, 1462],
-    ["2026-12-17T00:29:36Z", "d71c8b89", "A description with edges", "Amina bought a quiet mare. The seller pictured books in a saddlebag. Amina was thinking of her whole travelling library. Find both coins and open the little door.", 36, 1469, 1462]
+    ["2026-12-17T00:31:31Z", "d71c8b89", "Above the last house", "Layla’s grandmother has a week to find a sound she can put into a sentence. Follow her from the top stair to the bottom in eight Mountain readings.", 36, 1470, 1462]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["d71c8b89",["Mum’s road",3957,293],["Cases",13024,6219],["Evenings",32619,0],["Long letters",6047,2578],["Long shelf",71045,0],["At work",5203,1187],["Conversations",13019,2373],["Writing room",3388,6827],["Patterns",15293,5177],["Inquiries",10584,1508]],

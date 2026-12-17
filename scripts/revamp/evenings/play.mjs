@@ -16,10 +16,21 @@ import {
 } from '../../../src/revamp/evenings/tales/slate/desk.js';
 import { doors, household } from '../../../src/revamp/evenings/tales/doors/index.js';
 import { entry as houseEntry } from '../../../src/revamp/evenings/tales/doors/ledger.js';
+import { doorstep } from '../../../src/revamp/evenings/tales/doorstep/index.js';
+import { nextSlip } from '../../../src/revamp/evenings/tales/doorstep/notes.js';
 import { hours } from '../../../src/revamp/evenings/tales/hours/index.js';
 import { times } from '../../../src/revamp/evenings/tales/hours/clock.js';
 import { nextDuty } from '../../../src/revamp/evenings/tales/hours/timetable.js';
-import { CARAVAN, WELL, SLATE, DOORS, HOURS } from '../../../src/revamp/evenings/serialLog.js';
+import {
+  CARAVAN,
+  WELL,
+  SLATE,
+  DOORS,
+  HOURS,
+  DOORSTEP,
+  SAFIYA_TENT,
+  guessNights,
+} from '../../../src/revamp/evenings/serialLog.js';
 import { canonical } from '../../../src/revamp/study/text.js';
 import { mkdir } from 'node:fs/promises';
 import assert from 'node:assert/strict';
@@ -28,6 +39,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
 const out = '/tmp/gogo-evenings/';
 await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
+const inDoorstep = mode.includes('doorstep') || mode.includes('all');
 const inHours = mode.includes('hours') || mode.includes('all');
 const inDoors = mode.includes('doors') || mode.includes('all');
 const inSlate = mode.includes('slate') || mode.includes('all');
@@ -124,7 +136,7 @@ try {
     await page.getByRole('menuitem', { name: 'Evening stories', exact: true }).click();
     await room.waitFor();
   };
-  const street = async (id) => {
+  const street = async (id, stay = false) => {
     const { place, object, label } = eveningPlaces[id];
     await page.waitForFunction(() => !window.__gogoRevamp.scene()?.frozen);
     if ((await page.evaluate(() => window.__gogoRevamp.scene().placeId)) !== place) {
@@ -192,7 +204,7 @@ try {
     await room.locator('.ev-read').waitFor();
     assert.equal((await log()).current, id);
     await snap(id);
-    await tap('Close');
+    if (!stay) await tap('Close');
   };
   if (!mode.length || mode.includes('story') || mode.includes('all')) {
     await open();
@@ -1465,6 +1477,144 @@ try {
     if (inDoors) assert.equal((await log()).series[DOORS].mapped, 28);
     console.log(
       'Completed 24 nights, 216 replies, 24 analogue time challenges and four summaries, then timed all 24 jobs in six places.'
+    );
+  }
+  if (inDoorstep) {
+    await page.setViewportSize(wide);
+    const state = async () => (await log()).series[DOORSTEP];
+    const cards = room.locator('.ev-cards button');
+    const invite = 'Ask Safiya · Dates on the doorstep';
+    const visit = async () => {
+      await open();
+      if (await button('Stories').count()) await tap('Stories');
+      if (!(await button(/^Dates on the doorstep/).count())) {
+        await tap('Choose a story');
+        await tap(/^Oasis ·/);
+      }
+      await tap(/^Dates on the doorstep/);
+    };
+    await street(SAFIYA_TENT, true);
+    await tap('Next line');
+    await tap(invite);
+    await tap('Start night 1');
+    await tap('Your nights');
+    await tap('Safiya’s tent');
+    assert.equal((await log()).files[SAFIYA_TENT].page, 1);
+    await snap('doorstep-return');
+    await tap(invite);
+    await tap('Start night 1');
+    const guesses = [1, 4, 0, 1, 3, 3];
+    for (const b of doorstep) {
+      const n = b.number;
+      if ([1, 5, 9, 13, 17, 24].includes(n)) await snap('doorstep-night-' + n);
+      if (n === 4) await page.setViewportSize(small);
+      if (n === 18) await page.setViewportSize({ width: 960, height: 540 });
+      if (n === 19) await page.setViewportSize(wide);
+      await tap('Next page');
+      if (guessNights.includes(n)) {
+        const choices = room
+          .getByRole('group', { name: 'Who leaves the dates?' })
+          .locator('button');
+        await choices.first().waitFor();
+        if (n === 4) {
+          await tap('Meaning');
+          await tap('Reopen a clue');
+          await tap('Page 1');
+          assert.equal(await button('Page 3').count(), 0);
+          await snap('doorstep-clue-small');
+          await tap('Reopen a clue');
+          await choices.first().scrollIntoViewIfNeeded();
+          await snap('doorstep-guess-small');
+          await tap('Meaning');
+        }
+        if (n === 16) await snap('doorstep-question');
+        if (n === 23) {
+          assert.equal(await room.getByText(doorstep[23].pages[0].ar).count(), 0);
+          await snap('doorstep-final-guess');
+        }
+        await choices.nth(guesses[guessNights.indexOf(n)]).tap();
+        if (n === 4) {
+          await snap('doorstep-answer-small');
+          await page.setViewportSize(wide);
+        }
+        if (n === 8) {
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 8/);
+          assert.equal((await state()).guesses, '14');
+          await snap('doorstep-saved');
+        }
+      } else await tap('Next page');
+      if (n === 24) await snap('doorstep-result');
+      await tap('Where were we?');
+      for (const [i, q] of b.questions.entries()) {
+        const pick = q.choices.findIndex((c) => c.ar === q.answer);
+        if (n === 10 && i === 2) {
+          await cards.nth((pick + 1) % 3).tap();
+          await tap('Safiya’s words');
+          await snap('doorstep-riddle');
+          await tap('Type instead');
+          await room.getByRole('textbox').fill(canonical(q.answer, false));
+          await press('Enter');
+          continue;
+        }
+        if (n === 10 && i === 3) await tap('Choose instead');
+        if (n === 20 && i === 4) {
+          await tap(/^Safiya’s notebook/);
+          await tap('Reopen a clue');
+          await snap('doorstep-review');
+          await tap(/^Safiya’s notebook/);
+        }
+        await cards.nth(pick).tap();
+      }
+      if (b.recap) {
+        assert.equal((await state()).step, 12);
+        for (const row of b.recap) await cards.filter({ hasText: row.ar }).tap();
+      }
+      await cards.nth(n % 2).tap();
+      assert.equal((await state()).marks.length, n);
+      if (n === 24) await tap('All 24 nights');
+      if (n % 4 === 0) {
+        await tap(/^Sort Safiya’s notes/);
+        for (let j = 0; j < 4; j++) {
+          const next = nextSlip(await state());
+          assert.equal(next.number, n - 3 + j);
+          if (next.number === 2) {
+            await cards.nth((next.slip.label + 1) % 3).tap();
+            await tap(/^Open night 2 ·/);
+            await snap('doorstep-hint');
+            await tap('Close');
+            await visit();
+            await tap(/^Sort Safiya’s notes/);
+            assert.equal((await state()).sorted, 1);
+          }
+          if (next.number === 12) {
+            await page.setViewportSize(phone);
+            await tap('Meaning');
+            await tap(/^Open night 12 ·/);
+            await snap('doorstep-sort-phone');
+            await tap('Meaning');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(next.slip.label).tap();
+        }
+        await tap(/^Read the sorted notes/);
+        if (n === 24) await snap('doorstep-sorted');
+        await tap('Back to the tale');
+        console.log('Retold ' + n + ' nights, sorted ' + (await state()).sorted + ' notes.');
+      }
+      if (n < 24) await tap('Start night ' + (n + 1));
+    }
+    assert.equal((await state()).guesses, guesses.join(''));
+    assert.equal((await state()).corrections, 1);
+    assert.equal((await log()).files[SAFIYA_TENT].page, 1);
+    await snap('doorstep-end');
+    await tap('Return to the last night');
+    await tap('Summary');
+    await tap('Close');
+    if (inHours) assert.equal((await log()).series[HOURS].jobs, 24);
+    console.log(
+      'Completed 24 nights, six private guesses, 216 replies and four summaries, sorted 24 notes after street entry.'
     );
   }
   assert(isEvenings(await log()));

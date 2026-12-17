@@ -1,5 +1,12 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const DOORSTEP = 'SER-OAS-6';
+export const SAFIYA_TENT = 'EVE-OAS-24';
+export const guessNights = Object.freeze([4, 8, 12, 16, 20, 23]);
+export const sortingLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskSafiya(opening, log) {
+  return Boolean(log.series?.[DOORSTEP] || log.files?.[SAFIYA_TENT]);
+}
 export const HOURS = 'SER-OAS-5';
 export const jobLimit = (file) => Math.floor(file.marks.length / 4) * 4;
 export const DOORS = 'SER-OAS-4';
@@ -18,6 +25,7 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === DOORSTEP && ['guesses', 'sorted'].includes(k)) &&
         !(id === HOURS && ['hand', 'jobs'].includes(k)) &&
         !(id === DOORS && ['traces', 'mapped'].includes(k)) &&
         !(id === SLATE && ['quotes', 'written'].includes(k)) &&
@@ -37,6 +45,19 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === DOORSTEP) {
+    const through = marks.length + Number(step >= 2);
+    const expected = guessNights.filter((n) => n <= through).length;
+    if (
+      Object.hasOwn(file, 'guesses')
+        ? typeof file.guesses !== 'string' ||
+          file.guesses.length !== expected ||
+          !/^[0-4]{0,6}$/.test(file.guesses)
+        : expected !== 0
+    )
+      return false;
+    if (Object.hasOwn(file, 'sorted') && !indexed(file.sorted, sortingLimit(file))) return false;
+  }
   if (id === HOURS) {
     if (Object.hasOwn(file, 'hand') && (step !== 1 || !indexed(file.hand, 24))) return false;
     if (Object.hasOwn(file, 'jobs') && !indexed(file.jobs, jobLimit(file))) return false;
@@ -73,7 +94,8 @@ function validEpisodeState(file, id) {
 export function validSeries(series) {
   if (!series || typeof series !== 'object' || Array.isArray(series)) return false;
   return Object.entries(series).every(
-    ([id, file]) => [WELL, CARAVAN, SLATE, DOORS, HOURS].includes(id) && validEpisodeState(file, id)
+    ([id, file]) =>
+      [WELL, CARAVAN, SLATE, DOORS, HOURS, DOORSTEP].includes(id) && validEpisodeState(file, id)
   );
 }
 export function canAskJaddah(opening, log) {
