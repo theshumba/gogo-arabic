@@ -4234,4 +4234,8 @@ Three dishes went through the same kitchen on a phone-sized screen and a larger 
 
 From empty cupboards and a shopping budget all 2,569 recipes reached the table. Even leaving aside the simple variations and counting different amounts and crop varieties together, there were 1,238 sets of ingredients. The new Arabic is draft reading. The progress boat has reached 39 of 64 markers on this Mac.
 
-Where the story stands, the public game is daf5cec4. Supper by the window, the boatbuilder’s book and six evenings in Camp are waiting for the next sailing. No measured 2,200-hour route has been established.
+### 515. Five apricots at the small gate
+
+Nobody has been able to say what Ibrahim should be doing at his new desk. A gap in a letter gives him something to do and an awkward number to explain in his first report. His Palace book runs for eight sittings. Two shorter titles follow a brass plaque on the Coast and a woman carrying forty leaves through her old village.
+
+Where the story stands, the local shelf has 78 books and 2 reading circles across 298 sittings with 103,592 draft Arabic story words. 9 books and one circle are shorter editions. The public game is still daf5cec4. Language review and measured study time are open.

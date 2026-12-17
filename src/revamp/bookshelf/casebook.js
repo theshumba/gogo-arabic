@@ -1,6 +1,12 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'SHE-4-17':
+    'Hanan notices three things missing. Where did they go? Keep the lines about the crossing, the table and the window by the door.',
+  'SHE-4-16':
+    'What makes a reply useful? Keep a slip from the orchard, the market or the duck pond. Compare it with the clerk’s own instructions.',
+  'SHE-4-15':
+    'What did Layla give away? Keep the sentence Sawsan remembers beside the teacher’s account. Check what the receipt and the box can tell you.',
   'SHE-4-14':
     'Which name belongs on the workshop door? Keep the old photograph, Munir’s drawing and the inscription together.',
   'SHE-4-13':

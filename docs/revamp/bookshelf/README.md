@@ -51,3 +51,9 @@ The house of unfinished books opens Grade 5 at the Library with twelve full sitt
 The diary of a man who hated weather is a shorter Mountain edition in eight entries, 1,179 Arabic words. Compare a railway clerk’s first impressions with his observations. Tuesday’s confusion between cold and hail depends on a single vowel mark.
 
 The boatbuilder’s mistakes adds eight full Coast sittings and 4,846 Arabic words. Sahar prepares her grandfather’s exhibition. A ferry sign costs a passenger a day. A cropped photograph brings a stranger to the workshop, and a change in one word settles who may claim to have built a boat.
+
+Six letters about a lamp is a shorter Coast edition in eight sittings, 1,170 Arabic words. Amina needs a name for a brass plaque. Six people answer her question. Compare what each could see and what the pronoun in the remembered sentence stands for.
+
+The junior clerk fills eight full Palace sittings with 4,855 Arabic words. Nobody can tell Ibrahim what his job is. A woman with five apricots shows him a gap in a letter. Follow the route to the little gate and back, then ask what the figures in his first report can prove.
+
+Our village, by somebody who left it hides in the Oasis. This shorter edition follows Hanan from How to pick a date through eight sittings, 1,047 Arabic words. Its forty captioned passages echo the forty leaves she carries around the village. The clue to a writer’s voice is in the ending of the word for sitting.

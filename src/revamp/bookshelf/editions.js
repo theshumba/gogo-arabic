@@ -98,4 +98,22 @@ export const editions = [
     false,
     () => import('./stories/mistakes.js'),
   ],
+  [
+    'SHE-4-15|Coast|Six letters about a lamp|سِتُّ رَسَائِلَ عَنْ مِصْبَاحٍ|Amina|Quiet|I asked for one name for the little brass plate at the night school. Six replies came in. Bring a pencil.',
+    1170,
+    true,
+    () => import('./stories/lamp.js'),
+  ],
+  [
+    'SHE-4-16|Palace|The junior clerk|الْكَاتِبُ الصَّغِيرُ|Ibrahim|Pen|My father sent a pair of shoes to the palace before he sent me. He got the shoes back with instructions. I’m still waiting for mine.',
+    4855,
+    false,
+    () => import('./stories/clerk.js'),
+  ],
+  [
+    'SHE-4-17|Oasis|Our village, by somebody who left it|قَرْيَتُنَا بِقَلَمِ مَنْ غَادَرَهَا|Hanan|Palm|My brother brought forty pages home in his coat. Jaddah won’t let me turn to the last one until I’ve found three mistakes.',
+    1047,
+    true,
+    () => import('./stories/left.js'),
+  ],
 ];
