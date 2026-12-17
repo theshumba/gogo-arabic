@@ -1,0 +1,51 @@
+export const rain = `13|How full is a cloud?
+«فِي الثَّالِثَةِ بَعْدَ الْعَاشِرَةِ رَأَى مَهْدِيٌّ فِي السَّمَاءِ سَحَابَةً سَوْدَاءَ وَفِي يَدِهِ كُوبَ الْجَدَّةِ. فَوَضَعَهُ فِي السَّاحَةِ لِيَعْرِفَ كَمْ يَنْزِلُ مِنَ الْمَطَرِ. وَجَلَسَ إِلَى أَبِيهِ تَحْتَ خَيْمَةِ الضُّيُوفِ يَسْأَلُهُ: كَمْ كُوبًا تَحْمِلُ هَذِهِ السَّحَابَةُ؟ قَالَ: إِذَا مَلَأَتْ لَنَا كُوبًا وَاحِدًا فَهَذَا يَكْفِينَا.»|“On night thirteen Mahdi saw a black cloud above and Grandmother’s cup in his hand. He stood the cup in the yard to measure the rain and sat by his father in the guest tent. ‘How many cups does that cloud hold?’ ‘One full cup will do.’”
+«وَجَاءَ مُعَلِّمٌ مِنَ الطَّرِيقِ يَحْمِلُ تَحْتَ ثَوْبِهِ كُتُبَ الصِّغَارِ. كَانَ الْمَاءُ يَسِيلُ مِنْ كُمَّيْهِ وَالْكُتُبُ جَافَّةٌ. وَقَفَ فِي السَّاحَةِ وَانْحَنَى قَلِيلًا لِيَرَى مَا فِي الْكُوبِ. وَلَمَّا اِنْتَهَى الْمَطَرُ وَجَدَهُ مَهْدِيٌّ مَمْلُوءًا إِلَى حَافَتِهِ.»|“A teacher came in from the road with the little ones’ books under his robe. Water streamed from his sleeves. Books quite dry. He bent down in the yard for a look into the cup. When the rain stopped Mahdi found it full to the brim.”
+«قَالَ الْمُعَلِّمُ: كُوبٌ إِلَّا مَا نَزَلَ مِنْ كُمِّي. وَتَرَكَ لَنَا مِنْدِيلًا جَافًّا بَيْنَ صَفْحَتَيْ كِتَابٍ.»|“‘One cup less what came off my sleeve,’ said the teacher. He left us a dry handkerchief from inside a book.”
+مَا لَوْنُ السَّحَابَةِ؟|What colour was the cloud?|أَسْوَدُ|Black|أَبْيَضُ|White|Darkening skies.
+لِمَ وَضَعَ الْكُوبَ فِي السَّاحَةِ؟|Why put the cup out?|لِقِيَاسِ الْمَطَرِ|To measure rain|لِيَشْرَبَ مِنْهُ الضُّيُوفُ|So guests could drink|A question about clouds.
+أَيْنَ حَمَلَ الْمُعَلِّمُ الْكُتُبَ؟|Where did the teacher carry the books?|تَحْتَ ثَوْبِهِ|Under his robe|فَوْقَ رَأْسِهِ|On his head|Sheltered.
+إِلَى أَيْنَ وَصَلَ الْمَاءُ فِي الْكُوبِ؟|How high did the water reach?|إِلَى الْحَافَةِ|The brim|إِلَى النِّصْفِ|Halfway|A full measure.
+مِنْ أَيْنَ زَادَ الْمَاءُ؟|Where did the extra water come from?|مِنَ الْكُمِّ|A sleeve|مِنَ السَّقْفِ|The roof|Someone bent down.
+مَا حَالُ الْمِنْدِيلِ؟|What was the handkerchief like?|جَافٌّ|Dry|مُبْتَلٌّ|Wet|Like the books.
+أَضَعُ خَطًّا عِنْدَ مَوْضِعِ الْمَاءِ.|I’ll mark the water level.|كَتَبَ مَهْدِيٌّ تَحْتَهُ: سَحَابَةٌ وَكُمٌّ.|Mahdi wrote beneath it, “Cloud and sleeve.”
+أَسْأَلُ عَنْ بَقِيَّةِ السَّحَابَةِ.|I’ll ask about the rest of the cloud.|أَشَارَ الْأَبُ إِلَى أَكْوَابِ الضُّيُوفِ.|Father pointed to the guests’ cups.
+
+14|The handkerchief at the door
+«عَادَ الْمَطَرُ لَيْلَةَ نَفِيسَةَ. وَوَقَفَ أَخُوهَا عَلَى الطَّرِيقِ عِنْدَ مَفْرِقٍ يَدُلُّ النَّاسَ عَلَى خَيْمَةٍ مِنَ الشَّعْرِ لَا يَدْخُلُهَا الْمَاءُ. عَلَّقَتْ نَفِيسَةُ الْمِنْدِيلَ الْأَبْيَضَ عَلَى عَمُودٍ عِنْدَ الْمَدْخَلِ وَقَالَتْ لِأَخِيهَا: قُلْ لِمَنْ يَأْتِي أَنْ يَطْلُبَ الْمِنْدِيلَ. وَعَادَتْ إِلَى أَهْلِهَا تُعِدُّ الْفُرُشَ.»|“The rain returned on Nafisa’s night. Her brother stood by a fork in the road giving directions to a tent of woven hair that kept out the rain. She hung the white handkerchief on a post at the entrance. ‘Tell people to look for the handkerchief.’ She went back to help her family prepare the beds.”
+«وَوَصَلَتِ الرَّاكِبَاتُ بَعْدَ سَاعَةٍ يَحْمِلْنَ فِي أَيْدِيهِنَّ مَنَادِيلَ بَيْضَاءَ. قَالَتْ إِحْدَاهُنَّ: كُلَّمَا سَأَلْنَا عَنِ الْمِنْدِيلِ أَعْطَانَا أَهْلُ خَيْمَةٍ مِنْدِيلًا. وَحِينَ رَأَيْنَا هَذَا الْمُعَلَّقَ قُلْنَا نَأْخُذُهُ وَنَسْتَرِيحُ هُنَا حَتَّى الصَّبَاحِ.»|“An hour later the women riders came in with white handkerchiefs in their hands. ‘Each time we asked about the handkerchief somebody gave us one! When we saw this one hanging we thought we’d take it and rest here till morning.’”
+«وَأَعَدْنَ الْمَنَادِيلَ فِي الْغَدِ إِلَى أَهْلِهَا قَبْلَ عَوْدَتِهِنَّ إِلَى الطَّرِيقِ. وَتَرَكْنَ لَنَا شُرَّابَةً طَوِيلَةً مِنْ صُوفٍ أَصْفَرَ كَانَتْ مُعَلَّقَةً فِي رَحْلٍ.»|“They returned the handkerchiefs before setting out next day and left us a long yellow wool tassel from a saddle.”
+أَيْنَ وَقَفَ أَخُو نَفِيسَةَ؟|Where did Nafisa’s brother stand?|عِنْدَ مَفْرِقٍ|At a fork|عِنْدَ الْفُرْنِ|At the oven|People needed directions.
+مَاذَا أَعَدَّتْ مَعَ أَهْلِهَا؟|What did she prepare with her family?|الْفُرُشَ|Beds|الْحَسَاءَ|Soup|For a wet night.
+مَتَى وَصَلَتِ الرَّاكِبَاتُ؟|When did the riders arrive?|بَعْدَ سَاعَةٍ|An hour later|فِي الظُّهْرِ|At noon|After the signs went up.
+مَاذَا أَرَدْنَ حَتَّى الصَّبَاحِ؟|What did they want till morning?|الرَّاحَةَ|Rest|السَّفَرَ|Travel|The beds were ready.
+مَتَى رَدَدْنَ الْمَنَادِيلَ؟|When did they return the handkerchiefs?|فِي الْغَدِ|Next day|بَعْدَ أُسْبُوعٍ|A week later|After a night’s sleep.
+مَا لَوْنُ الصُّوفِ؟|What colour was the wool?|أَصْفَرُ|Yellow|أَخْضَرُ|Green|A bright marker.
+أُعِيدُ مِنْدِيلًا مَعَهُنَّ.|I’ll help return one.|عَرَفَتْ صَاحِبَتُهُ خَيْطَهَا الْأَزْرَقَ.|Its owner recognised her blue thread.
+أَحْمِلُ الشُّرَّابَةَ عَالِيًا.|I’ll hold the tassel high.|قَالَ أَخُوهَا: هَذَا مَا كُنَّا نَحْتَاجُ إِلَيْهِ.|“That’s what we needed,” said her brother.
+
+15|A yellow sign
+«عَلَّقَ رَافِعٌ الشُّرَّابَةَ فَوْقَ خَيْمَةِ الضُّيُوفِ. وَكُنَّا فِي خَمْسَ عَشْرَةَ لَيْلَةً قَدْ غَيَّرْنَا مَكَانَ الْعَشَاءِ غَيْرَ مَرَّةٍ. فَكَتَبَتْ أُخْتُهُ عَلَى لَوْحِ الْبَابِ: حَيْثُ تَرَوْنَ اللَّوْنَ الْأَصْفَرَ تَجِدُونَ عَشَاءَكُمْ. وَذَهَبَ رَافِعٌ بِنَفْسِهِ إِلَى الْمَفْرِقِ لِيَنْظُرَ هَلْ يَرَاهُ مِنْ هُنَاكَ.»|“Rafi hung the tassel above the guest tent. In fifteen nights we’d moved supper several times. His sister wrote on the board at the gate, ‘Where you see yellow you’ll find your supper.’ Rafi walked to the fork to see if it showed from there.”
+«وَعَادَ مَعَ الْعُمَّالِ الَّذِينَ كَانُوا يُصْلِحُونَ الطَّرِيقَ. وَإِذَا بِهِمْ يَقِفُونَ عِنْدَ عَرَبَةٍ صَفْرَاءَ بَعِيدَةٍ عَنِ الْخَيْمَةِ. فَرَكِبَ مَعَهُمْ وَجَاءَ بِالْعَرَبَةِ إِلَيْنَا. وَقَدْ نَزَلَ مَطَرٌ شَدِيدٌ وَانْطَفَأَتِ النَّارُ فِي السَّاحَةِ وَتَفَرَّقَ النَّاسُ.»|“He returned with the workers mending the road. They stopped at a yellow cart far from the tent. He climbed aboard and brought them and the cart to us. Heavy rain. The fire in the yard was out. Everyone had scattered.”
+قُلْتُ: «أَلَمْ تَقُولِي إِنَّهَا نَارٌ لَمْ تَنْطَفِئْ قَطُّ؟» قَالَتْ خَالِدَةُ: «أَجَلْ. وَتَرَكَ الْعُمَّالُ دَلْوًا. أَتُرِيدُ أَنْ تَسْمَعَ مَاذَا فَعَلَتْ بِهَا أَرْوَى؟»|“Didn’t you say the fire never went out?” “Yes,” said Khalida. “And the workers left us a bucket. Want to hear what Arwa did with it?”
+مَنْ كَتَبَتْ عَلَى لَوْحِ الْبَابِ؟|Who wrote on the gate board?|أُخْتُ رَافِعٍ|Rafi’s sister|نَفِيسَةُ|Nafisa|His family’s turn.
+لِمَ ذَهَبَ رَافِعٌ إِلَى الْمَفْرِقِ؟|Why go to the fork?|لِيَعْرِفَ هَلْ تَظْهَرُ الْعَلَامَةُ|To see whether the sign showed|لِيَبِيعَ الشُّرَّابَةَ|To sell the tassel|A visitor’s view.
+مَاذَا يُصْلِحُ الْعُمَّالُ؟|What are the workers repairing?|الطَّرِيقَ|The road|الْفُرْنَ|The oven|At the fork.
+عِنْدَ أَيِّ شَيْءٍ تَوَقَّفُوا؟|What did they stop beside?|عَرَبَةٍ صَفْرَاءَ|A yellow cart|خَيْمَةٍ بَيْضَاءَ|A white tent|The right colour.
+مَا الَّذِي تَرَكَهُ الْعُمَّالُ؟|What did the workers leave?|دَلْوًا|A bucket|عَرَبَةً|A cart|Something Arwa can use.
+مَنْ تَرْوِي الْحِكَايَةَ؟|Who is telling the story?|خَالِدَةُ|Khalida|أَرْوَى|Arwa|She still insists the fire never went out.
+أَسْأَلُ عَنِ الْعَشَاءِ.|I’ll ask about supper.|قَالَتْ: دَخَلَ مَعَ الْعُمَّالِ فِي الْعَرَبَةِ.|“It came in on the cart with the workers.”
+أَسْأَلُ عَنِ الشُّرَّابَةِ.|I’ll ask about the tassel.|قَالَتْ: فَوْقَ الْخَيْمَةِ. وَقَدْ صَارَتْ أَثْقَلَ مِنْ قَبْلُ.|“Over the tent. Much heavier than it used to be.”
+
+16|A bucket turned upside down
+«فِي الْمَسَاءِ التَّالِي أَخَذَتْ أَرْوَى الدَّلْوَ فَقَلَبَتْهَا وَجَلَسَتْ عَلَيْهَا وَسَطَ خَيْمَةِ الضُّيُوفِ. وَقَالَتْ: مَنْ كَانَ فِي السَّاحَةِ أَمْسِ فَلْيَأْتِ إِلَيَّ. فَمَا مَضَى إِلَّا قَلِيلٌ حَتَّى ضَاقَتِ الْخَيْمَةُ بِالنَّاسِ. وَبَسَطَ أَخُوهَا حَصِيرَيْنِ عِنْدَ الْبَابِ لِمَنْ لَمْ يَجِدْ لَهُ مَكَانًا فِي الدَّاخِلِ.»|“Next evening Arwa turned the bucket upside down and sat on it in the guest tent. ‘Everyone in the yard yesterday, come here.’ We soon ran out of space. Her brother spread two mats by the door for those who couldn’t fit.”
+«جَاءَ مُرْشِدَانِ مِنَ الْمَفْرِقِ وَفِي يَدِ أَحَدِهِمَا وَرَقَةٌ فِيهَا أَسْمَاءُ الْمُسَافِرِينَ. قَالَتْ أَرْوَى: مِنْ أَيْنَ أَكَلَ هَؤُلَاءِ أَمْسِ؟ قَالَا: مِنْ خِيَامِكُمْ. كُلُّ مَنْ خَرَجَ مِنَ السَّاحَةِ أَخَذَ مَعَهُ ضَيْفًا وَأَطْعَمَهُ فِي بَيْتِهِ. وَأَكَلْنَا نَحْنُ فِي الْعَرَبَةِ.»|“Two guides from the fork. One held a list of travellers. ‘Where did all these people eat last night?’ ‘In your tents. Everybody leaving the yard took a guest home and fed them. We ate in the cart.’”
+«فَقَرَأَتْ أَرْوَى الْأَسْمَاءَ وَاحِدًا وَاحِدًا. لَمْ يَبْقَ أَحَدٌ بِغَيْرِ عَشَاءٍ. وَتَرَكَ الْمُرْشِدَانِ لَنَا الْوَرَقَةَ.» قُلْتُ: «أَهَذَا مَا عَنَيْتِهِ بِالنَّارِ؟»|“Arwa read out the names one by one. Nobody had missed supper. The two guides left us the list.” “Is that what you mean by the fire?”
+أَيْنَ جَلَسَتْ أَرْوَى؟|What did Arwa sit on?|عَلَى الدَّلْوِ|The bucket|عَلَى الْوِسَادَةِ|The cushion|Turned upside down.
+لِمَنْ فَرَشَ أَخُوهَا الْحَصِيرَيْنِ؟|Who needed the two mats?|لِمَنْ بَقِيَ خَارِجًا|People still outside|لِنَفْسِهِ وَحْدَهُ|Himself alone|A full tent.
+مَاذَا كَانَ فِي الْوَرَقَةِ؟|What was on the sheet?|أَسْمَاءُ الْمُسَافِرِينَ|Travellers’ names|أَثْمَانُ الطَّعَامِ|Prices of food|Arwa could check everyone.
+أَيْنَ أَكَلَ الْمُرْشِدَانِ؟|Where did the guides eat?|فِي الْعَرَبَةِ|In the cart|فِي السَّاحَةِ|In the yard|They sheltered with the workers.
+كَيْفَ قَرَأَتِ الْأَسْمَاءَ؟|How did she read the names?|وَاحِدًا وَاحِدًا|One at a time|اِسْمَيْنِ فَقَطْ|Just two names|She checked every guest.
+كَمْ شَخْصًا بَقِيَ بِغَيْرِ عَشَاءٍ؟|How many people went without supper?|لَا أَحَدَ|Nobody|شَخْصَانِ|Two|Every name accounted for.
+أُعِيدُ الدَّلْوَ إِلَى الْعُمَّالِ.|I’ll return the bucket.|طَلَبُوا مِنْكَ أَنْ تَحْمِلَ إِلَيْهِمْ مَقْعَدَ أَرْوَى أَيْضًا.|They asked you to bring Arwa’s seat too.
+أَقْرَأُ الْأَسْمَاءَ مَرَّةً أُخْرَى.|I’ll read the names again.|أَضَافَتْ أَرْوَى إِلَى جَانِبِ كُلِّ اِسْمٍ مَكَانَ الْعَشَاءِ.|Arwa added a supper place beside each name.`;

@@ -27,11 +27,19 @@ import {
   FENCE,
   CROSSING,
   NAMES,
+  SADDLE,
+  COUSIN,
+  DRIFTS,
+  EMBERS,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { embers } from './embers/index.js';
+import { drifts } from './drifts/index.js';
+import { cousin } from './cousin/index.js';
+import { saddle } from './saddle/index.js';
 import { names } from './names/index.js';
 import { crossing } from './crossing/index.js';
 import { fence } from './fence/index.js';
@@ -82,4 +90,8 @@ export const serials = Object.freeze({
   [FENCE]: fence,
   [CROSSING]: crossing,
   [NAMES]: names,
+  [SADDLE]: saddle,
+  [COUSIN]: cousin,
+  [DRIFTS]: drifts,
+  [EMBERS]: embers,
 });

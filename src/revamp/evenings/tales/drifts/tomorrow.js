@@ -1,0 +1,51 @@
+export const tomorrow = `21|A place at the end
+قَالَ طَلَالٌ: «عَلَّمَتْنَا أَمِينَةُ هَذِهِ اللُّعْبَةَ. نَقْتَسِمُ الرَّغِيفَ وَيَحْكِي أَحَدُنَا نِصْفَ حِكَايَةٍ وَيُتِمُّهَا صَاحِبُهُ فِي اللَّيْلَةِ التَّالِيَةِ. وَكَانَتْ آخِرُ حِكَايَةٍ بَدَأْتُهَا لِصَاحِبِي عَنْ صَبِيٍّ يَتْبَعُ أَثَرًا فِي الرَّمْلِ.» ثُمَّ رَسَمَ لَنَا أَوَّلَ حِكَايَتِهِ كَمَا رَسَمَهَا قَدِيمًا. النَّعْلُ ثُمَّ الْعَصَا ثُمَّ الْعَجَلَةُ.|“Amina taught us the game,” Talal said. “Share a loaf. One tells half a story. His friend finishes it the next night. The last story I began was about a boy following a trail in the sand.” He drew the opening as he’d drawn it years ago. The sandal, then the stick, then the wheel.
+نَظَرْنَا فِي الطَّبَقِ وَقَدْ أَخَذَتِ الرِّيحُ مَا فِي وَسَطِهِ. قَالَ الْأَبُ: «لَمْ أَرْجِعْ إِلَى السُّوقِ فِي تِلْكَ السَّنَةِ. مَرِضَتْ أُمِّي وَبَقِينَا عِنْدَ الْبِئْرِ. فَأَرْسَلْتُ إِلَيْكَ آخِرَ الْحِكَايَةِ فِي أَوَّلِ عَرَبَةٍ سَارَتْ إِلَى هُنَا.»|The wind had taken the mark in the middle of the tray. “I didn’t come back to market that year,” said Father. “Mother was ill. We stayed by the well. I sent you the end of the story in the first cart coming this way.”
+قَالَ طَلَالٌ: «مَا وَصَلَنِي إِلَّا طَبَقٌ مَنْقُوشٌ وَرَدَدْتُهُ إِلَيْكَ.» فَأَخَذَ مَهْدِيٌّ يَنْظُرُ إِلَى حَافَةِ الطَّبَقِ وَيَبْتَسِمُ.|“All I received was a carved tray and I sent that back.” Mahdi looked down at the rim and smiled.
+مَنْ يُتِمُّ الْحِكَايَةَ؟|Who finishes the story?|صَاحِبُ الرَّاوِي|The storyteller’s friend|الرَّاوِي الْأَوَّلُ|The first storyteller|The one who shares the bread.
+عَمَّنْ حَكَى طَلَالٌ؟|Whom did Talal tell a story about?|عَنْ صَبِيٍّ|A boy|عَنْ نَجَّارٍ|A carpenter|Someone following a trail.
+لِمَ بَقِيَ الْأَبُ عِنْدَ الْبِئْرِ؟|Why did Father stay by the well?|لِمَرَضِ أُمِّهِ|His mother was ill|لِإِصْلَاحِ الْعَرَبَةِ|To mend the cart|A reason to stay home.
+كَيْفَ بَعَثَ الْحِكَايَةَ؟|How did he send the story?|مَعَ أَوَّلِ عَرَبَةٍ|With the first cart|مَعَ النَّجَّارِ مَاشِيًا|With the carpenter on foot|The first chance he had.
+مَاذَا فَعَلَ طَلَالٌ بِالطَّبَقِ؟|What did Talal do with the tray?|رَدَّهُ|Sent it back|بَاعَهُ|Sold it|The tray is here.
+مَنْ تَبَسَّمَ؟|Who smiled?|مَهْدِيٌّ|Mahdi|طَلَالٌ|Talal|Looking at the rim.
+أَجْلِسُ مَعَ الصِّغَارِ.|I’ll join the children.|تَنَحَّى الصَّبِيُّ لَكَ فِي آخِرِ الصَّفِّ.|The boy made space for you at the end of the row.
+أَدْفَعُ الطَّبَقَ نَحْوَ طَلَالٍ.|I’ll slide the tray towards Talal.|أَخَذَ يُحَرِّكُ إِصْبَعَهُ عَلَى الْحَافَةِ.|He ran his finger along the rim.
+
+22|Read the road to me
+قَالَ مَهْدِيٌّ: «يَا عَمُّ، هَلْ كَانَتْ نُقُوشُ الطَّبَقِ كُلُّهَا فِي مَكَانِهَا حِينَ وَصَلَ إِلَيْكَ؟» قَالَ طَلَالٌ: «كَانَ هُنَاكَ شَيْءٌ جَدِيدٌ عِنْدَ الْمِلْعَقَةِ. ظَنَنْتُهُ زِينَةً لِلطَّبَقِ.» وَنَقَلَ إِلَى الرَّمْلِ ثَلَاثَ صُوَرٍ صَغِيرَةٍ لَمْ نَنْتَبِهْ إِلَيْهَا فِي سَفَرِنَا. الْقَدَمُ ثُمَّ الْعُكَّازُ ثُمَّ الْعَرَبَةُ.|“Uncle, were the carvings all there when it reached you?” “Something new by the spoon. I thought it was decoration.” Talal drew in the sand three little pictures we’d missed on the journey. The foot, then the walking stick, then the cart.
+مَحَتِ الرِّيحُ أَوَّلَ صُورَةٍ فَأَشَارَ مَهْدِيٌّ إِلَى قَدَمِهِ. وَقَالَ: «صَاحِبُ النَّعْلِ مَشَى إِلَى عِنْدِ رَجُلٍ يَتَوَكَّأُ عَلَى عُكَّازٍ. ثُمَّ رَكِبَا مَعًا فِي الْعَرَبَةِ.» فَرَفَعَ أَبُوهُ يَدَهُ وَقَالَ: «تَمَهَّلْ. أَفِي الرَّسْمِ عُكَّازٌ وَاحِدٌ أَمِ اِثْنَانِ؟»|The wind erased the first picture. Mahdi pointed at his foot. “The man in the sandal walked to a man leaning on a stick. They got into the cart together.” “Wait,” said Father. “One stick in that drawing or two?”
+مَسَحَ طَلَالٌ النَّقْشَ بِكُمِّهِ. «اِثْنَانِ. وَبَيْنَهُمَا صَبِيٌّ. أَكَانَ هَذَا آخِرَ الْحِكَايَةِ وَأَنَا أَرُدُّهُ إِلَيْكَ فِي طَبَقٍ؟»|Talal rubbed the carving with his sleeve. “Two. And a boy between them. Was this the ending I sent straight back to you on a tray?”
+بِجَانِبِ مَاذَا وَجَدَ طَلَالٌ نَقْشًا جَدِيدًا؟|What was beside the new carving?|الْمِلْعَقَةِ|The spoon|الْحَوْضِ|The pool|A mark from supper.
+مَا الَّذِي حَسِبَهُ فِي أَوَّلِ الْأَمْرِ؟|What did he take it for at first?|زِينَةً|Decoration|خَرِيطَةً|A map|Something to make the tray look nice.
+مَنْ أَوْقَفَ مَهْدِيًّا؟|Who stopped Mahdi?|أَبُوهُ|His father|طَلَالٌ|Talal|With a raised hand.
+عَنْ أَيِّ شَيْءٍ سَأَلَ؟|What did he ask about?|عَدَدِ الْعُكَّازَاتِ|The number of sticks|لَوْنِ الْعَرَبَةِ|The colour of the cart|Look twice.
+بِمَ مَسَحَ طَلَالٌ النَّقْشَ؟|What did Talal rub the carving with?|بِكُمِّهِ|His sleeve|بِالشَّرِيطِ|The ribbon|His own clothes.
+مَنْ كَانَ بَيْنَ الْعُكَّازَيْنِ؟|Who was between the sticks?|صَبِيٌّ|A boy|رَجُلٌ كَبِيرٌ|An old man|A surprise for Mahdi.
+أَضَعُ خَطَّيْنِ فِي الرَّمْلِ.|I’ll put two lines in the sand.|وَضَعَ أَصْغَرُ التَّلَامِيذِ إِصْبَعَهُ بَيْنَهُمَا.|The youngest pupil put his finger between them.
+أَدْعُو الصَّبِيَّ لِيَرَى النَّقْشَ.|I’ll invite the boy to look.|قَالَ: هُوَ فِي طُولِي تَمَامًا.|“Just my height,” he said.
+
+23|The passenger
+أَخَذَ الْأَبُ يَحْكِي: «تَبِعَ الصَّبِيُّ أَثَرَ الْعَجَلَةِ حَتَّى بَلَغَ الْعَرَبَةَ فَرَأَى فِيهَا شَيْخًا وَحْدَهُ وَبِيَدِهِ نَعْلٌ صَغِيرَةٌ. قَالَ: أَهَذِهِ لَكَ؟ قَالَ: نَعَمْ، وَقَدْ أَتْعَبَنِي السَّيْرُ بِعُكَّازَيَّ فِي الرَّمْلِ.» وَرَسَمَ أَبُو مَهْدِيٍّ آخِرَ الطَّرِيقِ فِي الطَّبَقِ. الْعَرَبَةُ ثُمَّ الْقَوْسُ ثُمَّ الْمَدْرَسَةُ.|Father began. “The boy followed the wheel track to the cart. An old man sat alone holding a little sandal. ‘Yours?’ ‘Yes. I’m tired of crossing the sand on my crutches.’” Mahdi’s father drew the end of the route. The cart, then the arch, then the school.
+«قَالَ الشَّيْخُ: اِرْكَبْ وَدُلَّنِي عَلَى الْمَدْرَسَةِ. فَصَعِدَ الصَّبِيُّ وَسَأَلَهُ: أَتَنْتَظِرُ هُنَاكَ حَفِيدَكَ؟ قَالَ: أَنَا أَوَّلُ تِلْمِيذٍ فِي هَذِهِ الْمَدْرَسَةِ. وَغَدًا أَتَعَلَّمُ كِتَابَةَ اِسْمِي.» مَرَّتِ الرِّيحُ عَلَى طَبَقِنَا فَغَابَ مَا دَخَلَا مِنْ تَحْتِهِ وَبَقِيَ الرَّسْمَانِ عَلَى طَرَفَيْهِ.|“‘Climb aboard and show me the school.’ ‘Are you meeting your grandson there?’ ‘I’m the first pupil. Tomorrow I learn to write my name.’” The wind took away what they passed underneath and left the two drawings at the ends.
+قَالَ طَلَالٌ: «وَحِينَ أَرْسَلْتَ إِلَيَّ الطَّبَقَ لَمْ تَكُنْ هُنَا مَدْرَسَةٌ.» قَالَ الْأَبُ: «لِذَلِكَ حَكَيْتُ عَنْهَا يَا صَاحِبِي.»|“When you sent that tray there was no school here.” “That’s why I told a story about one, my friend.”
+أَثَرَ أَيِّ شَيْءٍ تَبِعَ الصَّبِيُّ؟|What track did the boy follow?|أَثَرَ الْعَجَلَةِ|A wheel track|أَثَرَ الْمَاءِ|A water trail|It led to a cart.
+مَاذَا حَمَلَ الشَّيْخُ؟|What did the old man hold?|نَعْلًا صَغِيرَةً|A little sandal|كِتَابًا|A book|Something the boy had lost.
+مَنْ دَلَّ الشَّيْخَ عَلَى الطَّرِيقِ؟|Who guided the old man?|الصَّبِيُّ|The boy|حَفِيدُهُ|His grandson|A passenger with crutches.
+مَاذَا سَيَتَعَلَّمُ الشَّيْخُ؟|What will the old man learn?|كِتَابَةَ اِسْمِهِ|To write his name|قِيَادَةَ الْعَرَبَةِ|To drive a cart|His first lesson.
+مَا الَّذِي لَمْ يَكُنْ هُنَا قَدِيمًا؟|What didn’t exist here then?|الْمَدْرَسَةُ|The school|الْخَانُ|The inn|Talal teaches there now.
+لِمَنْ أَرْسَلَ الْأَبُ الطَّبَقَ؟|Whom did Father send the tray to?|لِطَلَالٍ|Talal|لِلشَّيْخِ|The old man|A childhood friend.
+أَسْأَلُ عَنِ الدَّرْسِ الثَّانِي.|I’ll ask about lesson two.|قَالَ طَلَالٌ: نَكْتُبُ اِسْمَ الصَّبِيِّ مَعَهُ.|“We’ll write the boy’s name with him,” said Talal.
+أُتِمُّ رَسْمَ الْمَدْرَسَةِ.|I’ll finish the school drawing.|أَضَافَ التَّلَامِيذُ إِلَيْهَا مَمَرًّا لِلْعَرَبَةِ.|The pupils added a way in for the cart.
+
+24|A road for tomorrow
+عُدْنَا إِلَى تَلِّ الْمُخَيَّمِ وَمَعَ مَهْدِيٍّ طَبَقُ أَبِيهِ وَقِطْعَةٌ جَدِيدَةٌ مِنْ طَلَالٍ عَلَيْهَا نِصْفُ رَغِيفٍ. قَالَ: «أَوْصَانِي أَنْ أَبْدَأَ حِكَايَةً لِأَوَّلِ مَنْ أَلْقَاهُ هُنَا.» فَقُلْتُ: «أَنَا هُنَا.» فَرَسَمَ طَرِيقَ الْعَوْدَةِ مِنْ فَوْقِ التَّلِّ إِلَى بَيْتِهِ. الْجَبَلُ ثُمَّ الْبِئْرُ ثُمَّ الْخَيْمَةُ.|We returned to the camp hill with Father’s tray and a new half-loaf token from Talal. “He asked me to start a story for the first person I meet here,” said Mahdi. “I’m here.” He drew the way home from the hilltop. The mountain, then the well, then the tent.
+«خَرَجَ فَتًى يَطْلُبُ خَيْمَتَهُ عَلَى ضَوْءِ النُّجُومِ.» وَهَبَّتِ الرِّيحُ فَغَطَّتْ آخِرَ رَسْمٍ. فَقُلْتُ: «مَا أَيْسَرَ رَدَّهُ!» وَنَظَرْتُ إِلَى أَسْفَلِ التَّلِّ فَإِذَا الْمُخَيَّمُ قَدِ انْتَقَلَ مَرَّةً أُخْرَى. وَمِنْ بَعِيدٍ سَمِعْنَا صَوْتَ الدَّلْوِ ثُمَّ صَوْتَ أُمِّهِ تَدْعُونَا إِلَى الْعَشَاءِ.|“A lad set out to find his tent by starlight.” The wind covered the last mark. “Easy enough to put back!” I looked down. Camp had moved again. In the distance we heard the bucket. Then his mother’s voice calling us to supper.
+«هَاتِ الْقِطْعَةَ يَا مَهْدِيُّ. غَدًا أُتِمُّ لَكَ الْحِكَايَةَ.» قَالَ: «وَاللَّيْلَةَ؟» قُلْتُ: «اللَّيْلَةَ نَتْبَعُ رَائِحَةَ الْخُبْزِ.»|“Hand me the token, Mahdi. I’ll finish that for you tomorrow.” “And tonight?” “Tonight we follow the smell of bread.”
+مِنْ أَيْنَ جَاءَتِ الْقِطْعَةُ الْجَدِيدَةُ؟|Who gave Mahdi the new disc?|مِنْ عِنْدِ طَلَالٍ|Talal|مِنْ عِنْدِ النَّجَّارِ|The carpenter|A teacher’s instruction.
+مَنْ طَلَبَ أَنْ يَسْمَعَ الْحِكَايَةَ؟|Who asked to hear the story?|صَاحِبُ مَهْدِيٍّ|Mahdi’s companion|صَاحِبُ الْعَرَبَةِ|The carter|“I’m here.”
+مَا الَّذِي تَغَيَّرَ فِي غِيَابِهِمْ؟|What changed while they were away?|مَكَانُ الْمُخَيَّمِ|The position of camp|لَوْنُ الْجَبَلِ|The mountain’s colour|The opening story again.
+مَا الَّذِي سَمِعُوهُ قَبْلَ صَوْتِ الْأُمِّ؟|What did they hear before Mother’s voice?|صَوْتَ الدَّلْوِ|The bucket|صَوْتَ الْعَرَبَةِ|A cart|At the well.
+مَتَى تَتِمُّ الْحِكَايَةُ؟|When will the story be finished?|غَدًا|Tomorrow|الْآنَ|Now|A night to think it over.
+بِأَيِّ حَاسَّةٍ يَجِدُونَ الْعَشَاءَ؟|Which sense will lead them to supper?|بِالشَّمِّ|Smell|بِاللَّمْسِ|Touch|Freshly baked bread.
+أَضَعُ خَيْمَةً تَتَحَرَّكُ عَلَى الطَّبَقِ.|I’ll put a movable tent on the tray.|جَعَلَ مَهْدِيٌّ قِطْعَةَ الْخَشَبِ بَابًا لَهَا.|Mahdi made a door for it with the disc.
+أَبْدَأُ حِكَايَتِي مِنَ الْعَشَاءِ.|I’ll start my story at supper.|وَضَعَتْ أُمُّ مَهْدِيٍّ بَيْنَ يَدَيْكَ نِصْفَ رَغِيفٍ.|Mahdi’s mother set half a loaf before you.`;

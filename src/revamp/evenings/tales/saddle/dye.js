@@ -1,0 +1,51 @@
+export const dye = `5|The first bread
+«قَالَتْ سَهْلَةُ: دَعْ لَنَا أَمْرَ الْجُمُعَةِ الْمَاضِيَةِ وَتَعَالَ مَعِي. أَمَامَنَا سَاعَةٌ وَاحِدَةٌ قَبْلَ الظُّهْرِ وَطَرِيقُ بَابِ الْقَطِيعِ تَمُرُّ بِدُكَّانِ الصَّبَّاغِ. إِنْ كَانَ أَحَدٌ يَعْرِفُ الْغِطَاءَ فَهُوَ الَّذِي صَبَغَ خُيُوطَهُ. قُلْتُ: وَإِنْ أَضَعْنَا السَّاعَةَ فِي سُؤَالِهِ فَمَاذَا نَصْنَعُ بِالْخُبْزِ؟»|“‘Leave last Friday for now. Come with me,’ said Sahla. ‘An hour till noon. The road to the herd gate goes past the dyer. Who knows the cover better than the man who dyed the yarn?’ ‘And if we use up the hour asking him, what about the bread?’”
+«وَلَمْ أَكُنْ فَرَغْتُ مِنْ سُؤَالِي حَتَّى رَأَيْتُ عِنْدَ الدُّكَّانِ شَيْخًا يَرْفَعُ طَرَفَ غِطَاءٍ أَزْرَقَ وَيَدْعُو النَّاسَ: يَا أَهْلَ الْخُبْزِ، هَاتُوا مَا عِنْدَكُمْ! فَأَسْرَعْنَا إِلَيْهِ. وَتَرَكْتُ لَهُ أَرْغِفَتِي وَأَخَذْتُ السَّلَّةَ.»|“Before I’d finished I saw an old man outside the shop lift the edge of a blue cover. ‘Bread people! Bring what you have!’ We hurried over. I left him my loaves and took my basket.”
+«كَانَ خَطُّ الْغِطَاءِ أَبْيَضَ. وَسَأَلْتُهُ عَنِ الْمِلْحِ فَقَالَ: خُذْهُ إِلَى أُخْتِ صَاحِبَةِ الدُّكَّانِ، فَطَرِيقِي الْيَوْمَ إِلَى غَيْرِ بَيْتِهَا. وَتَوَارَى خَلْفَ الزِّحَامِ قَبْلَ أَنْ أَسْأَلَهُ عَنِ الْجَمَلِ.»|“A white stripe. I asked him about the salt. ‘Take it to the shopkeeper’s sister yourself. Today my route takes me elsewhere.’ Then he vanished behind the crowd before I could ask about the camel.”
+كَمْ بَقِيَ إِلَى الظُّهْرِ؟|How long until noon?|سَاعَةٌ|An hour|سَاعَتَانِ|Two hours|Time left for the errand.
+مَنْ يَعْرِفُ الْخُيُوطَ؟|Who knows the yarn?|الصَّبَّاغُ|The dyer|الْخَبَّازُ|The baker|His shop is on the way.
+مَنْ نَادَى أَهْلَ الْخُبْزِ؟|Who called out for bread?|شَيْخٌ|An old man|صَبِيٌّ|A boy|By the shop.
+مَاذَا اِسْتَرَدَّ رَافِعٌ؟|What did Rafi take back?|السَّلَّةَ|The basket|الْأَرْغِفَةَ|The loaves|After his delivery.
+مَاذَا رَأَى عَلَى طَرَفِ الْغِطَاءِ؟|What did he see at the edge?|خَطًّا أَبْيَضَ|A white stripe|خَطًّا أَحْمَرَ|A red stripe|As Sahla said.
+مَا الَّذِي لَمْ يَأْخُذْهُ الشَّيْخُ؟|What didn’t the man take?|الْمِلْحَ|The salt|الْخُبْزَ|The bread|Off his route.
+أَنْظُرُ وَرَاءَ الزِّحَامِ.|I’ll look behind the crowd.|ظَهَرَ طَرَفٌ أَبْيَضُ قَبْلَ أَنْ يَنْعَطِفَ الطَّرِيقُ.|You caught a flash of white before the bend.
+أَرُدُّ الْمِلْحَ إِلَى رَافِعٍ.|I’ll hand the salt back to Rafi.|وَضَعَهُ فِي وَسَطِ السَّلَّةِ وَقَالَ: بَقِيَ هَذَا.|“Just this left,” he said, putting it in the middle of the basket.
+
+6|Which blue?
+«سَلَّمْنَا الْمِلْحَ إِلَى صَاحِبَتِهِ وَعُدْتُ إِلَى عَمِّي وَمَا زَالَ إِخْوَتِي يَلْعَبُونَ أَمَامَ الْبَابِ. قَالَ: هَلْ رَأَيْتَ الْجَمَلَ الْأَزْرَقَ؟ قُلْتُ: رَأَيْتُ الرَّجُلَ وَالْغِطَاءَ. قَالَ: أَمَّا الْجَمَلُ؟ قُلْتُ: مَنَعَنِي الزِّحَامُ أَنْ أَرَى مَا تَحْتَهُ. فَضَحِكَ وَقَالَ: هَذِهِ أَوَّلُ مَرَّةٍ تَعُودُ قَبْلَ الْعَدِّ.»|“We delivered the salt ourselves. My brothers were still playing at the gate. ‘Seen the blue camel?’ asked Uncle. ‘I saw the man and the cover.’ ‘The camel?’ ‘Too crowded to see what was under it.’ He laughed. ‘First time you’ve been back before the count.’”
+«وَبَعْدَ الظُّهْرِ رَجَعْنَا إِلَى الصَّبَّاغِ. أَمَامَ بَابِهِ ثَلَاثَةُ أَحْوَاضٍ كَبِيرَةٍ. رَفَعَ مِنْهَا ثَلَاثَةَ خُيُوطٍ وَمَدَّهَا عَلَى كَفِّهِ وَقَالَ: أَيَّ أَزْرَقَ تَعْنِي يَا رَافِعُ؟ وَكُنْتُ أَظُنُّ أَنَّ لِلْأَزْرَقِ لَوْنًا وَاحِدًا.»|“After noon we went back to the dyer. Three big vats outside. He lifted out three threads and stretched them across his palm. ‘Which blue, Rafi?’ I’d thought there was only one.”
+«خَيْطٌ بِلَوْنِ سَمَاءِ الصَّبَاحِ، وَخَيْطٌ بِلَوْنِهَا قَبْلَ اللَّيْلِ، وَخَيْطٌ بَيْنَهُمَا. وَضَعَتْ سَهْلَةُ إِصْبَعَهَا عَلَى الْأَوْسَطِ وَوَضَعْتُ إِصْبَعِي عَلَى الْأَخِيرِ فِي اللَّحْظَةِ نَفْسِهَا.»|“One like the morning sky. One the colour just before nightfall. One in between. Sahla put her finger on the middle thread. At that same instant I picked the last.”
+لِمَنْ سَلَّمَا الْمِلْحَ؟|Who got the salt?|لِأُخْتِ صَاحِبَةِ الدُّكَّانِ|The shopkeeper’s sister|لِلشَّيْخِ|The old man|Their second delivery.
+مَنْ كَانَ يَلْعَبُ؟|Who was playing?|إِخْوَةُ رَافِعٍ|Rafi’s brothers|عَمُّهُ|His uncle|Outside the gate.
+مَتَى رَجَعَا إِلَى الصَّبَّاغِ؟|When did they go back to the dyer?|بَعْدَ الظُّهْرِ|After noon|قَبْلَ الْفَجْرِ|Before dawn|Once home.
+كَمْ خَيْطًا رَفَعَ؟|How many threads did he lift out?|ثَلَاثَةً|Three|اِثْنَيْنِ|Two|One from each vat.
+أَيَّ خَيْطٍ اِخْتَارَتْ سَهْلَةُ؟|Which thread did Sahla pick?|الْأَوْسَطَ|The middle|الْأَوَّلَ|The first|She chose before him.
+وَأَيَّهَا اِخْتَارَ رَافِعٌ؟|Which did Rafi choose?|الْأَخِيرَ|The last|الْأَوْسَطَ|The middle|Another choice.
+أُقَارِنُ الْخُيُوطَ بِالسَّمَاءِ.|I’ll compare the threads with the sky.|مَرَّتْ سَحَابَةٌ فَتَغَيَّرَ اللَّوْنُ وَأَنْتَ تَنْظُرُ.|A cloud passed and the colour changed as you watched.
+أَسْأَلُ عَنْ خَيْطِ الصَّبَاحِ.|I’ll ask about the morning thread.|قَالَ: هَذَا أَحَبُّهَا إِلَى بِنْتِي.|“That one’s my daughter’s favourite.”
+
+7|Sun on the line
+«رَأَى الصَّبَّاغُ إِصْبَعَيْنَا عَلَى خَيْطَيْنِ مُخْتَلِفَيْنِ فَدَعَا بِنْتَهُ وَأَسَرَّ إِلَيْهَا بِشَيْءٍ. ثُمَّ قَالَ: أَخْبِرَانِي أَيْنَ كُنْتُمَا حِينَ رَأَيْتُمَا الْغِطَاءَ. قَالَتْ سَهْلَةُ: عِنْدَ الْبَابِ وَالشَّمْسُ خَلْفِي. قُلْتُ: وَأَنَا فِي ظِلِّ هَذِهِ الشَّجَرَةِ وَالْغِطَاءُ بَيْنِي وَبَيْنَهَا.»|“Two fingers on different threads. The dyer called his daughter and whispered to her. ‘Tell me where you stood when you saw the cover.’ ‘At the gate, sun behind me,’ said Sahla. ‘I was in the shade of this tree. The cover between me and the tree.’”
+«وَجَاءَتِ الْبِنْتُ بِخَشَبَةٍ طَوِيلَةٍ عَلَى كُلِّ طَرَفٍ مِنْهَا خَيْطٌ. وَضَعَتِ الْخَشَبَةَ فِي فَتْحَةِ الْبَابِ فَأَصَابَتِ الشَّمْسُ طَرَفًا وَبَقِيَ الْآخَرُ فِي الظِّلِّ. قَالَتْ: أَيُّهُمَا أَغْمَقُ؟ فَأَشَرْنَا مَعًا إِلَى خَيْطِ الظِّلِّ.»|“The girl brought a long board with thread at each end. She set it in the doorway, one end in sunlight and one in shade. ‘Which is darker?’ Together we pointed to the thread in the shade.”
+«فَرَفَعَتِ الْخَشَبَةَ وَقَلَبَتْهَا. فَإِذَا هُوَ خَيْطٌ وَاحِدٌ يَمْتَدُّ مِنَ الطَّرَفِ الْأَوَّلِ إِلَى الثَّانِي مِنْ خَلْفِ الْخَشَبَةِ. قَالَتْ: فَأَيُّكُمَا رَأَى اللَّوْنَ الصَّحِيحَ؟ وَمَدَّتْ لِكُلٍّ مِنَّا طَرَفًا مِنْ طَرَفَيِ الْخَيْطِ.»|“She picked up the board and turned it over. A single thread stretched all the way across the back. ‘So which of you saw the right colour?’ She held out an end of the thread to each of us.”
+مَنْ دَعَا بِنْتَهُ؟|Who called his daughter?|الصَّبَّاغُ|The dyer|بَائِعُ اللَّبَنِ|The milk seller|He saw two choices.
+أَيْنَ الشَّمْسُ مِنْ سَهْلَةَ؟|Where was the sun in relation to Sahla?|خَلْفَهَا|Behind her|أَمَامَهَا|Ahead of her|At the gate.
+أَيْنَ وَضَعَتِ الْبِنْتُ الْخَشَبَةَ؟|Where did the girl put the board?|فِي فَتْحَةِ الْبَابِ|In the doorway|فِي الْحَوْضِ|In the vat|Half in sunlight.
+أَيُّهُمَا بَدَا أَغْمَقَ؟|Which looked darker?|خَيْطُ الظِّلِّ|The thread in the shade|خَيْطُ الشَّمْسِ|The one in the sun|They agreed.
+كَيْفَ أَرَتْهُمَا الْخَيْطَ كُلَّهُ؟|How did she show the whole thread?|قَلَبَتِ الْخَشَبَةَ|Turned the board over|قَطَعَتِ الْخَيْطَ|Cut the thread|Look behind.
+كَمْ خَيْطًا عَلَى الْخَشَبَةِ؟|How many threads on the board?|خَيْطٌ وَاحِدٌ|One thread|خَيْطَانِ|Two|From one end to the other.
+أَطْلُبُ أَنْ أُجَرِّبَ بِنَفْسِي.|I’ll try it myself.|دَارَتِ الْخَشَبَةُ فَصَارَ الْفَاتِحُ غَامِقًا.|You turned the board and the light end grew dark.
+أَخْتَارُ خَيْطًا ثَانِيًا.|I’ll choose a second thread.|مَدَّتِ الْبِنْتُ خَيْطَ الصَّبَاحِ إِلَى جَانِبِ الْأَوَّلِ.|The girl stretched the morning thread alongside the first.
+
+8|Three ends of one mystery
+«قُلْتُ: لَعَلَّ صَاحِبَةَ دُكَّانِ الْمِلْحِ رَأَتِ الْخَطَّ فِي الشَّمْسِ فَحَسِبَتْهُ أَحْمَرَ. وَرَآهُ عَمُّ سَهْلَةَ فِي الظِّلِّ فَحَسِبَهُ أَخْضَرَ. قَالَ الصَّبَّاغُ: أَرِنِي هَذَا الْخَيْطَ الَّذِي يَصِيرُ أَحْمَرَ وَأَخْضَرَ وَأَبْيَضَ فِي يَوْمٍ وَاحِدٍ فَإِنِّي أَبْحَثُ عَنْهُ مُنْذُ فَتَحْتُ دُكَّانِي!»|“‘Maybe the salt seller saw the stripe in sunlight and thought it red. Sahla’s uncle saw it in shade and thought it green.’ ‘Show me that thread that turns red, green and white in one day,’ said the dyer. ‘I’ve been looking for it since I opened this shop!’”
+«وَأَخَذَنَا إِلَى غُرْفَةٍ صَغِيرَةٍ وَرَاءَ الْأَحْوَاضِ. وَفِي سَلَّةٍ عِنْدَ النَّافِذَةِ بَقَايَا ثَلَاثَةِ خُيُوطٍ. أَحْمَرُ وَأَخْضَرُ وَأَبْيَضُ. قَالَ: رَدَّتْهَا إِلَيَّ حَلِيمَةُ النَّسَّاجَةُ بَعْدَ أَنْ فَرَغَتْ مِنْ صُنْعِ غِطَاءٍ أَزْرَقَ طَوِيلٍ.»|“He took us to a little room behind the vats. In a basket by the window, ends of three threads. Red. Green. White. ‘Halima the weaver returned these after she finished making a long blue cover.’”
+«قُلْتُ: غِطَاءٍ وَاحِدٍ؟ قَالَ: وَاحِدٍ. وَإِنْ أَرَدْتَ أَنْ تَعْرِفَ طُولَهُ فَاسْأَلْهَا عَنْ عَدَدِ الْأَبْوَابِ الَّتِي مَرَّ بِهَا وَهِيَ تَقِيسُهُ. قَالَتْ سَهْلَةُ وَهِيَ تَنْظُرُ إِلَيَّ: الْأَبْوَابِ؟»|“‘One cover?’ ‘One. If you want to know how long it was, ask her how many doors it passed while she measured it.’ ‘Doors?’ said Sahla, turning to me.”
+مَا تَفْسِيرُ رَافِعٍ لِلِاخْتِلَافِ؟|How did Rafi explain the difference?|الشَّمْسُ وَالظِّلُّ|Sun and shade|الْغُبَارُ|Dust|He remembered the board.
+مُنْذُ مَتَى يَبْحَثُ الصَّبَّاغُ عَنْ مِثْلِ هَذَا الْخَيْطِ؟|How long has the dyer been looking for such a thread?|مُنْذُ فَتْحِ الدُّكَّانِ|Since opening his shop|مُنْذُ صَبَاحِ الْيَوْمِ|Since this morning|A joke.
+أَيْنَ وَجَدُوا بَقَايَا الْخُيُوطِ؟|Where were the thread ends?|فِي سَلَّةٍ|In a basket|فِي الْحَوْضِ|In the vat|By the window.
+مَنْ رَدَّتِ الْخُيُوطَ؟|Who returned them?|حَلِيمَةُ|Halima|سَهْلَةُ|Sahla|The weaver.
+كَمْ غِطَاءً صَنَعَتْ فِي قَوْلِهِ؟|How many covers did he say she made?|وَاحِدًا|One|ثَلَاثَةً|Three|Rafi asked again.
+مَاذَا عَجِبَتْ سَهْلَةُ مِنْ عَدِّهِ؟|What was Sahla surprised to hear counted?|الْأَبْوَابَ|Doors|الْأَلْوَانَ|Colours|Measuring the length.
+أَضَعُ الْخُيُوطَ جَنْبًا إِلَى جَنْبٍ.|I’ll set the ends side by side.|وَجَدْتَ الْخَيْطَ الْأَبْيَضَ أَغْلَظَهَا.|You found the white thread was the thickest.
+أَسْأَلُ عَنْ بَابِ حَلِيمَةَ.|I’ll ask which door is Halima’s.|قَالَ: الَّذِي تَحْتَهُ خُيُوطٌ مِنْ كُلِّ لَوْنٍ.|“The one with scraps of every colour underneath.”`;

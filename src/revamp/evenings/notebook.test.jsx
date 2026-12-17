@@ -32,6 +32,14 @@ import {
   FENCE,
   CROSSING,
   NAMES,
+  SADDLE,
+  COUSIN,
+  DRIFTS,
+  EMBERS,
+  ASH_BOOK,
+  SAND_BOOK,
+  ARWA_BOOK,
+  HERDER_BOOK,
   SPOON_BOOK,
   SHORTCUT_BOOK,
   FIELDS_BOOK,
@@ -57,6 +65,10 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { embers } from './tales/embers/index.js';
+import { drifts } from './tales/drifts/index.js';
+import { cousin } from './tales/cousin/index.js';
+import { saddle } from './tales/saddle/index.js';
 import { names } from './tales/names/index.js';
 import { crossing } from './tales/crossing/index.js';
 import { fence } from './tales/fence/index.js';
@@ -99,6 +111,22 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/embers.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The circle of families' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/drifts.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The sand table' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/cousin.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The first and second telling' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/saddle.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Beyond the herd gate' }] }),
   scene: () => null,
 }));
 vi.mock('./art/names.js', () => ({
@@ -747,6 +775,134 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The fire that was never put out', () => {
+  it('returns to the invitation between the two pages, with the wrong ending corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: ASH_BOOK, placeId: 'council-tent', onSection: section });
+    click('Next line');
+    click('Ask Khalida · The fire that was never put out');
+    expect(section).toHaveBeenLastCalledWith(EMBERS);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = embers[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[EMBERS].corrections).toBe(1);
+    click('Your nights');
+    click('Ashes');
+    expect(section).toHaveBeenLastCalledWith(ASH_BOOK);
+    expect(loadLog().files[ASH_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: EMBERS });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[EMBERS].step).toBe(2);
+    click('Where were we?');
+    for (const q of embers[0].questions) click(q.answer);
+    click(embers[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[EMBERS]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The map in the sand', () => {
+  it('returns to the invitation between the two pages, with the wrong mark corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: SAND_BOOK, placeId: 'camp-arrival', onSection: section });
+    click('Next line');
+    click('Ask Mahdi · The map in the sand');
+    expect(section).toHaveBeenLastCalledWith(DRIFTS);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = drifts[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[DRIFTS].corrections).toBe(1);
+    click('Your nights');
+    click('The well in the story');
+    expect(section).toHaveBeenLastCalledWith(SAND_BOOK);
+    expect(loadLog().files[SAND_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: DRIFTS });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[DRIFTS].step).toBe(2);
+    click('Where were we?');
+    for (const q of drifts[0].questions) click(q.answer);
+    click(drifts[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[DRIFTS]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe("Yusra's cousin and the wolf", () => {
+  it('returns to the invitation between the two pages, with the wrong change corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: ARWA_BOOK, placeId: 'camp-arrival', onSection: section });
+    click('Next line');
+    click("Ask Yusra · Yusra's cousin and the wolf");
+    expect(section).toHaveBeenLastCalledWith(COUSIN);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = cousin[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[COUSIN].corrections).toBe(1);
+    click('Your nights');
+    click('What Arwa actually saw');
+    expect(section).toHaveBeenLastCalledWith(ARWA_BOOK);
+    expect(loadLog().files[ARWA_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: COUSIN });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[COUSIN].step).toBe(2);
+    click('Where were we?');
+    for (const q of cousin[0].questions) click(q.answer);
+    click(cousin[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[COUSIN]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The blue camel', () => {
+  it('returns to the invitation between the two pages, with the wrong colour corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: HERDER_BOOK, placeId: 'camp-arrival', onSection: section });
+    click('Next line');
+    click('Ask Rafi · The blue camel');
+    expect(section).toHaveBeenLastCalledWith(SADDLE);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = saddle[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[SADDLE].corrections).toBe(1);
+    click('Your nights');
+    click('The herder who could count to four');
+    expect(section).toHaveBeenLastCalledWith(HERDER_BOOK);
+    expect(loadLog().files[HERDER_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: SADDLE });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[SADDLE].step).toBe(2);
+    click('Where were we?');
+    for (const q of saddle[0].questions) click(q.answer);
+    click(saddle[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[SADDLE]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The guest with no name', () => {

@@ -1,5 +1,50 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const EMBERS = 'SER-CMP-6';
+export const ASH_BOOK = 'EVE-CMP-24';
+export const embersLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskKhalida(_opening, log) {
+  return Boolean(log.series?.[EMBERS] || log.files?.[ASH_BOOK]);
+}
+export const DRIFTS = 'SER-CMP-5';
+export const SAND_BOOK = 'EVE-CMP-16';
+export const driftsLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskMahdi(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[DRIFTS] ||
+    log.files?.[SAND_BOOK] ||
+    f?.campStarsPassed ||
+    f?.campMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const COUSIN = 'SER-CMP-4';
+export const ARWA_BOOK = 'EVE-CMP-13';
+export const cousinLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskYusra(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[COUSIN] ||
+    log.files?.[ARWA_BOOK] ||
+    f?.campStoriesPassed ||
+    f?.campMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const SADDLE = 'SER-CMP-3';
+export const HERDER_BOOK = 'EVE-CMP-02';
+export const saddleLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskRafi(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[SADDLE] ||
+    log.files?.[HERDER_BOOK] ||
+    f?.campHerdsPassed ||
+    f?.campMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const NAMES = 'SER-CMP-2';
 export const SPOON_BOOK = 'EVE-CMP-04';
 export const namesLimit = (file) => 4 * Math.floor(file.marks.length / 4);
@@ -312,6 +357,10 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === EMBERS && k === 'handoffs') &&
+        !(id === DRIFTS && k === 'routes') &&
+        !(id === COUSIN && k === 'versions') &&
+        !(id === SADDLE && k === 'testimony') &&
         !(id === NAMES && k === 'initials') &&
         !(id === CROSSING && k === 'guests') &&
         !(id === FENCE && k === 'bench') &&
@@ -352,6 +401,19 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === EMBERS) {
+    if (Object.hasOwn(file, 'handoffs') && !indexed(file.handoffs, embersLimit(file))) return false;
+  }
+  if (id === DRIFTS) {
+    if (Object.hasOwn(file, 'routes') && !indexed(file.routes, driftsLimit(file))) return false;
+  }
+  if (id === COUSIN) {
+    if (Object.hasOwn(file, 'versions') && !indexed(file.versions, cousinLimit(file))) return false;
+  }
+  if (id === SADDLE) {
+    if (Object.hasOwn(file, 'testimony') && !indexed(file.testimony, saddleLimit(file)))
+      return false;
+  }
   if (id === NAMES) {
     if (Object.hasOwn(file, 'initials') && !indexed(file.initials, namesLimit(file))) return false;
   }
@@ -521,6 +583,10 @@ export function validSeries(series) {
         FENCE,
         CROSSING,
         NAMES,
+        SADDLE,
+        COUSIN,
+        DRIFTS,
+        EMBERS,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

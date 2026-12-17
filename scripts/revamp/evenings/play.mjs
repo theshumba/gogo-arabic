@@ -24,6 +24,10 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { embers, nextTray } from '../../../src/revamp/evenings/tales/embers/index.js';
+import { drifts, nextTrail } from '../../../src/revamp/evenings/tales/drifts/index.js';
+import { cousin, nextPairing } from '../../../src/revamp/evenings/tales/cousin/index.js';
+import { saddle, nextSighting } from '../../../src/revamp/evenings/tales/saddle/index.js';
 import { names, nextName } from '../../../src/revamp/evenings/tales/names/index.js';
 import { crossing, nextGuest } from '../../../src/revamp/evenings/tales/crossing/index.js';
 import { fence, nextNotch } from '../../../src/revamp/evenings/tales/fence/index.js';
@@ -66,6 +70,14 @@ import {
   FENCE,
   CROSSING,
   NAMES,
+  SADDLE,
+  COUSIN,
+  DRIFTS,
+  EMBERS,
+  ASH_BOOK,
+  SAND_BOOK,
+  ARWA_BOOK,
+  HERDER_BOOK,
   SPOON_BOOK,
   SHORTCUT_BOOK,
   FIELDS_BOOK,
@@ -103,6 +115,10 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inEmbers = mode.includes('embers') || mode.includes('all');
+const inDrifts = mode.includes('drifts') || mode.includes('all');
+const inCousin = mode.includes('cousin') || mode.includes('all');
+const inSaddle = mode.includes('saddle') || mode.includes('all');
 const inNames = mode.includes('names') || mode.includes('all');
 const inCrossing = mode.includes('crossing') || mode.includes('all');
 const inFence = mode.includes('fence') || mode.includes('all');
@@ -165,7 +181,17 @@ try {
   assert.deepEqual(
     await passTrials(
       page,
-      inMountain || inCamp || inNames || inCrossing || inCoast || inPalace || inHome
+      inMountain ||
+        inCamp ||
+        inEmbers ||
+        inDrifts ||
+        inCousin ||
+        inSaddle ||
+        inNames ||
+        inCrossing ||
+        inCoast ||
+        inPalace ||
+        inHome
         ? [
             ...OASIS_AND_LIBRARY,
             ...WORLDS.market.trials,
@@ -2327,6 +2353,290 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inEmbers)
+    await playSerial({
+      id: EMBERS,
+      bookId: ASH_BOOK,
+      title: 'The fire that was never put out',
+      teller: 'Khalida',
+      first: 'embers',
+      returnTo: 'Ashes',
+      journey: embers,
+      world: 'Camp',
+      streetEntry: true,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('embers-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Ask about the ending');
+          await button('Ask about the ending').scrollIntoViewIfNeeded();
+          await snap('embers-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextTray(await state())) return;
+        await tap(/^Follow the gifts/);
+        for (let w = nextTray(await state()); w; w = nextTray(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('embers-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Follow the gifts/);
+            assert.equal((await state()).handoffs, 1);
+            await tap('Meaning');
+            await tap('Ask Khalida');
+            await snap('embers-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Follow the gifts/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('embers-handoffs-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).handoffs, w.cursor + 1);
+        }
+        await tap('Back to Khalida');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).handoffs, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the register/);
+        await tap('Meaning');
+        await snap('embers-list');
+        await tap('Back to Khalida');
+        await tap('Meaning');
+      },
+    });
+  if (inDrifts)
+    await playSerial({
+      id: DRIFTS,
+      bookId: SAND_BOOK,
+      title: 'The map in the sand',
+      teller: 'Mahdi',
+      first: 'drifts',
+      returnTo: 'The well in the story',
+      journey: drifts,
+      world: 'Camp',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('drifts-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Ask about the wind');
+          await button('Ask about the wind').scrollIntoViewIfNeeded();
+          await snap('drifts-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextTrail(await state())) return;
+        await tap(/^Walk the rim/);
+        for (let w = nextTrail(await state()); w; w = nextTrail(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('drifts-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Walk the rim/);
+            assert.equal((await state()).routes, 1);
+            await tap('Meaning');
+            await tap('Ask Mahdi');
+            await snap('drifts-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Walk the rim/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('drifts-routes-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).routes, w.cursor + 1);
+        }
+        await tap('Back to Mahdi');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).routes, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read your maps/);
+        await tap('Meaning');
+        await snap('drifts-list');
+        await tap('Back to Mahdi');
+        await tap('Meaning');
+      },
+    });
+  if (inCousin)
+    await playSerial({
+      id: COUSIN,
+      bookId: ARWA_BOOK,
+      title: "Yusra's cousin and the wolf",
+      teller: 'Yusra',
+      first: 'cousin',
+      returnTo: 'What Arwa actually saw',
+      journey: cousin,
+      world: 'Camp',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('cousin-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Ask about the change');
+          await button('Ask about the change').scrollIntoViewIfNeeded();
+          await snap('cousin-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextPairing(await state())) return;
+        await tap(/^Compare the notebooks/);
+        for (let w = nextPairing(await state()); w; w = nextPairing(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('cousin-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Compare the notebooks/);
+            assert.equal((await state()).versions, 1);
+            await tap('Meaning');
+            await tap('Ask Yusra');
+            await snap('cousin-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Compare the notebooks/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('cousin-versions-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).versions, w.cursor + 1);
+        }
+        await tap('Back to Yusra');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).versions, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read both books/);
+        await tap('Meaning');
+        await snap('cousin-list');
+        await tap('Back to Yusra');
+        await tap('Meaning');
+      },
+    });
+  if (inSaddle)
+    await playSerial({
+      id: SADDLE,
+      bookId: HERDER_BOOK,
+      title: 'The blue camel',
+      teller: 'Rafi',
+      first: 'saddle',
+      returnTo: 'The herder who could count to four',
+      journey: saddle,
+      world: 'Camp',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('saddle-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Match with Rafi');
+          await button('Match with Rafi').scrollIntoViewIfNeeded();
+          await snap('saddle-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextSighting(await state())) return;
+        await tap(/^Weigh the reports/);
+        for (let w = nextSighting(await state()); w; w = nextSighting(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('saddle-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Weigh the reports/);
+            assert.equal((await state()).testimony, 1);
+            await tap('Meaning');
+            await tap('Ask Rafi');
+            await snap('saddle-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Weigh the reports/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('saddle-testimony-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).testimony, w.cursor + 1);
+        }
+        await tap('Back to Rafi');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).testimony, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read your reports/);
+        await tap('Meaning');
+        await snap('saddle-list');
+        await tap('Back to Rafi');
+        await tap('Meaning');
       },
     });
   if (inNames)

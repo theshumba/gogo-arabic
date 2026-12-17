@@ -1,0 +1,51 @@
+export const pillars = `13|The seventh shadow
+بَعْدَ الْجِسْرِ يُفْضِي الطَّرِيقُ إِلَى وَادٍ وَاسِعٍ فِيهِ سِتَّةُ أَعْمِدَةٍ مِنَ الْحَجَرِ عَلَى صَفٍّ وَاحِدٍ. وَلِكُلِّ عَمُودٍ ظِلٌّ يَمْتَدُّ فِي آخِرِ النَّهَارِ حَتَّى يَبْلُغَ مَكَانَ جُلُوسِنَا. جَعَلَ أَبُو مَهْدِيٍّ طَبَقَهُ عَلَى رُكْبَتَيْهِ وَرَسَمَ مَا أَمَامَهُ. الْعَمُودُ ثُمَّ الظِّلُّ ثُمَّ الْحَصِيرُ. وَقَالَ: «عُدُّوا مَعِي.»|Beyond the bridge the road opened onto a broad valley. Six stone pillars in a row. By late afternoon each cast a shadow stretching to our seats. Mahdi’s father drew what lay before him, the tray on his knees. The pillar, then the shadow, then the mat. “Count with me.”
+عَدَدْنَا سَبْعَةَ ظِلَالٍ. وَحِينَ ذَهَبَ رَسْمُ الْعَمُودِ مَعَ الرِّيحِ لَيْلًا بَحَثْنَا عَنِ الْعَمُودِ السَّابِعِ فِي الْوَادِي فَلَمْ نَجِدْهُ. فَقَالَ مَهْدِيٌّ: «هَلْ مَحَا أَحَدٌ مِنْكُمْ عَمُودًا مِنَ الْوَادِي أَيْضًا؟» وَأَخَذَ يَدُورُ حَوْلَ آخِرِهَا يَبْحَثُ عَنْ أَثَرٍ.|We counted seven shadows. That night, when the wind took the pillar off the tray, we went looking for the seventh pillar in the valley. No sign. “Has someone rubbed one out here too?” Mahdi circled the last one looking for a trace.
+قَالَ أَبُوهُ: «أَمْسِكْ عَنِ الدَّوَرَانِ يَا بُنَيَّ. أَلَمْ تَكُنْ وَاقِفًا بَيْنَ الْعَمُودَيْنِ عِنْدَمَا عَدَدْنَا الظِّلَالَ؟»|“Stand still for a minute, son. Weren’t you standing between two pillars when we counted the shadows?”
+كَيْفَ تَرَتَّبَتِ الْأَعْمِدَةُ؟|How were the pillars arranged?|فِي صَفٍّ وَاحِدٍ|In a row|فِي دَائِرَةٍ|In a circle|They stand in a line.
+أَيْنَ وَضَعَ الْأَبُ طَبَقَهُ؟|Where did Father set his tray?|عَلَى رُكْبَتَيْهِ|On his knees|عَلَى رَأْسِهِ|On his head|He drew while seated.
+كَمْ ظِلًّا عَدُّوا؟|How many shadows did they count?|سَبْعَةً|Seven|سِتَّةً|Six|One extra.
+أَيْنَ بَحَثَ مَهْدِيٌّ عَنْ أَثَرٍ؟|Where did Mahdi look for a trace?|حَوْلَ آخِرِ عَمُودٍ|Around the last pillar|تَحْتَ الْجِسْرِ|Under the bridge|At the far end of the row.
+مَا الَّذِي طَلَبَ الْأَبُ أَنْ يَكُفَّ عَنْهُ؟|What did Father ask him to stop doing?|الدَّوَرَانَ|Going round in circles|الْكَلَامَ|Talking|Hold still.
+أَيْنَ كَانَ مَهْدِيٌّ حِينَ عَدُّوا؟|Where was Mahdi during the count?|بَيْنَ عَمُودَيْنِ|Between two pillars|خَلْفَ أَبِيهِ|Behind Father|He stood in the row.
+أَرْسُمُ الْعَمُودَ مِنْ جَدِيدٍ.|I’ll draw the pillar again.|وَضَعَ مَهْدِيٌّ إِصْبَعَهُ بِجَانِبِهِ وَوَقَفَ سَاكِنًا.|Mahdi planted his finger beside it and stood quite still.
+أَفْرِشُ حَصِيرًا آخَرَ.|I’ll spread a second mat.|أَحْضَرَتْ نَفِيسَةُ وِسَادَةً سَابِعَةً لِزَائِرٍ غَائِبٍ.|Nafisa brought a seventh cushion for an absent guest.
+
+14|A road around the rim
+أَخَذْتُ أَمُرُّ بِإِصْبَعِي عَلَى حَافَةِ الطَّبَقِ وَأَنَا أَنْتَظِرُ طَعَامَ الْمَسَاءِ. فَوَجَدْتُ بَعْدَ الْخُطُوطِ السِّتَّةِ شَيْئًا مَا كُنْتُ لِأَعْرِفَهُ قَبْلَ هَذِهِ الرِّحْلَةِ. وَتَتَبَّعْتُ النَّقْشَ حَتَّى رَجَعْتُ إِلَى أَوَّلِهِ. ثُمَّ رَسَمْتُ لِنَفِيسَةَ مَا وَجَدْتُ مِنَ الْخُطُوطِ إِلَى الْمِلْعَقَةِ. الْجِسْرُ ثُمَّ الدَّرَجُ ثُمَّ النَّخْلَةُ.|Waiting for supper I ran my finger round the rim of the tray. Beyond the six lines I found something I’d never have recognised before this journey. I followed the carving all the way round. Then I drew for Nafisa what I’d found between lines and spoon. The bridge, then the steps, then the palm.
+فَرِحَتْ نَفِيسَةُ وَقَالَتْ: «هَذَا طَرِيقُنَا إِذَا رَجَعْنَا. وَأَيْنَ طَرِيقُ الذَّهَابِ؟» وَبَيْنَمَا هِيَ تَنْظُرُ مَحَتِ الرِّيحُ مِنْ وَسَطِ الرَّسْمِ مَا صَعِدْنَاهُ مَعَ صَاحِبِ الْعَصَا. فَوَضَعَتْ إِصْبَعَهَا عَلَى مَكَانِهِ مِنَ الْحَافَةِ ثُمَّ مَشَتْ بِهِ فِي الْجِهَةِ الْأُخْرَى.|“That’s the road home. What about the way out?” As she looked, wind wiped from the middle what we’d climbed with the man with the stick. She found its place on the rim and walked her finger the other way.
+«الْخُطُوطُ هِيَ الْأَعْمِدَةُ!» وَقَلَبَتِ الطَّبَقَ لِتَرَى ظَهْرَهُ. فَعَرَفْنَا مَا يَفْعَلُهُ الرَّمْلُ إِذَا لَمْ يَجِدْ تَحْتَهُ طَبَقًا.|“The lines are the pillars!” She turned the tray over to look underneath. We discovered what sand does when there’s no tray under it.
+مَاذَا كَانَ الرَّاوِي يَنْتَظِرُ؟|What was the narrator waiting for?|طَعَامَ الْمَسَاءِ|Supper|طُلُوعَ الشَّمْسِ|Sunrise|The spoon is still on the tray.
+إِلَى أَيْنَ وَصَلَ إِصْبَعُهُ فِي النِّهَايَةِ؟|Where did his finger end up?|إِلَى أَوَّلِ النَّقْشِ|Back at the start|إِلَى وَسَطِ الطَّبَقِ|In the centre|Follow the rim.
+أَيَّ طَرِيقٍ عَرَفَتْ نَفِيسَةُ أَوَّلًا؟|Which way did Nafisa recognise first?|طَرِيقَ الرُّجُوعِ|The way back|طَرِيقَ الذَّهَابِ|The way out|Think of the order they passed the places.
+مَاذَا أَدَارَتْ عَلَى الْحَافَةِ؟|What did she run around the rim?|إِصْبَعَهَا|Her finger|قَلَمَهَا|Her pencil|Feeling a road.
+عَلَى مَاذَا تَدُلُّ الْخُطُوطُ؟|What do the lines represent?|الْأَعْمِدَةَ|The pillars|الرِّمَالَ|The sands|There are six.
+لِمَ قَلَبَتِ الطَّبَقَ؟|Why turn the tray over?|لِتَرَى ظَهْرَهُ|To see its back|لِتَنْشُرَ الرَّمْلَ|To scatter sand|One last place to look.
+أَجْمَعُ الرَّمْلَ.|I’ll gather the sand.|وَجَدْتَ مَعَهُ تَمْرَةً سَقَطَتْ مِنْ يَدِ مَهْدِيٍّ.|You found a date that had fallen from Mahdi’s hand.
+أَمْسَحُ ظَهْرَ الطَّبَقِ.|I’ll wipe the back.|لَمْ تَجِدْ سِوَى أَثَرِ الدَّقِيقِ فِي الْخَشَبِ.|You found only traces of flour in the wood.
+
+15|Father closes his eyes
+وَضَعْنَا الطَّبَقَ فِي حِجْرِ الْأَبِ وَسَأَلْنَاهُ أَنْ يَصِفَ لَنَا الْبَاقِيَ مِنَ الطَّرِيقِ وَعَيْنَاهُ مُغْمَضَتَانِ. فَبَدَأَ مِنْ عِنْدِ الْأَعْمِدَةِ وَحَرَّكَ إِبْهَامَهُ فِي بُطْءٍ. وَكُلَّمَا عَرَفَ نَقْشًا رَسَمَهُ بِيَدِهِ الْأُخْرَى عَلَى الرَّمْلِ فِي وَسَطِ الطَّبَقِ. الْقَوْسُ ثُمَّ الْبَلَاطُ ثُمَّ الْعَيْنُ. وَقَالَ: «وَصَلْنَا.»|We put the tray in Father’s lap. “Describe the rest of the way with your eyes shut.” He started by the pillars and moved his thumb slowly. Each time he recognised a carving he drew it in the sand with his other hand. The arch, then the paving, then the spring. “Here we are.”
+وَعِنْدَمَا فَتَحَ عَيْنَيْهِ لَمْ يَرَ أَثَرًا لِلْمَاءِ. هَبَّتِ الرِّيحُ وَنَحْنُ نُرَاقِبُ إِبْهَامَهُ فَمَحَتْ آخِرَ مَا رَسَمَ. فَقَالَ: «يَا لَلْعَجَبِ! قَطَعْتُ كُلَّ هَذِهِ الْمَسَافَةِ وَأَنَا عَطْشَانُ. وَحِينَ وَصَلْتُ جَفَّ الْمَاءُ.»|When he opened his eyes there was no water. While we watched his thumb the wind had taken his last mark. “Well! All that way with a thirst and the water dries up as I arrive.”
+نَاوَلَتْهُ نَفِيسَةُ كُوبًا مِنَ الْمَاءِ الْبَارِدِ مِنْ جَرَّتِهَا وَسَأَلَتْهُ عَمَّنْ صَنَعَ الطَّبَقَ. قَالَ: «نَحَتَهُ أَبِي. أَمَّا النُّقُوشُ فَمِنْ عَمَلِ صَاحِبِي وَمِنْ عَمَلِي.»|Nafisa gave him a cup of cold water from her jar and asked who made the tray. “My father shaped it. The carvings were my friend’s work and mine.”
+أَيْنَ وَضَعُوا الطَّبَقَ؟|Where did they place the tray?|فِي حِجْرِ الْأَبِ|In Father’s lap|تَحْتَ الْحَصِيرِ|Under the mat|He can use both hands.
+كَيْفَ حَرَّكَ إِبْهَامَهُ؟|How did he move his thumb?|بِبُطْءٍ|Slowly|بِسُرْعَةٍ|Quickly|Taking time to read.
+إِلَى مَاذَا كَانُوا يَنْظُرُونَ؟|What were they watching?|إِلَى إِبْهَامِهِ|His thumb|إِلَى عَيْنَيْهِ|His eyes|They missed the wind.
+مَاذَا قَالَ عَنْ نَفْسِهِ؟|How did he describe himself?|عَطْشَانُ|Thirsty|جَائِعٌ|Hungry|Some water, please.
+مَاذَا نَاوَلَتْهُ نَفِيسَةُ؟|What did Nafisa hand him?|كُوبًا|A cup|رَغِيفًا|A loaf|A short answer to his joke.
+مَنْ نَحَتَ الطَّبَقَ؟|Who shaped the tray?|جَدُّ مَهْدِيٍّ|Mahdi’s grandfather|رَفِيقُ أَبِيهِ|His father’s friend|Before the boys carved it.
+أُغْمِضُ عَيْنَيَّ.|I’ll shut my eyes.|عَرَفْتَ نَقْشَ النَّخْلَةِ مِنْ سَعَفِهَا.|You recognised the palm by its fronds.
+أَصُبُّ الْمَاءَ.|I’ll pour some water.|شَرِبَ الْأَبُ وَقَالَ: بَلْ فِي الْعَيْنِ مَاءٌ كَثِيرٌ.|Father drank. “Plenty in the spring after all.”
+
+16|The boy with the key
+«وَمَا اِسْمُ صَاحِبِكَ؟» سَأَلَ مَهْدِيٌّ أَبَاهُ. قَالَ: «طَلَالٌ. كَانَ يَحْمِلُ مِفْتَاحًا كَبِيرًا فِي حِزَامِهِ وَيَتَظَاهَرُ بِأَنَّهُ صَاحِبُ السُّوقِ كُلِّهَا. وَكُنْتُ أَسْأَلُهُ كُلَّ يَوْمٍ عَمَّا سَيَفْتَحُهُ لَنَا بِهِ.» وَرَسَمَ لَنَا فِي الطَّبَقِ ثَلَاثَةَ أَبْوَابٍ مُخْتَلِفَةً. الْخَانُ ثُمَّ الْمَخْزَنُ ثُمَّ الْمَخْبَزُ.|“What was your friend’s name?” “Talal. He wore a big key in his belt and pretended he owned the whole market. Each day I’d ask what he’d open for us.” He drew three different doors on our tray. The inn, then the store, then the bakery.
+هَبَّتْ رِيحٌ فَمَحَتْ أَوَّلَ بَابٍ. «وَهَلْ كَانَ يَدْخُلُ مِنْهُ؟» قَالَ الْأَبُ: «يَدْخُلُ مِنَ الثَّلَاثَةِ مِنْ غَيْرِ مِفْتَاحٍ لِأَنَّهَا تَبْقَى مَفْتُوحَةً طُولَ النَّهَارِ. وَمَتَى جَاءَ اللَّيْلُ أَعَادَ الْمِفْتَاحَ إِلَى أَبِيهِ الْخَبَّازِ وَنَامَ فَوْقَ الْفُرْنِ فِي غُرْفَةٍ صَغِيرَةٍ.»|A wind erased the first door. “Could he go through that one?” “He could get through all three without a key. Open all day. At night he gave the key back to his father the baker and went to bed in a little room over the oven.”
+«وَأَنْتَ؟» «أَنَا كُنْتُ أَنَامُ فِي الْخَانِ. وَأُغْلِقُ بَابِي جَيِّدًا. وَعِنْدَ الْفَجْرِ أَجِدُ عِنْدَ رَأْسِي نِصْفَ رَغِيفٍ سَاخِنٍ.»|“And you?” “I slept in the inn. Shut the door tight. And at dawn I’d find half a hot loaf by my head.”
+مَا الَّذِي تَظَاهَرَ طَلَالٌ بِمِلْكِهِ؟|What did Talal pretend to own?|السُّوقَ كُلَّهَا|The whole market|الْجِسْرَ|The bridge|The power of a big key.
+أَيْنَ كَانَ الْمِفْتَاحُ؟|Where did he carry the key?|فِي حِزَامِهِ|In his belt|فِي جَيْبِهِ|In his pocket|It went round his waist.
+لِمَ دَخَلَ بِغَيْرِ مِفْتَاحٍ؟|Why could he go in without a key?|لِأَنَّ الْأَبْوَابَ مَفْتُوحَةٌ|The doors were open|لِأَنَّهُ دَخَلَ مِنَ السَّقْفِ|He used the roof|During daylight.
+مَنْ أَخَذَ الْمِفْتَاحَ لَيْلًا؟|Who took the key at night?|الْخَبَّازُ|The baker|النَّجَّارُ|The carpenter|Talal’s father.
+مَتَى وَجَدَ أَبُو مَهْدِيٍّ الْخُبْزَ؟|When did Mahdi’s father find bread?|عِنْدَ الْفَجْرِ|At dawn|عِنْدَ الظُّهْرِ|At noon|He’d been sleeping.
+كَيْفَ كَانَ الْخُبْزُ؟|What was the bread like?|سَاخِنًا|Hot|بَارِدًا|Cold|Fresh from the oven.
+أَرْسُمُ مِفْتَاحًا لِلْخَانِ.|I’ll draw a key for the inn.|رَسَمَ مَهْدِيٌّ بِجَانِبِهِ قُفْلًا أَصْغَرَ مِنْهُ.|Mahdi drew a smaller lock beside it.
+أَتَفَقَّدُ وِسَادَتِي.|I’ll check my pillow.|لَمْ تَجِدْ إِلَّا حَبَّاتٍ مِنَ الرَّمْلِ.|All you found were grains of sand.`;

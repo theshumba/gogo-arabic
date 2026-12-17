@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { useNavKeys } from '../shell/keys.js';
 import { mix, compareWritten } from '../study/text.js';
@@ -45,6 +46,7 @@ function ReadingAid({ line, meaning, label, children, small = false }) {
           </span>
         ))}
       </Arabic>
+      {!small && <ReadingGuide row={line} />}
       {at >= 0 && (
         <small aria-live="polite">
           Word {at + 1} of {words.length}
@@ -565,6 +567,10 @@ export default function Serial({ tale, title, log, commit, onClose, leave, leave
         file.bench ??
         file.guests ??
         file.initials ??
+        file.testimony ??
+        file.versions ??
+        file.routes ??
+        file.handoffs ??
         0)
       : view === 'long'
         ? file.long

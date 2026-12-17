@@ -28,6 +28,10 @@ import {
   FENCE,
   CROSSING,
   NAMES,
+  SADDLE,
+  COUSIN,
+  DRIFTS,
+  EMBERS,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -94,6 +98,10 @@ const titles = {
   [FENCE]: 'The fence',
   [CROSSING]: 'The long way to the sea',
   [NAMES]: 'The guest with no name',
+  [SADDLE]: 'The blue camel',
+  [COUSIN]: "Yusra's cousin and the wolf",
+  [DRIFTS]: 'The map in the sand',
+  [EMBERS]: 'The fire that was never put out',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',
@@ -110,7 +118,10 @@ for (const [id, nights] of Object.entries(serials)) {
   const source = list.get(id);
   assert.equal(source.title, titles[id]);
   assert.equal(source.region, regions[id.split('-')[1]].name);
-  assert.equal(source.kind, [DOORSTEP, GATE, BARTER, FENCE].includes(id) ? 'find' : 'comes');
+  assert.equal(
+    source.kind,
+    [DOORSTEP, GATE, BARTER, FENCE, EMBERS].includes(id) ? 'find' : 'comes'
+  );
   assert.equal(source.units, nights.length);
   const lengths = nights.map((b) => length(b.pages));
   assert.deepEqual(

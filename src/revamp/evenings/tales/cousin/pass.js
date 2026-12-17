@@ -1,0 +1,51 @@
+export const pass = `9|Two sides of a valley
+«كَتَبْتُ: مَشَى الذِّئْبُ إِلَيْهِمْ فِي الطَّرِيقِ الَّذِي كَانُوا فِيهِ. وَكَيْفَ لَا أَكْتُبُ ذَلِكَ وَأَنَا أَعْرِفُ طَرِيقًا وَاحِدًا مِنَ الْبِئْرِ إِلَى أَعْلَى الْجَبَلِ؟ قَالَتْ أَرْوَى: هَلْ صَعِدْتِهِ؟ قُلْتُ: صَعِدْتُهُ مَعَ أَبِي مِرَارًا وَجَمَعْنَا مِنْ جَانِبَيْهِ مَا نَحْتَاجُ إِلَيْهِ مِنَ الْحَطَبِ.»|“I wrote, ‘The wolf came towards them on their own road.’ How else could it be? I knew one road from the well up the mountain. ‘Climbed it?’ asked Arwa. ‘Many times with Father. We gathered firewood along both sides.’”
+«وَلَكِنَّ بَاسِلًا رَسَمَ لِي طَرِيقَيْنِ. الْأَوَّلُ فِي جَانِبِنَا مِنَ الْوَادِي وَالثَّانِي فِي الْجَانِبِ الْبَعِيدِ عِنْدَ سَفْحِ جَبَلٍ آخَرَ. فَمَحَوْتُ مِنْ كَلَامِي الْجَدِيدِ كَلِمَةَ إِلَيْهِمْ. كَانَ الذِّئْبُ يَمْشِي فِي الطَّرِيقِ الثَّانِي وَبَيْنَهُمَا وَادٍ وَاسِعٌ.»|“But Basil drew two roads. One on our side of the valley. The other far away on another mountain. Out went ‘towards them’ from my new account. The wolf was on the second road, a broad valley between the two.”
+«فَتَحَتْ أَرْوَى الدَّفْتَرَيْنِ وَوَضَعَتْ أَحَدَهُمَا فِي جَانِبٍ وَالْآخَرَ فِي جَانِبٍ. قَالَتْ: لِيَكُنْ هَذَا الْفَرَاغُ بَيْنَ الصَّفْحَتَيْنِ هُوَ الْوَادِي. فَلَا تَخْلِطِي بَيْنَ الطَّرِيقَيْنِ مَرَّةً أُخْرَى.»|“Arwa set a book on either side. ‘This space between the pages can be our valley. No mixing up the two roads again.’”
+كَمْ طَرِيقًا عَرَفَتْ يُسْرَى؟|How many roads did Yusra know?|وَاحِدًا|One|ثَلَاثَةً|Three|The one she climbed.
+مَاذَا جَمَعَتْ مَعَ أَبِيهَا؟|What did she gather with her father?|حَطَبًا|Firewood|تَمْرًا|Dates|By the roadside.
+مَنْ رَسَمَ الطَّرِيقَيْنِ؟|Who drew the roads?|بَاسِلٌ|Basil|أَبُو يُسْرَى|Yusra’s father|In a letter.
+مَاذَا بَيْنَ الطَّرِيقَيْنِ؟|What lies between the roads?|وَادٍ|A valley|بَحْرٌ|A sea|Wide.
+أَيْنَ جَعَلَتْ أَرْوَى الْوَادِيَ؟|Where did Arwa put the valley?|بَيْنَ الصَّفْحَتَيْنِ|Between the pages|تَحْتَ الطَّبَقِ|Under the plate|The gap.
+لِمَاذَا فَرَّقَتْ بَيْنَ الدَّفْتَرَيْنِ؟|Why separate the books?|لِتُمَيِّزَ الطَّرِيقَيْنِ|To distinguish the roads|لِتُجَفِّفَ الْحِبْرَ|To dry the ink|Like the drawing.
+أُشِيرُ إِلَى طَرِيقِ الْحَطَبِ.|I’ll point to the firewood road.|قَالَتْ يُسْرَى: هُنَا تَرَكْتُ أَوَّلَ حُزْمَةٍ لِي.|“There’s where I left my first bundle.”
+أُبَاعِدُ بَيْنَ الدَّفْتَرَيْنِ.|I’ll move the books farther apart.|ضَحِكَتْ أَرْوَى: يَكْفِي، كَادَ الْوَادِي يَبْلُغُ الْبَابَ!|Arwa laughed. “Enough, the valley’s nearly at the door!”
+
+10|The pace of a pencil
+«وَهَذَا سَطْرٌ كَانَ الصِّغَارُ يَطْلُبُونَهُ مِنِّي مَرَّتَيْنِ أَوْ ثَلَاثًا. أَخَذَ الذِّئْبُ يَرْكُضُ وَيَرْكُضُ وَيَرْكُضُ. وَكُنْتُ أُسْرِعُ فِي الْكَلَامِ حَتَّى يَقُولُوا: قِفِي يَا يُسْرَى فَمَا عُدْنَا نَفْهَمُ حَرْفًا مِمَّا تَقُولِينَ. فَأَقِفُ لِأَلْتَقِطَ نَفَسِي وَأَبْدَأُ مِنْ جَدِيدٍ.»|“Here’s one the children used to ask for two or three times. ‘The wolf ran and ran and ran.’ Faster and faster till they’d say, ‘Stop, Yusra. Can’t make out a word!’ I’d stop to catch my breath and start again.”
+«وَفِي رَسْمِ بَاسِلٍ ثَلَاثُ نِقَاطٍ عِنْدَ صَخْرَةٍ وَاحِدَةٍ. وَتَحْتَهَا: كُلَّمَا رَفَعَتْ مَيٌّ رَأْسَهَا مِنَ الدَّفْتَرِ وَجَدَتْهُ يَمْشِي عَلَى مَهْلٍ عِنْدَ الصَّخْرَةِ. فَقُلْتُ: مَشَى الذِّئْبُ بِبُطْءٍ وَكَانَ قَلَمُ مَيٍّ أَسْرَعَ مِنْهُ.»|“Basil’s drawing. Three dots beside one rock. ‘Whenever May looked up from the notebook she saw him walking slowly by the rock.’ So the wolf walked slowly. May’s pencil was faster.”
+«قَالَ الصَّبِيُّ: أَعِيدِي السَّطْرَ يَا يُسْرَى. فَقَرَأْتُهُ عَلَى مَهْلٍ شَدِيدٍ حَتَّى ظَنَنْتُ أَنَّهُ نَامَ. فَلَمَّا بَلَغْتُ آخِرَهُ قَالَ: الْآنَ قَلَمِي الصَّغِيرُ أَسْرَعُ مِنْكِ أَنْتِ أَيْضًا.»|“‘Say the line again.’ I read so slowly I thought the boy had fallen asleep. At the end he said, ‘Now my little pencil’s faster than you too.’”
+مَاذَا طَلَبَ الصِّغَارُ؟|What did the children ask for?|إِعَادَةَ السَّطْرِ|Repeating the line|إِغْلَاقَ الدَّفْتَرِ|Closing the book|Two or three times.
+لِمَ وَقَفَتْ عَنِ الْكَلَامِ؟|Why did she pause?|لِتَلْتَقِطَ نَفَسَهَا|To catch her breath|لِتَشْرَبَ اللَّبَنَ|To drink milk|She’d been speaking fast.
+كَمْ نُقْطَةً رَسَمَ بَاسِلٌ؟|How many dots did Basil draw?|ثَلَاثًا|Three|سَبْعًا|Seven|By a rock.
+مِنْ أَيْنَ رَفَعَتْ مَيٌّ رَأْسَهَا؟|What did May look up from?|مِنَ الدَّفْتَرِ|The notebook|مِنَ الطَّبَقِ|A plate|She had a pencil.
+مَاذَا ظَنَّتْ يُسْرَى بِالصَّبِيِّ؟|What did Yusra think the boy had done?|نَامَ|Fallen asleep|خَرَجَ|Gone outside|She read so slowly.
+مَا الَّذِي سَبَقَ يُسْرَى؟|What beat Yusra?|قَلَمُ الصَّبِيِّ|The boy’s pencil|رِسَالَةُ مَيٍّ|May’s letter|He wrote it all.
+أَقْرَأُ السَّطْرَ بِبُطْءٍ.|I’ll read the line slowly.|أَتَمَّ الصَّبِيُّ كِتَابَةَ كَلِمَاتِهِ وَبَقِيَ لَهُ وَقْتٌ لِلنُّقَطِ.|He finished the words with time left for the dots.
+أَقْرَأُ مَعَ يُسْرَى.|I’ll read along with Yusra.|قَرَأْتُمَا آخِرَ كَلِمَةٍ فِي لَحْظَةٍ وَاحِدَةٍ.|You reached the last word together.
+
+11|Behind the flock
+«سَأَلَنِي الصَّبِيُّ: وَمَاذَا كَانَ الذِّئْبُ يَطْلُبُ؟ قُلْتُ: فِي الْحِكَايَةِ الْأُولَى جَعَلْتُهُ يَتْبَعُ الْغَنَمَ. فَكُلَّمَا وَقَفَتْ وَقَفَ وَكُلَّمَا مَشَتْ مَشَى. وَقَدْ رَسَمْتُ خَطًّا طَوِيلًا مِنْ مَوْضِعِ الذِّئْبِ إِلَى مَوْضِعِ الْغَنَمِ حَتَّى يَفْهَمَ الصِّغَارُ مَا أُرِيدُ مِنْ غَيْرِ كَلَامٍ.»|“‘What did the wolf want?’ asked the boy. ‘In my first version I had him following the sheep. Stopped when they stopped. Moved when they moved. I even drew a long line to the sheep so the little ones could see what I meant.’”
+«كَتَبَ بَاسِلٌ: مَا رَأَيْنَا مِنَ الْغَنَمِ شَيْئًا بَعْدَ أَنْ ذَهَبَ بِهَا أَبُونَا. وَحِينَ غَابَ الذِّئْبُ عَنَّا كَانَ يَهْبِطُ إِلَى آخِرِ الْوَادِي فِي جِهَةٍ أُخْرَى. قُلْتُ: فَلْأَكْتُبْ أَنَّهُ هَبَطَ إِلَى الْوَادِي. أَمَّا مَا كَانَ يَطْلُبُ فَلَا أَعْرِفُهُ.»|“Basil wrote, ‘Once Father took them away we didn’t see the flock again. Last we saw of the wolf, he was going down the far end of the valley in another direction.’ So I wrote that he went down into the valley. What he wanted I couldn’t say.”
+«قَالَتْ أَرْوَى: مَرَّةٌ ثَانِيَةٌ تَكْتُبِينَ فِيهَا لَا أَعْرِفُ. قُلْتُ: أَبْقِي لِي خَطِّي الطَّوِيلَ فِي الدَّفْتَرِ الْوَرْدِيِّ. أُرِيدُ أَنْ أَتَذَكَّرَ كَيْفَ وَصَلْتُ بَيْنَ شَيْئَيْنِ لَمْ أَرَهُمَا مَعًا.»|“‘That’s twice you’ve written “I don’t know”.’ ‘Keep my long line in the pink book, Arwa. I want to remember how I joined two things I never saw together.’”
+مَاذَا كَانَ يَتْبَعُ فِي الرِّوَايَةِ الْأُولَى؟|What did he follow in the first telling?|الْغَنَمَ|The sheep|الْقَافِلَةَ|The caravan|A line on the page.
+كَيْفَ بَيَّنَتْ ذَلِكَ لِلصِّغَارِ؟|How did she show that to the children?|بِخَطٍّ طَوِيلٍ|A long line|بِثَلَاثِ نِقَاطٍ|Three dots|No words needed.
+مَتَى غَابَتِ الْغَنَمُ عَنْهُمَا؟|When did they lose sight of the sheep?|حِينَ ذَهَبَ بِهَا الْأَبُ|When Father took them away|بَعْدَ الظُّهْرِ|After noon|Basil’s letter.
+أَيْنَ شَاهَدَاهُ أَخِيرًا؟|Where did they last see the wolf?|عِنْدَ آخِرِ الْوَادِي|The far end of the valley|عِنْدَ الْبِئْرِ|The well|Heading down.
+كَمْ مَرَّةً كَتَبَتْ لَا أَعْرِفُ؟|How many times had she written “I don’t know”?|مَرَّتَيْنِ|Twice|سَبْعَ مَرَّاتٍ|Seven times|Arwa’s count.
+أَيْنَ أَرَادَتْ أَنْ تُبْقِيَ الْخَطَّ؟|Where did she want to keep the line?|فِي الدَّفْتَرِ الْوَرْدِيِّ|The pink notebook|فِي الدَّفْتَرِ الثَّانِي|The second notebook|A reminder of an assumption.
+أَتْرُكُ فَرَاغًا بَيْنَ الطَّرِيقَيْنِ.|I’ll leave a gap between the roads.|قَالَتْ أَرْوَى: دَعْهُ كَمَا هُوَ، فَهَذَا أَصْدَقُ.|“Leave it like that. It’s truer.”
+أُقَلِّبُ الصَّفَحَاتِ السَّابِقَةَ.|I’ll look back through the earlier pages.|وَجَدْتَ لَا أَعْرِفُ الْأُولَى قُرْبَ رَسْمِ الدَّلْوِ.|You found the first “I don’t know” beside the bucket.
+
+12|The last woman to leave
+«وَلَمَّا غَابَ الذِّئْبُ قُلْتُ فِي سَطْرِي الْقَدِيمِ: رَجَعَ الْجَمِيعُ مُسْرِعِينَ إِلَى الْخِيَامِ وَتَرَكُوا الْجِرَارَ عِنْدَ الْبِئْرِ. وَهُنَا رَفَعَتْ أَرْوَى يَدَهَا وَقَالَتْ: هَلْ تَعْرِفِينَ كَمْ يَبْعُدُ الْمُخَيَّمُ عَنِ الْبِئْرِ؟ قُلْتُ: مِنْ هُنَا إِلَى آخِرِ صَفٍّ مِنَ الْخِيَامِ مَرَّتَيْنِ.»|“‘When the wolf disappeared, everyone hurried home, leaving the jars behind at the well.’ My old line. Arwa held up a hand. ‘Do you know how far camp is from the well?’ ‘Twice the distance from here to the last row of tents.’”
+«قَالَتْ: وَمَنْ يَرْجِعُ هَذِهِ الْمَسَافَةَ بِغَيْرِ مَاءٍ؟ فَقَرَأْتُ لَهَا: مَشَيْنَا عَلَى مَهْلٍ وَمَعَنَا الْجِرَارُ السَّبْعُ. وَحَمَلْتُ أَنَا وَمَيٌّ جَرَّةَ الْمَرْأَةِ الْأَخِيرَةِ لِأَنَّهَا كَانَتْ تَحْمِلُ طِفْلَتَهَا. فَأَصْلَحْتُ سَطْرَ الْعَوْدَةِ أَيْضًا.»|“‘Who’d go all that way without the water?’ I read her the letter. ‘We walked slowly with all seven jars. May and I carried the last woman’s jar between us. She was carrying her little girl.’ I corrected the homeward journey too.”
+«قَالَ الصَّبِيُّ: أَكَانَتِ الطِّفْلَةُ مَعَهُمْ مِنَ الصَّبَاحِ؟ قُلْتُ: لَمْ يَذْكُرْهَا بَاسِلٌ قَبْلَ هَذَا الْمَوْضِعِ. قَالَ: لَقَدْ نَسِيَ وَاحِدَةً مِثْلَكِ! وَضَحِكَتْ أَرْوَى حَتَّى سَقَطَ مِنْهَا الْقَلَمُ.»|“‘Was the girl there all morning?’ ‘First time Basil mentioned her.’ ‘He left somebody out too!’ Arwa laughed so hard she dropped her pen.”
+مَا الَّذِي تَرَكُوهُ فِي سَطْرِهَا الْقَدِيمِ؟|What did they leave in the old line?|الْجِرَارَ|The jars|الْخَيْمَةَ|The tent|At the well.
+عَمَّ سَأَلَتْ أَرْوَى؟|What did Arwa ask about?|عَنِ الْمَسَافَةِ|Distance|عَنِ السَّاعَةِ|Time|How far?
+كَمْ جَرَّةً عَادَتْ فِي الرِّسَالَةِ؟|How many jars came back in the letter?|سَبْعٌ|Seven|سِتٌّ|Six|All of them.
+مَنْ حَمَلَ جَرَّةَ الْمَرْأَةِ الْأَخِيرَةِ؟|Who carried the last woman’s jar?|بَاسِلٌ وَمَيٌّ|Basil and May|الطِّفْلَةُ|The girl|They shared it.
+مَتَى ذَكَرَ بَاسِلٌ الطِّفْلَةَ؟|When did Basil mention the child?|عِنْدَ الْعَوْدَةِ|On the return|عِنْدَ الْخُرُوجِ|As they left camp|The last woman.
+مَاذَا سَقَطَ مِنْ أَرْوَى؟|What did Arwa drop?|الْقَلَمُ|The pen|الطَّبَقُ|The plate|She laughed.
+أُعِيدُ الْقَلَمَ إِلَيْهَا.|I’ll hand her the pen.|كَتَبَتْ لِلصَّبِيِّ سُؤَالَهُ عَلَى طَرَفِ الصَّفْحَةِ.|She wrote the boy’s question along the edge.
+أُصَحِّحُ عَدَدَ الْعَائِدِينَ.|I’ll correct the head count.|قَالَتْ يُسْرَى: مَعَ الطِّفْلَةِ عَشَرَةٌ فِي طَرِيقِ الْعَوْدَةِ.|“With the little girl, ten on the way home.”`;

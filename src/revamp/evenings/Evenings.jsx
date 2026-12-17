@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { useNavKeys } from '../shell/keys.js';
 import { readLook } from '../shell/looks.js';
@@ -95,6 +96,18 @@ import {
   CROSSING,
   canAskNahla,
   NAMES,
+  canAskRafi,
+  SADDLE,
+  canAskYusra,
+  COUSIN,
+  canAskMahdi,
+  DRIFTS,
+  canAskKhalida,
+  EMBERS,
+  ASH_BOOK,
+  SAND_BOOK,
+  ARWA_BOOK,
+  HERDER_BOOK,
   SPOON_BOOK,
   SHORTCUT_BOOK,
   FIELDS_BOOK,
@@ -383,6 +396,46 @@ const longTales = [
     hint: 'Open The guest who took the spoon or complete Camp welcome.',
     load: () => import('./Names.jsx'),
   },
+  {
+    id: SADDLE,
+    title: 'The blue camel',
+    ready: canAskRafi,
+    invitation: HERDER_BOOK,
+    returnTo: 'The herder who could count to four',
+    ask: 'Rafi',
+    hint: 'Open The herder who could count to four or finish the herd trial.',
+    load: () => import('./Saddle.jsx'),
+  },
+  {
+    id: COUSIN,
+    title: "Yusra's cousin and the wolf",
+    ready: canAskYusra,
+    invitation: ARWA_BOOK,
+    returnTo: 'What Arwa actually saw',
+    ask: 'Yusra',
+    hint: 'Open What Arwa actually saw or finish the story circle.',
+    load: () => import('./Cousin.jsx'),
+  },
+  {
+    id: DRIFTS,
+    title: 'The map in the sand',
+    ready: canAskMahdi,
+    invitation: SAND_BOOK,
+    returnTo: 'The well in the story',
+    ask: 'Mahdi',
+    hint: 'Open The well in the story or finish the Stars trial.',
+    load: () => import('./Drifts.jsx'),
+  },
+  {
+    id: EMBERS,
+    title: 'The fire that was never put out',
+    ready: canAskKhalida,
+    invitation: ASH_BOOK,
+    returnTo: 'Ashes',
+    ask: 'Khalida',
+    hint: 'Open the folio on the table in the council tent and find Ashes.',
+    load: () => import('./Embers.jsx'),
+  },
 ].map((t) => ({ ...t, world: t.id.split('-')[1], Screen: whenOpened(t.title, t.load) }));
 function Painting({ book, morning, artwork }) {
   const ref = useRef(null);
@@ -596,6 +649,7 @@ function Reading({ file, book, send, palace, shelf }) {
           </span>
         ))}
       </Arabic>
+      <ReadingGuide row={line} />
       {meaning && <p className="ev-gloss">{line.en}</p>}
       {at !== null && (
         <div className="ev-feature" role="status">

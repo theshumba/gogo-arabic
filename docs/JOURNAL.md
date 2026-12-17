@@ -4624,4 +4624,10 @@ Read in steps brings a small reading desk to the text already in front of you. I
 
 The first case worked in a private Firefox session on desktop and a 320-pixel touch screen, including a wrong word, a restored line, the next note and a return to the choice in the case. The text audit tried the selected reading inventory without repurposing a learner save. For the entry points see docs/revamp/reading-guide.md. The evening pages travel with the next Camp chapter.
 
-Where the story stands, the reading tools and recovery after a brief interruption are local. Pages is still on c0fd1439.
+### 590. The lost spoon
+
+Four 24-night Camp serials join the travelling cushion and the carpenter’s names. Rafi’s basket gives three witnesses something to report. Yusra corrects one memory each night without tearing a page out of her old pink notebook. A map survives as carvings on a tray and the price of half a loaf turns on which way you read them. Find Ashes at the council tent and work out who lent a spoon to whom. The blue camel is a muddled description for witnesses to untangle.
+
+The four serials each include 216 replies, 24 short practices, 24 optional returns and four recaps. All 96 nights ran in quiet disposable Firefox including the report and restore paths. Read in steps is also available on their reading pages. The nine writing collections use the shared guide at the reading points set out in docs/revamp/reading-guide.md. A range of tools can now follow a new subject as it arrives. Review of the Arabic, pacing and teaching sequence is still outstanding.
+
+Where the story stands, 30 of 48 serials are playable as shorter drafts, beside 216 standalone evenings. These entries bring the local count to 1,667 distinct writing subjects and 51 completed milestones.
