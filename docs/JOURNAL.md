@@ -4266,4 +4266,10 @@ The pier changes colour six times. There is a sign on either side of the stone a
 
 Before Mum reads a whole letter unaided, the player has to think how to ask her a question with room for her to decline. The invitation can be written in Arabic or English or made from short phrases. Only the answer counts are saved. Another evening distinguishes what Mum said on the quay from what she thought.
 
-Where the story stands, Mum has 42 evenings and 27,667 words of draft Arabic on this Mac. The Palace is the last stop on her road. The current public game is daf5cec4.
+### 521. The miller starts on the right
+
+Brush a square of sand, take a second measure and fit the pieces of a rubbing over the lit table. Each of the six windows looks out over a different shore. The fish and insects are records of released animals. A strawberry picked for supper leaves a print with its season. A bed of mint returns its stalks to the soil.
+
+Label all five cases and two classes can come to each window. One reads from the opposite end of the line. A guest can be halfway through a visit when the player closes the game. The room still goes back to the owner’s arrangement afterwards. See [Six windows](revamp/museum.md).
+
+Where the story stands, forty of the 64 milestones are playable here. The window kitchen and six museums are waiting for the next release. Public play is still daf5cec4.

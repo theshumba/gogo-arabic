@@ -1,5 +1,6 @@
 // No wall clock. The parent household can advance all beds with a single
 // pure day transition, regardless of which room is on screen.
+import { saveLeaf } from '../nature/museum/plants.js';
 import { fieldEffects } from './fieldMarks.js';
 import { markFresh } from './counter.js';
 import { alreadyCut, climate, daysGrowth, honeySeason, soilBonus } from './seasonWork.js';
@@ -327,6 +328,7 @@ export function tend(next, act, c) {
         markFresh(next, name, n);
         notePicking(next, name, n, place, i, 'Foraged');
       }
+    saveLeaf(next, place, c.item);
     c.gathered = day;
     next.gathered[c.item] = (next.gathered[c.item] || 0) + 1;
     return ok('Gathered ' + describe(source.reward) + '.');

@@ -483,11 +483,11 @@ function TrailActions({ s, commit, jump, note, show, open, go, house }) {
   );
 }
 
-export default function Trails({ state: s, save, go, sound, house }) {
+export default function Trails({ state: s, save, go, sound, house, destination }) {
   const board = useRef(null),
     container = useRef(null);
   const [travelling, setTravelling] = useState(false);
-  const [page, setPage] = useState('Walk'),
+  const [page, setPage] = useState(destination === 'gardenVisit' ? 'Garden' : 'Walk'),
     [note, show] = useState(''),
     [dir, face] = useState(0);
   const [look] = useState(() => {

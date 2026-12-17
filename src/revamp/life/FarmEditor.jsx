@@ -238,7 +238,7 @@ function FarmBuilding({ farm, place, index, cell, act, navigate, change }) {
     </>
   );
 }
-function Foraging({ farm, cell, act, navigate }) {
+function Foraging({ farm, cell, act, navigate, onActivity, gallerySite }) {
   const source = forageAt(cell, farm.day);
   const next = Object.entries(farm.Wilds).find(
     ([, c]) => c !== cell && !forageAt(c, farm.day)?.taken
@@ -247,6 +247,14 @@ function Foraging({ farm, cell, act, navigate }) {
   return (
     <>
       <h3>{cell?.item || 'A quiet path'}</h3>
+      {gallerySite != null && onActivity && (
+        <div className="hs-form">
+          <small>
+            Gather here to keep a print for the museum. All the food stays in your pantry.
+          </small>
+          <button onClick={() => onActivity('nature', 'cabinets')}>Back to six windows</button>
+        </div>
+      )}
       <p>
         {gathered} / {Object.keys(farm.Wilds).length} visited today. Food changes with the season.
         Patches replenish after a night’s rest.

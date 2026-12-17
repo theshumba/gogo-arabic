@@ -538,6 +538,18 @@ try {
         assert.equal(await page.locator('.hs-recipes strong').first().innerText(), 'Wheat loaf');
         await page.waitForTimeout(350);
         await shot('cookbook');
+        await page
+          .getByRole('searchbox', { name: 'Find a dish or ingredient' })
+          .fill('Carrot and tomato soup');
+        await page.getByRole('heading', { name: 'Carrot and tomato soup', exact: true }).waitFor();
+        await btn(/^Cook by the window$/);
+        await btn(/^Hint for one move$/);
+        await page.locator('.hs-window-service [data-move][data-next="true"]').first().click();
+        await btn(/^Undo move$/);
+        await btn(/^Hint for one move$/);
+        await page.waitForTimeout(530);
+        await shot('supper');
+        await btn(/^Back to recipe$/);
         await btn(/^Village$/);
         await page.locator('.hs-street-info').waitFor();
         await page.waitForTimeout(470);
@@ -606,6 +618,21 @@ try {
         await page.getByText(/^Projection room · /).waitFor();
         await page.waitForTimeout(420);
         await shot('projection');
+        await btn(/^Museum$/);
+        await btn(/^Fossils$/);
+        await btn(/^Brush square 1$/);
+        await btn(/^Show possible squares$/);
+        await page.getByRole('button', { name: 'Square 1 · 2 steps' }).waitFor();
+        await shot('brush');
+        await btn(/^Brush square 6$/);
+        await page.getByRole('button', { name: /Ammonite/ }).waitFor();
+        await btn(/^Rotate piece 1$/);
+        await btn(/^Six windows$/);
+        await btn(/^Photo$/);
+        await btn(/^Sunset$/);
+        await page.waitForTimeout(500);
+        await shot('museum');
+        await btn(/^Keep arranging$/);
       }
       if (label === 'Beacon trials') {
         await btn(/^Lantern Coast$/);

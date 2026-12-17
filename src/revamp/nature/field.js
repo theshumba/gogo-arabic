@@ -71,7 +71,7 @@ export function loadField(storage) {
       Array.isArray(data.care) &&
       data.care.length === 3
     )
-      return { ...fresh(), ...data, reserve: { ...newReserve(), ...data.reserve } };
+      return drawerState({ ...fresh(), ...data, reserve: { ...newReserve(), ...data.reserve } });
   } catch {
     /* unavailable or corrupt */
   }
@@ -275,8 +275,59 @@ export function displayFish(s, id) {
   return setTank(s, tank);
 }
 const hidden = [5, 14, 3, 10, 8, 7];
+function drawerState(s) {
+  const unique = (values, max) =>
+    [...new Set(Array.isArray(values) ? values : [])].filter(
+      (n) => Number.isInteger(n) && n >= 0 && n < max
+    );
+  s.bugs = unique(s.bugs, insects.length);
+  const found = unique(s.excavated, fossils.length);
+  s.excavated = [];
+  for (let i = 0; i < fossils.length && found.includes(i); i++) s.excavated.push(i);
+  const spot = hidden[s.excavated.length];
+  s.dig = spot === undefined ? [] : unique(s.dig, 16).filter((n) => n !== spot);
+  const reserve = s.reserve;
+  if (reserve.rubbings !== undefined)
+    reserve.rubbings = unique(reserve.rubbings, s.excavated.length);
+  if (reserve.turns !== undefined)
+    reserve.turns = Object.fromEntries(
+      s.excavated.flatMap((i) => {
+        const part = reserve.turns?.[i];
+        return Array.isArray(part) &&
+          part.length === 4 &&
+          part.every((k) => Number.isInteger(k) && k >= 0 && k <= 3)
+          ? [[i, part]]
+          : [];
+      })
+    );
+  return s;
+}
+export function sandClues(s) {
+  const spot = hidden[s.excavated.length];
+  const clues = {};
+  if (spot === undefined) return clues;
+  for (const tile of s.dig)
+    if (Number.isInteger(tile) && tile >= 0 && tile < 16 && tile !== spot)
+      clues[tile] = distanceTo(tile, spot);
+  return clues;
+}
+function distanceTo(tile, spot) {
+  return Math.abs(Math.floor(spot / 4) - Math.floor(tile / 4)) + Math.abs((spot % 4) - (tile % 4));
+}
+export function sandCandidates(s) {
+  const clues = Object.entries(sandClues(s));
+  return Array.from({ length: 16 }, (_, i) => i).filter((i) =>
+    clues.every(([k, n]) => distanceTo(i, Number(k)) === n)
+  );
+}
 export function excavate(s, tile) {
-  if (s.excavated.length === hidden.length || s.dig.includes(tile))
+  if (
+    !Number.isInteger(tile) ||
+    tile < 0 ||
+    tile > 15 ||
+    s.excavated.length >= hidden.length ||
+    s.dig.includes(tile)
+  )
     return [s, 'Choose fresh sand.'];
   const f = s.excavated.length,
     spot = hidden[f];
@@ -285,10 +336,9 @@ export function excavate(s, tile) {
       { ...s, dig: [], excavated: [...s.excavated, f] },
       fossils[f] + ' added to the museum.',
     ];
-  const distance =
-    Math.abs(Math.floor(spot / 4) - Math.floor(tile / 4)) + Math.abs((spot % 4) - (tile % 4));
+  const distance = distanceTo(tile, spot);
   return [
     { ...s, dig: [...s.dig, tile] },
-    distance + ' steps to the fossil. Count across and down.',
+    distance + (distance === 1 ? ' step' : ' steps') + ' to the fossil. Count across and down.',
   ];
 }

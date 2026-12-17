@@ -1,0 +1,251 @@
+.fg .fg-book.fg-curator {
+  width: min(1040px, 100%);
+  height: min(897px, 100%);
+}
+.fg .mu-frame,
+.fg .mu-drawer {
+  position: relative;
+  width: 100%;
+  isolation: isolate;
+  outline: 2px solid var(--surface-frame);
+  margin: 5px 0 10px;
+}
+.fg :is(.mu-frame, .mu-drawer) canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+.fg :is(.mu-frame, .mu-drawer) button {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  box-sizing: border-box;
+  line-height: 1;
+  transform: none;
+  color: var(--ink);
+  text-shadow: 0 1px var(--surface-panel-light);
+}
+.fg .mu-frame button:is(:hover, :focus-visible),
+.fg .mu-drawer button:is(:hover, :focus-visible) {
+  background: transparent;
+  outline: 3px solid var(--surface-panel-light);
+  outline-offset: -4px;
+}
+.fg .mu-drawer button {
+  font-size: clamp(13px, 3.1vw, 20px);
+}
+.fg .mu-drawer button[aria-disabled='true'] {
+  color: var(--ink-on-dark);
+  text-shadow: none;
+  cursor: default;
+}
+.fg .mu-drawer button[data-marked='true'] {
+  text-decoration: underline;
+}
+.fg .mu-dig-note .kt-ar,
+.fg .mu-hall :is(.kt-ar, .mu-label bdi) {
+  font: normal clamp(23px, 2.2vw, 29px)/1.75 var(--font-ar);
+  white-space: normal;
+  text-wrap: pretty;
+}
+.fg .mu-hall {
+  margin-top: 13px;
+}
+.fg .mu-hall :where(p, button, small, summary, select) {
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.fg .mu-hall h3 {
+  margin: 0 0 6px;
+}
+.fg .mu-hall [tabindex='-1'] {
+  outline: none;
+}
+.fg .mu-hall button {
+  max-width: 100%;
+}
+.fg .mu-hall small {
+  display: block;
+  font-size: 0.85em;
+}
+.fg .mu-hall summary {
+  cursor: pointer;
+  padding: 9px 0;
+}
+.fg .mu-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 9px;
+}
+.fg .mu-head label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.fg .mu-hall :is(.mu-inline, .mu-confirm) {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 6px 0;
+}
+.fg .mu-hall .mu-head .mu-inline {
+  margin: 0;
+}
+.fg .mu-list select {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+}
+.fg .mu-tables {
+  display: grid;
+  grid-template-columns: minmax(0, 1.49fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.fg .mu-tables.mu-photo {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 800px;
+  margin: auto;
+}
+.fg .mu-notes {
+  padding: 12px;
+  background: var(--surface-panel-light);
+  border: 2px solid var(--accent-dark);
+}
+.fg .mu-copy {
+  text-align: right;
+  padding: 6px 12px;
+  border-inline-end: 4px solid var(--accent-dark);
+  margin: 10px 0;
+  background: var(--surface-panel);
+}
+.fg .mu-copy .kt-ar {
+  display: block;
+}
+.fg .mu-select {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.fg .mu-select button {
+  padding: 6px 8px 9px;
+}
+.fg .mu-hall button small {
+  color: inherit;
+  opacity: 0.96;
+}
+.fg .mu-select button:last-child {
+  grid-column: 1/-1;
+}
+.fg .mu-labels {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+.fg .mu-labels .mu-label {
+  flex: 1 0 auto;
+  max-width: 100%;
+  padding: 4px 10px 6px;
+  text-align: center;
+}
+.fg .mu-labels .mu-label small {
+  text-align: center;
+}
+.fg .mu-status {
+  border-bottom: 1px solid var(--accent-dark);
+  padding-bottom: 10px;
+}
+.fg .mu-notes p:empty {
+  display: none;
+}
+.fg .mu-digits {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+  margin: 7px 0 14px;
+}
+.fg .mu-digits button {
+  text-align: center;
+}
+.fg .mu-invite {
+  margin-top: 17px;
+  border-top: 2px solid var(--accent-dark);
+  padding-top: 12px;
+}
+.fg .mu-invite > div {
+  margin-bottom: 10px;
+}
+@media (max-width: 835px) {
+  .fg .mu-tables {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 7px;
+  }
+  .fg .mu-hall .mu-select {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .fg .mu-hall .mu-head label {
+    max-width: 100%;
+    gap: 4px;
+  }
+  .fg .mu-notes {
+    padding: 10px;
+  }
+  .fg .mu-hall .mu-copy {
+    padding: 5px 9px;
+  }
+  .fg .mu-hall .mu-frame {
+    max-width: 560px;
+    margin-inline: auto;
+  }
+  .fg .mu-frame button:is(:hover, :focus-visible),
+  .fg .mu-drawer button:is(:hover, :focus-visible) {
+    outline-width: 2px;
+    outline-offset: -2px;
+  }
+}
+@media (max-width: 420px) {
+  .fg .mu-hall .mu-head .mu-inline {
+    display: grid;
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) max-content;
+  }
+  .fg .mu-head label {
+    display: block;
+    font-size: 0;
+  }
+  .fg .mu-head select {
+    padding-inline: 4px;
+    font-size: 14px;
+    width: 100%;
+  }
+  .fg .mu-head button[aria-pressed='true'] {
+    width: 95px;
+    font-size: 13px;
+  }
+  .fg .mu-select button {
+    padding: 5px 5px 8px;
+  }
+  .fg .mu-notes {
+    padding: 8px;
+  }
+  .fg .mu-labels .mu-label {
+    padding: 3px 8px;
+  }
+}

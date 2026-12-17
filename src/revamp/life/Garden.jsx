@@ -2,6 +2,7 @@ import { useRef, useState, useEffect } from 'react';
 import { readCharacter } from '../character/profile.js';
 import { readPerks } from '../careers/links.js';
 import { useHousehold } from '../household/useHousehold.js';
+import { beforeGate, pressPlot } from '../nature/museum/plants.js';
 import { visit as speak } from '../town/town.js';
 import AddressVisit from './AddressVisit.jsx';
 import { planFor } from './annex.js';
@@ -124,16 +125,21 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
   const household = useHousehold();
   const [perks] = useState(() => readPerks());
   const farm = household.book.farm;
+  const gallerySite = beforeGate(entry);
   const [place, setPlace] = useState(
-    entry === 'home'
-      ? 'Home'
-      : entry === 'kitchen'
-        ? 'Kitchen'
-        : entry === 'workshop'
-          ? 'Workshop'
-          : 'Garden'
+    gallerySite != null
+      ? 'Wilds'
+      : entry === 'home'
+        ? 'Home'
+        : entry === 'kitchen'
+          ? 'Kitchen'
+          : entry === 'workshop'
+            ? 'Workshop'
+            : 'Garden'
   );
-  const [index, select] = useState(() => entryPlot(farm, place));
+  const [index, select] = useState(
+    () => (gallerySite !== null ? pressPlot(farm, gallerySite) : null) ?? entryPlot(farm, place)
+  );
   const [section, setSection] = useState(null);
   const [focusName, setFocus] = useState('');
   const [table, setTable] = useState(null);
@@ -459,6 +465,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     section,
     focusName,
     onActivity,
+    gallerySite,
     change: changeField,
     startMove: () => startMove({ place, index }),
   };

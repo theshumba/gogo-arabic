@@ -43,6 +43,7 @@ import { rememberWindow, restoreWindow } from './windowLedger.js';
 import { rememberPrep, restorePrep } from './prepBook.js';
 import { restoreSuppers } from './tableCall.js';
 import { settlePlates, attachedPlate } from './dishLabels.js';
+import { validLeaves } from '../nature/museum/plants.js';
 import { settlePickings } from './pickings.js';
 import { restoreFieldPaths } from './fieldMarks.js';
 import { registerWalk } from './fieldPaths.js';
@@ -249,6 +250,7 @@ export function normalizeFarm(raw) {
       )
     );
   }
+  validLeaves(f);
   if (
     !record(f.lastMeal) ||
     !Object.hasOwn(byRecipe, f.lastMeal.name) ||

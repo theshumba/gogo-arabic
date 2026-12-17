@@ -1,4 +1,8 @@
 import { waters, rigs } from './beds.js';
+import Hall from './museum/Hall.jsx';
+import Brush from './museum/Brush.jsx';
+import { saveRoom } from './museum/catalogue.js';
+import './museum/hall.css';
 import { useState } from 'react';
 import { useSettings } from '../shell/settings.js';
 import { FieldWord } from './FieldWords.jsx';
@@ -38,9 +42,11 @@ function Stamp({ id, part, turn = 0 }) {
     </svg>
   );
 }
-function FossilRoom({ s, save }) {
+function FossilRoom({ s, save, mount }) {
   const [note, say] = useState(''),
-    [selected, pick] = useState(null);
+    [selected, pick] = useState(
+      () => s.excavated.find((id) => !s.reserve.rubbings?.includes(id)) ?? null
+    );
   const [hint, help] = useState(false);
   const rub = s.reserve.rubbings ?? [];
   return (
@@ -51,23 +57,19 @@ function FossilRoom({ s, save }) {
       {s.excavated.length < fossils.length && (
         <>
           <p>{note || 'Brush a square. Follow the distances until the fossil appears.'}</p>
-          <div className="fg-dig">
-            {Array.from({ length: 16 }, (_, i) => (
-              <button
-                key={i}
-                aria-label={'Brush square ' + (i + 1)}
-                disabled={s.dig.includes(i)}
-                onClick={() => {
-                  const [next, info] = excavate(s, i);
-                  save(next);
-                  say(info);
-                  if (next.excavated.length > s.excavated.length) pick(null);
-                }}
-              >
-                {s.dig.includes(i) ? '·' : i + 1}
-              </button>
-            ))}
-          </div>
+          <Brush
+            key={s.excavated.length}
+            s={s}
+            act={(i) => {
+              const [next, info] = excavate(s, i);
+              save(next);
+              say(info);
+              if (next.excavated.length > s.excavated.length) {
+                pick(next.excavated.at(-1));
+                help(false);
+              }
+            }}
+          />
         </>
       )}
       {s.excavated.length > 0 && (
@@ -109,7 +111,10 @@ function FossilRoom({ s, save }) {
               <div className="fg-sample">
                 <Stamp id={selected} />
                 {rub.includes(selected) ? (
-                  <strong role="status">On display</strong>
+                  <>
+                    <strong role="status">On display</strong>
+                    <button onClick={() => mount(selected)}>Take to six windows</button>
+                  </>
                 ) : (
                   <button onClick={() => help(!hint)}>Hint</button>
                 )}
@@ -268,11 +273,27 @@ function Honours({ s }) {
   );
 }
 export default function Museum(props) {
-  const [room, choose] = useState('Aquarium');
+  const [room, setRoom] = useState(() =>
+    props.destination === 'cabinets'
+      ? 'Six windows'
+      : props.destination === 'fossils'
+        ? 'Fossils'
+        : 'Aquarium'
+  );
+  function choose(name) {
+    setRoom(name);
+    props.remember?.(
+      name === 'Six windows' ? 'cabinets' : name === 'Fossils' ? 'fossils' : 'museum'
+    );
+  }
+  function mount(i) {
+    props.save(saveRoom(props.state, props.house?.book?.farm, i, { type: 'choose', kind: 0 }));
+    choose('Six windows');
+  }
   return (
     <>
       <div className="fg-actions">
-        {['Aquarium', 'Fossils', 'Honours'].map((k) => (
+        {['Aquarium', 'Fossils', 'Six windows', 'Honours'].map((k) => (
           <button key={k} aria-pressed={room === k} onClick={() => choose(k)}>
             {k}
           </button>
@@ -281,7 +302,9 @@ export default function Museum(props) {
       {room === 'Aquarium' ? (
         <Aquarium s={props.state} {...props} />
       ) : room === 'Fossils' ? (
-        <FossilRoom s={props.state} {...props} />
+        <FossilRoom s={props.state} {...props} mount={mount} />
+      ) : room === 'Six windows' ? (
+        <Hall {...props} openFossils={() => choose('Fossils')} />
       ) : (
         <Honours s={props.state} />
       )}

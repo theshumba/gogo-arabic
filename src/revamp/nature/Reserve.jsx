@@ -28,11 +28,12 @@ const screens = {
   League: Circuit,
   Gallery,
 };
-export default function Reserve({ onClose, sound, entry, onSection }) {
+export default function Reserve({ onClose, sound, entry, onSection, onActivity }) {
   const house = useHousehold();
   const [loaded, setState] = useState(loadField);
   const today = house.book.town;
   const state = useMemo(() => readBadges(align(loaded, today.day), today), [loaded, today]);
+  const [destination, setDestination] = useState(entry);
   const [tab, setTab] = useState(
     () =>
       ({
@@ -42,6 +43,10 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
         trail: 'Trails',
         sanctuary: 'Sanctuary',
         museum: 'Museum',
+        cabinets: 'Museum',
+        fossils: 'Museum',
+        shoreVisit: 'Shore',
+        gardenVisit: 'Trails',
         yard: 'Yard',
         fieldTrials: 'Trials',
         league: 'League',
@@ -51,21 +56,26 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
   const [lost, setLost] = useState(false);
   const container = useRef(null);
   const Current = screens[tab];
-  function go(next) {
+  function remember(name) {
+    setDestination(name);
+    onSection?.(name);
+  }
+  function go(next, focus) {
     setTab(next);
-    onSection?.(
-      {
-        Shore: 'fish',
-        Fish: 'index',
-        Paddock: 'paddocks',
-        Trails: 'trail',
-        Museum: 'museum',
-        Yard: 'yard',
-        Trials: 'fieldTrials',
-        League: 'league',
-        Gallery: 'gallery',
-        Sanctuary: 'sanctuary',
-      }[next]
+    remember(
+      focus ||
+        {
+          Shore: 'fish',
+          Fish: 'index',
+          Paddock: 'paddocks',
+          Trails: 'trail',
+          Museum: 'museum',
+          Yard: 'yard',
+          Trials: 'fieldTrials',
+          League: 'league',
+          Gallery: 'gallery',
+          Sanctuary: 'sanctuary',
+        }[next]
     );
     container.current.scrollTop = 0;
     sound?.shot('page');
@@ -96,13 +106,15 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
     <section className="fg" role="dialog" aria-modal="true" aria-label="Field guide">
       <div
         className={
-          tab === 'League' || tab === 'Gallery'
-            ? 'fg-book fg-circuit'
-            : tab === 'Trails'
-              ? 'fg-book fg-wide'
-              : tab === 'Yard' || tab === 'Trials'
-                ? 'fg-book fg-yard'
-                : 'fg-book'
+          tab === 'Museum' && destination === 'cabinets'
+            ? 'fg-book fg-curator'
+            : tab === 'League' || tab === 'Gallery'
+              ? 'fg-book fg-circuit'
+              : tab === 'Trails'
+                ? 'fg-book fg-wide'
+                : tab === 'Yard' || tab === 'Trials'
+                  ? 'fg-book fg-yard'
+                  : 'fg-book'
         }
         ref={container}
       >
@@ -119,8 +131,15 @@ export default function Reserve({ onClose, sound, entry, onSection }) {
         </nav>
         {lost && <p role="alert">Storage unavailable. This visit cannot be saved.</p>}
         {house.warning && <p role="alert">{house.warning}</p>}
+        {((tab === 'Shore' && destination === 'shoreVisit') ||
+          (tab === 'Trails' && destination === 'gardenVisit')) && (
+          <button className="fg-gold" onClick={() => go('Museum', 'cabinets')}>
+            Return to six windows
+          </button>
+        )}
         <Current
           key={tab}
+          {...{ remember, destination, onActivity }}
           state={state}
           save={save}
           go={go}

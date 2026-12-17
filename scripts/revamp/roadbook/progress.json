@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-17T02:56:11Z",
+  "stamp": "2026-12-17T03:02:28Z",
   "release": "daf5cec4",
   "next": ["2026-12-17T03:30:00Z", "2026-12-17T04:30:00Z"],
-  "note": "Follow Mum to the Coast. At low tide, look on either side of the arch. Choose how to ask her about the sea, then read a letter and sort the words she said from the ones she kept back.",
+  "note": "Follow two tracks through the sand to the stone tray. Fill the museum with rubbings, fish, insects, plant prints and compost. When the miller comes from the right, his class will need a different order.",
   "recent": "Take a rod to six shores, tend four fields, move Dima’s library and follow twenty-four evenings with Mum. Ten Palace hearings and the crooked row leave traces in eleven places.",
-  "headline": "What Mum said on the quay",
+  "headline": "Five cases for Salma’s class",
   "writing": [
     ["Story scenes", 26, 44, 182, "Sentences, Faris’s account and forty-two evenings with Mum, through the Coast."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -17,13 +17,13 @@
     ["Inquiries", 131, 133, 192, "120 language patterns, 12 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T02:56:11Z", "daf5cec4", "What Mum said on the quay", "Follow Mum to the Coast. At low tide, look on either side of the arch. Choose how to ask her about the sea, then read a letter and sort the words she said from the ones she kept back.", 39, 1518, 1492],
     ["2026-12-17T02:46:46Z", "daf5cec4", "A missing day and a missing dictionary", "Farah wants a line that will get Huda back to class. Tasnim needs to put her mother’s dictionary back together. Two more serials on the Library shelf, twenty-four nights each.", 39, 1512, 1492],
     ["2026-12-17T02:38:47Z", "daf5cec4", "A year of roses", "A right turn takes Adil to a different blue gate when he comes back from buying bread. The school’s water has been going to Yasir’s garden for a year. Carry the jug across a white bridge and make room for the shutters when the girls try twelve little pots at their windows.", 39, 1510, 1492],
     ["2026-12-17T02:31:09Z", "daf5cec4", "The parcel on the step", "Both women are called Hana. One opens a box and gives three little cakes to her pupils before the name under the string comes to light. Count the steps in Pomegranate Lane, then use the end of a pen to open a fold stuck down with honey.", 39, 1509, 1492],
     ["2026-12-17T02:26:15Z", "daf5cec4", "The charcoal on Mum’s board", "Trace the first letter, then wipe the board and change it. At the Mountain shelter a little gap can turn work into hope. Six more evenings with Mum are on this Mac.", 39, 1508, 1492],
     ["2026-12-17T02:20:26Z", "daf5cec4", "Five apricots at the small gate", "A woman with five apricots shows a junior clerk what his job might be. Join Ibrahim in the Palace or pick up a shorter reading in the Oasis and on the Coast.", 39, 1502, 1492],
-    ["2026-12-17T02:16:04Z", "daf5cec4", "Three cards for dessert", "Cook by the window in Homestead, Kitchen. Measure from the numbered jars, make a date ice cream and serve it at home. Three Arabic cards are waiting beside your plate.", 39, 1499, 1492],
-    ["2026-12-17T02:01:51Z", "daf5cec4", "Supper by the window", "The new kitchen follows one dish from the shelves to a table at dusk. On the local shelf, Mum has reached Camp and the boatbuilder has a new book.", 38, 1499, 1492]
+    ["2026-12-17T02:16:04Z", "daf5cec4", "Three cards for dessert", "Cook by the window in Homestead, Kitchen. Measure from the numbered jars, make a date ice cream and serve it at home. Three Arabic cards are waiting beside your plate.", 39, 1499, 1492]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["daf5cec4",["Mum’s road",15957,1203],["Cases",13024,6219],["Evenings",39116,0],["Long letters",6047,2578],["Long shelf",91622,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3388,6827],["Patterns",15292,5177],["Inquiries",16897,2611]],
@@ -74,7 +74,7 @@
       "P Dig for finds and restore a habitat",
       "P Take pictures and join seasonal celebrations",
       "P Deepen fishing with tides, tackle, sizes and weather",
-      "W Complete collecting, compost, fossil galleries and museum exhibits",
+      "B Complete collecting, compost, fossil galleries and museum exhibits",
       "W Give each companion a full life, housing and inherited traits",
       "W Finish conservation, sanctuary, tracking and welfare consequences"
     ]],

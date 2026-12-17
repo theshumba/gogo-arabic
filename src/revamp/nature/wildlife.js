@@ -418,6 +418,7 @@ export function harvest(s, i) {
   if (z.plots[i]?.[1] !== 2) return s;
   return changeZone(s, {
     harvest: z.harvest + 1,
+    plantReturns: [...new Set([...(Array.isArray(z.plantReturns) ? z.plantReturns : []), z.plots[i][0]])].filter(n => Number.isInteger(n) && n >= 0 && n < 4),
     compost: Math.min(
       9,
       z.compost +
