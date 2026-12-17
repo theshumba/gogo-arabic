@@ -4784,4 +4784,8 @@ From the kitchen table the player can reach Harun through A cloud in the kitchen
 
 The pilot has 10,853 draft Arabic story words in twelve sittings. A grandmother’s bakery and an exhibition both have clues. The new book has 224 passages and three restorations. All 236 pages and questions ran through the quiet game. The sixteen shelf checks passed.
 
-Where the story stands, the local shelf has 91 books and 14 reading circles across 502 sittings with 269,656 draft Arabic story words. 9 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 619. A carpenter in the index
+
+The index has 4,088 words across all twenty sittings in this original short edition. The sittings run 200 to 212 words against a proposed 1,200. Readers can collect evidence on the way, try twenty repairs and pass the book on. The 121 passages and twenty questions ran through to a recommendation. The seventeen shelf checks passed.
+
+Where the story stands, the local shelf has 92 books and 14 reading circles across 522 sittings with 273,744 draft Arabic story words. 10 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
