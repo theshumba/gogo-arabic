@@ -4894,4 +4894,8 @@ The long canal is the fifth Grade Six book, a shorter edition. It gives Rana twe
 
 Three sisters and a mill brings 168 captioned passages, 4,881 Arabic story words and twenty choices based on things the sisters actually said. Basim keeps the tally. This shorter edition follows The long canal and both await the next crossing.
 
-Where the story stands, the local shelf has 98 books and 16 reading circles across 644 sittings with 316,085 draft Arabic story words. 15 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 641. A door in the wall
+
+The petitioner has twelve sittings with 10,847 Arabic story words and 196 captioned passages. The thirteenth Grade Five book includes four repairs and 172 possible arrangements to restore from loose pages.
+
+Where the story stands, the local shelf has 99 books and 16 reading circles across 656 sittings with 326,932 draft Arabic story words. 15 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.

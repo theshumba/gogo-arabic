@@ -284,4 +284,10 @@ export const editions = [
     false,
     () => import('./stories/tower.js'),
   ],
+  [
+    'SHE-5-13|Palace|The petitioner|صَاحِبَةُ الْعَرِيضَةِ|Usayd|Door|She comes all the way round the wall to ask us to put a hole through it. My father and I laid every stone in that wall.',
+    10847,
+    false,
+    () => import('./stories/hatch.js'),
+  ],
 ];

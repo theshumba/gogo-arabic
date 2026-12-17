@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'SHE-5-13':
+    'Who gets a turn to ask the question, and where does the person who has to answer sit? Keep a place for the person who never climbs the steps.',
   'CIR-16':
     'Look for the questions Lubna leaves off the form. Which answer would have changed the way she read the first six lines?',
   'SHE-5-12':
