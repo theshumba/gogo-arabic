@@ -27,3 +27,9 @@ Marketplace · 5,313 Arabic words · 56 glossary entries
 Four generations tell the story of the public scales at a river crossing. A ferryman’s daughter finds seedlings in a boat. Decades later, when the crossing has shifted twice and the market wants its floor space back, Dunya has to defend an empty seat.
 
 Marketplace · 5,161 Arabic words · 56 glossary entries
+
+## Water and neighbours · SHE-7-05
+
+Riham goes down the valley to borrow a water rule from three neighbouring settlements. Read the evidence of a shadow, a potter and a borrowed roof before her own village faces an unusually dry summer.
+
+Farmland · 5,177 Arabic words · 56 glossary entries

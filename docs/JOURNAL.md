@@ -5088,4 +5088,8 @@ Once you know what belongs to Hind, try telling it your way. Any of three openin
 
 The paper stays in the open file, including on trips back to the puzzles and rehearsals. Download the Arabic copy to keep it after leaving. The 28 inquiry checks passed. Firefox tried the changes on phone and desktop, read back the downloaded copy, went back to a difficult page and played all six models. Private writing stayed out of the save.
 
-Where the story stands, this is a small extra at the bookstall, with no minutes or new subjects claimed.
+### 683. Water and neighbours
+
+The fifth book in Grade Seven takes Riham to three settlements. When she gets home each neighbour wants to borrow a different set of rules. All 238 pages and the final recommendation are playable. This shorter edition adds 5,177 Arabic reading words and 56 glossary entries.
+
+Where the story stands, the local shelf holds 117 books and 20 circles in 1,044 sittings. It has 454,844 Arabic reading words. 29 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

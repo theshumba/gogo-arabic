@@ -24,6 +24,12 @@ export const editions = [
     true,
     () => import('./scales.js'),
   ],
+  [
+    'SHE-7-05|Farmland|Water and neighbours|الْمَاءُ وَالْجِيرَانُ|Riham|Wave|I went down the valley to borrow a rule for sharing water. Can you see why I brought back four questions instead?',
+    5177,
+    true,
+    () => import('./waters.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -33,4 +39,6 @@ export const opening = {
     'Keep the three offers apart. Which expenses would a refund of eight dirhams leave unpaid?',
   'SHE-7-04':
     'Watch who sits at the little bench when each generation brings its own goods. Why is the bench facing away from the river?',
+  'SHE-7-05':
+    'Keep the passage about the empty fourth basket. You will need it at the hearing on the mill steps.',
 };
