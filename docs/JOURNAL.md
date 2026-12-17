@@ -4342,4 +4342,10 @@ Who picked out that cloth? Huda can show you. Follow a red thread through the st
 
 Harith can see the taps his father can hardly hear. Move a cup from one stool to another and put it back on the shelf. Then divide six blankets between two carts before the bridge closes.
 
-Where the story stands, the fifteenth Palace hearing has 1,225 words of draft reading and 224 to reconstruct. All 56 steps and both endings opened in Firefox. In the loom tent at Camp, check Haniya’s loom for two drawings of the cup or two halves of a wheel.
+### 535. Beyond the pier
+
+The harbour now opens a list of everything still to do, from the endings at home to time in Arabic. Four lines show the number of subjects left to adapt. The next boat has a separate estimate so a new release can be a morning away even when the complete game still needs months.
+
+Both the loose Desktop page and the copy on port 3131 opened the same list at phone and laptop widths. Opening the log folds the list away. No saves or audio are involved.
+
+Where the story stands, 42 of 64 milestones and 1,553 of 1,850 writing subjects are ready here. The latest is the fifteenth hearing. Look at Haniya’s loom after moving a cup and loading two carts. The public game still has thirteen hearings.

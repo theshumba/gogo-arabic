@@ -25,9 +25,17 @@
    </article>
    <section class="status">
      <div><div class="eyebrow">Next playable update</div><b id="when"></b><div id="window"></div></div>
-     <div><div class="eyebrow">Full game estimate</div><b>Months</b><div>No fixed date yet. Arabic review, recording and play time are still open.</div></div>
+     <div><div class="eyebrow">Full game estimate</div><b>Months</b><div>No fixed date yet. Arabic review, recording and play time are still open.</div>
+       <button type="button" id="lookAhead" aria-controls="horizon" aria-expanded="false">What’s left?</button></div>
      <div class="making"><div class="eyebrow">In the workshop</div><b id="now"></b><div id="note"></div>
        <button type="button" id="lookBack" aria-controls="harbour" aria-expanded="false" hidden>Open harbour log</button></div>
+   </section>
+   <section id="horizon" tabindex="-1" hidden aria-label="What remains">
+     <div class="line"><h2>Beyond the pier</h2><span class="eyebrow" id="pending"></span></div>
+     <p id="balance"></p>
+     <div id="stillOpen"></div>
+     <p class="timing">One short story can be ready in a morning. Finishing the recordings, reviewing the Arabic with teachers and measuring three full journeys will take much longer. That’s why the bar can’t predict a finish date.</p>
+     <button id="foldUp" type="button">Close list</button>
    </section>
    <section id="harbour" hidden aria-label="Harbour log">
      <div class="line"><h2>Harbour log</h2><span class="eyebrow">Newest first</span></div>

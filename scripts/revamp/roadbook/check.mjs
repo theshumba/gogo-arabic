@@ -95,6 +95,21 @@ try {
     await shot('hours-' + target);
     await p.locator('[data-mode=game]').tap();
     await shot('narrow-' + target);
+    await p.locator('#lookAhead').tap();
+    assert.equal(await p.locator('#stillOpen li').count(), states.length - built);
+    const pending = state.writing.reduce((a, row) => a + row[3] - row[2], 0);
+    if (pending)
+      assert((await p.locator('#balance').textContent()).includes(pending.toLocaleString('en-GB')));
+    await p.waitForTimeout(500);
+    const pendingItems = await p.locator('#stillOpen span').allTextContents();
+    assert.equal(
+      pendingItems.reduce((a, s) => a + Number(s.match(/\d+/u)[0]), 0),
+      pending
+    );
+    await shot('pending-' + target);
+    await p.locator('#foldUp').tap();
+    assert(await p.locator('#horizon').isHidden());
+    assert(await p.locator('#lookAhead').evaluate((el) => document.activeElement === el));
     if (state.trail.length) {
       await p.locator('#lookBack').tap();
       assert.equal(await p.locator('#arrivals li').count(), state.trail.length + 1);
@@ -111,6 +126,14 @@ try {
     await p.setViewportSize({ width: 1280, height: 720 });
     await p.evaluate(() => window.scrollTo(0, 0));
     await shot('laptop-' + target);
+    await p.locator('#lookAhead').click();
+    await p.waitForTimeout(550);
+    await shot('desktop-pending-' + target);
+    if (state.trail.length) {
+      await p.locator('#lookBack').click();
+      assert(await p.locator('#horizon').isHidden());
+      assert(await p.locator('#harbour').isVisible());
+    }
     assert.equal(await p.locator('audio').count(), 0);
     assert.deepEqual(requests, []);
     await p.close();

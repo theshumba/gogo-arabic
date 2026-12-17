@@ -332,8 +332,71 @@
       })
       .join('');
   }
+  function beyond(d) {
+    const sum = (i) => d.writing.reduce((a, row) => a + row[i], 0);
+    const open = d.steps
+      .map(([k, rows]) => [k, rows.filter((s) => s[0] === 'W')])
+      .filter(([, rows]) => rows.length);
+    const total = open.reduce((a, [, rows]) => a + rows.length, 0);
+    const queued = sum(2) - sum(1);
+    const waiting = sum(3) - sum(2);
+    const count = (n, noun) => fmt(n) + ' ' + noun + (n === 1 ? '' : 's');
+    insert('pending', count(total, 'milestone') + ' left');
+    insert(
+      'balance',
+      waiting
+        ? count(waiting, 'writing subject') +
+            (waiting === 1 ? ' still needs' : ' still need') +
+            ' a playable draft.'
+        : 'Every writing subject has a playable draft.'
+    );
+    if (queued)
+      $('balance').append(
+        ' ' +
+          count(queued, 'draft') +
+          (queued === 1 ? ' is' : ' are') +
+          ' on this Mac waiting for publication.'
+      );
+    // Writing subjects can be drafted long before a milestone is finished.
+    const drafted = new Map(
+      [
+        [0, 6, 0],
+        [2, 1, 2],
+        [2, 3, 4],
+        [2, 7, 8],
+      ].map(([world, step, i]) => [d.steps[world][1][step], d.writing[i]])
+    );
+    const item = (s) => {
+      const row = drafted.get(s);
+      const tail = row ? '<span> · ' + fmt(row[3] - row[2]) + ' left to adapt</span>' : '';
+      return '<li>' + esc(s.slice(2)) + tail + '</li>';
+    };
+    $('stillOpen').innerHTML = open
+      .map(
+        ([name, rows]) =>
+          '<section><h3>' + esc(name) + '</h3><ul>' + rows.map(item).join('') + '</ul></section>'
+      )
+      .join('');
+  }
+  const ahead = $('lookAhead');
+  function horizon(show) {
+    if (show && !$('harbour').hidden) roll(false);
+    $('horizon').hidden = !show;
+    ahead.setAttribute('aria-expanded', String(show));
+    ahead.textContent = show ? 'Close list' : 'What’s left?';
+    if (show) {
+      $('horizon').focus({ preventScroll: true });
+      $('horizon').scrollIntoView({ block: 'start', behavior: still ? 'instant' : 'smooth' });
+    } else ahead.focus();
+  }
+  ahead.onclick = () => horizon($('horizon').hidden);
+  $('foldUp').onclick = () => horizon(false);
   const look = $('lookBack');
   function roll(show) {
+    if (show && !$('horizon').hidden) {
+      horizon(false);
+      look.focus({ preventScroll: true });
+    }
     $('harbour').hidden = !show;
     look.setAttribute('aria-expanded', String(show));
     look.textContent = show ? 'Close harbour log' : 'Open harbour log';
@@ -357,6 +420,7 @@
       insert('note', d.note);
       insert('recent', d.recent);
       arrivals(d);
+      beyond(d);
       insert('version', 'Published · ' + d.release);
       $('play').href = 'https://theshumba.github.io/gogo-arabic/play/?v=' + d.release + '&quiet';
       refresh();

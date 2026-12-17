@@ -547,6 +547,8 @@ th {
     font-size: 9px;
   }
 }
+#foldUp,
+#lookAhead,
 #lookBack,
 #rollUp {
   font: 14px var(--pix);
@@ -555,6 +557,7 @@ th {
   text-underline-offset: 4px;
   padding: 10px 0;
 }
+#horizon,
 #harbour {
   scroll-margin: 14px;
   margin: -6px 0 22px;
@@ -563,6 +566,7 @@ th {
   border-top: 2px solid var(--brass);
   box-shadow: 0 4px var(--shadow);
 }
+#horizon h2,
 #harbour h2 {
   margin: 0;
   font: 18px var(--pix);
@@ -626,6 +630,7 @@ th {
   #arrivals li {
     grid-template-columns: 1fr;
   }
+  #horizon .line,
   #harbour .line {
     flex-wrap: wrap;
   }
@@ -681,4 +686,44 @@ th {
 #shelf-ledger p {
   margin-left: 0;
   max-width: 74ch;
+}
+#horizon p {
+  font-size: 15px;
+  max-width: 78ch;
+  color: var(--body);
+}
+#horizon .timing {
+  border-top: 1px solid var(--edge);
+  padding-top: 16px;
+  margin-bottom: 0;
+}
+#stillOpen {
+  columns: 2 340px;
+  column-gap: 36px;
+}
+#stillOpen section {
+  break-inside: avoid;
+  padding: 5px 0 13px;
+}
+#stillOpen h3 {
+  font: 16px/1.5 var(--pix);
+  margin: 0;
+  color: var(--mint);
+}
+#stillOpen ul {
+  margin: 7px 0 0;
+  padding-left: 21px;
+  list-style: square;
+}
+#stillOpen li {
+  margin: 6px 0;
+  padding-left: 3px;
+  font-size: 15px;
+}
+#stillOpen li::marker {
+  color: var(--brass);
+}
+#stillOpen li span {
+  color: var(--gold);
+  white-space: nowrap;
 }
