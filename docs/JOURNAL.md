@@ -4146,4 +4146,10 @@ Up in Mountain, a bookbinder wants to send a sound to her granddaughter Layla. R
 
 In A letter with two meanings four readers try to decide who should have been pleased to receive an invitation. Pull up a chair. A handwriting teacher is willing to read out a signature. Pin three pages while you listen to the different accounts. The earlier circle has room for those pages too.
 
-Where the story stands, the new circle has five full evenings and 3,504 words. The two circles and 72 books give 246 sittings and 79,450 draft Arabic words. Six books and the first circle use shorter editions.
+### 498. The view from the landing
+
+The reed beds look towards a working mill. A passenger boat carries the light of five windows past the old ferry. All six shores have their own skyline and a place at the end of the pier for the player and a companion. The rod paints the current into the cast. Watch for the fish to turn, read the three movements in Arabic and decide whether to reel, hold or let out a little line. Calm mode leaves each decision with the player.
+
+The new route shares the survey, records and aquarium with the net. All 360 species can take a steady cast on the same record. Keep one gold line per species. Pause and close the room mid-cast to bring that same fish back after a reload. Played in quiet Firefox with keys, touch, a simulated controller, a live clock and one pull at a time, including the narrower phone and the sideways view. The original net and contests remain.
+
+Where the story stands, 37 of 64 milestones are playable here. The new fishing views, the rod and the Palace circle are waiting for the next public build. The clock makes no claims for the new Arabic.

@@ -219,7 +219,13 @@ export function land(s, round, pos) {
   const last = { tide: lastTide, weather, rig: s.reserve.rig ?? 0, score, length };
   next.guide = {
     ...s.guide,
-    [id]: { count: (old?.count || 0) + 1, best: Math.max(old?.best || 0, length), trophy, last },
+    [id]: {
+      ...(old?.rod && { rod: old.rod }),
+      count: (old?.count || 0) + 1,
+      best: Math.max(old?.best || 0, length),
+      trophy,
+      last,
+    },
   };
   next.target = null;
   if (!old && selectedTank(s).length < 6) next = setTank(next, [...selectedTank(s), id]);

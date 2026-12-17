@@ -21,6 +21,9 @@ import {
 import { cups, currentEvent, cupWins, enterCup } from './contests.js';
 import { plantNames, environment, keep } from './wildlife.js';
 import Water from './Water.jsx';
+import Landing from './shore/Landing.jsx';
+import Angler, { RodBook, FishForecast } from './shore/Angler.jsx';
+import { forecast, resumable } from './shore/line.js';
 
 function League({ s, save, go }) {
   const previous = s.reserve.lastCup;
@@ -64,6 +67,9 @@ function League({ s, save, go }) {
 }
 export default function Outing({ state: s, save, sound, go }) {
   const [round, setRound] = useState(null);
+  const [withRod, toggleRod] = useState(false);
+  const line = forecast(s);
+  const waiting = resumable(s, line);
   const [baseMode, setMode] = useState(s.reserve.bugTarget != null ? 'insects' : 'fish');
   const cup = s.reserve.cup;
   const race = cup ? cups[s.site] : null;
@@ -126,6 +132,25 @@ export default function Outing({ state: s, save, sound, go }) {
       reserve: { ...s.reserve, bugTarget: null },
     });
   };
+  const canCast = mode === 'fish' && !cup && !competing && !round;
+  const openRod = () => {
+    setLast('');
+    toggleRod(true);
+  };
+  if (withRod && canCast)
+    return (
+      <Angler
+        s={s}
+        save={save}
+        sound={sound}
+        manual={manual}
+        setManual={setManual}
+        leave={(note) => {
+          setLast(note);
+          toggleRod(false);
+        }}
+      />
+    );
   return (
     <>
       <div className="fg-row">
@@ -155,7 +180,11 @@ export default function Outing({ state: s, save, sound, go }) {
         </div>
       )}
       <div className="fg-view">
-        <Water state={s} round={round} still={calm} />
+        {canCast ? (
+          <Landing view={line} still={calm} />
+        ) : (
+          <Water state={s} round={round} still={calm} />
+        )}
         {round && (
           <div ref={marker} className="fg-net" style={{ left: calm ? where + '%' : '0%' }} />
         )}
@@ -170,7 +199,11 @@ export default function Outing({ state: s, save, sound, go }) {
               ? 'Look for ' + insects[preview.id] + '. Release it among the reeds.'
               : s.target != null
                 ? 'Looking for ' + SPECIES[s.target][0] + '.'
-                : 'Cast a baited net. Every fish goes straight back.')}
+                : canCast
+                  ? waiting
+                    ? 'Your line is waiting. Resume before the tide or your kit changes.'
+                    : 'Fish with a rod or use the quick net. Every fish goes straight back.'
+                  : 'Cast a baited net. Every fish goes straight back.')}
       </div>
       {!round && mode === 'fish' && lensCount(s, preview.id) >= 3 && (
         <small>Gallery lens · one extra ring mark here, up to 21.</small>
@@ -189,7 +222,12 @@ export default function Outing({ state: s, save, sound, go }) {
         </label>
       )}
       <div className="fg-row">
-        <button className="fg-gold" onClick={act}>
+        {canCast && (
+          <button className="fg-gold" onClick={openRod}>
+            {waiting ? 'Resume line' : 'Fish with a rod'}
+          </button>
+        )}
+        <button className={canCast ? '' : 'fg-gold'} onClick={act}>
           {round ? 'Lift net' : mode === 'fish' ? 'Cast net' : 'Sweep reeds'}
         </button>
         {round ? (
@@ -268,6 +306,8 @@ export default function Outing({ state: s, save, sound, go }) {
           {environment(s).water <= 1 ? ' · Disturbed bank. Clear it in Trails.' : ''}
         </p>
       )}
+      {canCast && <FishForecast s={s} id={preview.id} save={save} />}
+      {canCast && <RodBook s={s} save={save} open={openRod} />}
       {!cup && !round && mode === 'fish' && (
         <Survey {...{ s, preview, save, go, competing }} note={setLast} />
       )}

@@ -152,9 +152,9 @@ const schemes = {
   },
 };
 export const places = Object.keys(schemes);
-export function studio(plot, id, take) {
+export function studio(plot, id, take, frame = size) {
   const p = { ...base, ...schemes[id] };
-  const [w, h] = size;
+  const [w, h] = frame;
   const r = (x, y, a, b, c) => {
     x = Math.round(x);
     y = Math.round(y);
