@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'palace-gardens|the young beds',
+    [
+      'HRG-12',
+      'A pot has arrived from Salwa’s front step. There’s a slip tied to the stem in the boy’s hand. The roses are very popular. His customers now bring him drawings of their own.',
+      'Two leaves in a school notebook lie open by the beds. A white jasmine flower and a yellow petal from the bakery window press together. The boy has drawn a loaf around them.',
+      'In the Palace gardens, look at the young beds near the water channels.',
+    ],
+  ],
+  [
     'market-arrival|parcel',
     [
       'HRG-11',

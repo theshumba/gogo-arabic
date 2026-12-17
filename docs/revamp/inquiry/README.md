@@ -95,3 +95,7 @@ the tenth hearing, A well with no water in it, has 1,188 words of draft reading 
 ## The parcel on the step
 
 The eleventh hearing has 1,188 words of draft Arabic and 223 to reconstruct. After the sisters choose a way to share their mother’s recipes, look at the parcel in the Marketplace arrival yard for the return journey.
+
+## A year of roses
+
+The twelfth hearing has 1,237 words of draft reading and 240 to reconstruct. Both decisions leave a different trace at the young beds in the Palace gardens.

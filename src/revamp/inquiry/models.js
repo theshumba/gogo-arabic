@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-12': [
+    {
+      title: 'Two blue gates',
+      clue: both(
+        'اُخْرُجْ مِنَ الْمَدْرَسَةِ وَاعْبُرِ الْقَنْطَرَةَ ثُمَّ الْتَفِتْ عَنْ يَمِينِكَ.',
+        'Leave the school, cross the bridge and look to your right.'
+      ),
+      action: 'Put the last jug at the gate Sawsan meant.',
+      moves: ['Back from the oven', 'From school, turn right', 'From school, turn left'],
+      captions: [
+        'Coming from the bakery, the arrows point left across the bridge. A right turn leads up to yellow roses.',
+        'Coming from the book at school, the arrows point right. Turn down to the blue gate beside a mulberry tree and white flowers.',
+        'From school, cross towards the right and turn up to the oven. There is a row of loaves here.',
+      ],
+      start: 0,
+      answer: 1,
+      retry:
+        'Stand where the traveller stands. His right hand points down the picture when he is walking from the book towards the oven.',
+      found: both(
+        'سَقَى عَادِلٌ الْوَرْدَ سَنَةً كَامِلَةً وَهُوَ يَحْسَبُ أَنَّهُ يَسْقِي غِرَاسَ الْبَنَاتِ.',
+        'For a whole year Adil watered the roses thinking they were the girls’ plants.'
+      ),
+    },
+    {
+      title: 'The three windows',
+      clue: both(
+        'تُفْتَحُ النَّافِذَةُ الْوُسْطَى إِلَى الْخَارِجِ فَاتْرُكُوا أَمَامَهَا مَكَانَيْنِ خَالِيَيْنِ.',
+        'The middle window opens outwards. Leave the two places in front of it free.'
+      ),
+      action: 'Make room for the shutters and put the spare roses in Hiba’s basket.',
+      moves: ['Fill every space', 'Keep the ends', 'Keep the middle'],
+      captions: [
+        'Four pots on every shelf. A pair of shutters on the middle shelf opens out against two pots. The basket is empty.',
+        'Four on either side, one at each end of the middle shelf. Both shutters are clear. Two pots in the basket.',
+        'Two pots still stand in the path of the shutters. The ends are bare. Two pots have gone into the basket.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'It is the position of the gap that matters. The middle two places must stay clear.',
+      found: both(
+        'بَقِيَ عَلَى الرُّفُوفِ عَشَرَةُ أُصُصٍ وَحَمَلَتْ هِبَةُ اثْنَيْنِ إِلَى الْمَخْبَزِ.',
+        'Ten pots on the shelves and two for Hiba to carry to the bakery.'
+      ),
+    },
+  ],
   'HRG-11': [
     {
       title: 'Pomegranate Lane',

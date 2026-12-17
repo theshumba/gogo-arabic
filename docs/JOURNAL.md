@@ -4250,4 +4250,10 @@ Both women are called Hana. One opens a box and gives three little cakes to her 
 
 The teacher can work out what is left before a single child has to answer for his lunch. The real difficulty was that nobody knew how big a cup was when the sisters’ mother asked for two cups of flour.
 
-Where the story stands, the eleventh hearing has 1,188 words of draft Arabic and 223 to reconstruct. After the sisters choose a way to share their mother’s recipes, look at the parcel in the Marketplace arrival yard for the return journey.
+### 518. A year of roses
+
+A right turn takes Adil to a different blue gate when he comes back from buying bread. The school’s water has been going to Yasir’s garden for a year. Carry the jug across a white bridge and make room for the shutters when the girls try twelve little pots at their windows.
+
+The jasmine had reached the bakery window thanks to Salwa. The first blossom went into a school notebook with the name of the boy who had given her time to water it.
+
+Where the story stands, the twelfth hearing has 1,237 words of draft reading and 240 to reconstruct. Both decisions leave a different trace at the young beds in the Palace gardens.

@@ -87,6 +87,13 @@ export const docket = [
     'Two houses, two women called Hana and twelve little cakes. Three have gone.',
     () => import('./matters/HRG-11.js'),
   ],
+  [
+    'HRG-12',
+    'Palace',
+    'A garden watered by mistake',
+    'A school, a bakery and a basket so wide it won’t go through the court door.',
+    () => import('./matters/HRG-12.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({
