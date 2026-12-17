@@ -15,11 +15,17 @@ import {
   GATE,
   RECEIPTS,
   COUNTER,
+  PLEDGE,
+  KILN,
+  INN,
 } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
 import { letters } from './letters/index.js';
+import { inn } from './inn/index.js';
+import { kiln } from './kiln/index.js';
+import { pledge } from './pledge/index.js';
 import { counter } from './counter/index.js';
 import { receipts } from './receipts/index.js';
 import { gate } from './gate/index.js';
@@ -46,4 +52,7 @@ export const serials = Object.freeze({
   [GATE]: gate,
   [RECEIPTS]: receipts,
   [COUNTER]: counter,
+  [PLEDGE]: pledge,
+  [KILN]: kiln,
+  [INN]: inn,
 });

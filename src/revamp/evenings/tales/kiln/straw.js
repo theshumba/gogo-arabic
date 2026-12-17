@@ -1,0 +1,51 @@
+export const straw = `13|The sound of two cups
+«لَمَّا تَمَّتِ الْأَكْوَابُ وَالْأَطْبَاقُ جَاءَتْ رَشَا بِصُنْدُوقَيْنِ مِنَ الْخَشَبِ. وَضَعَتِ الْأَكْوَابَ فِي أَحَدِهِمَا وَالْأَطْبَاقَ فِي الْآخَرِ. وَقَفَ الْحَمَّالُ عِنْدَ بَابِنَا الْمَفْتُوحِ وَقَالَ: هَلْ أَحْمِلُ الصُّنْدُوقَيْنِ الْآنَ إِلَى مَطْبَخِ عَامِرٍ؟»|“When the cups and plates were finished, Rasha fetched two wooden boxes and put the cups in one and the plates in the other. The porter stopped at our open door. ‘Shall I take both boxes to Amir’s kitchen now?’”
+«رَفَعَ صُنْدُوقَ الْأَكْوَابِ قَلِيلًا فَسَمِعْتُ صَوْتًا خَفِيفًا مِثْلَ صَوْتِ مِلْعَقَةٍ صَغِيرَةٍ فِي كُوبٍ. قُلْتُ: هَلْ وَضَعْتِ مَعَ الْأَكْوَابِ مَلَاعِقَ يَا رَشَا؟ قَالَتْ: لَا. قَالَتْ هَنَاءُ: أَنَا أَعْرِفُ مَا هَذَا الصَّوْتُ.»|“He lifted the cup box a little. I heard a faint sound like a small spoon against a cup. ‘Did you put spoons in, Rasha?’ ‘No.’ ‘I know that sound,’ said Hanaa.”
+«أَخَذَتْ هَنَاءُ كُوبَيْنِ مِنَ الصُّنْدُوقِ وَقَرَّبَتْ أَحَدَهُمَا مِنَ الْآخَرِ حَتَّى تَلَامَسَ الْمِقْبَضَانِ. قَالَتْ: هَذَا مَا سَمِعْتِهِ. سَأَلْتُ الْحَمَّالَ: هَلْ تَسْتَطِيعُ أَنْ تُحْضِرَ لَنَا شَيْئًا مِنَ الْقَشِّ؟ قَالَ: تَحْتَ عَرَبَتِي مَا يَكْفِيكُنَّ.»|“Hanaa lifted out two cups and brought their handles together. ‘That’s what you heard.’ I asked the porter if he could get us some straw. ‘There’s as much as you need under my cart.’”
+كَمْ صُنْدُوقًا أَحْضَرَتْ رَشَا؟|How many boxes did Rasha fetch?|صُنْدُوقَيْنِ|Two|ثَلَاثَةً|Three|One for each kind of pottery.
+أَيْنَ يَحْمِلُهُمَا الْحَمَّالُ؟|Where was the porter taking them?|إِلَى مَطْبَخِ عَامِرٍ|Amir’s kitchen|إِلَى الْجَبَلِ|The mountains|The chef will receive them.
+مَاذَا ظَنَّتْ سَلْمَى أَنَّهُ فِي الصُّنْدُوقِ؟|What did Salma think was inside?|مَلَاعِقُ|Spoons|دَرَاهِمُ|Coins|She thought of something in a cup.
+مَنْ عَرَفَتْ سَبَبَ الصَّوْتِ؟|Who recognised the sound?|هَنَاءُ|Hanaa|رَشَا|Rasha|She showed them on two cups.
+مَا الَّذِي تَلَامَسَ؟|What touched?|الْمِقْبَضَانِ|The handles|الطَّبَقَانِ|The plates|The two cups were too close.
+أَيْنَ الْقَشُّ؟|Where’s the straw?|تَحْتَ الْعَرَبَةِ|Under the cart|وَرَاءَ الْفُرْنِ|Behind the kiln|The porter brought it along.
+أَفْصِلُ بَيْنَ الْمِقْبَضَيْنِ.|I’ll move the handles apart.|رَفَعَ الْحَمَّالُ الصُّنْدُوقَ ثَانِيَةً فَلَمْ يَسْمَعْ شَيْئًا.|The porter lifted the box again and heard nothing.
+أَذْهَبُ لِإِحْضَارِ الْقَشِّ.|I’ll fetch the straw.|نَفَضْتَ الْقَشَّ عَنْ ثَوْبِكَ عِنْدَ الْبَابِ.|You shook straw off your clothes in the doorway.
+
+14|Cradles
+«أَخَذْنَا الْقَشَّ فَصَنَعْنَا مِنْهُ أَطْوَاقًا صَغِيرَةً نَضَعُ فِي كُلِّ طَوْقٍ كُوبًا. قَالَتْ رَشَا: كَأَنَّنَا نُعِدُّ مَهْدًا لِكُلِّ وَاحِدٍ مِنْ هَؤُلَاءِ الصِّغَارِ. قُلْتُ: وَمَنْ يَكْتُبُ أَسْمَاءَهُمْ؟ قَالَتْ: أُخْتُنَا طَبْعًا. مَاذَا تَظُنِّينَ أَنَّهَا تَفْعَلُ الْآنَ؟»|“We twisted the straw into little rings, a cup in each. ‘It’s like making cradles for these little ones,’ said Rasha. ‘And who’ll write their names?’ ‘Our sister, of course. What do you think she’s doing right now?’”
+«نَظَرْتُ إِلَى هَنَاءَ فَإِذَا هِيَ تَقْرَأُ الْقَائِمَةَ وَتَضَعُ عَلَى كُلِّ طَوْقٍ بِطَاقَةً صَغِيرَةً. وَكَانَتْ قَدْ رَسَمَتْ عَلَى بِطَاقَتَيْنِ صُورَتَيْنِ لِلْيَدِ الْيُسْرَى. قُلْتُ: لَا حَاجَةَ لَنَا إِلَى هَذَا الرَّسْمِ الْآنَ.»|“Hanaa was indeed reading the list and putting a little card on each ring. She’d drawn a left hand on two cards. ‘We have no need for that mark now,’ I said.”
+«فَقَدْ جَعَلْتُ مَكَانَ الْإِبْهَامِ فِي وَسَطِ كُلِّ مِقْبَضٍ. قَالَتْ هَنَاءُ: أَعْرِفُ. أُرِيدُ مِنْ هَذَيْنِ الضَّيْفَيْنِ أَنْ يُخْبِرَانَا هَلْ نَجَحْنَا. وَقَلَبَتِ الْبِطَاقَتَيْنِ فَرَأَيْتُ سُؤَالًا مَكْتُوبًا عَلَى ظَهْرِ كُلِّ وَاحِدَةٍ مِنْهُمَا.»|“I’d put the thumb rest in the middle of every handle. ‘I know. I want these two guests to tell us whether it worked.’ She turned the cards over. There was a question on the back of each.”
+مِمَّ صَنَعْنَ الْأَطْوَاقَ؟|What did they make the rings from?|مِنَ الْقَشِّ|Straw|مِنَ الطِّينِ|Clay|The porter supplied it.
+بِمَاذَا شَبَّهَتْ رَشَا الطَّوْقَ؟|What did Rasha compare each ring to?|بِمَهْدٍ|A cradle|بِخَاتَمٍ|A finger ring|Each little cup was like a baby.
+مَاذَا وَضَعَتْ هَنَاءُ عَلَى الطَّوْقِ؟|What did Hanaa put on the ring?|بِطَاقَةً|A card|مِلْعَقَةً|A spoon|She was working through the names.
+كَمْ بِطَاقَةً عَلَيْهَا رَسْمُ يَدٍ؟|How many cards had a hand drawn on?|بِطَاقَتَانِ|Two|أَرْبَعٌ|Four|One for each guest who uses their left hand.
+أَيْنَ صَارَ مَكَانُ الْإِبْهَامِ الْآنَ؟|Where’s the thumb rest now?|فِي الْوَسَطِ|In the middle|إِلَى الْيَمِينِ|Towards the right|It should suit either hand.
+مَاذَا عَلَى ظَهْرِ الْبِطَاقَتَيْنِ؟|What’s on the backs of the cards?|سُؤَالٌ|A question|ثَمَنٌ|A price|She wanted to learn from those two guests.
+أُرَاجِعُ الرَّسْمَ مَعَ هَنَاءَ.|I’ll check the drawing with Hanaa.|كَانَ الْإِبْهَامُ هَذِهِ الْمَرَّةَ فِي مَكَانِهِ.|This time the thumb was in the right place.
+أَقْرَأُ السُّؤَالَ لِرَشَا.|I’ll read the question to Rasha.|تَذَكَّرَتْ رَشَا سُؤَالَهَا لِصَاحِبِ الْعَصَا.|Rasha remembered what she’d asked the man with the stick.
+
+15|An empty cradle
+«حَمَلْنَا الصُّنْدُوقَيْنِ إِلَى الْعَرَبَةِ. وَمَا كَادَ الْحَمَّالُ يَضَعُ الْغِطَاءَ عَلَى صُنْدُوقِ الْأَكْوَابِ حَتَّى قَالَتْ رَشَا: مَهْلًا يَا عَمُّ. أَرَى طَوْقًا مِنَ الْقَشِّ فِي هَذِهِ الزَّاوِيَةِ وَلَا أَرَى فِيهِ كُوبًا.»|“We carried the boxes to the cart. The porter was just setting the lid on the box of cups when Rasha said, ‘One moment, uncle. I see a ring of straw in this corner and I don’t see a cup in it.’”
+«عَدَدْتُ الْأَكْوَابَ وَاحِدًا وَاحِدًا فَوَجَدْتُهَا ثَلَاثَةً وَعِشْرِينَ. قُلْتُ لِهَنَاءَ: أَيْنَ كُوبُ هَذَا الضَّيْفِ؟ قَالَتْ: مَا اِسْمُهُ؟ قَلَبْتُ الْبِطَاقَةَ فَقَرَأْتُ: هَلِ ارْتَاحَتْ يَدُكَ؟ وَعَلَى الْوَجْهِ الْآخَرِ: يُوسُفُ.»|“I counted the cups one by one. Twenty-three. ‘Hanaa, where’s this guest’s cup?’ ‘What’s his name?’ I turned the card. It said, ‘Was your hand comfortable?’ On the other side was Yusuf.”
+«رَكَضْنَا إِلَى الدُّكَّانِ وَنَظَرْنَا تَحْتَ الْمِنْضَدَةِ وَفَوْقَ الرُّفُوفِ وَخَلْفَ الْبَابِ وَحَوْلَ الْعَجَلَةِ. لَمْ نَجِدْ غَيْرَ كُوبٍ أَزْرَقَ وَاحِدٍ فِيهِ بَقِيَّةُ شَايٍ بَارِدٍ. قَالَتْ رَشَا: أَنَا الَّتِي شَرِبْتُ مِنْهُ هَذَا الصَّبَاحَ. هَلْ شَرِبْتُ مِنْ كُوبِ يُوسُفَ؟»|“We ran to the shop and looked under the table, on the shelves, behind the door and round the wheel. All we found was one blue cup with a little cold tea in it. ‘I drank from that this morning,’ said Rasha. ‘Did I drink from Yusuf’s cup?’”
+مَنْ أَوْقَفَتِ الْحَمَّالَ؟|Who stopped the porter?|رَشَا|Rasha|سَلْمَى|Salma|She spoke before he shut the box.
+مَاذَا رَأَتْ فِي الزَّاوِيَةِ؟|What did she see in the corner?|طَوْقًا فَارِغًا|An empty ring|مِقْبَضًا مَكْسُورًا|A broken handle|The cup was missing.
+كَمْ كُوبًا فِي الصُّنْدُوقِ؟|How many cups were in the box?|ثَلَاثَةٌ وَعِشْرُونَ|Twenty-three|أَرْبَعَةٌ وَعِشْرُونَ|Twenty-four|One fewer than the guests.
+مَا اِسْمُ الضَّيْفِ؟|What is the guest called?|يُوسُفُ|Yusuf|عَامِرٌ|Amir|Turn over the question.
+أَيْنَ بَحَثْنَ عَنِ الْكُوبِ؟|Where did they look for the cup?|فِي الدُّكَّانِ|In the shop|فِي الْمَطْبَخِ|In the kitchen|They went back inside.
+مَا بَقِيَ فِي الْكُوبِ الْأَزْرَقِ؟|What remained in the blue cup?|شَايٌ بَارِدٌ|Cold tea|مَاءٌ سَاخِنٌ|Hot water|It had stood since morning.
+أَحْفَظُ مَكَانَ يُوسُفَ.|I’ll keep Yusuf’s place.|أَدَرْتَ الْبِطَاقَةَ حَتَّى ظَهَرَ اِسْمُ يُوسُفَ.|You turned the card to show Yusuf’s name.
+أَعُدُّ الْأَطْبَاقَ أَيْضًا.|I’ll count the plates too.|لَمْ يَنْقُصْ مِنَ الْأَطْبَاقِ شَيْءٌ.|Every plate was there.
+
+16|Under a hat
+«نَظَرَتْ هَنَاءُ إِلَى أَسْفَلِ الْكُوبِ. قَالَتْ: هَذَا كُوبُ أَبِينَا. عَلَى قَاعِهِ أَوَّلُ حَرْفٍ مِنِ اسْمِهِ. وَمَكَانُ الْإِبْهَامِ فِيهِ إِلَى الْيَمِينِ. قَالَتْ رَشَا: إِذَنْ أَيْنَ الْكُوبُ الَّذِي أَخْرَجْتِهِ مِنَ الصُّنْدُوقِ؟»|“Hanaa looked under the cup. ‘This is Father’s. There’s the first letter of his name on the base. And the thumb rest’s on the right.’ ‘Where’s the cup you took out of the box then?’ asked Rasha.”
+«قَالَتْ هَنَاءُ: أَخْرَجْتُ كُوبَيْنِ لِتَسْمَعَا صَوْتَ الْمِقْبَضَيْنِ. وَضَعْتُ أَحَدَهُمَا فِي الصُّنْدُوقِ وَالْآخَرَ فَوْقَ شَيْءٍ مِنَ الْخَشَبِ قُرْبَ بَابِ الدُّكَّانِ. أَمْسَكْتُ بِيَدِهَا وَقُلْتُ: تَعَالَيْ مَعِي. أَلَا تَذْكُرِينَ أَيْنَ وَضَعْنَا غِطَاءَ صُنْدُوقِ الْأَطْبَاقِ؟»|“‘I took out two cups to let you both hear the handles. I put one back in the box and set the other on something wooden near the shop door.’ I took her hand. ‘Come with me. Do you remember where we put the lid of the plate box?’”
+«كَانَ الْغِطَاءُ عَلَى مَقْعَدِ الْحَمَّالِ وَكَانَ الْكُوبُ تَحْتَ قُبَّعَتِهِ عَلَى الْغِطَاءِ. رَفَعَ الْحَمَّالُ قُبَّعَتَهُ وَقَالَ: خِفْتُ أَنْ يَدْخُلَ فِيهِ الْغُبَارُ. ظَنَنْتُ أَنَّكُنَّ تَرَكْتُنَّهُ هُنَا لِتَصُبَّ إِحْدَاكُنَّ لِي شَيْئًا مِنَ الشَّايِ.»|“The lid was on the porter’s seat, and there on the lid, under his hat, was the cup. He lifted his hat. ‘I was afraid of dust getting in. I thought you’d left it here so one of you could pour me some tea.’”
+لِمَنِ الْكُوبُ الَّذِي فِيهِ الشَّايُ؟|Whose cup held the tea?|لِأَبِيهِنَّ|Their father’s|لِيُوسُفَ|Yusuf’s|Look below the handle.
+أَيْنَ الْحَرْفُ؟|Where’s the letter?|عَلَى الْقَاعِ|On the base|عَلَى الْمِقْبَضِ|On the handle|Hanaa looked underneath.
+لِمَاذَا أَخْرَجَتْ هَنَاءُ كُوبَيْنِ؟|Why did Hanaa take two cups out?|لِتَسْمَعَ أُخْتَاهَا صَوْتَ الْمِقْبَضَيْنِ|So the other two could hear the handles|لِتَبِيعَهُمَا|To sell them|She was showing her sisters what made that sound.
+مِمَّ كَانَ الشَّيْءُ الَّذِي ذَكَرَتْهُ؟|What was the object she remembered made of?|مِنَ الْخَشَبِ|Wood|مِنَ الطِّينِ|Clay|She set a cup on it.
+مَاذَا كَانَ يُغَطِّي الْكُوبَ؟|What covered the cup?|قُبَّعَةُ الْحَمَّالِ|The porter’s hat|غِطَاءُ الصُّنْدُوقِ|The box lid|The lid was underneath.
+مِمَّ خَافَ الْحَمَّالُ؟|What worried the porter?|مِنَ الْغُبَارِ|Dust|مِنَ الْمَطَرِ|Rain|He wanted a clean cup of tea.
+أَغْسِلُ الْكُوبَ لِيُوسُفَ.|I’ll wash the cup for Yusuf.|عَادَ كُوبُ يُوسُفَ نَظِيفًا إِلَى مَهْدِهِ.|Yusuf’s cup went back clean into its cradle.
+أَعْرِضُ عَلَى الْحَمَّالِ شَايًا.|I’ll offer the porter some tea.|شَكَرَكَ الْحَمَّالُ وَأَشَارَ إِلَى الْعَرَبَةِ.|The porter thanked you and pointed at the cart.`;

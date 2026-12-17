@@ -1,0 +1,51 @@
+export const hall = `5|A pocket in a cushion
+«جَاءَتْنَا رُقَيَّةُ الْخَيَّاطَةُ مِنْ قَرْيَةِ أَبِي. وَمَا إِنْ جَلَسَتْ حَتَّى مَدَّتْ يَدَهَا إِلَى وِسَادَةِ الْكُرْسِيِّ الْأَوْسَطِ وَقَالَتْ: أَلَمْ تُصْلِحُوا هَذِهِ الْوِسَادَةَ بَعْدُ؟ أَنَا الَّتِي خَطْتُهَا لَكُمْ يَوْمَ فُتِحَ هَذَا الْخَانُ لِلْمُسَافِرِينَ.»|“Ruqayya the seamstress arrived from Father’s village. She’d hardly sat down when she reached for the cushion on the middle chair. ‘Still haven’t mended it? I sewed this for you the day the inn opened to travellers.’”
+«أَخْرَجَتْ إِبْرَةً مِنْ حَقِيبَتِهَا وَخَيْطًا أَحْمَرَ. فَلَمَّا بَلَغَتِ الزَّاوِيَةَ الْأَخِيرَةَ دَخَلَ إِصْبَعُهَا فِي فَتْحَةٍ صَغِيرَةٍ. قُلْتُ: وَهَذِهِ أَيْضًا يَا خَالَةُ. قَالَتْ: هَذَا جَيْبٌ. طَلَبَ أَبُوكَ أَنْ أَتْرُكَهُ هَكَذَا لِيَضَعَ فِيهِ وَرَقَةً.»|“She got a needle and red thread from her bag. At the last corner her finger slipped into a little opening. ‘That one too, auntie.’ ‘That’s a pocket. Your father asked me to leave it like that so he could put a slip of paper in it.’”
+«أَدْخَلْتُ إِصْبَعِي فَوَجَدْتُ وَرَقَةً صَفْرَاءَ مَطْوِيَّةً مَرَّتَيْنِ. فَتَحْتُهَا وَقَرَأْتُ: طَبَقُ صَاحِبِ الدَّوْرِ عِنْدَ الْبَابِ الْخَامِسِ. قُلْتُ: يَا خَالَةُ، هَلْ تَذْكُرِينَ كَمْ بَابًا كَانَ لِهَذِهِ الدَّارِ؟ قَالَتْ: لَمْ أَخِطْ لَكُمْ غَيْرَ أَرْبَعِ سَتَائِرَ.»|“I reached in and found a yellow slip folded twice. I unfolded it. ‘The plate for the one whose turn it is waits by the fifth door.’ ‘Auntie, how many doors did this room have?’ ‘I only made you four curtains.’”
+مِنْ أَيْنَ جَاءَتْ رُقَيَّةُ؟|Where did Ruqayya come from?|مِنْ قَرْيَةِ الْأَبِ|Father’s village|مِنَ الْمِينَاءِ|The harbour|She knew the family.
+مَتَى خَاطَتِ الْوِسَادَةَ؟|When did she sew the cushion?|يَوْمَ فَتْحِ الْخَانِ|Opening day|أَمْسِ|Yesterday|It’s as old as the inn.
+مَا لَوْنُ الْخَيْطِ؟|What colour was the thread?|أَحْمَرُ|Red|أَصْفَرُ|Yellow|It matched the curtain.
+لِمَاذَا تَرَكَتْ فَتْحَةً؟|Why leave an opening?|لِتَكُونَ جَيْبًا|To make a pocket|لِتُخْرِجَ الْقُطْنَ|To remove cotton|Father wanted it.
+أَيْنَ الطَّبَقُ حَسَبَ الْوَرَقَةِ؟|Where should the plate be?|عِنْدَ الْبَابِ الْخَامِسِ|By the fifth door|عِنْدَ بَابِ السَّاحَةِ|At the yard gate|Read Father’s note.
+كَمْ سِتَارَةً خَاطَتْ؟|How many curtains did she make?|أَرْبَعًا|Four|خَمْسًا|Five|One short.
+أُعِيدُ الْوَرَقَةَ إِلَى جَيْبِهَا.|I’ll put the note back.|تَرَكْتَ طَرَفَهَا ظَاهِرًا لِيَجِدَهَا أُسَامَةُ.|You left a corner showing for Usama.
+أَطْلُبُ مِنْ رُقَيَّةَ قَلِيلًا مِنَ الْخَيْطِ.|I’ll ask Ruqayya for a little thread.|أَعْطَتْكَ مِنَ الْخَيْطِ مَا يَكْفِي لِجَيْبٍ جَدِيدٍ.|She gave you enough for a new pocket.
+
+6|Five hats
+«كَانَ أَحْمَدُ يَبِيعُ الْقُبَّعَاتِ فِي الْقُرَى. حِينَ دَخَلَ عَلَيْنَا وَعَلَى رَأْسِهِ خَمْسُ قُبَّعَاتٍ ضَحِكْنَا جَمِيعًا. قَالَ: هَلْ تَعْرِفُونَ طَرِيقَةً أُخْرَى أَحْمِلُ بِهَا قُبَّعَاتِي وَفِي كُلِّ يَدٍ مِنْ يَدَيَّ حَقِيبَةٌ كَبِيرَةٌ مِثْلُ هَذِهِ؟»|“Ahmad sold hats in the villages. When he walked in with five hats on his head we all laughed. ‘Do you know another way I can carry my hats with a large bag like this in each hand?’”
+«قُلْتُ: أَعِرْنِي قُبَّعَاتِكَ الْخَمْسَ حَتَّى يَنْضَجَ الطَّعَامُ. أَخَذْتُ أَمْشِي مِنْ بَابٍ إِلَى بَابٍ وَأُعَلِّقُ عَلَى كُلِّ مِقْبَضٍ قُبَّعَةً. لَمَّا عُدْتُ إِلَى الْمَائِدَةِ كَانَتْ فِي يَدِي قُبَّعَةٌ صَغِيرَةٌ مِنَ الْقَشِّ.»|“‘Lend me your five hats till supper’s ready.’ I went from door to door, hanging one hat on each handle. When I got back to the table I still had a little straw hat in my hand.”
+«حَكَيْتُ لِأَحْمَدَ حِكَايَةَ الْبَابِ الْخَامِسِ. قَالَ: جَرِّبْ أَنْ تَعُدَّ الْأَبْوَابَ مَرَّةً أُخْرَى. قُلْتُ: هَا هِيَ الْقُبَّعَاتُ أَمَامَكَ فَعُدَّهَا أَنْتَ. قَالَ: أَنْتَ عَدَدْتَ الْمَقَابِضَ يَا أُسَامَةُ. أَمَا رَأَيْتَ فِي حَيَاتِكَ بَابًا بِغَيْرِ مِقْبَضٍ؟»|“I told Ahmad about the fifth door. ‘Try counting the doors again.’ ‘The hats are right there. Count them yourself.’ ‘You counted handles, Usama. Haven’t you ever seen a door without a handle?’”
+مَاذَا يَبِيعُ أَحْمَدُ؟|What does Ahmad sell?|قُبَّعَاتٍ|Hats|حَقَائِبَ|Bags|He wore his stock.
+كَمْ حَقِيبَةً يَحْمِلُ؟|How many bags was he carrying?|حَقِيبَتَيْنِ|Two|خَمْسًا|Five|One in each hand.
+أَيْنَ عَلَّقَ أُسَامَةُ الْقُبَّعَاتِ؟|Where did Usama hang the hats?|عَلَى الْمَقَابِضِ|On the handles|فَوْقَ الْكَرَاسِيِّ|On the chairs|He went from door to door.
+مِمَّ صُنِعَتِ الْقُبَّعَةُ الْبَاقِيَةُ؟|What was the last hat made of?|مِنَ الْقَشِّ|Straw|مِنَ الصُّوفِ|Wool|Something from a field.
+مَاذَا طَلَبَ أَحْمَدُ؟|What did Ahmad suggest?|أَنْ يَعُدَّ الْأَبْوَابَ ثَانِيَةً|Count the doors again|أَنْ يَشْتَرِيَ قُبَّعَةً|Buy a hat|He questioned the count.
+مَاذَا قَدْ يَنْقُصُ الْبَابَ؟|What might a door lack?|مِقْبَضٌ|A handle|مَكَانٌ فِي الْجِدَارِ|A space in the wall|Where would you hang the hat?
+أَلْبَسُ قُبَّعَةَ الْقَشِّ.|I’ll try on the straw hat.|نَزَلَتِ الْقُبَّعَةُ إِلَى أُذُنَيْكَ.|The hat slipped down to your ears.
+أُعِيدُ الْقُبَّعَاتِ إِلَى صَاحِبِهَا.|I’ll return the hats.|رَتَّبَهَا أَحْمَدُ مِنَ الصَّغِيرَةِ إِلَى الْكَبِيرَةِ.|Ahmad put them in size order, smallest first.
+
+7|From the other side
+«فِي اللَّيْلَةِ السَّابِعَةِ جَاءَتْ مَرْيَمُ تُرْشِدُ جَمَاعَةً مِنَ الْمُسَافِرِينَ إِلَى الْخَانِ. وَجَدْتُهَا عِنْدَ النَّافِذَةِ تَصِفُ لَهُمْ طَرِيقَ السُّوقِ. قَالَتْ: هَلْ تَرَوْنَ ذَلِكَ الْبَابَ الصَّغِيرَ تَحْتَ السِّتَارَةِ الْحَمْرَاءِ؟ هُنَاكَ يَبْدَأُ طَرِيقُكُمْ فِي الصَّبَاحِ.»|“On the seventh night Maryam guided a party of travellers to our inn. I found her at the window explaining the way to market. ‘See the little door below the red curtain? That’s where your journey starts in the morning.’”
+«قُلْتُ: أَرِينِيهِ يَا مَرْيَمُ. قَالَتْ: تَعَالَ إِلَى هَذَا الْجَانِبِ مِنَ الْمَائِدَةِ وَاجْلِسْ حَيْثُ أَجْلِسُ. تَذَكَّرْتُ كَلَامَ نَادِرٍ وَجَلَسْتُ. رَأَيْتُ بَابًا صَغِيرًا فِي الْجِدَارِ الْمُقَابِلِ يَرْتَفِعُ قَلِيلًا فَوْقَ سَطْحِ الْمَائِدَةِ.»|“‘Show me, Maryam.’ ‘Come round this side of the table and sit where I’m sitting.’ I remembered Nadir’s words and sat down. A little door in the opposite wall stood just above the level of the table.”
+«كَانَتِ السِّتَارَةُ تَحْجُبُهُ عَنِّي حِينَ أَقِفُ. دَفَعْتُهُ بِيَدِي فَانْفَتَحَ عَلَى مَطْبَخٍ تَصْعَدُ مِنْهُ رَائِحَةُ الْخُبْزِ. قَالَتْ مَرْيَمُ: أَوَّلُ مَا يَفْعَلُهُ الْمُسَافِرُ أَنْ يَأْخُذَ رَغِيفًا مِنْ هُنَا. أَفَلَا تَأْخُذُ خُبْزَكَ مِثْلَنَا؟»|“The curtain hid it when I stood. I pushed it open onto a kitchen fragrant with bread. ‘The first thing a traveller does is collect a loaf here,’ said Maryam. ‘Don’t you get yours the way we do?’”
+مَاذَا تَصِفُ مَرْيَمُ؟|What is Maryam describing?|طَرِيقَ السُّوقِ|The way to market|طَرِيقَ الْجَبَلِ|The mountain road|They’ll go shopping tomorrow.
+أَيْنَ يَبْدَأُ طَرِيقُهُمْ؟|Where will their journey begin?|عِنْدَ الْبَابِ الصَّغِيرِ|At the little door|عِنْدَ الْبِئْرِ|At the well|It’s below the curtain.
+كَلَامَ مَنْ تَذَكَّرَ أُسَامَةُ؟|Whose words did Usama recall?|كَلَامَ نَادِرٍ|Nadir’s|كَلَامَ عَبَّاسٍ|Abbas’s|He had brought a mirror.
+مَتَى رَأَى الْبَابَ؟|When could he see the door?|حِينَ جَلَسَ|When he sat down|حِينَ وَقَفَ|When he stood|His point of view changed.
+بِمَاذَا فَتَحَ الْبَابَ؟|How did he open it?|بِدَفْعَةٍ مِنْ يَدِهِ|A push of his hand|بِمِفْتَاحِهِ|With his key|It had no handle.
+مَاذَا يَأْخُذُ الْمُسَافِرُ؟|What does the traveller collect?|رَغِيفًا|A loaf|قُبَّعَةً|A hat|He follows the smell.
+أَنْظُرُ مِنْ مَكَانِ مَرْيَمَ.|I’ll look from Maryam’s place.|رَأَيْتَ طَرَفَ رَغِيفٍ عِنْدَ الْفَتْحَةِ.|You saw the end of a loaf at the opening.
+أَرْفَعُ السِّتَارَةَ.|I’ll raise the curtain.|صَارَ الْبَابُ ظَاهِرًا لِلْوَاقِفِ وَالْجَالِسِ.|Now people standing and sitting could see the door.
+
+8|A basket for a bowl
+«كَانَ رَجُلٌ يُدْعَى فَاضِلًا يَصْنَعُ السِّلَالَ فِي قَرْيَةٍ قَرِيبَةٍ. جَاءَنِي عِنْدَ الْمَغْرِبِ يَسْأَلُ عَنْ طَبَقٍ عَلَى رَفٍّ وَرَاءَ بَابِ الْمَطْبَخِ الصَّغِيرِ. قُلْتُ: أَتَعْنِي طَبَقَ صَاحِبِ الدَّوْرِ؟ قَالَ: نَعَمْ. جِئْتُ لِآخُذَ قِيَاسَهُ.»|“A man called Fadil made baskets in a nearby village. At sunset he came asking about a dish on a shelf behind the little kitchen door. ‘The dish for the one whose turn it is?’ ‘Yes. I’m here to measure it.’”
+«فَتَحْنَا الْبَابَ فَوَجَدْنَا طَبَقًا عَمِيقًا أَخْضَرَ تَحْتَهُ سَلَّةٌ قَدِيمَةٌ مُسْتَدِيرَةٌ. أَخَذَ فَاضِلٌ شَرِيطًا مِنْ جَيْبِهِ وَأَدَارَهُ حَوْلَ الطَّبَقِ. قَالَ: كُلَّ سَنَةٍ يَطْلُبُ مِنِّي أَبُوكَ سَلَّةً جَدِيدَةً لِهَذَا الطَّبَقِ. وَهَذِهِ سَلَّةُ الْعَامِ الْمَاضِي.»|“We opened the door and found a deep green dish in an old round basket. Fadil took a tape from his pocket and ran it round the dish. ‘Every year your father orders a fresh basket for this dish. This is last year’s.’”
+«سَأَلْتُهُ: وَهَلْ طَلَبَ مِنْكَ شَيْئًا هَذَا الْعَامَ؟ قَالَ: نَعَمْ. طَلَبَ سَلَّةً لَهَا غِطَاءٌ. قُلْتُ: وَلِمَاذَا الْغِطَاءُ؟ قَالَ: كَتَبَ لِي أَنَّ الطَّعَامَ يَبْرُدُ قَبْلَ أَنْ يَجْلِسَ صَاحِبُهُ إِلَى الْمَائِدَةِ. فَهَلْ يَتَأَخَّرُ كُلَّ لَيْلَةٍ؟»|“‘Did he order anything this year?’ ‘Yes. A basket with a lid.’ ‘Why a lid?’ ‘He wrote to tell me the food gets cold before the person it’s for can sit down at the table. Is he late every night?’”
+مَاذَا يَصْنَعُ فَاضِلٌ؟|What does Fadil make?|السِّلَالَ|Baskets|الْأَطْبَاقَ|Dishes|He needs the dish to measure it.
+مَتَى جَاءَ إِلَى الْخَانِ؟|When did he arrive?|عِنْدَ الْمَغْرِبِ|At sunset|عِنْدَ الشُّرُوقِ|At sunrise|It was the beginning of the evening.
+مَا لَوْنُ الطَّبَقِ؟|What colour is the dish?|أَخْضَرُ|Green|أَحْمَرُ|Red|It’s in the basket.
+بِمَاذَا قَاسَهُ؟|What did he measure it with?|بِشَرِيطٍ|A tape|بِيَدِهِ|His hand|He got it out of his pocket.
+مَا الْجَدِيدُ فِي الطَّلَبِ؟|What was new in the order?|غِطَاءٌ|A lid|مِقْبَضٌ|A handle|It will cover the basket.
+مَاذَا يَحْدُثُ لِلطَّعَامِ؟|What happens to the food?|يَبْرُدُ|It gets cold|يَزْدَادُ|There’s more of it|Someone is late.
+أَحْمِلُ الطَّبَقَ إِلَى الضَّوْءِ.|I’ll hold the dish to the light.|لَمْ تَجِدْ عَلَى الطَّبَقِ الْأَخْضَرِ اِسْمًا.|You found no name on the green dish.
+أُسَاعِدُ فَاضِلًا فِي الْقِيَاسِ.|I’ll help Fadil measure.|أَرَاكَ فَاضِلٌ كَيْفَ يَتْرُكُ مَكَانًا لِلْغِطَاءِ.|Fadil showed you how he allows room for the lid.`;

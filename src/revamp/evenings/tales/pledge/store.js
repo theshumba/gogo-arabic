@@ -1,0 +1,51 @@
+export const store = `13|A key without a door
+«عِنْدَ نِهَايَةِ الشَّهْرِ حَمَلَ عَدْنَانُ لَوْحَهُ وَخَرَجَ مِنْ دُكَّانِ سُلَيْمَانَ وَمَعَهُ ثَمَنُ خَمْسَةِ أَشْرِطَةٍ نَسَجَهَا لِلْجِيرَانِ. وَجَدَ نَبِيلًا يَنْتَظِرُهُ عِنْدَ الْبَابِ وَفِي يَدِهِ مِفْتَاحٌ صَغِيرٌ يَشْبِهُ مِفْتَاحَ دُكَّانِهِ الْقَدِيمِ.»|“At the end of the month Adnan took back his plank and left Sulayman’s with the proceeds of five bands he’d woven for neighbours. Nabil waited outside holding a little key like the old shop key.”
+«قَالَ نَبِيلٌ: اِسْتَأْجَرْتُ مَعَ نَسَّاجَيْنِ جُزْءًا مِنْ مَخْزَنٍ عَلَى التَّلِّ. لَكِنَّنَا لَا نَسْتَطِيعُ أَنْ نَبْقَى فِيهِ طُولَ النَّهَارِ. فَهَلْ تَعْمَلُ عِنْدَنَا قَبْلَ الظُّهْرِ؟ قَالَ عَدْنَانُ: وَأَيْنَ بَابُكَ الَّذِي يَفْتَحُهُ هَذَا الْمِفْتَاحُ؟»|“‘Two weavers and I have rented part of a storehouse on the hill. We can’t stay there all day. Could you work for us in the mornings?’ ‘And where’s the door that key opens?’”
+«قَالَ نَبِيلٌ: لَا بَابَ لَنَا. هَذَا مِفْتَاحُ صُنْدُوقِ الدَّفَاتِرِ. دَخَلَا الْمَخْزَنَ فَرَأَى عَدْنَانُ خَطًّا أَحْمَرَ عَلَى الْأَرْضِ. قَالَ نَبِيلٌ: مَا عَنْ يَمِينِ الْخَطِّ لَنَا وَمَا عَنْ يَسَارِهِ لِجِيرَانِنَا تُجَّارِ الْقُمَاشِ.»|“‘We’ve no door of our own. This opens the ledger chest.’ Inside the warehouse Adnan saw a red line on the floor. ‘The space on the right is ours. On the left are our neighbours, the cloth merchants.’”
+مَاذَا بَاعَ عَدْنَانُ لِجِيرَانِهِ؟|What had Adnan sold his neighbours?|أَشْرِطَةً|Bands|مَفَاتِيحَ|Keys|He’d woven five.
+مَنْ كَانَ يَنْتَظِرُهُ؟|Who waited for him?|نَبِيلٌ|Nabil|سُلَيْمَانُ|Sulayman|Adnan once taught him.
+مَعَ مَنْ اِسْتَأْجَرَ نَبِيلٌ الْمَكَانَ؟|Who shared the rent?|مَعَ نَسَّاجَيْنِ|Two weavers|مَعَ عَدْنَانَ|Adnan|Three tenants in one section.
+مَتَى يَحْتَاجُ إِلَى مَنْ يَعْمَلُ مَعَهُ؟|When is help needed?|قَبْلَ الظُّهْرِ|Before noon|فِي اللَّيْلِ|At night|They couldn’t stay all day.
+مَاذَا يَفْتَحُ الْمِفْتَاحُ؟|What does the key open?|صُنْدُوقَ الدَّفَاتِرِ|The ledger chest|بَابَ الْمَخْزَنِ|The main door|The store is shared.
+مَا لَوْنُ الْخَطِّ؟|What colour is the line?|أَحْمَرُ|Red|أَزْرَقُ|Blue|Look down.
+أُثَبِّتُ الْمِفْتَاحَ فِي حَلْقَةٍ.|I’ll fix the key on a ring.|صَارَ لِعَدْنَانَ مِفْتَاحٌ فِي حَلْقَةٍ مِنْ جَدِيدٍ.|Once again Adnan carried a key on a ring.
+أَضَعُ اللَّوْحَ عَنْ يَمِينِ الْخَطِّ.|I’ll put the plank on the right.|لَمْ يَشْغَلْ لَوْحُكَ شَيْئًا مِنْ مَكَانِ الْجِيرَانِ.|Your plank didn’t take up any of the neighbours’ space.
+
+14|A cubit of red
+«فِي أَوَّلِ صَبَاحٍ لَهُ فِي الْمَخْزَنِ جَاءَتْهُ اِمْرَأَةٌ مَعَهَا وَرَقَةٌ مِنْ نَبِيلٍ. كُتِبَ فِيهَا: لِخَوْلَةَ ذِرَاعٌ مِنَ الْقُمَاشِ الْأَحْمَرِ. نَظَرَ حَوْلَهُ فَوَجَدَ لَفَّةً وَاحِدَةً مِنْ ذَلِكَ اللَّوْنِ عَلَى يَسَارِ الْخَطِّ.»|“On his first morning at the warehouse a woman brought a slip from Nabil. ‘A cubit of red cloth for Khawla.’ Adnan looked round. He saw just one roll of that colour, on the left of the line.”
+«قَالَ: هَذِهِ لِجِيرَانِنَا. قَالَتْ: أَعْرِفُ. أَنَا الَّتِي بِعْتُهُمْ إِيَّاهَا. قُلْتُ لِنَبِيلٍ إِنِّي أَحْتَاجُ إِلَى ذِرَاعٍ مِنْ قُمَاشِي الْقَدِيمِ لِأُصْلِحَ ثَوْبًا. فَأَيْنَ ذَهَبَ بِالذِّرَاعِ الَّتِي اِشْتَرَاهَا لِي مِنْهُمْ؟»|“‘That belongs to our neighbours.’ ‘I know. I sold it to them. I told Nabil I needed a cubit of my old cloth to mend a dress. Where’s the piece he bought back from them for me?’”
+«فَتَحَ عَدْنَانُ صُنْدُوقَ الدَّفَاتِرِ فَوَجَدَ مَعَ الدَّفْتَرِ كِيسًا عَلَيْهِ اِسْمُ خَوْلَةَ. وَفِي الْكِيسِ قِطْعَةٌ حَمْرَاءُ طُولُهَا ذِرَاعٌ. قَاسَتْهَا بِنَفْسِهَا عَلَى طَاوِلَةِ الْمَخْزَنِ. قَالَتْ: أَخِيرًا عَادَ إِلَيَّ قُمَاشِي. ضَحِكَ عَدْنَانُ وَقَالَ: وَعَادَ إِلَيَّ مِفْتَاحِي.»|“Adnan unlocked the ledger chest. Beside the ledger was a bag with Khawla’s name on it. Inside was a red piece a cubit long. She measured it herself on the warehouse table. ‘At last my cloth’s come back to me.’ Adnan laughed. ‘And my key’s come back to me.’”
+مَا طُولُ الْقِطْعَةِ الْمَطْلُوبَةِ؟|How long a piece does the slip specify?|ذِرَاعٌ|One cubit|شِبْرٌ|One handspan|Use the longer measure.
+أَيْنَ اللَّفَّةُ الْحَمْرَاءُ؟|Where’s the red roll?|عَلَى يَسَارِ الْخَطِّ|Left of the line|عَلَى يَمِينِهِ|Right of it|Look on the neighbours’ side.
+مَنْ بَاعَ اللَّفَّةَ لِلْجِيرَانِ؟|Who sold the roll to the neighbours?|خَوْلَةُ|Khawla|نَبِيلٌ|Nabil|She recognised it at once.
+لِمَاذَا تَحْتَاجُ إِلَى قُمَاشِهَا؟|Why did she need the cloth?|لِإِصْلَاحِ ثَوْبٍ|To mend a dress|لِخِيَاطَةِ كِيسٍ|To sew a bag|The cloth must match.
+مَاذَا وَجَدَ مَعَ الدَّفْتَرِ؟|What was beside the ledger?|كِيسًا|A bag|لَفَّةً كَبِيرَةً|An entire roll|It had a name on it.
+مَاذَا عَادَ إِلَى عَدْنَانَ؟|What had come back to Adnan?|مِفْتَاحُهُ|His key|عَرَبَتُهُ|His cart|He used it to open the chest.
+أَقِيسُ الذِّرَاعَ أَمَامَ خَوْلَةَ.|I’ll measure the cubit in front of Khawla.|قَاسَتْ خَوْلَةُ الْقِطْعَةَ مَعَكَ فَاطْمَأَنَّتْ.|Khawla measured the piece with you and was satisfied.
+أُعِيدُ الْكِيسَ إِلَى الصُّنْدُوقِ.|I’ll put the bag back in the chest.|اِحْتَفَظَ نَبِيلٌ بِالْكِيسِ لِطَلَبِ خَوْلَةَ التَّالِي.|Nabil kept the bag for Khawla’s next order.
+
+15|A village of Hasans
+«تَرَكَ نَبِيلٌ فِي الصُّنْدُوقِ وَرَقَةً أُخْرَى يَطْلُبُ فِيهَا إِرْسَالَ قُمَاشٍ إِلَى رَجُلٍ فِي الْقَرْيَةِ. كَانَ اِسْمُ الرَّجُلِ مَكْتُوبًا بِخَطٍّ كَبِيرٍ وَاضِحٍ. قَرَأَهُ عَدْنَانُ: حَسَنٌ. وَبَدَأَ يَلُفُّ الْقُمَاشَ وَسَاعَدَهُ صَبِيٌّ مِنَ الْجِيرَانِ.»|“Nabil left another note in the chest asking for cloth to go to a man in the village. The name was written in large clear letters. Adnan read it. ‘Hasan.’ He started rolling up the cloth with a boy from next door.”
+«وَضَعَ الصَّبِيُّ يَدَهُ عَلَى الْوَرَقَةِ وَقَالَ: خَرَجَ مِنْ هُنَا أَمْسِ رَجُلٌ يَطْلُبُ هَذَا الْقُمَاشَ وَكَانَ اِسْمُهُ حَسَنًا أَيْضًا. غَيْرَ أَنَّهُ يَسْكُنُ الْمَدِينَةَ. قَالَ عَدْنَانُ: مَا اِسْمُ قَرْيَةِ هَذَا الرَّجُلِ؟»|“The boy put his hand on the note. ‘A man came here yesterday asking for this cloth. His name was Hasan too, but he lives in town.’ ‘And what’s the village of the man on this note?’”
+«قَرَأَ الصَّبِيُّ اِسْمَ الْقَرْيَةِ أَسْفَلَ الْوَرَقَةِ وَقَالَ: أَنَا مِنْ تِلْكَ الْقَرْيَةِ. لَنَا فِيهَا ثَلَاثَةُ رِجَالٍ اِسْمُ كُلِّ وَاحِدٍ مِنْهُمْ حَسَنٌ. فَوَضَعَ عَدْنَانُ الْقُمَاشَ عَلَى رَفِّهِ وَكَتَبَ لِنَبِيلٍ: مَا اِسْمُ أَبِيهِ؟»|“The boy read the village name at the foot of the page. ‘My village. We’ve three men called Hasan.’ Adnan put the cloth on his shelf and wrote to Nabil. ‘What’s his father’s name?’”
+مَاذَا يُرْسَلُ إِلَى الْقَرْيَةِ؟|What was to go to the village?|قُمَاشٌ|Cloth|دَفْتَرٌ|A ledger|It needed rolling.
+مَنْ سَاعَدَ عَدْنَانَ؟|Who helped Adnan?|صَبِيٌّ مِنَ الْجِيرَانِ|A boy from next door|نَبِيلٌ|Nabil|Nabil had left a note.
+مَتَى جَاءَ حَسَنُ الْمَدِينَةِ؟|When had Hasan from town come?|أَمْسِ|Yesterday|فِي هَذِهِ اللَّحْظَةِ|Just now|The boy remembers.
+مَاذَا سَأَلَ عَدْنَانُ عَنِ الرَّجُلِ؟|What did Adnan ask the boy?|عَنِ اِسْمِ قَرْيَتِهِ|The village name|عَنْ عُمُرِهِ|The man’s age|It’s on the note.
+كَمْ حَسَنًا فِي الْقَرْيَةِ؟|How many Hasans in the village?|ثَلَاثَةٌ|Three|وَاحِدٌ|One|The boy knows the village.
+مَا الَّذِي طَلَبَهُ مِنْ نَبِيلٍ؟|What did he ask Nabil for?|اِسْمَ الْأَبِ|The father’s name|وَرَقَةً فَارِغَةً|A blank sheet|The village alone isn’t enough.
+أُعَلِّقُ كَلِمَةَ «اِنْتَظِرْ» عَلَى اللَّفَّةِ.|I’ll hang a “wait” note on the roll.|تَوَقَّفَ الْحَمَّالُ حِينَ قَرَأَ كَلِمَتَكَ.|The porter stopped when he read your word.
+أَسْأَلُ الصَّبِيَّ عَنْ بُيُوتِهِمْ.|I’ll ask the boy about their houses.|رَسَمَ الصَّبِيُّ ثَلَاثَةَ بُيُوتٍ تَفْصِلُ بَيْنَهَا حُقُولٌ.|The boy drew three houses separated by fields.
+
+16|A share in the floor
+«مَضَتْ ثَلَاثَةُ أَشْهُرٍ أَصْبَحَ فِيهَا عَدْنَانُ يَفْتَحُ صُنْدُوقَ الدَّفَاتِرِ كُلَّ صَبَاحٍ وَيُرْسِلُ الْبَضَائِعَ بَعْدَ أَنْ يَقْرَأَ الْعَنَاوِينَ مَرَّتَيْنِ. وَأَوَّلُ عُنْوَانٍ حَفِظَهُ كَانَ عُنْوَانَ حَسَنٍ صَاحِبِ الْبَيْتِ الْأَبْيَضِ فِي الْقَرْيَةِ وَاسْمُ أَبِيهِ عَبَّاسٌ.»|“For three months Adnan opened the ledger chest each morning, sending goods after reading the addresses twice. The first address he learnt by heart belonged to Hasan son of Abbas in the white house in the village.”
+«وَفِي آخِرِ الشَّهْرِ الثَّالِثِ جَمَعَ أَجْرَهُ وَقَالَ لِنَبِيلٍ: أُرِيدُ أَنْ أَسْتَأْجِرَ مَكَانًا لِبِضَاعَتِي عِنْدَكُمْ. قَالَ: وَأَيْنَ بِضَاعَتُكَ؟ فَرَفَعَ عَدْنَانُ لَوْحَهُ وَأَرَاهُ تَحْتَهُ حُزْمَةً مِنَ الْأَشْرِطَةِ الَّتِي نَسَجَهَا بَعْدَ الظُّهْرِ.»|“At the end of the third month Adnan gathered his wages. ‘Nabil, I’d like to rent space here for my goods.’ ‘Where are your goods?’ Adnan lifted his plank. Under it lay a bundle of bands woven in the afternoons.”
+«جَمَعَ نَبِيلٌ شَرِيكَيْهِ فَاتَّفَقُوا عَلَى أَنْ يَسْتَأْجِرَ عَدْنَانُ مُرَبَّعًا صَغِيرًا عِنْدَ النَّافِذَةِ. وَوَضَعَ عَدْنَانُ فِيهِ أَشْرِطَتَهُ وَكَتَبَ عَلَى قِطْعَةِ وَرَقٍ: مَخْزَنُ عَدْنَانَ. قَالَ نَبِيلٌ: وَالْبَابُ؟ قَالَ: لَا أَحْتَاجُ إِلَيْهِ بَعْدُ.»|“Nabil called his two partners. They agreed to let Adnan rent a little square by the window. He laid out his bands there. On a scrap of paper he wrote, ‘Adnan’s warehouse.’ ‘And the door?’ ‘I don’t need one yet.’”
+كَمْ مَرَّةً يَقْرَأُ الْعَنَاوِينَ؟|How often would he read an address?|مَرَّتَيْنِ|Twice|مَرَّةً|Once|He was careful.
+مَا اِسْمُ أَبِي حَسَنٍ؟|What was Hasan’s father called?|عَبَّاسٌ|Abbas|عَدْنَانُ|Adnan|The boy had helped settle the question.
+مَاذَا أَرَادَ أَنْ يَسْتَأْجِرَ؟|What did Adnan want to rent?|مَكَانًا لِلْبِضَاعَةِ|Space for goods|عَرَبَةً|A cart|He already worked there.
+مَتَى نَسَجَ الْأَشْرِطَةَ؟|When did he weave the bands?|بَعْدَ الظُّهْرِ|In the afternoons|قَبْلَ الْفَجْرِ|Before dawn|He worked mornings for Nabil.
+مَنْ جَمَعَ الشَّرِيكَيْنِ؟|Who brought the two partners together?|نَبِيلٌ|Nabil|حَسَنٌ|Hasan|They shared the rent.
+أَيْنَ صَارَ مَخْزَنُ عَدْنَانَ؟|Where was Adnan’s new warehouse?|عِنْدَ النَّافِذَةِ|By the window|تَحْتَ السُّلَّمِ|Under the stairs|Look for a little square.
+أُسَاعِدُ فِي تَعْلِيقِ الِاسْمِ.|I’ll help put the name up.|قَرَأَ الْجِيرَانُ اِسْمَ عَدْنَانَ مِنَ الْبَابِ.|The neighbours read Adnan’s name from the door.
+أَفُكُّ حُزْمَةَ الْأَشْرِطَةِ.|I’ll untie the bundle of bands.|اِمْتَلَأَ الْمُرَبَّعُ الصَّغِيرُ بِالْأَلْوَانِ.|The little square filled with colour.`;

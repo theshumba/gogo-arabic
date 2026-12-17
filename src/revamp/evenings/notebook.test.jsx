@@ -20,6 +20,12 @@ import {
   FIG_BOOK,
   COUNTER,
   HALA_BOOK,
+  PLEDGE,
+  KILN,
+  INN,
+  YARD_BOOK,
+  CUP_BOOK,
+  PLANK_BOOK,
   LETTERS,
   HANI_BOOK,
   VILLAGE,
@@ -33,6 +39,9 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { inn } from './tales/inn/index.js';
+import { kiln } from './tales/kiln/index.js';
+import { pledge } from './tales/pledge/index.js';
 import { counter } from './tales/counter/index.js';
 import { receipts } from './tales/receipts/index.js';
 import { gate } from './tales/gate/index.js';
@@ -63,6 +72,18 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/inn.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The table' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/kiln.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Salma’s table' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/pledge.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The seal' }] }),
   scene: () => null,
 }));
 vi.mock('./art/counter.js', () => ({
@@ -663,6 +684,111 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('The inn at the crossroads', () => {
+  it('keeps the middle place free on return and returns to Suhayl’s yard', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: YARD_BOOK, placeId: 'market-arrival', onSection: section });
+    click('Next line');
+    click('Ask Usama · The inn at the crossroads');
+    expect(section).toHaveBeenLastCalledWith(INN);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    expect(get('Place 3, held for the house').disabled).toBe(true);
+    expect(get('Serve here').disabled).toBe(true);
+    click('Place 4');
+    click('Serve here');
+    expect(loadLog().series[INN].corrections).toBe(1);
+    click('Place 1');
+    expect(loadLog().series[INN].plate).toBe(1);
+    click('Your nights');
+    click('The yard when it is empty');
+    expect(section).toHaveBeenLastCalledWith(YARD_BOOK);
+    expect(loadLog().files[YARD_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: INN });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    expect(document.activeElement).toBe(get('Place 1'));
+    click('Serve here');
+    expect(loadLog().series[INN]).not.toHaveProperty('plate');
+    click('Where were we?');
+    for (const q of inn[0].questions) click(q.answer);
+    click(inn[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[INN]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe("The potter's three daughters", () => {
+  it('leaves Maysun on the same line while one sister passes her words to another', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: CUP_BOOK, placeId: 'coffee-room', onSection: section });
+    click('Next line');
+    click("Ask Salma · The potter's three daughters");
+    expect(section).toHaveBeenLastCalledWith(KILN);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click(kiln[0].names.find((p) => p !== kiln[0].actor).ar);
+    expect(loadLog().series[KILN].corrections).toBe(1);
+    click(kiln[0].actor.ar);
+    expect(loadLog().series[KILN].turned).toBe(true);
+    expect(document.activeElement).toBe(get(kiln[0].forms[0].ar));
+    click('Your nights');
+    click('The same cup every year');
+    expect(section).toHaveBeenLastCalledWith(CUP_BOOK);
+    expect(loadLog().files[CUP_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: KILN });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(kiln[0].pass.result.ar);
+    expect(loadLog().series[KILN]).not.toHaveProperty('turned');
+    click('Where were we?');
+    for (const q of kiln[0].questions) click(q.answer);
+    click(kiln[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[KILN]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The weight of a word', () => {
+  it('previews a phrase before choosing it, remembers zero and returns to Adnan’s plank', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: PLANK_BOOK, placeId: 'contract-room', onSection: section });
+    click('Next line');
+    click('Ask Tahir · The weight of a word');
+    expect(section).toHaveBeenLastCalledWith(PLEDGE);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click(pledge[0].pieces[1].ar);
+    click('Seal this copy');
+    expect(loadLog().series[PLEDGE].corrections).toBe(1);
+    click(pledge[0].word);
+    expect(loadLog().series[PLEDGE].stamp).toBe(0);
+    click('Your nights');
+    click('A bargain that both sides lost');
+    expect(section).toHaveBeenLastCalledWith(PLANK_BOOK);
+    expect(loadLog().files[PLANK_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: PLEDGE });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click('Seal this copy');
+    expect(loadLog().series[PLEDGE]).not.toHaveProperty('stamp');
+    click('Where were we?');
+    for (const q of pledge[0].questions) click(q.answer);
+    click(pledge[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[PLEDGE]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('Forty days a shopkeeper', () => {

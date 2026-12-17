@@ -1,0 +1,51 @@
+export const road = `17|The road comes to dinner
+«فِي صَبَاحِ الْغَدِ بَدَأَ الْعُمَّالُ إِصْلَاحَ بِئْرِ السَّاحَةِ. فَأَغْلَقْنَا الْبَابَ الْكَبِيرَ أَرْبَعَةَ أَيَّامٍ وَتَرَكْنَا الْبَابَ الصَّغِيرَ لِلْمَارَّةِ. وَقَفَتِ الْقَافِلَةُ عِنْدَ مُلْتَقَى الطَّرِيقَيْنِ وَجَاءَنَا كَامِلٌ تَاجِرُ التَّمْرِ يَقُولُ: أَيْنَ نَضَعُ أَحْمَالَنَا هَذِهِ اللَّيْلَةَ؟»|“Next morning work began on the well in the yard. We shut the big gate for four days, leaving the little one for people on foot. The caravan stopped at the crossroads. Kamil the date merchant came in. ‘Where do our loads go tonight?’”
+«قُلْتُ: نَحْنُ نَحْمِلُهَا إِلَى الْمَخَازِنِ. قَالَ: بَلْ نَحْمِلُهَا مَعَكُمْ إِنْ حَمَلْتُمْ إِلَيْنَا الْعَشَاءَ. فَكَّكْنَا الْمَائِدَةَ كَمَا عَلَّمَنَا إِبْرَاهِيمُ. حَمَلَ كَامِلٌ أَرْجُلَهَا وَحَمَلْتُ مَعَ الطَّبَّاخِ سَطْحَهَا وَخَرَجْنَا بِهَا مِنَ الْبَابِ الصَّغِيرِ.»|“‘We’ll carry them into the warehouses.’ ‘We’ll help you if you bring supper out to us.’ We took the table apart as Ibrahim had taught us. Kamil took the legs. The cook and I carried the top out through the little gate.”
+«فَرَغْنَا مِنْ نَقْلِ الْأَحْمَالِ قَبْلَ غُرُوبِ الشَّمْسِ. قَالَ كَامِلٌ: لِمَاذَا لَا تُغْلِقُ الْمَخَازِنَ الْآنَ وَتَجْلِسُ مَعَنَا؟ قُلْتُ: نَنْتَظِرُ عَرَبَةَ الْمَاءِ. قَالَ: وَمَتَى تَأْتِي؟ قُلْتُ: هَذَا مَا أُرِيدُ أَنْ أَعْرِفَهُ مُنْذُ سَنَةٍ.»|“All the loads were in before sunset. ‘Why don’t you lock up now and join us?’ Kamil asked. ‘We’re waiting for the water cart.’ ‘When’s it due?’ ‘I’ve been wondering that for a year.’”
+مَاذَا يُصْلِحُ الْعُمَّالُ؟|What are the men repairing?|الْبِئْرَ|The well|الْبَابَ|The gate|It supplies water.
+كَمْ يَوْمًا يُغْلَقُ الْبَابُ الْكَبِيرُ؟|How long is the big gate shut?|أَرْبَعَةَ أَيَّامٍ|Four days|يَوْمَيْنِ|Two days|The small gate stays open.
+مَاذَا حَمَلَ كَامِلٌ؟|What did Kamil carry?|أَرْجُلَ الْمَائِدَةِ|The table legs|سَطْحَ الْمَائِدَةِ|The tabletop|The cook helped with the other part.
+مَنْ عَلَّمَهُمْ فَكَّ الْمَائِدَةِ؟|Who taught them to take the table apart?|إِبْرَاهِيمُ|Ibrahim|كَامِلٌ|Kamil|The carpenter.
+مَتَى فَرَغُوا مِنَ النَّقْلِ؟|When did they finish carrying loads?|قَبْلَ الْغُرُوبِ|Before sunset|بَعْدَ الْعَشَاءِ|After supper|It was still light.
+مَاذَا يَنْتَظِرُ أُسَامَةُ؟|What’s Usama waiting for?|عَرَبَةَ الْمَاءِ|The water cart|رِسَالَةَ هِنْدٍ|Hind’s letter|One delivery remains.
+أُثَبِّتُ الْأَرْجُلَ مَعَ كَامِلٍ.|I’ll attach the legs with Kamil.|وَجَدْتُمَا لِلْمَائِدَةِ أَرْضًا مُسْتَوِيَةً.|You found level ground for the table.
+أَفْتَحُ طَرِيقًا لِلْعَرَبَةِ.|I’ll clear a path for the cart.|نَقَلَ الرِّجَالُ أَكْيَاسَ التَّمْرِ عَنِ الطَّرِيقِ.|The men moved sacks of dates out of the way.
+
+18|The last jar
+«جَاءَتْ عَرَبَةُ الْمَاءِ بَعْدَ الْعَشَاءِ كَعَادَتِهَا. وَفِي الْمَسَاءِ التَّالِي جَاءَتْ قَبْلَ الْعَشَاءِ بِسَاعَةٍ كَامِلَةٍ. لَمْ يَكُنْ عَلَى الْعَرَبَةِ سَائِقُهَا الَّذِي أَعْرِفُهُ. كَانَ عَلَيْهَا سَلِيمٌ أَخُوهُ الْأَصْغَرُ. فَدَعَوْتُهُ إِلَى مَائِدَتِنَا عَلَى الطَّرِيقِ.»|“The water cart came after supper as usual. Next evening it came a whole hour before supper. The driver I knew wasn’t on it. His younger brother Salim was. I invited him to our roadside table.”
+«قُلْتُ: كَيْفَ وَصَلْتَ بِهَذِهِ السُّرْعَةِ؟ قَالَ: جِئْتُ إِلَيْكُمْ أَوَّلًا ثُمَّ أَذْهَبُ إِلَى الْفُرْنِ. أَخِي يَذْهَبُ إِلَى الْفُرْنِ أَوَّلًا وَيَنْتَظِرُ حَتَّى يَخْرُجَ الْخُبْزُ فَيَحْمِلُ لَكُمْ مَعَ آخِرِ جَرَّةٍ مِنَ الْمَاءِ أَرْبَعَةَ أَرْغِفَةٍ سَاخِنَةً.»|“‘How did you get here so quickly?’ ‘I came here first. I’ll go to the bakery after. My brother starts there and waits for the bread so that with the last jar of water he can bring you four hot loaves.’”
+«قُلْتُ: ظَنَنْتُ أَنَّ الطَّبَّاخَ يَشْتَرِي الْخُبْزَ. قَالَ: يَشْتَرِيهِ وَأَخِي يَحْمِلُهُ. سَأَلْتُهُ: وَالْيَوْمَ؟ قَالَ: سَأَعُودُ إِلَيْكَ بِالْخُبْزِ فِي طَرِيقِي إِلَى الْبَيْتِ. فَهَلْ تَحْتَاجُ إِلَى مَخْزَنٍ لِأَرْبَعَةِ أَرْغِفَةٍ؟ أَغْلَقْتُ الْمَخَازِنَ قَبْلَ الْمَغْرِبِ.»|“‘I thought the cook bought the bread.’ ‘He buys it. My brother carries it.’ ‘And today?’ ‘I’ll drop it off on my way home. Do you need a warehouse for four loaves?’ I locked up before sunset.”
+مَتَى جَاءَ سَلِيمٌ؟|When did Salim arrive?|قَبْلَ الْعَشَاءِ بِسَاعَةٍ|An hour before supper|بَعْدَ الْعَشَاءِ|After supper|He came early.
+مَنْ سَلِيمٌ؟|Who is Salim?|أَخُو السَّائِقِ|The driver’s brother|اِبْنُ الطَّبَّاخِ|The cook’s son|He took his older brother’s place.
+إِلَى أَيْنَ يَذْهَبُ أَخُوهُ أَوَّلًا؟|Where does his brother go first?|إِلَى الْفُرْنِ|The bakery|إِلَى الْخَانِ|The inn|He waits there for bread.
+كَمْ رَغِيفًا يَحْمِلُ؟|How many loaves does he carry?|أَرْبَعَةً|Four|خَمْسَةً|Five|One for each guest.
+مَنْ يَشْتَرِي الْخُبْزَ؟|Who buys the bread?|الطَّبَّاخُ|The cook|السَّائِقُ|The driver|The driver collects it.
+مَتَى أَغْلَقَ أُسَامَةُ الْمَخَازِنَ؟|When did Usama lock up?|قَبْلَ الْمَغْرِبِ|Before sunset|بَعْدَ الْعَشَاءِ|After supper|The water had arrived.
+أُفْرِغُ الْجَرَّةَ الْأَخِيرَةَ.|I’ll empty the last jar.|اِمْتَلَأَ حَوْضُ الْمَطْبَخِ قَبْلَ الْعَشَاءِ.|The kitchen tank filled before supper.
+أَنْتَظِرُ سَلِيمًا عِنْدَ الطَّرِيقِ.|I’ll wait for Salim by the road.|شَمَمْتَ رَائِحَةَ الْخُبْزِ قَبْلَ أَنْ تَرَى الْعَرَبَةَ.|You smelt bread before you saw the cart.
+
+19|Counting the standing people
+«فِي اللَّيْلَةِ التَّاسِعَةَ عَشْرَةَ جَاءَ إِلَيْنَا صَبِيٌّ يُسَمَّى عَمَّارًا مَعَ أَبِيهِ. وَكَانَ سَلِيمٌ قَدْ عَلَّمَ أَخَاهُ أَنْ يَبْدَأَ بِالْخَانِ. أَغْلَقْتُ الْمَخَازِنَ وَسَحَبْتُ الْكُرْسِيَّ الْأَوْسَطَ لِأَجْلِسَ. نَادَانِي عَمَّارٌ: يَا عَمُّ، كَمْ طَبَقًا تَحْتَاجُونَ؟»|“On the nineteenth night a boy called Ammar arrived with his father. Salim had shown his brother how to start at the inn. I locked up and pulled out the middle chair to sit down. ‘Uncle,’ called Ammar, ‘how many dishes do you need?’”
+«قُلْتُ: خَمْسَةً. رَفَعَ أَصَابِعَ يَدَيْهِ وَقَالَ: أَعُدُّ ثَمَانِيَةَ أَشْخَاصٍ. أَبِي وَأَنَا وَضَيْفَانِ آخَرَانِ وَأَنْتَ. وَمَنْ يَحْمِلُ الْمَاءَ وَمَنْ يَحْمِلُ الْأَمْتِعَةَ وَمَنْ يَحْمِلُ الْحَسَاءَ. أَمَا يَأْكُلُ الَّذِينَ يَقِفُونَ؟»|“‘Five.’ He held up his fingers. ‘I count eight people. Father and me, two more guests and you. The man carrying water, the man carrying bags and the man carrying soup. Don’t people who stand up eat?’”
+«نَظَرْتُ إِلَى الطَّبَّاخِ فَإِذَا هُوَ يَأْكُلُ تَمْرَةً وَهُوَ وَاقِفٌ وَفِي يَدِهِ الْمِغْرَفَةُ. قُلْتُ: تَعَالَ يَا صَاحِبِي. قَالَ: إِذَا جَلَسْتُ فَمَنْ يَصُبُّ الْحَسَاءَ؟ قُلْتُ: أَنَا. قَالَ عَمَّارٌ: عُدْنَا مِنْ جَدِيدٍ إِلَى ثَلَاثَةٍ يَقِفُونَ.»|“The cook was eating a date on his feet, ladle in hand. ‘Come, my friend.’ ‘If I sit down who’ll serve the soup?’ ‘I will.’ ‘And we’re back to three people standing,’ said Ammar.”
+مَعَ مَنْ وَصَلَ عَمَّارٌ؟|Who came with Ammar?|مَعَ أَبِيهِ|His father|مَعَ أَخِيهِ|His brother|An older generation.
+أَيَّ كُرْسِيٍّ سَحَبَ أُسَامَةُ؟|Which chair did Usama pull out?|الْأَوْسَطَ|The middle one|الْأَخِيرَ|The end one|It had been kept empty.
+كَمْ شَخْصًا عَدَّ عَمَّارٌ؟|How many people did Ammar count?|ثَمَانِيَةً|Eight|خَمْسَةً|Five|Include those standing.
+مَاذَا يَحْمِلُ الْحَمَّالُ؟|What is the porter carrying?|الْأَمْتِعَةَ|Bags|الْحَسَاءَ|Soup|The cook handles food.
+مَاذَا كَانَ يَأْكُلُ الطَّبَّاخُ؟|What was the cook eating?|تَمْرَةً|A date|تُفَّاحَةً|An apple|A little fruit.
+كَمْ شَخْصًا سَيَبْقَى وَاقِفًا؟|How many will still be standing?|ثَلَاثَةٌ|Three|وَاحِدٌ|One|The cook and Usama would exchange places.
+أَعُدُّ الْوَاقِفِينَ مَعَ عَمَّارٍ.|I’ll count those standing with Ammar.|أَشَارَ عَمَّارٌ إِلَى قَدَمَيْكَ أَيْضًا.|Ammar pointed at your feet too.
+أَحْمِلُ الْمِغْرَفَةَ لِلطَّبَّاخِ.|I’ll hold the cook’s ladle.|أَكَلَ الطَّبَّاخُ تَمْرَةً أُخْرَى.|The cook ate another date.
+
+20|Pass the ladle
+«آخِرُ ضُيُوفِنَا عَلَى الطَّرِيقِ مُعَلِّمَةٌ اِسْمُهَا لَيْلَى. سَمِعَتْنِي أَقُولُ لِلطَّبَّاخِ إِنَّنَا نَحْتَاجُ إِلَى مَائِدَةٍ أُخْرَى وَثَلَاثَةِ كَرَاسِيَّ. قَالَتْ: عِنْدِي فِي الْفَصْلِ عِشْرُونَ مَقْعَدًا وَأَرْبَعُونَ تِلْمِيذًا. فَهَلْ تَعْرِفُ كَيْفَ يَجْلِسُ كُلُّ وَاحِدٍ مِنْهُمْ؟»|“Our last guest on the road was a teacher called Layla. She heard me telling the cook we needed another table and three chairs. ‘I have twenty seats and forty pupils. Do you know how they all get a seat?’”
+«قُلْتُ: يَجْلِسُ اِثْنَانِ عَلَى كُلِّ مَقْعَدٍ. قَالَتْ: بَلْ يَأْتِي نِصْفُهُمْ فِي الصَّبَاحِ وَالنِّصْفُ الْآخَرُ بَعْدَ الظُّهْرِ. وَأَنْتُمْ عِنْدَكُمْ أَرْبَعَةُ ضُيُوفٍ وَأَرْبَعَةُ عُمَّالٍ. لِمَاذَا لَا تَجْعَلُونَ لِلْعَشَاءِ وَقْتَيْنِ عَلَى مَائِدَةٍ وَاحِدَةٍ؟»|“‘Two on each seat.’ ‘No, half come in the morning and half in the afternoon. You have four guests and four workers. Why not have two sittings for supper at the same table?’”
+«وَضَعَتْ لَيْلَى الْمِغْرَفَةَ أَمَامَ أَقْرَبِ ضَيْفٍ مِنْهَا. قَالَتْ: صُبَّ لِنَفْسِكَ ثُمَّ نَاوِلْهَا لِجَارِكَ. وَفِي الْوَقْتِ الثَّانِي جَلَسْنَا نَحْنُ الْأَرْبَعَةُ وَفَعَلْنَا مِثْلَهُمْ. بَقِيَ الْكُرْسِيُّ الْأَوْسَطُ خَالِيًا مَرَّتَيْنِ. قَالَ الطَّبَّاخُ: مَنْ نَدْعُو غَدًا؟»|“Layla put the ladle in front of the nearest guest. ‘Help yourself, then pass it to your neighbour.’ At the second sitting all four of us sat down and did the same. The middle chair stayed empty twice. ‘Who shall we invite tomorrow?’ said the cook.”
+مَا عَمَلُ لَيْلَى؟|What’s Layla’s job?|مُعَلِّمَةٌ|Teacher|طَبَّاخَةٌ|Cook|She has a classroom.
+كَمْ تِلْمِيذًا عِنْدَهَا؟|How many pupils does she have?|أَرْبَعُونَ|Forty|عِشْرُونَ|Twenty|Twice the number of seats.
+مَتَى يَأْتِي النِّصْفُ الثَّانِي؟|When does the second half come?|بَعْدَ الظُّهْرِ|In the afternoon|فِي اللَّيْلِ|At night|After the morning group.
+كَمْ مَائِدَةً تَقْتَرِحُ؟|How many tables does she suggest?|وَاحِدَةً|One|مَائِدَتَيْنِ|Two|Change the time.
+مَنْ يَأْخُذُ الْمِغْرَفَةَ بَعْدَ الضَّيْفِ؟|Who takes the ladle next?|جَارُهُ|His neighbour|الطَّبَّاخُ|The cook|Pass it along the table.
+كَمْ مَرَّةً بَقِيَ الْكُرْسِيُّ خَالِيًا؟|How often did the chair stay empty?|مَرَّتَيْنِ|Twice|مَرَّةً|Once|Count the sittings.
+أُجَرِّبُ طَرِيقَةَ لَيْلَى.|I’ll try Layla’s way.|وَصَلَتِ الْمِغْرَفَةُ إِلَى آخِرِ الْمَائِدَةِ.|The ladle reached the far end.
+أُعِدُّ الْمَائِدَةَ مَرَّةً ثَانِيَةً.|I’ll set the table a second time.|أَخَذَ الْحَمَّالُ مَكَانَ الْمُعَلِّمَةِ.|The porter sat where the teacher had sat.`;

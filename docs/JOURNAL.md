@@ -4416,4 +4416,10 @@ Rabi says he turned back because of the wind. Latifa heard him ask after his lun
 
 The picture and its description give the same information. Asking what Asma saw from the yard is a different question from asking what she could have known a few minutes later.
 
-Where the story stands, the seventeenth Palace hearing includes two visits and 56 decisions. Turn the little millstone in your hands by moving its handle clear of the grain. The last message comes back at the weather post in Mountain Village. Both endings are accessible. The 18 files on the desk now contain 25,351 reading words and 4,212 words in reconstruction prompts. The draft still needs a human reader.
+### 549. The empty chair
+
+An inn at a crossroads. Twenty-four guests, a letter and a chair nobody is quite ready to fill. In the next two books take a potter’s instructions to her three daughters and find a difference between two accounts of a promise.
+
+Tahir accepts “I don’t know” when the evidence is missing. Salma changes the ending of a verb as the listener changes. Usama keeps a record of the plates at his table when the guests change around them. These are the last three serials for the Marketplace.
+
+Where the story stands, the local shelf has 216 evenings and 17 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

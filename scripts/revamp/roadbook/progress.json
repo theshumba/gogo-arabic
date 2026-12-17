@@ -1,14 +1,14 @@
 {
-  "stamp": "2026-12-17T05:41:12Z",
+  "stamp": "2026-12-17T05:46:47Z",
   "release": "ec646e87",
   "next": ["2026-12-17T06:45:00Z", "2026-12-17T08:00:00Z"],
-  "note": "Rabi says he turned back because of the wind. Latifa heard him ask after his lunch. Raise four knots above the mill and hear the boy explain where he found the lid.",
+  "note": "An inn at a crossroads. Twenty-four guests, a letter and a chair nobody is quite ready to fill. In the next two books take a potter’s instructions to her three daughters and find a difference between two accounts of a promise.",
   "recent": "Choose My story or keep your journey and visit Origins in the Wardrobe. Try 36 handwriting sheets, 24 witness files and 16 Palace hearings. Look for the night round and Ranger station in Field guide.",
-  "headline": "Four white knots",
+  "headline": "The empty chair",
   "writing": [
     ["Story scenes", 110, 112, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons and two chapters of Three roads."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 230, 230, 264, "216 single evenings and 14 shorter serials of 24 nights. Each complete serial counts once."],
+    ["Evenings", 230, 233, 264, "216 single evenings and 17 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
     ["Books and circles", 88, 90, 176, "83 books, including 9 shorter editions. 7 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
@@ -17,13 +17,13 @@
     ["Inquiries", 137, 138, 192, "120 language patterns, 17 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T05:41:12Z", "ec646e87", "Four white knots", "Rabi says he turned back because of the wind. Latifa heard him ask after his lunch. Raise four knots above the mill and hear the boy explain where he found the lid.", 44, 1606, 1601],
     ["2026-12-17T05:33:27Z", "ec646e87", "Apples before honey", "Salma is waiting at the top window. Look across the valley for the next parcel, then decide when to crank and when to run the motor. Carry a lost letter and leave a note for the next driver.", 44, 1605, 1601],
     ["2026-12-17T05:30:06Z", "ec646e87", "Bread for two", "After binding the manuscript, take the trader’s road. Set a price for two loaves at the Oasis bakery. Hassan has something to say about it. Sanaa is expecting her delivery in the Marketplace.", 43, 1605, 1601],
     ["2026-12-17T05:27:29Z", "ec646e87", "Until next Thursday", "At nine, Badriya lent the town a cup of lentils until Thursday. The town has paid her back. Eleven years have gone by.", 43, 1603, 1601],
     ["2026-12-17T05:09:41Z", "ec646e87", "Over the orchard", "A basket has to cross a valley. Two neighbours send instructions in Arabic. The new line will carry orders between workshops in all twelve clusters.", 43, 1601, 1601],
     ["2026-12-17T05:00:43Z", "25ce0a9a", "Where you grew up", "Choose My story before you begin, or visit Origins in the wardrobe. Remember fetching a rope for the quay porters. Look at the crate on the Arrival quay to see what happened next.", 43, 1601, 1524],
-    ["2026-12-17T04:58:45Z", "25ce0a9a", "What will you dip the rag in?", "The slate needs washing. Choose water, ink or tea and see what Salim does. All 36 Library sheets are open, from a single alif to the six letters that let go.", 42, 1601, 1524],
-    ["2026-12-17T04:51:23Z", "25ce0a9a", "The house without a mirror", "They keep their portraits inside the cupboard door. Four people live here. The visitor finds a fifth.", 42, 1565, 1524]
+    ["2026-12-17T04:58:45Z", "25ce0a9a", "What will you dip the rag in?", "The slate needs washing. Choose water, ink or tea and see what Salim does. All 36 Library sheets are open, from a single alif to the six letters that let go.", 42, 1601, 1524]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["ec646e87",["Mum’s road",38216,3142],["Handwriting",348,0],["Cases",13024,6219],["Evenings",54345,0],["Long letters",6045,2578],["Long shelf",143437,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6827],["Patterns",15292,5177],["Inquiries",24164,3981]],

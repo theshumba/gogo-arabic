@@ -1,5 +1,44 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const INN = 'SER-MKT-5';
+export const YARD_BOOK = 'EVE-MKT-08';
+export const innLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskUsama(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[INN] ||
+    log.files?.[YARD_BOOK] ||
+    f?.marketArrivalPassed ||
+    f?.marketMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const KILN = 'SER-MKT-4';
+export const CUP_BOOK = 'EVE-MKT-18';
+export const kilnLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskSalma(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[KILN] ||
+    log.files?.[CUP_BOOK] ||
+    f?.makersPassed ||
+    f?.marketMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const PLEDGE = 'SER-MKT-3';
+export const PLANK_BOOK = 'EVE-MKT-03';
+export const pledgeLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskTahir(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[PLEDGE] ||
+    log.files?.[PLANK_BOOK] ||
+    f?.councilPassed ||
+    f?.marketMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const COUNTER = 'SER-MKT-2';
 export const HALA_BOOK = 'EVE-MKT-06';
 export const counterLimit = (file) => Math.floor(file.marks.length / 4) * 4;
@@ -168,6 +207,9 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === INN && ['plate', 'served'].includes(k)) &&
+        !(id === KILN && ['turned', 'called'].includes(k)) &&
+        !(id === PLEDGE && ['stamp', 'checked'].includes(k)) &&
         !(id === COUNTER && ['basket', 'orders'].includes(k)) &&
         !(id === RECEIPTS && ['settled', 'share'].includes(k)) &&
         !(id === GATE && ['tray', 'restored'].includes(k)) &&
@@ -196,6 +238,20 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === INN) {
+    if (Object.hasOwn(file, 'plate') && (step !== 1 || ![1, 2, 4, 5].includes(file.plate)))
+      return false;
+    if (Object.hasOwn(file, 'served') && !indexed(file.served, innLimit(file) * 2)) return false;
+  }
+  if (id === KILN) {
+    if (Object.hasOwn(file, 'turned') && (step !== 1 || file.turned !== true)) return false;
+    if (Object.hasOwn(file, 'called') && !indexed(file.called, kilnLimit(file) * 2)) return false;
+  }
+  if (id === PLEDGE) {
+    if (Object.hasOwn(file, 'stamp') && (step !== 1 || !indexed(file.stamp, 2))) return false;
+    if (Object.hasOwn(file, 'checked') && !indexed(file.checked, pledgeLimit(file) * 2))
+      return false;
+  }
   if (id === COUNTER && !validOrders(file)) return false;
   if (id === RECEIPTS) {
     if (Object.hasOwn(file, 'settled') && !indexed(file.settled, receiptLimit(file) * 2))
@@ -308,6 +364,9 @@ export function validSeries(series) {
         GATE,
         RECEIPTS,
         COUNTER,
+        PLEDGE,
+        KILN,
+        INN,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

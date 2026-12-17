@@ -24,6 +24,9 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { inn, nextPlace } from '../../../src/revamp/evenings/tales/inn/index.js';
+import { kiln, nextCall } from '../../../src/revamp/evenings/tales/kiln/index.js';
+import { pledge, nextCopy, rulings } from '../../../src/revamp/evenings/tales/pledge/index.js';
 import { village } from '../../../src/revamp/evenings/tales/village/index.js';
 import { nextEntry } from '../../../src/revamp/evenings/tales/village/filing.js';
 import { missingDay } from '../../../src/revamp/evenings/tales/missingDay/index.js';
@@ -42,6 +45,12 @@ import {
   FIG_BOOK,
   COUNTER,
   HALA_BOOK,
+  PLEDGE,
+  KILN,
+  INN,
+  YARD_BOOK,
+  CUP_BOOK,
+  PLANK_BOOK,
   READERS,
   BASIM_BOOK,
   LETTERS,
@@ -67,6 +76,9 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inInn = mode.includes('inn') || mode.includes('all');
+const inKiln = mode.includes('kiln') || mode.includes('all');
+const inPledge = mode.includes('pledge') || mode.includes('all');
 const inCounter = mode.includes('counter') || mode.includes('all');
 const inReceipts = mode.includes('receipts') || mode.includes('all');
 const inGate = mode.includes('gate') || mode.includes('all');
@@ -129,7 +141,7 @@ try {
           ]
         : inFarm
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
-          : inMarket || inReceipts || inCounter
+          : inMarket || inReceipts || inCounter || inPledge || inKiln || inInn
             ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
             : inLibrary || inCarts || inDay || inGate || inReaders || inLetters || inVillage
               ? OASIS_AND_LIBRARY
@@ -2045,9 +2057,9 @@ try {
       'Completed 24 village quarrels with 48 meanings, 216 replies, four summaries and 24 alphabetic insertions.'
     );
   }
-  // Shared walk for the letter, reader and gate books. Each keeps its own
+  // A shared walk for the later Library and Marketplace serials. Each keeps its own
   // visit, exercise, return after a closed panel and side activity below.
-  async function playLibraryBook({
+  async function playSerial({
     id,
     bookId,
     title,
@@ -2126,7 +2138,7 @@ try {
     console.log(title + ' · reached the last night, 216 replies and four recaps.');
   }
   if (inLetters)
-    await playLibraryBook({
+    await playSerial({
       id: LETTERS,
       bookId: HANI_BOOK,
       title: "The astronomer's neighbour",
@@ -2212,7 +2224,7 @@ try {
       },
     });
   if (inReaders)
-    await playLibraryBook({
+    await playSerial({
       id: READERS,
       bookId: BASIM_BOOK,
       title: 'The book that its readers wrote',
@@ -2281,8 +2293,249 @@ try {
         await page.setViewportSize(wide);
       },
     });
+  if (inInn)
+    await playSerial({
+      id: INN,
+      bookId: YARD_BOOK,
+      title: 'The inn at the crossroads',
+      teller: 'Usama',
+      first: 'inn',
+      returnTo: 'The yard when it is empty',
+      journey: inn,
+      world: 'Marketplace',
+      exercise: async ({ b, n, state, visit }) => {
+        if (n === 1) {
+          await tap('Place 5');
+          await tap('Serve here');
+          await snap('inn-hint');
+        }
+        await tap('Place ' + b.target);
+        if (n === 1) {
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).plate, b.target);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Show the place');
+          await button('Show the place').scrollIntoViewIfNeeded();
+          await snap('inn-seats-small');
+          const boxes = await room.locator('[role="group"] button').evaluateAll((list) =>
+            list.map((item) => {
+              const { x, y, width, height } = item.getBoundingClientRect();
+              return { x, y, width, height };
+            })
+          );
+          assert.equal(boxes.length, 5);
+          assert.ok(
+            boxes.every(
+              (b, i) =>
+                b.width >= 44 &&
+                b.height >= 44 &&
+                b.y === boxes[0].y &&
+                (i === 0 || b.x > boxes[i - 1].x)
+            )
+          );
+          await tap('Meaning');
+        }
+        if (n === 22) await snap('inn-order');
+        await tap('Serve here');
+        assert.equal((await state()).plate, undefined);
+      },
+      onReply: async ({ n, i }) => {
+        if (n === 13 && i === 8) {
+          await tap('Usama’s words');
+          await tap('Read the first two pages again');
+          await snap('inn-evidence');
+        }
+      },
+      atDesk: async ({ state, visit }) => {
+        await tap(/^Serve across the table/);
+        for (let w = nextPlace(await state()); w; w = nextPlace(await state())) {
+          if (w.cursor === 0) {
+            await tap('Place ' + (6 - w.answer));
+            await snap('inn-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Serve across the table/);
+            assert.equal((await state()).served, 1);
+            await tap('Meaning');
+            await tap('Usama’s way');
+            await snap('inn-change');
+            await tap('Meaning');
+          }
+          if (w.cursor === 17) {
+            await page.setViewportSize(phone);
+            await button('Place ' + w.answer).scrollIntoViewIfNeeded();
+            await snap('inn-change-phone');
+            await page.setViewportSize(wide);
+          }
+          await tap('Place ' + w.answer);
+          assert.equal((await state()).served, w.cursor + 1);
+        }
+        await tap('Back to Usama');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).served, 48);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the guest list/);
+        await tap('Earlier guest');
+        await tap('Meaning');
+        await snap('inn-book');
+        await tap('Back to Usama');
+        await tap('Meaning');
+      },
+    });
+  if (inKiln)
+    await playSerial({
+      id: KILN,
+      bookId: CUP_BOOK,
+      title: "The potter's three daughters",
+      teller: 'Salma',
+      first: 'kiln',
+      returnTo: 'The same cup every year',
+      journey: kiln,
+      world: 'Marketplace',
+      streetEntry: true,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.names.find((p) => p !== b.actor).ar);
+          await snap('kiln-actor');
+        }
+        await tap(b.actor.ar);
+        if (n === 1) {
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).turned, true);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Salma’s example');
+          await button('Salma’s example').scrollIntoViewIfNeeded();
+          await snap('kiln-pass-small');
+          await tap('Meaning');
+        }
+        if (n === 22) await snap('kiln-pass');
+        await cards.nth(b.forms.indexOf(b.pass.result)).tap();
+        assert.equal((await state()).turned, undefined);
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        await tap(/^Call across the workshop/);
+        for (let w = nextCall(await state()); w; w = nextCall(await state())) {
+          if (w.cursor === 0) {
+            await tap(w.choices.find((x) => x !== w.answer).ar);
+            await snap('kiln-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Call across the workshop/);
+            assert.equal((await state()).called, 1);
+            await tap('Meaning');
+            await tap('Salma’s example');
+            await snap('kiln-change');
+            await tap('Meaning');
+          }
+          if (w.cursor === 17) {
+            await page.setViewportSize(phone);
+            await button(w.answer.ar).scrollIntoViewIfNeeded();
+            await snap('kiln-call-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).called, w.cursor + 1);
+        }
+        await tap('Back to Salma');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).called, 48);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the workshop calls/);
+        await tap('Earlier job');
+        await tap('Meaning');
+        await snap('kiln-four');
+        await tap('Back to Salma');
+        await tap('Meaning');
+      },
+    });
+  if (inPledge)
+    await playSerial({
+      id: PLEDGE,
+      bookId: PLANK_BOOK,
+      title: 'The weight of a word',
+      teller: 'Tahir',
+      first: 'pledge',
+      returnTo: 'A bargain that both sides lost',
+      journey: pledge,
+      world: 'Marketplace',
+      exercise: async ({ b, n, state, visit }) => {
+        if (n === 1) {
+          await tap(b.pieces[1].ar);
+          await tap('Seal this copy');
+        }
+        await tap(b.word);
+        if (n === 1) {
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).stamp, 0);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('See Tahir’s copy');
+          await button('See Tahir’s copy').scrollIntoViewIfNeeded();
+          await snap('pledge-seal-small');
+          await tap('Meaning');
+        }
+        if (n === 22) await snap('pledge-seal');
+        await tap('Seal this copy');
+        assert.equal((await state()).stamp, undefined);
+      },
+      atDesk: async ({ state, visit }) => {
+        await tap(/^Compare two accounts/);
+        for (let w = nextCopy(await state()); w; w = nextCopy(await state())) {
+          if (w.cursor === 0) {
+            await tap(rulings.find((x) => x !== w.answer).ar);
+            await snap('pledge-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Compare two accounts/);
+            assert.equal((await state()).checked, 1);
+            await tap('Meaning');
+            await tap('Tahir’s reason');
+            await snap('pledge-revision');
+            await tap('Meaning');
+          }
+          if (w.cursor === 17) {
+            await page.setViewportSize(phone);
+            await button(w.answer.ar).scrollIntoViewIfNeeded();
+            await snap('pledge-revision-phone');
+            await page.setViewportSize(wide);
+          }
+          await tap(w.answer.ar);
+          assert.equal((await state()).checked, w.cursor + 1);
+        }
+        await tap('Back to Tahir');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).checked, 48);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the paired notes/);
+        await tap('Note 7');
+        await tap('Meaning');
+        await snap('pledge-compare');
+        await tap('Back to Tahir');
+        await tap('Meaning');
+      },
+    });
   if (inCounter)
-    await playLibraryBook({
+    await playSerial({
       id: COUNTER,
       bookId: HALA_BOOK,
       title: 'Forty days a shopkeeper',
@@ -2357,7 +2610,7 @@ try {
       },
     });
   if (inReceipts)
-    await playLibraryBook({
+    await playSerial({
       id: RECEIPTS,
       bookId: FIG_BOOK,
       title: 'The honest thief',
@@ -2427,7 +2680,7 @@ try {
       },
     });
   if (inGate)
-    await playLibraryBook({
+    await playSerial({
       id: GATE,
       bookId: SALT_BOOK,
       title: 'The argument with the camels in it',

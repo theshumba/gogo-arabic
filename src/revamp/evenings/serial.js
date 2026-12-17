@@ -17,6 +17,9 @@ import {
   GATE,
   RECEIPTS,
   COUNTER,
+  PLEDGE,
+  KILN,
+  INN,
   guessNights,
 } from './serialLog.js';
 // A stable order across restores. Give both sides four or five right answers
@@ -126,6 +129,28 @@ export function seriesEvent(log, event, series, id = WELL) {
   if (id === DOORSTEP && file.step === 1 && guessNights.includes(episode.number)) {
     if (type !== 'guess' || !Number.isInteger(value) || value < 0 || value > 4) return log;
     return amend({ step: 2, guesses: (file.guesses ?? '') + value });
+  }
+  if (id === INN && file.step === 1) {
+    const { plate, ...position } = file;
+    if (type === 'place' && [1, 2, 4, 5].includes(value) && plate !== value)
+      return amend({ plate: value });
+    if (type !== 'serve' || plate === undefined || value !== plate) return log;
+    return value === episode.target ? amend({ step: 2 }, position) : retry();
+  }
+  if (id === KILN && file.step === 1) {
+    const { turned, ...position } = file;
+    if (!turned && type === 'actor' && episode.names.some((name) => name.ar === value))
+      return value === episode.actor.ar ? amend({ turned: true }) : retry();
+    if (turned && type === 'pass' && episode.forms.some((line) => line.ar === value))
+      return value === episode.pass.result.ar ? amend({ step: 2 }, position) : retry();
+    return log;
+  }
+  if (id === PLEDGE && file.step === 1) {
+    const { stamp, ...position } = file;
+    if (type === 'draft' && Number.isInteger(value) && value >= 0 && value < 3 && stamp !== value)
+      return amend({ stamp: value });
+    if (type !== 'seal' || stamp === undefined || stamp !== value) return log;
+    return episode.pieces[stamp].ar === episode.word ? amend({ step: 2 }, position) : retry();
   }
   if (id === COUNTER && file.step === 1) {
     const { basket = '', ...position } = file;

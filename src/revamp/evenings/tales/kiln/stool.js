@@ -1,0 +1,51 @@
+export const stool = `1|My father’s thumb
+أَدَارَتْ سَلْمَى الْكُوبَ الْأَزْرَقَ بَيْنَ يَدَيْهَا. قَالَتْ: «سَأَلَتْنِي مَيْسُونُ ذَاتَ يَوْمٍ كَيْفَ تَعَلَّمْتُ صِنَاعَةَ الْأَكْوَابِ. قُلْتُ لَهَا: تَعَلَّمْتُهَا مِنْ إِبْهَامِ أَبِي. فَضَحِكَتْ وَقَالَتْ: وَمَاذَا فَعَلَتْ بَقِيَّةُ أَصَابِعِهِ طُولَ تِلْكَ السِّنِينَ؟»|Salma turned the blue cup in her hands. “Maysun once asked me how I learnt to make cups. ‘From Father’s thumb.’ She laughed. ‘What were the rest of his fingers doing all those years?’”
+«كَانَ أَبِي مَسْعُودٌ فَخَّارًا فِي السُّوقِ وَكُنَّا ثَلَاثَ بَنَاتٍ. أَجْلِسُ أَنَا عِنْدَ الْعَجَلَةِ أَدِيرُهَا بِقَدَمِي. وَتَقِفُ رَشَا عِنْدَ الْبَابِ تُحَدِّثُ الْمَارَّةَ. وَتَجْلِسُ هَنَاءُ وَسَطَ الدُّكَّانِ تَكْتُبُ كُلَّ مَا تَرَاهُ وَتَسْمَعُهُ.»|“Our father Masud was a potter in the market. He had three daughters. I sat at the wheel, turning it with my foot. Rasha stood at the door talking to passersby. Hanaa sat in the middle of the shop writing down everything she saw and heard.”
+«ذَاتَ صَبَاحٍ صَنَعَ أَبِي كُوبًا مِنَ الطِّينِ وَضَغَطَ بِإِبْهَامِهِ عَلَى أَعْلَى الْمِقْبَضِ. فَبَقِيَ فِي الطِّينِ أَثَرٌ صَغِيرٌ. مَدَدْتُ يَدِي لِأَمْحُوَهُ فَقَالَ: دَعِيهِ يَا سَلْمَى. هَذَا أَهَمُّ مَا فِي الْكُوبِ كُلِّهِ.»|“One morning Father made a clay cup and pressed his thumb on top of the handle. A little hollow remained. I reached out to smooth it away. ‘Leave it, Salma. That’s the most important part of the whole cup.’”
+مَنْ سَأَلَ سَلْمَى عَنْ صِنَاعَةِ الْأَكْوَابِ؟|Who asked Salma how she learnt?|مَيْسُونُ|Maysun|رَشَا|Rasha|She laughed at the answer.
+مِنْ أَيِّ إِصْبَعٍ تَعَلَّمَتْ؟|Which finger taught her?|مِنَ الْإِبْهَامِ|The thumb|مِنَ الْخِنْصَرِ|The little finger|The answer surprised Maysun.
+مَنْ تُدِيرُ الْعَجَلَةَ؟|Who turns the wheel?|سَلْمَى|Salma|هَنَاءُ|Hanaa|It’s the storyteller.
+أَيْنَ تَقِفُ رَشَا؟|Where does Rasha stand?|عِنْدَ الْبَابِ|At the door|خَلْفَ الْعَجَلَةِ|Behind the wheel|She can see people passing.
+أَيْنَ تَرَكَ أَبُوهُنَّ أَثَرًا؟|Where did their father leave a mark?|عَلَى أَعْلَى الْمِقْبَضِ|On top of the handle|فِي قَاعِ الْكُوبِ|In the bottom|It was made with a thumb.
+مَاذَا أَرَادَتْ سَلْمَى أَنْ تَفْعَلَ؟|What did Salma want to do?|أَنْ تَمْحُوَ الْأَثَرَ|Smooth away the mark|أَنْ تَزِيدَ الْأَثَرَ|Make it deeper|Father stopped her.
+أَنْظُرُ إِلَى مِقْبَضِ كُوبِي.|I’ll inspect my cup’s handle.|وَجَدْتَ عَلَى الْمِقْبَضِ مَكَانًا لِإِبْهَامِكَ.|You found a place on the handle for your thumb.
+أَسْأَلُ هَنَاءَ عَنْ دَفْتَرِهَا.|I’ll ask Hanaa about her notebook.|أَرَتْكَ هَنَاءُ رَسْمًا لِإِبْهَامِ أَبِيهَا.|Hanaa showed you a sketch of her father’s thumb.
+
+2|The cup nobody bought
+«تَرَكَ أَبِي ذَلِكَ الْكُوبَ يَجِفُّ وَوَضَعَ إِلَى جَانِبِهِ كُوبًا آخَرَ مِثْلَهُ لَيْسَ عَلَى مِقْبَضِهِ أَثَرٌ. وَلَمَّا خَرَجَا مِنَ الْفُرْنِ وَبَرَدَا أَعْطَاهُمَا لِرَشَا وَقَالَ: ضَعِيهِمَا عِنْدَ الْبَابِ مِنْ غَيْرِ أَنْ تَذْكُرِي الْفَرْقَ بَيْنَهُمَا.»|“Father left the cup to dry. Beside it he put another just like it without the mark. After firing, when both were cool, he gave them to Rasha. ‘Put them at the door. Don’t mention the difference.’”
+«وَقَفَ عِنْدَنَا فِي ذَلِكَ الصَّبَاحِ سِتَّةُ أَشْخَاصٍ. سَأَلَ ثَلَاثَةٌ مِنْهُمْ عَنِ الثَّمَنِ. وَطَلَبَ رَجُلٌ مِنْهُمْ أَنْ يَرَى لَوْنًا آخَرَ. وَسَأَلَتِ اِمْرَأَةٌ عَنْ أَوَانِي الْمَطْبَخِ. وَمَرَّ السَّادِسُ مِنْ غَيْرِ كَلَامٍ.»|“Six people stopped that morning. Three asked the price. One man asked to see another colour. A woman asked about cooking pots. The sixth moved on without a word.”
+«لَمْ يَشْتَرِ أَحَدٌ مِنْهُمْ كُوبًا. قُلْتُ لِأَبِي: أَرَأَيْتَ؟ لَا فَرْقَ بَيْنَهُمَا. فَقَالَ: يَا هَنَاءُ، اِقْرَئِي لِأُخْتِكِ مَا كَتَبْتِ. قَرَأَتْ: رَفَعَ السِّتَّةُ الْكُوبَ ذَا الْأَثَرِ. وَوَاحِدٌ فَقَطْ رَفَعَ الْآخَرَ أَيْضًا.»|“Neither cup sold. ‘See, Father? There’s no difference.’ ‘Hanaa, read your sister what you wrote.’ ‘All six picked up the cup with the mark. Only one picked up the other as well.’”
+مَا الَّذِي يَنْقُصُ الْكُوبَ الثَّانِيَ؟|What’s missing on the second cup?|أَثَرُ الْإِبْهَامِ|The thumb mark|الْمِقْبَضُ|The handle|Both have handles.
+لِمَنْ أَعْطَى الْأَبُ الْكُوبَيْنِ؟|Who received the cups?|لِرَشَا|Rasha|لِهَنَاءَ|Hanaa|She displays them at the door.
+كَمْ شَخْصًا سَأَلَ عَنِ الثَّمَنِ؟|How many asked about price?|ثَلَاثَةٌ|Three|سِتَّةٌ|Six|Half the visitors.
+مَاذَا طَلَبَ الرَّجُلُ أَنْ يَرَى؟|What did one man ask to see?|لَوْنًا آخَرَ|Another colour|دَفْتَرًا|A notebook|The cups looked alike.
+مَا عَدَدُ الْأَكْوَابِ الَّتِي بِيعَتْ؟|How many cups sold?|لَمْ يُبَعْ شَيْءٌ|None|كُوبٌ وَاحِدٌ|One|Look past the sales.
+أَيَّ كُوبٍ رَفَعَ السِّتَّةُ؟|Which cup did all six pick up?|الْكُوبَ ذَا الْأَثَرِ|The marked one|الْكُوبَ الْآخَرَ|The other one|Hanaa recorded more than sales.
+أَكْتُبُ عَدَدَ مَنْ رَفَعَ الْكُوبَ.|I’ll count those who lifted the cup.|أَضَافَتْ هَنَاءُ عَدَدَكَ إِلَى دَفْتَرِهَا.|Hanaa added your count to her ledger.
+أُبَدِّلُ مَكَانَيِ الْكُوبَيْنِ.|I’ll swap the cups round.|اِخْتَارَ السَّابِعُ الْكُوبَ ذَا الْأَثَرِ أَيْضًا.|The seventh person chose the marked cup too.
+
+3|A sale for a question
+«فِي الْيَوْمِ الثَّالِثِ جَاءَ شَيْخٌ يَحْمِلُ عَصًا فِي يَدِهِ الْيُمْنَى. أَخَذَ الْكُوبَ ذَا الْأَثَرِ بِيَدِهِ الْيُسْرَى وَأَدَارَهُ ثُمَّ أَعَادَهُ إِلَى الطَّاوِلَةِ. وَأَخَذَ الْكُوبَ الثَّانِيَ وَقَالَ لِرَشَا: بِكَمْ هَذَا؟»|“On the third day an old man came with a stick in his right hand. He picked up the marked cup with his left hand, turned it and put it back down. He took the second cup. ‘How much is this one, Rasha?’”
+«قَالَتْ: بِدِرْهَمٍ وَسُؤَالٍ. قَالَ: عِنْدِي الدِّرْهَمُ فَمَا السُّؤَالُ؟ قَالَتْ: لِمَاذَا تَرَكْتَ الْأَوَّلَ؟ وَضَعَ إِبْهَامَهُ عَلَى الْمِقْبَضِ وَقَالَ: الَّذِي صَنَعَ هَذَا الْمَكَانَ لِإِبْهَامِي جَعَلَهُ يَمِيلُ إِلَى الْيَمِينِ وَأَنَا أَحْمِلُ كُوبِي بِيَدِي الْيُسْرَى.»|“‘One dirham and a question.’ ‘I’ve the dirham. What’s the question?’ ‘Why did you put the first one back?’ He laid his thumb on the handle. ‘Whoever made this little place for my thumb tipped it to the right. I carry my cup in my left hand.’”
+«رَجَعَتْ رَشَا إِلَيْنَا وَمَعَهَا أَوَّلُ دِرْهَمٍ مِنْ بَيْعِ الْكُوبَيْنِ. قَالَتْ هَنَاءُ: أَيْنَ أَكْتُبُ الْجَوَابَ؟ قَالَ أَبِي: فِي سَطْرٍ وَحْدَهُ. رُبَّمَا كَانَ هَذَا الْجَوَابُ أَغْلَى مِنْ كُلِّ مَا بِعْنَاهُ فِي هَذَا الشَّهْرِ.»|“Rasha brought us the first dirham from the two cups. ‘Where do I put the answer?’ asked Hanaa. ‘Give it a line to itself,’ said Father. ‘It might be worth more than everything we sold this month.’”
+مَاذَا فِي يَدِ الشَّيْخِ الْيُمْنَى؟|What occupied the old man’s right hand?|عَصًا|A stick|كُوبٌ|A cup|He used his other hand for the cup.
+عَنْ ثَمَنِ أَيِّ كُوبٍ سَأَلَ؟|Which cup did he ask the price of?|الثَّانِي|The second|الْأَوَّلِ|The first|He’d put one back.
+مَاذَا أَرَادَتْ رَشَا مَعَ الدِّرْهَمِ؟|What did Rasha want besides the coin?|جَوَابًا|An answer|عَصًا|A stick|She asked him something.
+بِأَيِّ يَدٍ يَحْمِلُ كُوبَهُ؟|Which hand holds his cup?|بِالْيُسْرَى|His left|بِالْيُمْنَى|His right|The hollow tipped the wrong way.
+أَيْنَ سَتَكْتُبُ هَنَاءُ الْجَوَابَ؟|Where will Hanaa put the answer?|فِي سَطْرٍ وَحْدَهُ|On a line of its own|عَلَى الْكُوبِ|On the cup|Father values what they heard.
+مَنْ رَأَى فِي الْجَوَابِ قِيمَةً كَبِيرَةً؟|Who considered the answer valuable?|الْأَبُ|Father|الشَّيْخُ|The customer|He compared it with a month’s sales.
+أُجَرِّبُ الْمِقْبَضَ بِيَدِي الْيُسْرَى.|I’ll try the handle in my left hand.|عَرَفْتَ مَا وَجَدَهُ الشَّيْخُ تَحْتَ إِبْهَامِهِ.|You felt what the old man felt under his thumb.
+أَضَعُ الدِّرْهَمَ فِي الصُّنْدُوقِ.|I’ll put the dirham in the till.|رَنَّ الدِّرْهَمُ فِي الصُّنْدُوقِ الْفَارِغِ.|The dirham rang in the empty box.
+
+4|The three-legged stool
+«فِي تِلْكَ اللَّيْلَةِ أَعْطَانَا أَبِي مِفْتَاحَ الدُّكَّانِ وَقَالَ: سَأَزُورُ أَخِي فِي الْجَبَلِ وَأَبْقَى عِنْدَهُ حَتَّى نِهَايَةِ الصَّيْفِ. فَمَنْ تَأْخُذُ الْمِفْتَاحَ مِنْكُنَّ؟ مَدَدْنَا أَيْدِيَنَا الثَّلَاثَ فِي وَقْتٍ وَاحِدٍ.»|“That night Father handed us the shop key. ‘I’m visiting my brother in the mountains till the end of summer. Which of you will take this?’ Three hands went out together.”
+«قُلْتُ: أَنَا أَصْنَعُ الْأَكْوَابَ. وَقَالَتْ رَشَا: وَأَنَا أَبِيعُهَا. وَقَالَتْ هَنَاءُ: وَأَنَا أَكْتُبُ مَا صَنَعَتْ هَذِهِ وَمَا بَاعَتْ تِلْكَ. سَحَبَ أَبِي مِنْ تَحْتِ الطَّاوِلَةِ مَقْعَدَهُ الصَّغِيرَ وَقَلَبَهُ أَمَامَنَا وَقَالَ: اِخْتَرْنَ رِجْلًا وَاحِدَةً مِنْ أَرْجُلِهِ الثَّلَاثِ.»|“‘I make the cups.’ ‘I sell them,’ said Rasha. ‘I write down what one makes and the other sells,’ said Hanaa. Father took his little stool from under the table and turned it upside down. ‘Pick one of its three legs.’”
+«قَالَتْ رَشَا: ثُمَّ مَاذَا؟ قَالَ: نَتْرُكُ لِلْمَقْعَدِ تِلْكَ الرِّجْلَ وَحْدَهَا. فَضَحِكْنَا وَأَخَذْنَا الْمِفْتَاحَ مَعًا. وَفِي صَبَاحِ الْغَدِ حَمَلْتُ مَقْعَدَ أَبِي إِلَى الْعَجَلَةِ فَوَجَدْتُ تَحْتَهُ طَلَبًا مِنْ طَبَّاخٍ يُسَمَّى عَامِرًا.»|“‘And then?’ asked Rasha. ‘Leave the stool with that leg alone.’ We laughed and took the key together. The next morning I carried Father’s stool over to the wheel and found an order underneath it from a cook called Amir.”
+مَنْ يَزُورُ الْأَبُ؟|Who is Father visiting?|أَخَاهُ|His brother|صَدِيقَهُ|His friend|In the mountains.
+كَمْ يَدًا اِمْتَدَّتْ لِلْمِفْتَاحِ؟|How many hands reached for the key?|ثَلَاثٌ|Three|وَاحِدَةٌ|One|They moved together.
+مَنْ تَكْتُبُ مَا تَبِيعُهُ رَشَا؟|Who writes down Rasha’s sales?|هَنَاءُ|Hanaa|سَلْمَى|Salma|She keeps both records.
+مِنْ أَيْنَ سَحَبَ الْمَقْعَدَ؟|Where did Father take the stool from?|مِنْ تَحْتِ الطَّاوِلَةِ|Under the table|مِنَ الْمَخْزَنِ|From the warehouse|He turned it over.
+كَيْفَ أَخَذْنَ الْمِفْتَاحَ؟|How did they take the key?|مَعًا|Together|وَاحِدَةً بَعْدَ أُخْرَى|One at a time|All three legs are useful.
+مَا مِهْنَةُ عَامِرٍ؟|What does Amir do?|طَبَّاخٌ|Cook|فَخَّارٌ|Potter|He left them an order.
+أَفْتَحُ الطَّلَبَ مَعَ سَلْمَى.|I’ll open the order with Salma.|قَرَأْتُمَا السَّطْرَ الْأَوَّلَ مَرَّتَيْنِ.|The two of you read the opening line twice.
+أُقَرِّبُ الْمَقْعَدَ مِنَ الْعَجَلَةِ.|I’ll bring the stool closer to the wheel.|جَلَسَتْ سَلْمَى وَالطَّلَبُ فِي يَدِهَا.|Salma sat with the order in her hand.`;
