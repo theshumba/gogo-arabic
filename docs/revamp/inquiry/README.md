@@ -175,3 +175,7 @@ The 35th hearing has 1,291 draft Arabic reading words, 30 questions, 24 notes co
 ## A loaf that went nowhere
 
 There are now 36 hearings and one longer investigation. This hearing has 1,323 Arabic reading words and 228 words in 24 notes. The kitchen and Souk balances each show three weights. The figures are part of the story. Only the bread on the boards can be compared. The two endings leave different traces among the loaves at Fatima’s in Oasis Village.
+
+## Two pieces of paper and the fourth button
+
+There are 38 Palace hearings. The newest pair has four sittings with 2,767 draft Arabic reading words and 455 words in 48 written lines. There are twelve painted arrangements and descriptions. The bridge at the delivery quay and the low table in the travellers’ inn each keep a different trace for both endings.

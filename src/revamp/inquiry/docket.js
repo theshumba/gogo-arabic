@@ -262,6 +262,20 @@ export const docket = [
     'By the time she got home it was lighter. Iman has been called as an expert.',
     () => import('./matters/HRG-36.js'),
   ],
+  [
+    'HRG-37',
+    'Palace',
+    'The boat that was lent for an afternoon',
+    'It was a long afternoon. It went on until Thursday.',
+    () => import('./matters/HRG-37.js'),
+  ],
+  [
+    'HRG-38',
+    'Palace',
+    'The coat that was left at the inn',
+    'The host has worn it all winter. She did write.',
+    () => import('./matters/HRG-38.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

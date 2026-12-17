@@ -3,6 +3,97 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-38': [
+    {
+      title: 'At the door',
+      clue: both(
+        'حِينَ فَتَحَتْ سُهَادُ الْبَابَ كَانَتْ قَدْ خَاطَتْ زِرًّا نُحَاسِيًّا مَكَانَ الرَّابِعِ.',
+        'When Suhad opened the door she had already sewn a brass button in the fourth place.'
+      ),
+      action: 'Which coat did Asma see on her return?',
+      moves: ['Brass at the bottom', 'Loose thread', 'Four wooden buttons'],
+      captions: [
+        'Three wooden buttons with a brass one below them.',
+        'Three wooden buttons and a loose thread in the fourth place.',
+        'Four matching olive-wood buttons.',
+      ],
+      start: 2,
+      answer: 0,
+      retry:
+        'At the door the replacement is already on the coat. Look for a different material in the last place.',
+      found: both(
+        'اِخْتَلَفَ الزِّرُّ الرَّابِعُ عَنِ الثَّلَاثَةِ الَّتِي فَوْقَهُ.',
+        'The fourth button was different from the three above it.'
+      ),
+    },
+    {
+      title: 'Under your fingernail',
+      clue: both(
+        'فِي ظَهْرِ الزِّرِّ سِينٌ بِأَسْنَانِهَا الثَّلَاثِ مِنْ غَيْرِ نُقَطٍ.',
+        'On the back is a sīn with three teeth and no dots.'
+      ),
+      action: 'Which mark did her mother leave for Asma?',
+      moves: ['A line', 'ش', 'س'],
+      captions: [
+        'One dark line across the wood.',
+        'Three teeth and a curve, with three dots above. Two holes for thread at the top.',
+        'Three teeth and a curve with no dots. The two holes at the top are for thread.',
+      ],
+      start: 0,
+      answer: 2,
+      retry:
+        'Ignore the two holes for thread. Three little dots above the teeth would make a shīn.',
+      found: both(
+        'وَجَدَتْ أَسْمَاءُ سِينَ اسْمِهَا وَقَرَأَتْهَا بِطَرَفِ إِصْبَعِهَا.',
+        'Asma found the sīn from her name and read it with her fingertip.'
+      ),
+    },
+  ],
+  'HRG-37': [
+    {
+      title: 'At the little bridge',
+      clue: both(
+        'هَيِّئْ لِعِمْرَانَ مَا أَعَارَهُ يُونُسُ. بَقِيَ الطَّوِيلَانِ ذَوَا الشَّرِيطَيْنِ الْأَزْرَقَيْنِ عِنْدَ صَاحِبِ الْقَارِبِ.',
+        'Set out what Yunus lent Imran. The long oars with blue bands stayed with the owner.'
+      ),
+      action: 'Which oars went to the island?',
+      moves: ['One of each', 'Two long', 'Two short'],
+      captions: [
+        'A long oar with a blue band and a short one without.',
+        'Two long oars on the quay. A strip of wool is tied near each grip.',
+        'Two short oars with room to spare. Neither has a band.',
+      ],
+      start: 1,
+      answer: 2,
+      retry:
+        'The shelves and bench filled the stern. Leave both blue bands with Yunus and his son.',
+      found: both(
+        'خَرَجَ عِمْرَانُ بِالْمِجْدَافَيْنِ الْقَصِيرَيْنِ وَبَقِيَ الطَّوِيلَانِ مَعَ يُونُسَ.',
+        'Imran took the two short oars across. Yunus kept the long ones.'
+      ),
+    },
+    {
+      title: 'The clipped corner',
+      clue: both(
+        'قَطَعَ عَامِرٌ زَاوِيَةً مِنْ وَرَقَةِ عَمَّتِهِ. ضَعْ بِجَانِبِهَا مَا أَرَادَتْ أَنْ تُبْقِيَهُ عِنْدَهَا.',
+        'Amir cut a corner from his aunt’s slip. Place the thing she wanted to keep a little longer beside it.'
+      ),
+      action: 'What was Yunus writing about?',
+      moves: ['Case of cups', 'Trunk of books', 'Borrowed boat'],
+      captions: [
+        'The clipped slip and Latifa’s third case with cups.',
+        'The clipped slip and a chest full of books for the reading room.',
+        'The clipped slip and a little model of the boat Imran borrowed.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Amir’s aunt was waiting for a shelf. Which of these things would she put on it?',
+      found: both(
+        'أَذِنَ لَهَا أَنْ تَرُدَّ صُنْدُوقَ الْكُتُبِ يَوْمَ الْخَمِيسِ.',
+        'He agreed that she could return the book trunk on Thursday.'
+      ),
+    },
+  ],
   'HRG-36': [
     {
       title: 'Grandmother’s kitchen',

@@ -31,6 +31,24 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'travellers-inn|low table',
+    [
+      'HRG-38',
+      'A little bag of green cloth lies on the low table. Its brass button shines. The toe of a very small shoe peeps out beside it.',
+      'A round impression in a piece of wax. Somebody has put a little mirror against it so you can see the letter the right way round.',
+      'In Oasis Village, look at the low table in the travellers’ inn.',
+    ],
+  ],
+  [
+    'delivery-quay|the little bridge',
+    [
+      'HRG-37',
+      'Two children have chalked a tiny courtyard at the end of the bridge. On the table are seven cups, one with a different handle.',
+      'A paper boat has been tied to the ring. Tuesday and Thursday fill the sails. A length of blue wool disappears over the edge of the bridge.',
+      'On the Coast, look at the little bridge at the delivery quay.',
+    ],
+  ],
+  [
     'bakery|bread',
     [
       'HRG-36',

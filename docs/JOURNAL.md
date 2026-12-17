@@ -4904,4 +4904,10 @@ The Pages build 0afabe4c comes from source 68d46f10. All 56 District stories now
 
 The frozen copy passed 1,451 tests in 238 files. The released opening played through a dropped request, a return and a full film. The game reached all the main rooms in both copies. A clean offline tab reached Continue, the desk and Palace with the network disabled. The public page matched the isolated build. Its 22 packs hold 1,893 assets including 543 registered V4 files. Only playable output went to the public branch.
 
-Where the story stands, the release has 1,745 of the 1,850 writing subjects in playable draft form. There are 626,896 Arabic reading words and 38,789 words in model replies after eliminating repeated sentences in 23 selected collections. These counts say nothing about the speed of a learner. Review, voice coverage and 2,200 active hours on each journey are still open.
+### 643. Two pieces of paper and the fourth button
+
+Follow an answer back to the question it belongs to. The journey takes a little boy’s boat to the bridge and the thread from Asma’s old coat to the low table at the inn.
+
+Hani carries the very same note both ways. A clipped corner makes it possible to tell what the owner of a boat actually agreed to. A fourth button sewn from brass sends a traveller in search of a letter of her name carved into olive wood.
+
+Where the story stands, there are 38 Palace hearings. The newest pair has four sittings with 2,767 draft Arabic reading words and 455 words in 48 written lines. There are twelve painted arrangements and descriptions. The bridge at the delivery quay and the low table in the travellers’ inn each keep a different trace for both endings.
