@@ -33,6 +33,8 @@ const types = {
   '.m4a': 'audio/mp4',
   '.webmanifest': 'application/manifest+json',
 };
+const served = [];
+let interrupt = false;
 let corrupt = true,
   calls = 0;
 const server = createServer(async (req, res) => {
@@ -45,6 +47,14 @@ const server = createServer(async (req, res) => {
   const path = resolve(folder, url.pathname.slice(root.length).replace(/(\/|^)$/, '$1index.html'));
   try {
     assert(path.startsWith(folder + '/'));
+    if (interrupt && path.endsWith('.pack')) {
+      served.push(path);
+      if (served.length === 2) {
+        res.writeHead(503, { 'Cache-Control': 'no-store' });
+        res.end();
+        return;
+      }
+    }
     const bytes = await readFile(path);
     if (corrupt && path.endsWith('.pack')) {
       bytes[0] ^= 1;
@@ -76,11 +86,11 @@ function watch(p) {
   if (live) {
     p.on('requestfailed', (r) => {
       const name = new URL(r.url()).pathname;
-      if(name.includes('/packs/'))console.error(name, r.failure()?.errorText);
+      if (name.includes('/packs/')) console.error(name, r.failure()?.errorText);
     });
     p.on('response', (r) => {
       const name = new URL(r.url()).pathname;
-      if(name.includes('/packs/') && !r.ok())console.error(name, r.status());
+      if (name.includes('/packs/') && !r.ok()) console.error(name, r.status());
     });
   }
   p.on('console', (e) => {
@@ -93,7 +103,11 @@ const btn = (name) =>
     .first()
     .tap();
 const ready = async () => {
-  const status = page.getByText(/Ready\. You can open|Download interrupted|Reload the game|A game file is incomplete/).first();
+  const status = page
+    .getByText(
+      /Ready\. You can open|Download interrupted|Reload the game|A game file is incomplete/
+    )
+    .first();
   await status.waitFor({ timeout: 150000 });
   assert.match(await status.innerText(), /Ready\. You can open/);
 };
@@ -119,9 +133,16 @@ try {
     await page.locator('progress').waitFor();
     await btn('Cancel');
     await page.getByText(/^Stopped/).waitFor();
+    interrupt = true;
     await btn('Keep offline');
   }
   await ready();
+  if (!live) {
+    assert.equal(served.length, catalogue.packs.length + 1);
+    assert.equal(served[1], served[2]);
+    assert.equal(served.filter((p) => p === served[0]).length, 1);
+    console.log('The second pack retried after a temporary outage. The first downloaded once.');
+  }
   await page.screenshot({ path: '/tmp/gogo-release-offline.png' });
   await btn('Back');
   await btn('Back');

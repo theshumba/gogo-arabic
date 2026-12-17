@@ -60,16 +60,48 @@ export function checkPackList(s, stamp) {
   );
   return { ...s, size };
 }
-async function fetchFile(address, signal) {
-  const r = await fetch(address, {
-    cache: 'no-store',
-    credentials: 'omit',
-    mode: 'same-origin',
-    redirect: 'error',
-    signal,
+// Recover the interrupted transfer, not the whole installation. Verification
+// and cache writes happen outside this loop. A bad hash always stops the job.
+function backoff(ms, signal) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => {
+      signal.removeEventListener('abort', stop);
+      resolve();
+    }, ms);
+    function stop() {
+      clearTimeout(timer);
+      reject(signal.reason);
+    }
+    signal.addEventListener('abort', stop, { once: true });
+    if (signal.aborted) stop();
   });
-  if (!r.ok) throw new Error('Reload the game while connected and try again.');
-  return r;
+}
+export async function download(address, signal, notice) {
+  for (let retry = 0; ; retry++) {
+    signal.throwIfAborted();
+    let wait = retry ? 2000 : 500;
+    try {
+      const response = await fetch(address, {
+        cache: 'no-store',
+        credentials: 'omit',
+        mode: 'same-origin',
+        redirect: 'error',
+        signal,
+      });
+      if (response.ok) return await response.arrayBuffer();
+      const transient = [408, 429, 500, 502, 503, 504].includes(response.status);
+      const pause = Number(response.headers.get('Retry-After') || 0);
+      if (!transient || retry >= 2 || !(pause >= 0 && pause <= 10))
+        throw new Error('Reload the game while connected and try again.');
+      wait = Math.max(wait, pause * 1000);
+    } catch (error) {
+      signal.throwIfAborted();
+      if (retry >= 2 || !(error instanceof TypeError || error?.name === 'NetworkError'))
+        throw error;
+    }
+    notice?.(retry + 1);
+    await backoff(wait, signal);
+  }
 }
 export async function offlineStatus({ root }) {
   if (!('caches' in globalThis)) return null;
@@ -87,8 +119,8 @@ export async function offlineStatus({ root }) {
   return entry;
 }
 export async function catalogue({ root, stamp }, signal) {
-  const data = await fetchFile(href(root, 'packs/' + stamp + '.json'), signal);
-  return checkPackList(await data.json(), stamp);
+  const data = await download(href(root, 'packs/' + stamp + '.json'), signal);
+  return checkPackList(JSON.parse(new TextDecoder().decode(data)), stamp);
 }
 export function capable() {
   return (
@@ -171,8 +203,10 @@ export async function keepOffline(edition, list, signal, report) {
     try {
       for (const part of p.packs) {
         signal.throwIfAborted();
-        const r = await fetchFile(href(root, 'packs/' + part.sha + '.pack'), signal);
-        const bytes = await expandPack(await r.arrayBuffer(), part);
+        const packed = await download(href(root, 'packs/' + part.sha + '.pack'), signal, (retry) =>
+          report({ count, total: p.count, ratio: done / p.total, retry })
+        );
+        const bytes = await expandPack(packed, part);
         let start = 0;
         // Small batches keep memory bounded on phones, including a thousand tiny drawings.
         for (let i = 0; i < part.rows.length; i += 10) {

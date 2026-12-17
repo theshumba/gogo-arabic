@@ -124,7 +124,9 @@ export function Offline({ onClose, over }) {
                 Space on this device · about {mb(list.size)}
               </p>
             )}
-            <p role="status">{note}</p>
+            <p role="status">
+              {progress?.retry ? 'Trying that part again · ' + progress.retry + ' of 2' : note}
+            </p>
             {progress && (
               <>
                 <progress max="1" value={progress.ratio} />
