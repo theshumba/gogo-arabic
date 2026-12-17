@@ -4938,4 +4938,8 @@ Can you tell whether a bar has fallen into its hook just by the sound? Take a ne
 
 Follow Nuha’s ribbon to a little peg known as the third hand. Follow the pale line in a piece of wood to a pair of handles someone promised Afra.
 
-Where the story stands, the fortieth and forty-first Palace hearings add 2,542 draft Arabic reading words and 472 words in 48 written notes. Both decisions survive a return to the pasture gate and to the tool rack at the timber shop. The four models have twelve views with descriptions. The proceedings take place after the original repairs, which stay in their districts.
+### 650. A whole year of names
+
+At the pottery Rabab wants the story of a crack. She is about to put the first signature of every child in her class into one pot, right down to the name that has to be folded twice.
+
+Where the story stands, the forty-second Palace hearing adds 1,344 draft Arabic reading words and 238 words in 24 written notes. Place the ruler on the counter and then hang a card where it can be read. The two endings leave different details by the clay on the Craft Streets.

@@ -3,6 +3,50 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-42': [
+    {
+      title: 'The flower and the line',
+      clue: both(
+        'ضَعِ الْمِسْطَرَةَ تَحْتَ الْجَرَّةِ الَّتِي تَحْمِلُ فِي مَكَانِ الشَّقِّ أَثَرًا مِنْ لَوْنِ جَرَّةٍ أُخْرَى.',
+        'Put the ruler under the pot with a trace of another pot’s colour on its old seam.'
+      ),
+      action: 'Which pot did Rabab carry back to market?',
+      moves: ['Left', 'Middle', 'Right'],
+      captions: [
+        'The large blue pot has a chip in the rim. Both handles are whole.',
+        'The flower pot has a broad seam down from the handle with a little streak of blue on it.',
+        'The narrow pot has three small diamonds around its belly. The side is smooth.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'The chip came off one pot. Some of its colour stayed behind on another.',
+      found: both(
+        'بَقِيَ الطِّينُ فِي مَكَانِهِ حَيْثُ أَصْلَحَتْ سَلْمَى الْجَرَّةَ.',
+        'The clay held where Salma had mended the pot.'
+      ),
+    },
+    {
+      title: 'Rabab’s shelf',
+      clue: both(
+        'عَلِّقِ الْوَرَقَةَ فِي مَكَانٍ يَقْرَؤُهَا فِيهِ الصِّغَارُ وَلَا تَمَسُّهَا الْمِكْنَسَةُ.',
+        'Hang the card where the children can read it and the broom will miss it.'
+      ),
+      action: 'How much string will you use?',
+      moves: ['A little', 'A handspan', 'The whole piece'],
+      captions: [
+        'A corner of the paper shows behind the pot. Most of the writing is hidden.',
+        'The whole card hangs in view just below the lip of the shelf. There is space below it.',
+        'The card touches the floor beside the broom.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Can you read every line without moving the pot? Leave room for the broom as well.',
+      found: both(
+        'ظَلَّ خَبَرُ الْجَرَّةِ ظَاهِرًا وَإِنْ خَفِيَ مَا فِي قَاعِهَا.',
+        'The story of the pot stays in plain sight, even when its base is hidden.'
+      ),
+    },
+  ],
   'HRG-41': [
     {
       title: 'The shape of the bow',

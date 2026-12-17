@@ -297,6 +297,13 @@ export const docket = [
     "In the master's time, with the master's wood, out of his own head.",
     () => import('./matters/HRG-41.js'),
   ],
+  [
+    'HRG-42',
+    'Palace',
+    'The mended pot',
+    'Sold as new. The mend is the strongest part of it.',
+    () => import('./matters/HRG-42.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

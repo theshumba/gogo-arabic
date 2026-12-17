@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'pottery|clay',
+    [
+      'HRG-42',
+      'In the clay someone has pressed the shape of a school ruler. Beside it, two tiny rolls of paper, one narrower than the other. Both bear the same teacher’s name.',
+      'Beside the clay is a ball of string. The seller has tied a neat bow in it, keeping the last piece safe for the day Rabab opens the pot.',
+      'In the Marketplace, look at the clay in Salma’s pottery on the Craft Streets.',
+    ],
+  ],
+  [
     'timber-shop|tool rack',
     [
       'HRG-41',
