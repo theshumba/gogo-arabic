@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-07': [
+    {
+      title: 'A sliver of yellow',
+      clue: both(
+        'لَمْ أَرَ مِنَ الصُّرَّةِ الصَّفْرَاءِ إِلَّا طَرَفَ الْقُمَاشِ.',
+        'All I saw of the yellow parcel was a corner of the cloth.'
+      ),
+      action: 'Where could Faraj see a second parcel without seeing the name on it?',
+      moves: ['Stand still', 'Lean left', 'By the milk'],
+      captions: [
+        'A blue parcel with a round ticket rests beside the milk. Only the brass pan is visible to the right.',
+        'Three bright stitches peep out from behind the scale pan. A single ticket shows on the blue cloth.',
+        'Two round tickets are visible. The names match. A line of yellow stitches runs under one of them.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'One ticket must be visible. Can you see a little bit of the other cloth as well?',
+      found: both(
+        'ظَهَرَ طَرَفُ الْقُمَاشِ وَبَقِيَ الِاسْمُ خَلْفَ كِفَّةِ الْمِيزَانِ.',
+        'The edge appeared. The name stayed behind the pan.'
+      ),
+    },
+    {
+      title: 'A lamp and a sheaf',
+      clue: both(
+        'رَسَمْتُ بَابَ الْحَظِيرَةِ عَنْ يَسَارِ حُزْمَةِ التِّبْنِ.',
+        'I drew the pen gate to the left of the sheaf of straw.'
+      ),
+      action: 'Place Hisham’s cut so each parcel gets a whole drawing.',
+      moves: ['Left mark', 'Middle mark', 'Right mark'],
+      captions: [
+        'The cut crosses the three boards to the right of the little red lamp.',
+        'The cut runs between the far gatepost and the ends of the straw. One picture is on each side.',
+        'The cut runs through the right half of the sheaf. Its green binding is on the left with the gate.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'Keep all three boards with the lamp. Keep both ends of the straw with the green band.',
+      found: both(
+        'لِكُلِّ صُرَّةٍ صُورَةٌ. لَنْ يَحْتَاجَ فَرَجٌ إِلَى مَعْرِفَةِ الْأَلْوَانِ.',
+        'One picture apiece. Faraj will no longer need to know the colour code.'
+      ),
+    },
+  ],
   'HRG-06': [
     {
       title: 'The coins for the bread',

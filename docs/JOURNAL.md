@@ -4164,4 +4164,8 @@ Eighteen evenings at Mum’s table. In the new six, one false stitch does not fo
 
 The eighteen evenings have 11,993 words of common narrative and 894 words to copy. The two replies at each turn can both be read. They do not count as two journeys.
 
-Where the story stands, twenty of the 182 main story subjects have draft scenes. The Marketplace evenings are local.
+### 501. A word in the fold
+
+At the rope shop, step sideways until you can see what Faraj saw behind the scales. Cut the paper strip to separate the two pictures. Choose what Maryam takes home.
+
+Where the story stands, The rope that broke has 1,311 draft reading words and 217 to reconstruct across two sittings. Look at the rope in the keeper’s yard in Farmland to see which ending you kept.

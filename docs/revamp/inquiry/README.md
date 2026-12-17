@@ -75,3 +75,7 @@ Run `node scripts/revamp/inquiry/file.mjs HRG-06` to play the file and both retu
 ## A description with edges
 
 The horse that was described has 1,281 words of draft reading and 212 to reconstruct. At the mill in the Workshop court you can find a blue ticket or a drawing of two tails in the shade. Knowing which pieces of brass touched is different from knowing why a mare moved.
+
+## A word in the fold
+
+The rope that broke has 1,311 draft reading words and 217 to reconstruct across two sittings. Look at the rope in the keeper’s yard in Farmland to see which ending you kept.

@@ -52,6 +52,13 @@ export const docket = [
     'Amina needs a quiet horse for her travelling library. Did she mention the cart? There is a strange ringing behind the door.',
     () => import('./matters/HRG-06.js'),
   ],
+  [
+    'HRG-07',
+    'Palace',
+    'The rope that broke',
+    'One cow, two ropes. Why did everyone think the blue parcel was the right one?',
+    () => import('./matters/HRG-07.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

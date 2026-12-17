@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'keepers-yard|rope',
+    [
+      'HRG-07',
+      'Hisham’s drawing of a red lamp hangs beside the real one. Near the straw lies the other drawing. Each rope has its own picture.',
+      'Between the folds of a paper Faraj finds a single straw, drawn beneath the impression of the dirham Salma gave back.',
+      'In Farmland, look at the rope in the keeper’s yard.',
+    ],
+  ],
+  [
     'workshop-court|the mill',
     [
       'HRG-06',
