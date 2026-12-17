@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-15': [
+    {
+      title: 'Two lights in a cup',
+      clue: both(
+        'ضَعِ الْكَأْسَ فِي مَوْضِعٍ يَتَّصِلُ بِالنَّوْلِ عَنْ طَرِيقِ الْعَمُودِ.',
+        'Put the cup somewhere connected to the loom through the post.'
+      ),
+      action: 'Where can Harith see the two taps?',
+      moves: ['Tall stool', 'Low stool', 'Shelf'],
+      captions: [
+        'A single level streak of light shows in the cup on the tall stool by the door.',
+        'On the low stool the light makes a single line. The stool stands free on the rug.',
+        'The shelf is fixed to the post beside the loom cord. The water jumps and the light divides.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Look for a piece of wood attached to the same post as the rope.',
+      found: both(
+        'تَحَرَّكَ الْمَاءُ عَلَى الرَّفِّ. فَلْنُجَرِّبْ قَاعِدَةً أُخْرَى لِلنَّوْلِ.',
+        'The water moved on the shelf. Let’s try another base for the loom.'
+      ),
+    },
+    {
+      title: 'Six blankets for two carts',
+      clue: both(
+        'ضَعْ فِي الْعَرَبَةِ الْأُولَى غِطَاءً لِكُلِّ وَاحِدٍ مِنَ الرَّجُلَيْنِ، وَدَعِ الْبَاقِيَ لِلثَّانِيَةِ.',
+        'Put one blanket for each of the two men in the first cart. Leave the rest for the second.'
+      ),
+      action: 'Which load crosses the bridge before sunrise?',
+      moves: ['Two and four', 'Three and three', 'Four and two'],
+      captions: [
+        'The cart marked with one bar carries two blankets. Four stay in the cart with two bars.',
+        'Three on each cart. A third blanket is balanced on the first two.',
+        'Four blankets on the first cart, two on the second cart.',
+      ],
+      start: 1,
+      answer: 0,
+      retry:
+        'The two men going to the mountain need one each. The other four blankets will stay in the valley.',
+      found: both(
+        'يَخْرُجُ غِطَاءَانِ قَبْلَ الشُّرُوقِ وَتَبْقَى أَرْبَعَةٌ فِي الْوَادِي.',
+        'Two blankets leave before sunrise. Four remain in the valley.'
+      ),
+    },
+  ],
   'HRG-14': [
     {
       title: 'Where the letter went',

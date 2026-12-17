@@ -4338,4 +4338,8 @@ The pupil opens next door. A delivery goes to the wrong shop. Then the school he
 
 Who picked out that cloth? Huda can show you. Follow a red thread through the stalls, then try telling Mum what you found. A miller has his own way of counting the sacks. At Camp there is a lost spoon which might have been a gift.
 
-Where the story stands, twelve new witness files at the table carry the story to Mountain. Eighteen files hold 5,014 words of draft testimony and 542 words to reconstruct. Each has its own closing activity. The public copy still ends Mum’s road at Coast.
+### 534. A cup before sunrise
+
+Harith can see the taps his father can hardly hear. Move a cup from one stool to another and put it back on the shelf. Then divide six blankets between two carts before the bridge closes.
+
+Where the story stands, the fifteenth Palace hearing has 1,225 words of draft reading and 224 to reconstruct. All 56 steps and both endings opened in Firefox. In the loom tent at Camp, check Haniya’s loom for two drawings of the cup or two halves of a wheel.

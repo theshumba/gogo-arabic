@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'loom-tent|loom',
+    [
+      'HRG-15',
+      'There are two pictures of a copper cup on the wall. In one, a pair of little suns shine on the water. The other has a single sun. An enormous blank sheet hangs beneath the pictures.',
+      'Two wheels meet at the edge of a folded paper. Someone has sewn the pages together in blue wool. At the very top a tiny bird sits inside the rim of the first wheel.',
+      'In the loom tent at Camp, look at Haniya’s loom.',
+    ],
+  ],
+  [
     'joinery|plank',
     [
       'HRG-14',

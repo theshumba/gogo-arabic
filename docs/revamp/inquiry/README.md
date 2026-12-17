@@ -107,3 +107,7 @@ The thirteenth hearing adds 1,192 words of draft reading and 228 to reconstruct.
 ## Two shops and a single plane
 
 The fourteenth hearing has 1,212 words of draft reading and 231 to reconstruct. The 56 steps and both returns to the Farmland joinery have run in quiet Firefox. Look at the plank for the mark the children chose or a rabbit with an extra long tail.
+
+## A cup before sunrise
+
+The fifteenth Palace hearing has 1,225 words of draft reading and 224 to reconstruct. All 56 steps and both endings opened in Firefox. In the loom tent at Camp, check Haniya’s loom for two drawings of the cup or two halves of a wheel.
