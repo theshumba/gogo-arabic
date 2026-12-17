@@ -4968,4 +4968,8 @@ The eighteenth reading circle brings 3,584 draft Arabic story words in five sitt
 
 Samar and Abdullah find a new place to say good morning on the Mountain. Lujayn takes her wheat receipt up to the Palace after the race at the harbour.
 
-Where the story stands, the 44th and 45th Palace hearings add 2,794 draft Arabic reading words and 483 in 48 written notes. Compare the directions on a hand-drawn map with the view at a bend in the road. Move the judge along the quay and use two knots in a thread to reconstruct the course. Both endings for each file leave traces at the waiting garden in the healer’s court and beside the anchor on the Arrival quay.
+### 657. The coffee cup that never sighed
+
+Yusra used to get her lessons in a coffee cup on the fourth stair. Her brother sold the story without her name. The first person in the crowd knew her by a chip in a tile.
+
+Where the story stands, The 46th Palace hearing adds 1,229 draft Arabic reading words and 243 in 24 notes. The three positions of the blue tile and three ways of giving a reader time are on the mat. Visit the cushions in the story room at the Evening Market for either conclusion.

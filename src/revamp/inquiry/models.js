@@ -3,6 +3,48 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-46': [
+    {
+      title: 'A bit of sky',
+      clue: both(
+        'اِبْدَأْ مِنَ السَّاحَةِ وَاصْعَدْ أَرْبَعَ دَرَجَاتٍ إِلَى مَوْضِعِ يُسْرَى عِنْدَ الْفِنْجَانِ.',
+        'Start in the courtyard and climb four steps to Yusra’s place by the cup.'
+      ),
+      action: 'Where did the listeners remember a chipped blue tile?',
+      moves: ['Second step', 'Fourth step', 'Sixth step'],
+      captions: [
+        'The chip is two steps below the cup.',
+        'The chip is on the fourth step, right under the handle of the cup.',
+        'The blue tile is two steps above the cup.',
+      ],
+      start: 0,
+      answer: 1,
+      retry:
+        'Begin at the foot of the stairs. Count the top of each stone until you get to the cup.',
+      found: both(
+        'عَرَفُوا الْبَيْتَ وَلَمْ يَقْرَؤُوا اِسْمَ الْفَتَاةِ.',
+        'They recognised the house without reading the girl’s name.'
+      ),
+    },
+    {
+      title: 'As long as you like',
+      clue: both(
+        'ضَعْ بِطَاقَةً قُرْبَ كُلِّ كِتَابٍ يَسْتَطِيعُ الْقَارِئُ أَنْ يَرْفَعَهَا بِيَدِهِ.',
+        'Give each book a card its reader can lift by hand.'
+      ),
+      action: 'Where would Yusra like the three cards?',
+      moves: ['Hang them up', 'In a row', 'By the books'],
+      captions: [
+        'The three cards hang from threads above the windowsills.',
+        'Three cards lie on the floor below the middle cushion.',
+        'There is a loose card beside each open book.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'Nobody should have to get up or pull a thread.',
+      found: both('مَهْلًا. كَلِمَةٌ وَاحِدَةٌ تَكْفِي.', 'Slowly. One word is enough.'),
+    },
+  ],
   'HRG-45': [
     {
       title: 'The new finish',

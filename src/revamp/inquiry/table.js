@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'story-room|cushions',
+    [
+      'HRG-46',
+      'Yusra’s cushion is a little wider than the door. The first reader to use it is still there. Nobody has turned the page for him.',
+      'Ziyad’s cards lie beside the books. Somebody has stood one up against a jar. The reader on the next cushion waits until the card comes down.',
+      'In the Marketplace, look at the cushions in the story room in the Evening Market.',
+    ],
+  ],
+  [
     'harbour-quay|anchor',
     [
       'HRG-45',

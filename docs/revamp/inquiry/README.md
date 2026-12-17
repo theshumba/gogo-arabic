@@ -204,3 +204,7 @@ The forty-third Palace hearing adds 1,401 draft Arabic reading words and 237 in 
 ## The chair under the pear tree and the judge at the wrong end
 
 The 44th and 45th Palace hearings add 2,794 draft Arabic reading words and 483 in 48 written notes. Compare the directions on a hand-drawn map with the view at a bend in the road. Move the judge along the quay and use two knots in a thread to reconstruct the course. Both endings for each file leave traces at the waiting garden in the healer’s court and beside the anchor on the Arrival quay.
+
+## The coffee cup that never sighed
+
+The 46th Palace hearing adds 1,229 draft Arabic reading words and 243 in 24 notes. The three positions of the blue tile and three ways of giving a reader time are on the mat. Visit the cushions in the story room at the Evening Market for either conclusion.

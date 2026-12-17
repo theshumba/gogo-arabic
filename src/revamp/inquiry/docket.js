@@ -325,6 +325,13 @@ export const docket = [
     'The judge was at the wrong end.',
     () => import('./matters/HRG-45.js'),
   ],
+  [
+    'HRG-46',
+    'Palace',
+    'A story that was sold',
+    'It was true, and it was about his sister.',
+    () => import('./matters/HRG-46.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({
