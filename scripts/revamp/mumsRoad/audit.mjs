@@ -326,6 +326,7 @@ assert.deepEqual(
 let statements = 0,
   handwritten = 0;
 const notes = new Set();
+assert.equal(Object.keys(tests).length, accounts.length);
 for (const [id, t] of Object.entries(tests)) {
   assert(
     accounts.some((w) => w.id === id),
@@ -333,7 +334,56 @@ for (const [id, t] of Object.entries(tests)) {
   );
   add(id, ...t.end);
   if (t.inside) add(id, ...t.inside);
-  for (const entry of [...(t.answers || []), ...t.rows]) add(id, ...entry);
+  for (const entry of [...(t.answers || []), ...(t.rows || [])]) add(id, ...entry);
+  if (t.kind === 'workshop') {
+    const { game } = t;
+    for (const pair of [
+      ...(game.hands || []),
+      ...(game.routes || []),
+      ...(game.marks || []),
+      ...(game.moves || []),
+    ])
+      add(id, ...pair);
+    for (const [cue, ...args] of game.rounds) {
+      add(id, ...cue);
+      if (game.kind === 'relay') add(id, ...args.slice(-2));
+      else if (game.kind === 'count') add(id, ...args.at(-1));
+      else if (game.kind === 'rocks') {
+        const [orders, echoes, goal, hint] = args;
+        assert([-1, 0, 1].includes(goal) && hint);
+        for (const p of [...orders, ...echoes]) add(id, ...p);
+      } else if (game.kind === 'shelter') {
+        const [start, end, hint, answer] = args;
+        assert(
+          [start, end].every(
+            (seq) => seq.length === 3 && seq.every((n) => Number.isInteger(n) && n >= 0 && n <= 11)
+          ) && hint
+        );
+        add(id, ...answer);
+      } else if (game.kind === 'timing') {
+        const [lines, i, hints, answer] = args;
+        for (const p of lines) add(id, ...p);
+        assert(lines.length === 3 && lines[i] && hints.every((text, k) => k === i || text));
+        add(id, ...answer);
+      } else if (game.kind === 'bearing') {
+        const [start, end, loaf, face, hand] = args;
+        assert(game.sides[start] && game.sides[end] && game.choices[loaf] && face && hand);
+      } else if (game.kind === 'thread') {
+        const [path] = args;
+        assert(
+          game.names[path[0]] && game.names[path.at(-1)] && new Set(path).size === path.length
+        );
+        for (let i = 1; i < path.length; i++) {
+          const d = Math.abs(path[i] - path[i - 1]);
+          assert(
+            path[i] >= 0 &&
+              path[i] < 35 &&
+              (d === 7 || (d === 1 && Math.floor(path[i] / 7) === Math.floor(path[i - 1] / 7)))
+          );
+        }
+      }
+    }
+  }
 }
 for (const w of accounts) {
   const { id, body } = w;

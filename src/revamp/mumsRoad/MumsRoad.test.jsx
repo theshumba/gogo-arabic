@@ -332,8 +332,12 @@ it.each(accounts.filter((w) => extras[w.id]).map((w) => [w.id, w]))(
     open();
     tap(/What the others remember/);
     const t = extras[w.id];
+    if (t.kind === 'workshop')
+      vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockImplementation(() => null);
     tap(t.title);
-    if (t.kind === 'fold') {
+    if (t.kind === 'workshop') {
+      for (const [k, v] of rehearsal(t.game)) at(k, v);
+    } else if (t.kind === 'fold') {
       tap('Unfold Mum’s line');
       tap('Add Jaddah’s line');
       expect(screen.getByText(/keeps the last fold/)).toBeTruthy();

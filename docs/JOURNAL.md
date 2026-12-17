@@ -4334,4 +4334,8 @@ A clue about a white sail has gained the word for boat. On a phone the drawing a
 
 The pupil opens next door. A delivery goes to the wrong shop. Then the school hears that both carpenters have started work on its one table. Hang the sign where Thurayya saw it and slide the pegs into place.
 
-Where the story stands, the fourteenth hearing has 1,212 words of draft reading and 231 to reconstruct. The 56 steps and both returns to the Farmland joinery have run in quiet Firefox. Look at the plank for the mark the children chose or a rabbit with an extra long tail.
+### 533. The mender remembers
+
+Who picked out that cloth? Huda can show you. Follow a red thread through the stalls, then try telling Mum what you found. A miller has his own way of counting the sacks. At Camp there is a lost spoon which might have been a gift.
+
+Where the story stands, twelve new witness files at the table carry the story to Mountain. Eighteen files hold 5,014 words of draft testimony and 542 words to reconstruct. Each has its own closing activity. The public copy still ends Mum’s road at Coast.

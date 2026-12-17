@@ -532,7 +532,12 @@ try {
       if (tests[id]) {
         const game = tests[id];
         await choose('compare');
-        if (game.kind === 'fold') {
+        if (game.kind === 'workshop') {
+          const actions = rehearsal(game.game);
+          await d('send', 0).scrollIntoViewIfNeeded();
+          await shot(id + '-lending');
+          for (const [k, v] of actions) await choose(k, v);
+        } else if (game.kind === 'fold') {
           await choose('fold-line');
           await choose('fold-line');
           await button('Open Mum’s eighth page').waitFor();

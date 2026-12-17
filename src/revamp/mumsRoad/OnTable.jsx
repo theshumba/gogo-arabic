@@ -1,17 +1,40 @@
-import { useState } from 'react';
+import { useRef, useLayoutEffect, useState } from 'react';
 import { mix } from '../study/text.js';
 import { Action, Pair } from './Line.jsx';
 import { tests } from './pieces.js';
 import { chosenLines, quoted } from './page.js';
 
+import { roundCount, Workshop } from './Exercises.jsx';
+
+function Further({ game, help, finish }) {
+  const [at, set] = useState(0);
+  const [marks, put] = useState(game.initial);
+  const root = useRef(null);
+  useLayoutEffect(() => {
+    const first = root.current.querySelector('[data-nav-first]:enabled');
+    first?.focus({ preventScroll: true });
+    root.current.scrollIntoView?.({ block: 'nearest' });
+  }, [at]);
+  function go() {
+    if (at + 1 === roundCount(game)) finish();
+    else set(at + 1);
+  }
+  return (
+    <section ref={root} className="mr-stack">
+      <Workshop key={at} {...{ game, at, help, marks, put, go }} />
+    </section>
+  );
+}
+
 export function OnTable({ w, s, help, bind }) {
   const t = tests[w.id];
   const [open, turn] = useState(false);
+  const [played, start] = useState(false);
   const [picks, pick] = useState(t?.kind === 'count' ? [0] : []);
   const [hint, explain] = useState('');
   const [done, settle] = useState(false);
   if (!t) return null;
-  const { title, brief, kind, rows, end } = t;
+  const { title, brief, kind, rows = [], end } = t;
   const n = picks.length;
   function step(i) {
     if (kind === 'count') {
@@ -41,13 +64,22 @@ export function OnTable({ w, s, help, bind }) {
   if (kind === 'order' && order.every((x, i) => x === i)) order = ids.slice().reverse();
   return (
     <div className="mr-inset">
-      <Action aria-expanded={open} data-compare onClick={() => turn(!open)}>
+      <Action
+        aria-expanded={open}
+        data-compare
+        onClick={() => {
+          start(true);
+          turn(!open);
+        }}
+      >
         {title}
       </Action>
-      {open && (
-        <>
+      {played && (
+        <div className="mr-stack" style={open ? undefined : { display: 'none' }}>
           <p>{brief}</p>
-          {kind === 'fold' ? (
+          {kind === 'workshop' ? (
+            !done && <Further help={help} game={t.game} finish={() => settle(true)} />
+          ) : kind === 'fold' ? (
             <>
               {rows.slice(0, n).map((r, k) => (
                 <Pair row={r} key={k} help={help} />
@@ -143,7 +175,7 @@ export function OnTable({ w, s, help, bind }) {
               </Action>
             </>
           )}
-        </>
+        </div>
       )}
     </div>
   );

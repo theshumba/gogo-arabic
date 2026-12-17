@@ -1,12 +1,12 @@
 {
-  "stamp": "2026-12-17T04:12:34Z",
+  "stamp": "2026-12-17T04:26:35Z",
   "release": "25ce0a9a",
   "next": ["2026-12-17T05:00:00Z", "2026-12-17T06:00:00Z"],
-  "note": "The pupil opens next door. A delivery goes to the wrong shop. Then the school hears that both carpenters have started work on its one table. Hang the sign where Thurayya saw it and slide the pegs into place.",
+  "note": "The mender remembers a different shopping trip. Follow a red thread through the stalls. Twelve new accounts take Mum from the Marketplace up the Mountain.",
   "recent": "Cook supper by the window and open six museum rooms. Mum reaches the Coast. Thirteen hearings, eleven short serials and the miller’s cat are ready to play.",
-  "headline": "Two shops and a single plane",
+  "headline": "Who chose the cloth?",
   "writing": [
-    ["Story scenes", 44, 56, 182, "Sentences, Faris’s account, all 48 evenings with Mum and six witness files in Oasis and Library."],
+    ["Story scenes", 44, 68, 182, "Sentences, Faris’s account, all 48 evenings with Mum and 18 witness files from Oasis to Mountain."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 227, 227, 264, "216 single evenings and 11 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
@@ -17,13 +17,13 @@
     ["Inquiries", 134, 135, 192, "120 language patterns, 14 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T04:12:34Z", "25ce0a9a", "Two shops and a single plane", "The pupil opens next door. A delivery goes to the wrong shop. Then the school hears that both carpenters have started work on its one table. Hang the sign where Thurayya saw it and slide the pegs into place.", 42, 1540, 1524],
     ["2026-12-17T04:05:25Z", "25ce0a9a", "A crossing for the school", "The marks under the lamp are smaller. Plan a bridge from the spring to the arch, leaving two places quiet for the ducks. Twelve ranger cases, from the reeds to the ferry, are ready on this Mac.", 42, 1539, 1524],
     ["2026-12-17T03:57:04Z", "25ce0a9a", "The last fold at the gate", "Lay Mum’s account beside another witness’s. Ask about a camel, a first word or the sentence at the gate. Bring back her signed eighth page to open the last fold. Six witness files are ready here.", 41, 1539, 1524],
     ["2026-12-17T03:53:44Z", "25ce0a9a", "Six extra minutes", "Someone gave a pupil extra time in the apprenticeship test. Sit down with the Palace circle and decide what to do. Two more circles ask who can tell a friend’s story and how to put a teacher’s mistake right.", 41, 1533, 1524],
     ["2026-12-17T03:46:53Z", "25ce0a9a", "The night the duckling arrived", "Puddle’s first duckling is called Dawn. They want beds opposite each other. Follow the keeper’s notes, choose a mat, turn the lamps down and look for the missing reed in the morning. Seven families and 28 short stories are ready on this Mac.", 41, 1530, 1524],
     ["2026-12-17T03:37:05Z", "25ce0a9a", "A bed with the same view", "Behind the paddock door, help a duckling settle across from its mother. For each season there’s a little story to find. The Palace ending to Mum’s book is here on this Mac.", 40, 1530, 1524],
-    ["2026-12-17T03:30:00Z", "daf5cec4", "Eight windows for Mum", "Choose one line from each world for Mum’s eighth page. A window will take you back to that moment. All 48 evenings are here on this Mac. The next public update goes as far as the Coast.", 40, 1530, 1492],
-    ["2026-12-17T03:16:54Z", "daf5cec4", "Who read copy forty-one?", "Twenty-four people left a page in Basim’s rope book. One writer lied. Keep a sheet for your own evidence, or visit Lamis and piece her notes to Hani together.", 40, 1524, 1492]
+    ["2026-12-17T03:30:00Z", "daf5cec4", "Eight windows for Mum", "Choose one line from each world for Mum’s eighth page. A window will take you back to that moment. All 48 evenings are here on this Mac. The next public update goes as far as the Coast.", 40, 1530, 1492]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["25ce0a9a",["Mum’s road",27667,2128],["Cases",13024,6219],["Evenings",47749,0],["Long letters",6046,2578],["Long shelf",118199,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6827],["Patterns",15292,5177],["Inquiries",20514,3302]],

@@ -144,6 +144,18 @@ Each investigation has four accounts. Ask a question or build one, pick the word
 | WIT-LIB-1 | MUM-LIB-2 | Count warnings on both sides of the red line | 281 | 32 |
 | WIT-LIB-2 | MUM-LIB-3 | Follow two claims from a copy to a register and leave the authorship open | 284 | 32 |
 | WIT-LIB-3 | MUM-LIB-1 | Separate evidence about different parts of the loaf and different hours of the day | 275 | 31 |
+| WIT-MKT-1 | MUM-MKT-4 | Rejoin the two receipts by matching the voices to the payment each describes | 279 | 32 |
+| WIT-MKT-2 | MUM-MKT-3 | Give each discovery its own line in Iman’s book | 281 | 30 |
+| WIT-MKT-3 | MUM-MKT-6 | Stitch the route from Mum’s window to Huda’s shop and on to Sakina’s window | 284 | 28 |
+| WIT-FRM-1 | MUM-FRM-2 | Count six sacks on your fingers and find three tooth marks among the thirty notches | 279 | 29 |
+| WIT-FRM-2 | MUM-FRM-5 | Reconstruct the rescue using the farmer’s breakfast | 274 | 29 |
+| WIT-FRM-3 | MUM-FRM-1 | Distinguish the boat owner’s spoon from Imran’s and decide what you cannot know | 274 | 30 |
+| WIT-CMP-1 | MUM-CMP-1 | Turn on Burhan’s rug and use the coin to see which side carries the baker’s loaf | 281 | 31 |
+| WIT-CMP-2 | MUM-CMP-2 | Unfold the little letter in a paper boat and recover the whole request | 277 | 29 |
+| WIT-CMP-3 | MUM-CMP-6 | Change the words that come back from the rocks and leave Mum the last word | 276 | 30 |
+| WIT-MTN-1 | MUM-MTN-1 | Compare three clocks on the mountain as the shelf fills with bowls | 276 | 29 |
+| WIT-MTN-2 | MUM-MTN-3 | Perform the other ending of the traveller’s joke with Khadija | 278 | 29 |
+| WIT-MTN-3 | MUM-MTN-5 | Sort the knocks by who was inside and outside. Leave one unanswered | 274 | 29 |
 
 The same kitchen save can carry an optional `witnesses` object keyed by the exact case ID. One small number per account encodes the question and the last task reached. Opening a completed exchange lets you change the question without erasing the written lines. A downloaded text copy includes the statements and chosen exchanges. The little games after the lines do not change these records.
 

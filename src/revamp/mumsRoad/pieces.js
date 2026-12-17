@@ -1,6 +1,10 @@
 // These little table games open once the four lines are together. They
 // re-use the evidence without adding any new marks to the save.
+import { fieldChecks } from './fieldChecks.js';
+import { hillChecks } from './hillChecks.js';
 export const tests = {
+  ...hillChecks,
+  ...fieldChecks,
   'WIT-OAS-1': {
     kind: 'order',
     title: 'Clear a space for the cart',

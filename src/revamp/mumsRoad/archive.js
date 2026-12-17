@@ -37,6 +37,18 @@ export const occasions = {
   'WIT-LIB-1': 'MUM-LIB-2',
   'WIT-LIB-2': 'MUM-LIB-3',
   'WIT-LIB-3': 'MUM-LIB-1',
+  'WIT-MKT-1': 'MUM-MKT-4',
+  'WIT-MKT-2': 'MUM-MKT-3',
+  'WIT-MKT-3': 'MUM-MKT-6',
+  'WIT-FRM-1': 'MUM-FRM-2',
+  'WIT-FRM-2': 'MUM-FRM-5',
+  'WIT-FRM-3': 'MUM-FRM-1',
+  'WIT-CMP-1': 'MUM-CMP-1',
+  'WIT-CMP-2': 'MUM-CMP-2',
+  'WIT-CMP-3': 'MUM-CMP-6',
+  'WIT-MTN-1': 'MUM-MTN-1',
+  'WIT-MTN-2': 'MUM-MTN-3',
+  'WIT-MTN-3': 'MUM-MTN-5',
 };
 function witnessEntries(data) {
   if (data.witnesses === undefined) return true;
