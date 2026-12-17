@@ -111,7 +111,8 @@ for (const story of stories)
             expect(step(s, 'read', null)).toBe(s);
             expect(step(s, 'read', [])).toBe(s);
             if (job.kind === 'order') expect(step(s, 'read', [...job.target].reverse())).toBe(s);
-            if (job.kind === 'set') expect(step(s, 'read', [...job.target].reverse())).not.toBe(s);
+            if (job.kind === 'dispatch' || job.kind === 'set')
+              expect(step(s, 'read', [...job.target].reverse())).not.toBe(s);
           }
         }
         if (kind === 'talk') {

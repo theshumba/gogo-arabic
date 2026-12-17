@@ -1,8 +1,22 @@
 // Validate commitments without importing the Arabic episodes into the
 // keepsake. Each string records a choice index, never typed text.
 export const key = 'gogo-revamp:three-roads-v1';
-const alternatives = { 'ROA-TRD-2': [2, 7, 15, 22], 'ROA-TRD-1': [3, 11, 15, 17, 23] };
-const endings = { 'ROA-TRD-2': [2, 0, 1, 0], 'ROA-TRD-1': [1, 0, 1, 2] };
+const alternatives = {
+  'ROA-TRD-5': [0, 7, 15, 23],
+  'ROA-TRD-4': [3, 7, 11, 19, 23],
+  'ROA-TRD-3': [0, 7, 11, 15, 19, 23],
+  'ROA-TRD-2': [2, 7, 15, 22],
+  'ROA-TRD-1': [3, 11, 15, 17, 23],
+};
+// Number of real alternatives in the source journal. -1 means no evidence.
+export const witnesses = { 'ROA-TRD-5': 2, 'ROA-TRD-4': 2, 'ROA-TRD-3': 3 };
+const endings = {
+  'ROA-TRD-5': [1, 0, 2, 0],
+  'ROA-TRD-4': [1, 0, 2, 1],
+  'ROA-TRD-3': [0, 1, 2, 0],
+  'ROA-TRD-2': [2, 0, 1, 0],
+  'ROA-TRD-1': [1, 0, 1, 2],
+};
 export const ids = Object.keys(endings).reverse();
 const obj = (o) => !!o && typeof o === 'object' && !Array.isArray(o);
 const index = (n, max) => Number.isInteger(n) && n >= 0 && n <= max;
@@ -37,8 +51,10 @@ export function isRoads(s) {
   )
     return false;
   for (const [id, r] of Object.entries(s.records)) {
-    if (!ids.includes(id) || !obj(r) || Object.keys(r).length !== 3 || !index(r.at, lastStep))
-      return false;
+    if (!ids.includes(id) || !obj(r) || !index(r.at, lastStep)) return false;
+    const size = witnesses[id];
+    if (Object.keys(r).length !== (size ? 4 : 3)) return false;
+    if (size && r.witness !== -1 && !index(r.witness, size - 1)) return false;
     if (typeof r.picks !== 'string' || r.picks.length !== expected(r.at) || /[^01]/u.test(r.picks))
       return false;
     if ([...r.picks].some((c, i) => c === '1' && !alternatives[id]?.includes(i))) return false;

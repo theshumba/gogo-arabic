@@ -1,4 +1,7 @@
 import price from './price.js';
 import usual from './usual.js';
-export const stories = [price, usual];
+import mark from './mark.js';
+import salt from './salt.js';
+import harbour from './harbour.js';
+export const stories = [price, usual, mark, salt, harbour];
 export const byId = Object.fromEntries(stories.map((s) => [s.id, s]));

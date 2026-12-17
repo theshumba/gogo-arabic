@@ -122,6 +122,7 @@ function Quantity({ count, total, icon }) {
 }
 export function HandsOn({ job, finish, help, toggle }) {
   const counter = job.kind === 'count',
+    dispatch = job.kind === 'dispatch',
     order = job.kind === 'order';
   const [picked, mark] = useState(counter ? 0 : []),
     [feedback, miss] = useState('');
@@ -130,6 +131,14 @@ export function HandsOn({ job, finish, help, toggle }) {
     miss('');
     if (counter) {
       mark(v);
+      return;
+    }
+    if (dispatch) {
+      if (n === job.target.length) {
+        miss('All assigned. Take one back or check your work.');
+        return;
+      }
+      mark([...picked, v]);
       return;
     }
     if (picked.includes(v)) {
@@ -176,6 +185,24 @@ export function HandsOn({ job, finish, help, toggle }) {
         </div>
       ) : (
         <>
+          {dispatch && (
+            <div className="mr-strip" data-load>
+              <b>
+                {job.target.length - n} {job.unit} left
+              </b>
+              <p>Tap a destination once for each load.</p>
+              <Action
+                data-undo
+                disabled={!n}
+                onClick={() => {
+                  mark(picked.slice(0, -1));
+                  miss('');
+                }}
+              >
+                Take one back
+              </Action>
+            </div>
+          )}
           {order && (
             <div className="tr-notice" data-picked dir="rtl">
               {n > 0 ? (
@@ -191,10 +218,15 @@ export function HandsOn({ job, finish, help, toggle }) {
                 key={i}
                 data-tool={i}
                 first={j === 0}
-                aria-pressed={picked.includes(i)}
+                aria-pressed={dispatch ? undefined : picked.includes(i)}
                 onClick={() => change(i)}
               >
                 <Pair row={job.options[i]} help={help} />
+                {dispatch && (
+                  <b>
+                    {picked.filter((x) => x === i).length} × {job.per} {job.goods}
+                  </b>
+                )}
               </Action>
             ))}
           </div>

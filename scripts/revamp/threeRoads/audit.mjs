@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { stories } from '../../../src/revamp/threeRoads/stories/index.js';
+import { versions } from '../../../src/revamp/threeRoads/versions.js';
 import { ids } from '../../../src/revamp/threeRoads/archive.js';
 import { errands } from '../../../src/revamp/threeRoads/errands.js';
 import { orders } from '../../../src/revamp/threeRoads/orders.js';
@@ -72,6 +73,14 @@ for (const s of stories) {
     for (const row of turn.choices) register(...row);
   }
   register(...order.ending);
+  for (const side of Object.values(versions[id] || {})) {
+    for (const [i, turn] of Object.entries(side.replace)) {
+      register(turn.ar, turn.en);
+      for (const row of turn.choices) register(...row);
+      assert.equal(turn.right, order.rounds[i].right);
+    }
+    register(...side.ending);
+  }
   console.log(id, { talk, read, replies, wrote });
   assert(talk >= 900 && read >= 490 && replies >= 24 && wrote >= 63, id);
   voice += talk;

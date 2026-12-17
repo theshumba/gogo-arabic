@@ -113,11 +113,11 @@ function Route({ opening, entry, onSection, onClose }) {
     p = page(s, review),
     scene = receipt?.p || p;
   const { id, story, r } = p;
-  const [history, recall] = useState(() => echoes(s.active));
+  const [history, recall] = useState(() => echoes(s.active, undefined, s.records[s.active]));
   const key = [id, p.at, r.trail.length, shelf, !!receipt, review].join('-');
   function enter(op, value) {
     const before = head.current,
-      next = step(before, op, value);
+      next = step(before, op, value, history[0]?.index);
     if (op !== 'go' && before === next) return;
     if (!load.locked) warn(!write(next));
     head.current = next;
@@ -127,7 +127,7 @@ function Route({ opening, entry, onSection, onClose }) {
     browse(false);
     if (op === 'go') {
       hold(null);
-      recall(echoes(value));
+      recall(echoes(value, undefined, next.records[value]));
     } else if (op !== 'read' || p.job) hold({ p, op, value: op === 'write' ? null : value });
   }
   function go(id) {

@@ -76,6 +76,16 @@ try {
     await settle();
     await p.screenshot({ path: join(out, name + '.png') });
   }
+  if (process.env.GOGO_THREE_MARKET) {
+    const records = {};
+    for (const [i, code] of [...process.env.GOGO_THREE_MARKET].entries()) {
+      if (!/[012]/u.test(code)) continue;
+      records['MKT-' + (i + 1)] = { step: 1, pick: Number(code) };
+    }
+    await p.addInitScript((records) => {
+      localStorage.setItem('gogo-revamp:journal-v1', JSON.stringify({ version: 1, records }));
+    }, records);
+  }
   await p.addInitScript(() => {
     localStorage.setItem('gogo-revamp:sound-off', '1');
     window.controller = {
@@ -179,6 +189,10 @@ try {
       const job = errands[id][k];
       await tap('job');
       if (first && k === 0) await tap('proof');
+      if (job.kind === 'dispatch') {
+        await tap('tool', 0);
+        await tap('undo');
+      }
       if (job.kind === 'count') for (let n = 0; n < job.goal; n++) await tap('more');
       else for (const i of job.target) await tap('tool', i);
       if (k === 0 || k === 2 || k === 4) await shot(id + '-station-' + k);
@@ -233,6 +247,10 @@ try {
     await pick('tail').waitFor();
     const saved = await save();
     assert(done(saved, id));
+    const prior = { 'ROA-TRD-3': 0, 'ROA-TRD-4': 1, 'ROA-TRD-5': 2, 'ROA-TRD-6': 2 }[id];
+    if (prior != null && process.env.GOGO_THREE_MARKET?.[prior] != null) {
+      assert.equal(saved.records[id].witness, Number(process.env.GOGO_THREE_MARKET[prior]));
+    }
     await shot(id + '-consequences');
     await tap('again');
     await tap('home');

@@ -176,4 +176,285 @@ export const orders = {
       'Sanaa wrote her order for next week in my book. The usual.',
     ],
   },
+  'ROA-TRD-3': {
+    name: 'Who owns the circle?',
+    goal: 'The woodcutter has opened the letter. Separate the gift, the sale and the right to use your name.',
+    rounds: [
+      {
+        who: 'Woodcutter',
+        ar: 'كَتَبَ الْمُرْسِلُ أَنَّ الْجَرَّةَ لَكُمْ وَمَا فِيهَا، وَلَمْ يَذْكُرِ الدَّائِرَةَ. وَلَا تَوْقِيعَ تَحْتَ كَلَامِهِ.',
+        en: 'The sender writes that the jar and its contents are yours. There is no mention of the circle, and no signature.',
+        task: 'What does the letter authorise?',
+        choices: [
+          [
+            'اِسْتِعْمَالَ الْخَمِيرَةِ.',
+            'Use of the leaven.',
+            'Mahir passes the letter to the sisters.',
+          ],
+          [
+            'الْبَيْعَ بِاسْمِ أَمَلَ.',
+            'Selling under Amal’s name.',
+            'Her name doesn’t appear in it.',
+          ],
+          ['وَضْعَ الدَّائِرَةِ.', 'Applying the circle.', 'No mention of the circle.'],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Baker',
+        ar: 'لَمْ نَعْرِفْ مَنْ حَمَلَهَا، وَلَمْ نَجِدْ إِذْنًا بِاسْتِعْمَالِ الْعَلَامَةِ. مَا الَّذِي يَبْقَى مُعَلَّقًا؟',
+        en: 'We don’t know who carried it and can’t find permission to use the mark. What remains undecided?',
+        task: 'Record what you can say without speaking for an absent sender.',
+        choices: [
+          [
+            'نَعْرِفُ أَنَّهُ رِضًا.',
+            'We know it was Rida.',
+            'The block has his name. The letter does not.',
+          ],
+          [
+            'لَا نَعْرِفُ مَنْ أَرْسَلَ الْجَرَّةَ.',
+            'We don’t know who sent the jar.',
+            'The sisters leave room in the ledger for a name.',
+          ],
+          [
+            'لَا نَعْرِفُ مَنْ عَرَضَ الْخُبْزَ.',
+            'We don’t know who displayed the bread.',
+            'You met Mahir beside his cart.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'Mahir',
+        ar: 'وَمَاذَا أَكْتُبُ عَلَى خُبْزِ الصَّخْرَةِ حَتَّى يَعْرِفَ النَّاسُ مَنْ صَنَعَهُ؟',
+        en: 'What shall I write on the Rock bread so people will know who made it?',
+        task: 'Give credit to both workers.',
+        choices: [
+          ['خُبْزُ أَمَلَ.', 'Amal’s bread.', 'Amal had a loaf in her own basket. This wasn’t it.'],
+          [
+            'خُبْزُ فُرْنِ الصَّخْرَةِ.',
+            'From the Rock oven.',
+            'Rock’s dough took a short journey.',
+          ],
+          [
+            'عَجِينُ الصَّخْرَةِ وَفُرْنُ الْجِسْرِ.',
+            'Rock dough, Bridge oven.',
+            'He underlines both names.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Kamal',
+        ar: 'أَتَبْقَى عَلَامَتُكِ عَلَى الْخُبْزِ الَّذِي يُبَاعُ غَدًا فِي الْقُرَى الثَّلَاثِ؟',
+        en: 'Will your mark stay on the bread for sale tomorrow in the three villages?',
+        task: 'Choose the rule the caravan should hear.',
+        choices: [
+          [
+            'لَا، عَلَى كُلِّ رَغِيفٍ اسْمُ صَانِعِهِ.',
+            'No. Each loaf will carry its maker’s name.',
+            'Nobody has to guess where their bread comes from.',
+          ],
+          [
+            'نَعَمْ، فَكُلُّهُ مِنْ فُرْنِي.',
+            'Yes. It’s all from my oven.',
+            'The name would be wrong on every loaf.',
+          ],
+        ],
+        right: 0,
+      },
+    ],
+    ending: [
+      'نَتَقَاسَمُ الْخُبْزَ وَنَحْفَظُ لِكُلِّ صَانِعٍ اسْمَهُ.',
+      'We share bread and keep each baker’s name on their work. The unsigned letter goes back to the woodcutter.',
+    ],
+  },
+  'ROA-TRD-4': {
+    name: 'Write the two facing pages',
+    goal: 'The growers have come to sign. Choose a precise clause for each gap. Give the drivers an agreement they can use a year from now.',
+    rounds: [
+      {
+        who: 'Well grower',
+        ar: 'مَا الَّذِي نَحْمِلُهُ إِلَى السَّاحِلِ؟',
+        en: 'What do we take to the coast?',
+        task: 'Fix the number of sacks in each outgoing cart.',
+        choices: [
+          [
+            'عَرَبَتَانِ فِيهِمَا مَعًا سِتَّةُ أَكْيَاسٍ مِنَ الْقَمْحِ.',
+            'Two carts with six wheat sacks between them.',
+            'That only covers Well’s wheat.',
+          ],
+          [
+            'عَرَبَتَانِ فِي كُلٍّ مِنْهُمَا سِتَّةُ أَكْيَاسٍ مِنَ الْقَمْحِ.',
+            'Two carts each carrying six wheat sacks.',
+            'Forty-eight level measures. The grower signs the first page.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'Naim',
+        ar: 'وَمَا الَّذِي يَعُودُ إِلَيْنَا بَعْدَ تَسْلِيمِ الْقَمْحِ؟',
+        en: 'What comes back once the wheat is delivered?',
+        task: 'Resolve the old ambiguity after four.',
+        choices: [
+          [
+            'أَرْبَعُ عَرَبَاتٍ مِنَ الْمِلْحِ لِلْبَلَدَاتِ الثَّلَاثِ مَعًا.',
+            'Four carts of salt for all three towns together.',
+            'He sets his grains down on the second page.',
+          ],
+          [
+            'أَرْبَعَةُ أَكْيَاسٍ مِنَ الْمِلْحِ لِلْبَلَدَاتِ الثَّلَاثِ مَعًا.',
+            'Four sacks of salt for all three towns together.',
+            'Four sacks would leave space on one cart.',
+          ],
+          [
+            'أَرْبَعُ عَرَبَاتٍ مِنَ الْمِلْحِ لِكُلِّ بَلْدَةٍ.',
+            'Four carts of salt for each town.',
+            'You would need to borrow eight extra carts.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Marwan',
+        ar: 'لِمَنْ أُسَلِّمُ نِصْفَ الْمِلْحِ؟ وَلِمَنْ أُسَلِّمُ الرُّبْعَيْنِ؟',
+        en: 'Who gets half the salt and who gets the quarters?',
+        task: 'Mark each town’s share.',
+        choices: [
+          [
+            'لِلرَّحَى النِّصْفُ وَالْبَاقِي لِلْبِئْرِ وَالسَّاقِيَةِ.',
+            'Half to Millstone. The rest to Well and Waterwheel.',
+            'The mill received a quarter.',
+          ],
+          [
+            'لِلْبِئْرِ النِّصْفُ وَالْبَاقِي بَعْدَ الْحَصَادِ.',
+            'Half to Well, the rest after harvest.',
+            'That leaves two towns waiting with no share fixed.',
+          ],
+          [
+            'لِلْبِئْرِ النِّصْفُ وَلِلسَّاقِيَةِ الرُّبْعُ وَلِلرَّحَى الرُّبْعُ.',
+            'Half to Well, one quarter to Waterwheel and one to Millstone.',
+            'He writes the cart numbers against the names.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Sadiq',
+        ar: 'مَتَى وَأَيْنَ يَسْتَلِمُ التَّاجِرُ الْقَمْحَ وَيُسَلِّمُ الْمِلْحَ؟',
+        en: 'When and where will the merchant accept the wheat and hand over the salt?',
+        task: 'The month is written at the top of the page. Choose two precise dates and a place.',
+        choices: [
+          [
+            'الْقَمْحُ غَدًا وَالْمِلْحُ بَعْدَ غَدٍ عِنْدَ مَخْزَنِ السَّاحِلِ.',
+            'Wheat tomorrow and salt the day after at the coast storehouse.',
+            'When is tomorrow if you’re reading this next week?',
+          ],
+          [
+            'الْقَمْحُ ظُهْرَ السَّادِسِ وَالْمِلْحُ فَجْرَ السَّابِعِ عِنْدَ مَخْزَنِ السَّاحِلِ.',
+            'Wheat at noon on the sixth. Salt at dawn on the seventh. Both at the coastal storehouse.',
+            'The signature lines fill up. Nobody covers a single letter.',
+          ],
+        ],
+        right: 1,
+      },
+    ],
+    ending: [
+      'تَحَرَّكَتِ الْعَرَبَاتُ فِي الْيَوْمِ السَّابِعِ، وَمَا اِحْتَاجَ مَرْوَانُ إِلَى الرِّحْلَةِ الثَّانِيَةِ.',
+      'The carts moved on the seventh day. Marwan never needed to make a second trip.',
+    ],
+  },
+  'ROA-TRD-5': {
+    name: 'At the first interruption',
+    goal: 'Stop the conversation each time a figure or a condition changes. Make sure you leave the three merchants with the order you actually agreed.',
+    rounds: [
+      {
+        who: 'Third merchant',
+        ar: 'خُذِي هٰذِهِ النَّعْلَ وَزِيدِينِي رَغِيفًا. رَضِيتِ؟',
+        en: 'Take the sandal and give me another loaf. Agreed?',
+        task: 'He’s trying to change the price and the amount. Keep the agreement.',
+        choices: [
+          [
+            'أَزِيدُكَ رَغِيفًا وَأَرُدُّ النَّعْلَ.',
+            'I’ll add a loaf and return the sandal.',
+            'You’d be taking bread from Sanaa.',
+          ],
+          [
+            'أَرْبَعَةُ أَرْغِفَةٍ وَالنَّقْلُ بِثَلَاثَةَ عَشَرَ دِرْهَمًا.',
+            'Four loaves with transport for thirteen.',
+            'He puts the sandal back under the chair.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'Second merchant',
+        ar: 'وَسَأَجِدُ الْخُبْزَ دَافِئًا حِينَ أَدْخُلُ عَلَى أُمِّي كَمَا وَعَدْتِنِي.',
+        en: 'And the bread will be warm when I go in to see my mother, as you promised.',
+        task: 'Which promise did you keep in writing?',
+        choices: [
+          [
+            'وَعَدْتُكَ بِخُبْزِ الْيَوْمِ.',
+            'I promised bread baked today.',
+            'He checks the change to his slip. You did.',
+          ],
+          [
+            'وَعَدْتُكَ بِخُبْزٍ دَافِئٍ.',
+            'I promised warm bread.',
+            'You don’t know when he’ll go home.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'First merchant',
+        ar: 'إِنْ وَصَلَنِي رَغِيفَانِ مُبْتَلَّانِ وَاخْتَرْتُ الثَّمَنَ فَكَمْ تَرُدِّينَ إِلَيَّ؟',
+        en: 'Two loaves arrive wet. If I choose a refund how much will you give me?',
+        task: 'Apply the agreed remedy to those two loaves only.',
+        choices: [
+          [
+            'ثَمَانِيَةَ دَرَاهِمَ.',
+            'Eight dirhams.',
+            'The fare isn’t part of the price of two loaves.',
+          ],
+          ['ثَلَاثَةَ دَرَاهِمَ.', 'Three dirhams.', 'That would cover just one.'],
+          [
+            'سِتَّةَ دَرَاهِمَ.',
+            'Six dirhams.',
+            'She writes down the figure beside the condition.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Safiya',
+        ar: 'مَتَى يَجِبُ أَنْ تَصِلَ حُمُولَةُ الْعَرَبَةِ الْأُولَى؟',
+        en: 'When must the first load arrive?',
+        task: 'Give the exact deadline. Kamal will be watching.',
+        choices: [
+          [
+            'قَبْلَ رَفْعِ الْعَلَمِ الْأَزْرَقِ.',
+            'Before the blue flag goes up.',
+            'The white flag rises. The carrier sets off.',
+          ],
+          [
+            'عِنْدَ رَفْعِ الْعَلَمِ الْأَزْرَقِ.',
+            'As the blue flag goes up.',
+            'Too late. Check the word before the flag.',
+          ],
+          [
+            'قَبْلَ رَفْعِ الْعَلَمِ الْأَبْيَضِ.',
+            'Before the white flag goes up.',
+            'The cart can’t arrive before it sets off.',
+          ],
+        ],
+        right: 0,
+      },
+    ],
+    ending: [
+      'عِنْدَ الْمُنْعَطَفِ تَوَقَّفَتِ الْعَرَبَةُ. وَقَفَ كَمَالٌ وَفِي يَدِهِ لَوْحٌ صَغِيرٌ.',
+      'At the turn in the road the cart stopped. Kamal stood up with a small slate in his hand.',
+    ],
+  },
 };

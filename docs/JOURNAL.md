@@ -4420,6 +4420,10 @@ The picture and its description give the same information. Asking what Asma saw 
 
 An inn at a crossroads. Twenty-four guests, a letter and a chair nobody is quite ready to fill. In the next two books take a potter’s instructions to her three daughters and find a difference between two accounts of a promise.
 
-Tahir accepts “I don’t know” when the evidence is missing. Salma changes the ending of a verb as the listener changes. Usama keeps a record of the plates at his table when the guests change around them. These are the last three serials for the Marketplace.
+Tahir accepts “I don’t know” when the evidence is missing. Salma changes the ending of a verb as the listener changes. Usama keeps a record of the plates at his table when the guests change around them. These are the third, fourth and fifth serials for the Marketplace.
 
-Where the story stands, the local shelf has 216 evenings and 17 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 550. The mark on the bread
+
+Take the trader’s road through Mountain Village, the farm and the quay. Rida’s earlier choices follow the bread. Even a trade made without hearing his story has its own version.
+
+Where the story stands, five stops after the manuscript offer 120 replies and 30 tasks. When a chapter opens for the first time, it remembers what you knew about the market then. Rereading does not rewrite the evidence. These are captioned drafts with human review and speech outstanding.

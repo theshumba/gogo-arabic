@@ -40,10 +40,10 @@ const carried = {
   'ROA-TRV-3': ['OAS-7'],
   'ROA-TRV-5': ['OAS-7'],
 };
-export function echoes(id, storage) {
+export function echoes(id, storage, record) {
   const { records } = loadJournal(storage);
   return (carried[id] || []).flatMap((k) => {
-    const index = records[k]?.pick;
+    const index = record?.witness ?? records[k]?.pick;
     return index != null && memories[k][index] ? [{ id: k, index, text: memories[k][index] }] : [];
   });
 }
@@ -83,6 +83,60 @@ export function afterword(s, id) {
       picks[22] === '1'
         ? 'Kamal opens his hand for a seventh time. This time he is offering you a date.'
         : 'Kamal wipes the table until the last coin marks disappear.',
+    ];
+  if (id === 'ROA-TRD-3')
+    return [
+      picks[0] === '1'
+        ? 'Mahir never leaves you behind on the bends.'
+        : 'Mahir borrowed that blanket from Kamal. It’s still wrapped around the handle.',
+      picks[7] === '1'
+        ? 'Latifa reads her father’s words to both sisters.'
+        : 'Charcoal from the little map has left a second mountain on your cuff.',
+      picks[11] === '1'
+        ? 'Kamal saved a crumb from each of the three folds.'
+        : 'The sun comes through all four sheets. Each stroke has a twin.',
+      picks[15] === '1'
+        ? 'Kamal guarded the corner with his largest stone.'
+        : 'The corner is back with the bread seller, still tucked inside the fold.',
+      picks[19] === '1'
+        ? 'A baker stamps an almond onto the new dough.'
+        : 'The next batch wears the village name on its paper.',
+      picks[23] === '1'
+        ? 'Kamal calls the words out twice, once for the people and once for the echo.'
+        : 'Mahir paints the words in letters big enough for the far corner.',
+    ];
+  if (id === 'ROA-TRD-4')
+    return [
+      picks[3] === '1'
+        ? 'A loop of thread at the top of the board leaves every word visible.'
+        : 'The inkwell stands over a blank corner where a thumb might once have been.',
+      picks[7] === '1'
+        ? 'Three children read the back of the cart before the driver has finished counting.'
+        : 'The driver turns out his new pocket to show you the receipt.',
+      picks[11] === '1'
+        ? 'The thin yellow tracing comes back with a tick beside the word for together.'
+        : 'The miller uses the blue thread to mend a tiny break in his sieve.',
+      picks[19] === '1'
+        ? 'The cart is out. Somebody has added the return time beside the mill door.'
+        : 'The little wheel will be on its nail again the next time the cart goes out.',
+      picks[23] === '1'
+        ? 'Two drivers check the day on their copies.'
+        : 'The driver measures four level fills without help.',
+    ];
+  if (id === 'ROA-TRD-5')
+    return [
+      picks[0] === '1'
+        ? 'Safiya repeats your thanks to the merchants. They’ll lay a place for you again.'
+        : 'The next time you meet, all three merchants answer your greeting together.',
+      picks[7] === '1'
+        ? 'The driver traces the big lettering at the bakery.'
+        : 'Three little ribbons ruffle as the cart reaches the turning.',
+      picks[15] === '1'
+        ? 'A drawing of an oven goes home with the second merchant.'
+        : 'The second merchant’s mother gets a letter wrapped round her loaf.',
+      picks[23] === '1'
+        ? 'Kamal writes your words on his slate before the white flag goes up.'
+        : 'The copy of the terms reaches Kamal dry inside Safiya’s folded sailcloth.',
     ];
   return [];
 }
