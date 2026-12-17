@@ -5056,4 +5056,8 @@ Look at Nabil’s desk on the Caravan Road. Turn a pencil mark towards the risin
 
 Sami wants to learn how to carve a letter. Nabil gives him a brush. By the time the boy is given a stone he has a reason to spend an extra minute in front of it. The moving arrow, prints, time of day, three overlapping mats, road test and copy for the Library can all be replayed without recording extra study time.
 
-Where the story stands, the third investigation has 4,661 draft Arabic reading words and 461 in 54 sample answers. The six visits have 90 reading questions, six interactive scenes, twelve decisions in pairs and a return to the map. Both possible traces at the desk appeared in fresh Firefox saves. A reader still needs to review the text.
+### 676. A gift that stays in the picture
+
+The last choice in each Oasis investigation now changes the scene you reopen. Salim’s three white markers and Omar’s map, the tablets and the waiting signature at Husna’s, and the road and sandals at Nabil’s give each location two possible pictures. The objects you visit in the world still tell their own stories.
+
+Where the story stands, the picture reads the final digit already kept in the file. No save format change. The caption and action remain available without the picture. The two outcomes in each investigation now have to paint differently and recover from the same choices. In the Caravan Road run the little sandals came back with three blue ties and the player’s decision after 150 turns.

@@ -5,8 +5,9 @@ import { turns, longLimits, isHearing } from './progress.js';
 import { deskLooks, fieldNote, trailFor, fieldStops } from './table.js';
 import { readFileSync } from 'node:fs';
 import { WORLDS } from '../atlas.js';
-import { stations } from './fields/stations.js';
+import { stations, keptPhase } from './fields/stations.js';
 import { choicesAt } from '../story/offers.js';
+import { drawRoom } from './scene.js';
 import { exhibit } from './models.js';
 it('lets the player distinguish the evidence by its description and its painted state', () => {
   const prints = new Set();
@@ -104,5 +105,29 @@ it('puts each field file on its own object without taking a case away', () => {
     expect(choicesAt(place, name, { ...opening, trial: { status: 'active' } }, panels)).toEqual([]);
     if (place === 'date-store')
       expect(options[0]).toMatchObject({ id: 'reading', entry: 'ladder' });
+  }
+});
+it('keeps a different picture for each choice on a return visit, including a saved file', () => {
+  for (const [id, { scene }] of Object.entries(stations)) {
+    const visits = longLimits[id] / turns(id);
+    const paints = (phase) => {
+      const pixels = new Uint32Array(size[0] * size[1]);
+      const draw = (x, y, w, h, c) => {
+        if (!c || x < 0 || y < 0 || x + w > size[0] || y + h > size[1])
+          throw Error('Clipped ' + id);
+        for (let n = y; n < y + h; n++)
+          pixels.fill(parseInt(c.slice(1), 16), n * size[0] + x, n * size[0] + x + w);
+      };
+      drawRoom(draw, scene, phase, () => {});
+      return pixels;
+    };
+    const a = paints(keptPhase(visits, '1'.repeat(visits - 1) + '0'));
+    const b = paints(keptPhase(visits, '0'.repeat(visits - 1) + '1'));
+    expect(a.filter((c, i) => c !== b[i]).length, id).toBeGreaterThan(120);
+    const reload = paints(keptPhase(visits, '0'.repeat(visits)));
+    expect(
+      reload.every((c, i) => c === a[i]),
+      id
+    ).toBe(true);
   }
 });

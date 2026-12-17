@@ -1,5 +1,8 @@
 // Short labels used at the actual object, on the workbench and in the notes.
 // Keep the road free of the desk's art and its long reading files.
+// Visits start at zero. The two pictures after the last visit use the
+// final decision already in the file, including saves from older builds.
+export const keptPhase = (visits, choices) => visits + Number(choices.at(-1) === '1');
 export const stations = {
   'INQ-01': {
     world: 'Oasis',

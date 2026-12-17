@@ -343,7 +343,9 @@ function station(g, phase, actor, player) {
     }
     record('Two pebbles', 198, 54, 9, 4);
   }
-  if (phase >= 3) {
+  if (phase >= 6) {
+    gifts(g, phase === 7);
+  } else if (phase >= 3) {
     g.textile(104, 64, 35, 14, 'berry', 'red', 'gold');
     for (let j = 0; j < 3; j++) {
       const x = 107 + j * 10;
@@ -358,6 +360,77 @@ function station(g, phase, actor, player) {
   oval(192, 84, 10, 3, 'clay');
   actor(player, 3, 183, 61);
   record('You', 183, 61, 16, 24);
+}
+// The road home is small enough to spread on Sami's second table.
+// A letter-sized length of thread catches the light on both heels.
+function gifts(g, forSafiya) {
+  const { row, r, dot, oval, record, line } = g;
+  g.polygon(
+    [
+      [81, 74],
+      [155, 74],
+      [143, 87],
+      [68, 87],
+    ],
+    'clay'
+  );
+  for (const x of [84, 148]) {
+    r(x, 74, 5, 11, 'night');
+    r(x + 1, 75, 2, 9, 'burnt');
+  }
+  r(78, 55, 81, 23, 'deep');
+  r(79, 55, 79, 18, 'clay');
+  row(80, 55, 77, 'chalk');
+  row(79, 73, 79, 'peach');
+  for (let x = 83; x < 155; x += 9) dot(x, 75, 'gold');
+  if (!forSafiya) {
+    g.textile(81, 54, 75, 18, 'forest', 'pine', 'aqua');
+    for (let j = 0; j < 3; j++) {
+      const x = 91 + 17 * j,
+        y = 55 + j * 2;
+      mat(g, x, y, 20, 11);
+      r(x + 16, y + 3, 2, 4, 'pine');
+      row(x + 15, y + 4, 4, 'leaf');
+    }
+    for (const x of [86, 150]) {
+      oval(x, 64, 5, 4, 'night');
+      oval(x - 1, 63, 4, 4, 'peach');
+      oval(x - 2, 61, 3, 2, 'sand');
+      line(x - 3, 62, x, 64, 'paper');
+      dot(x - 2, 60, 'white');
+    }
+    record('Sami’s road between two pebbles', 81, 54, 75, 18);
+  } else {
+    g.textile(81, 54, 75, 18, 'cedar', 'forest', 'lime');
+    for (let i = 0; i < 2; i++) {
+      const x = 91 + i * 14;
+      oval(x, 56, 6, 7, 'ink');
+      oval(x, 65, 5, 6, 'ink');
+      r(x - 5, 56, 10, 12, 'ink');
+      oval(x, 56, 5, 6, 'peach');
+      oval(x, 65, 4, 5, 'clay');
+      r(x - 4, 55, 8, 10, 'sand');
+      line(x - 4, 55, x, 59, 'earth', 2);
+      line(x, 59, x + 4, 55, 'earth', 2);
+      line(x, 59, x, 62, 'burnt');
+      for (const u of [-2, 0, 2]) r(x + u, 65, 1, 3, 'bank');
+      row(x - 3, 66, 7, 'blue');
+    }
+    for (let j = 0; j < 3; j++) {
+      const x = 116 + j * 3,
+        y = 67 - j * 6;
+      r(x, y - 3, 25, 7, 'earth');
+      r(x, y - 4, 24, 6, 'sand');
+      row(x + 1, y - 3, 22, 'chalk');
+      oval(x + 24, y - 1, 3, 3, 'burnt');
+      oval(x + 24, y - 1, 2, 2, 'gold');
+      dot(x + 24, y - 1, 'clay');
+      r(x + 11, y - 4, 3, 7, 'lake');
+      r(x + 11, y - 4, 1, 5, 'aqua');
+    }
+    line(133, 53, 147, 57, 'blue');
+    record('Three blue ties beside the little sandals', 84, 49, 67, 23);
+  }
 }
 export function paintMarkersRoom(plot, phase, actor, take, player = 0) {
   const g = chisels(studio(plot, phase === 2 || phase === 5 ? 'camp' : 'oasis', take));

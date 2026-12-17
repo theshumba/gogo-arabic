@@ -166,7 +166,7 @@ export function jarRoom(g, visit, actor, player) {
     oval(132, 53, 5, 2, 'sand');
     for (let j = 0; j < 3; j++) dot(130 + j * 2, 53, 'deep');
   }
-  if (visit > 2) {
+  if (visit > 2 && visit < 6) {
     r(180, 63, 41, 22, 'earth');
     r(181, 63, 39, 20, 'leaf');
     r(182, 63, 37, 18, 'pine');
@@ -175,6 +175,52 @@ export function jarRoom(g, visit, actor, player) {
       oval(x, 72, 5, 4, 'peach');
       row(x - 4, 72, 9, 'chalk');
       for (let n = 0; n < (x - 185) / 13 + 1; n++) r(x - 3 + n * 2, 70, 1, 4, 'deep');
+    }
+  }
+  if (visit >= 6) {
+    r(175, 61, 60, 24, 'earth');
+    g.textile(176, 60, 58, 23, 'pine', 'forest', 'pear');
+    if (visit === 6) {
+      for (const j of [0, 1, 2]) {
+        const u = 180 + 17 * j,
+          v = 64 + (j === 2 ? 1 : 0);
+        r(u + 1, v + 1, 15, 14, 'deep');
+        r(u, v, 15, 13, 'burnt');
+        r(u + 1, v + 1, 13, 10, 'peach');
+        row(u + 1, v, 13, 'sand');
+        for (let dx of [2, 6, 10]) {
+          if (j === 1) {
+            r(u + dx, v + 2, 3, 8, 'earth');
+            r(u + dx, v + 2, 2, 7, 'chalk');
+            r(u + dx + 1, v + 2, 1, 7, 'sand');
+          } else if (j === 0) {
+            for (let k = 0; k < 4; k++) {
+              r(u + dx + (k % 2), v + 2 + k * 2, 2, 1, 'burnt');
+              dot(u + dx + (k % 2) + 1, v + 3 + k * 2, 'sand');
+            }
+          } else {
+            r(u + dx, v + 2, 2, 7, 'earth');
+            r(u + dx + 1, v + 3, 1, 6, 'clay');
+            row(u + dx, v + 9, 2, 'chalk');
+          }
+        }
+      }
+      record('Three clay samples beside the jar', 180, 64, 49, 15);
+    } else {
+      r(179, 64, 27, 16, 'earth');
+      r(180, 63, 25, 15, 'paper');
+      row(183, 66, 20, 'burnt');
+      row(190, 68, 13, 'clay');
+      row(182, 74, 20, 'peach');
+      dot(202, 72, 'deep');
+      oval(219, 72, 12, 9, 'ink');
+      oval(219, 70, 12, 9, 'lake');
+      oval(219, 70, 10, 8, 'chalk');
+      oval(219, 70, 8, 6, 'paper');
+      for (let k = 0; k < 10; k++)
+        r(214 + k, 69 + Math.round(Math.abs(4 - k) ** 2 / 6), 1, 2, 'lake');
+      for (let k = 0; k < 4; k++) r(215 + k * 2, 67, 1, 3, 'pine');
+      record('An empty line and the fourth mark on the dish', 180, 61, 51, 18);
     }
   }
   oval(120, 86, 9, 2, 'earth');

@@ -362,6 +362,88 @@ function classRoom(g, progress, actor, player) {
     g.record('Window box', x - 6, 26, 12, 17);
   }
 }
+function traces(g, map) {
+  const { r, dot, row, oval, record, line } = g;
+  if (map) {
+    // Omar's timber window frames a corner of the lake and the new map.
+    r(177, 32, 63, 56, 'deep');
+    r(179, 34, 61, 54, 'clay');
+    for (let y = 34; y < 88; y += 7) {
+      row(179, y, 61, 'earth');
+      row(179, y + 1, 61, 'peach');
+    }
+    r(175, 29, 65, 7, 'deep');
+    r(176, 30, 64, 3, 'burnt');
+    row(178, 30, 62, 'sand');
+    for (let x = 177; x < 240; x += 4) r(x, 30, 2, 5, 'peach');
+    r(180, 41, 22, 25, 'night');
+    r(181, 42, 20, 11, 'pool');
+    r(181, 53, 20, 9, 'pear');
+    for (const k of [0, 1, 2]) row(184 + 5 * k, 44 + 3 * k, 5, 'aqua');
+    r(190, 42, 2, 20, 'earth');
+    row(181, 49, 20, 'earth');
+    row(179, 63, 23, 'sand');
+    r(206, 39, 32, 40, 'earth');
+    r(205, 38, 31, 39, 'paper');
+    for (let j = 0; j < 5; j++) {
+      const y = 42 + j * 4,
+        x = 215 + (j === 2 ? 7 : 0);
+      row(211, y, 19, 'sand');
+      dot(x, y, 'forest');
+      if (j < 4) line(x, y + 1, 215 + (j === 1 ? 7 : 0), y + 4, 'leaf', 2);
+    }
+    for (let x of [208, 232]) {
+      oval(x, 40, 1, 1, 'deep');
+      dot(x, 39, 'gold');
+    }
+    row(210, 67, 22, 'burnt');
+    row(210, 72, 22, 'clay');
+    record('A map beside the window and room for a name', 180, 38, 57, 39);
+  } else {
+    oval(224, 72, 32, 10, 'leaf');
+    g.polygon(
+      [
+        [216, 48],
+        [239, 48],
+        [239, 78],
+        [223, 78],
+        [208, 68],
+      ],
+      'pool'
+    );
+    for (const [x, y] of [
+      [222, 50],
+      [232, 61],
+      [227, 72],
+      [214, 53],
+      [230, 69],
+      [234, 75],
+    ]) {
+      row(x, y, 7, 'aqua');
+      row(x + 3, y + 1, 2, 'spray');
+    }
+    for (let j = 0; j < 3; j++) {
+      const y = 52 + j * 9,
+        x = 210 - j * 4;
+      r(x, y, 27, 10, 'earth');
+      r(x, y, 27, 7, 'peach');
+      r(x, y, 27, 5, 'sand');
+      row(x, y, 27, 'paper');
+      row(x + 7, y + 2, 11, 'chalk');
+      r(x + 17, y, 1, 5, 'clay');
+      row(x + 3, y + 8, 24, 'burnt');
+      oval(x + 1, y + 4, 5, 3, 'leaf');
+      oval(x + 1, y + 3, 4, 3, 'clay');
+      oval(x, y + 2, 4, 3, 'paper');
+      line(x - 2, y + 1, x + 2, y + 4, 'lake');
+      row(176 + j * 4, 81 - j * 3, 3, 'burnt');
+      row(177 + j * 4, 79 - j * 3, 2, 'burnt');
+    }
+    g.plant(229, 81, 9, 'forest', 'leaf');
+    g.plant(236, 83, 12, 'cedar', 'pear', true);
+    record('The three white pebbles by the washing steps', 197, 50, 40, 31);
+  }
+}
 function grove(g, progress, actor, player) {
   const { r, row, sky, rampart, ridge, oval, palm, dot, polygon, plant, rnd } = g;
   sky(41);
@@ -429,6 +511,7 @@ function grove(g, progress, actor, player) {
   attendant(g, actor, 'You', 104, 59, player, 2);
   desk(g, 36, 60, 40);
   book(g, 46, 62, 16);
+  if (progress >= 6) return traces(g, progress === 6);
   for (let i = 0; i < Math.min(6, progress); i++) {
     const x = 183 + i * 7;
     g.r(x, 68 + (i % 2), 3, 10, 'earth');

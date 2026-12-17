@@ -11,7 +11,7 @@ import { response } from './catalogue.js';
 import { Scene } from './Scene.jsx';
 import { Model } from './Model.jsx';
 import { exhibit } from './models.js';
-import { stations } from './fields/stations.js';
+import { stations, keptPhase } from './fields/stations.js';
 import { trailFor } from './table.js';
 import ThreadPost from './ThreadPost.jsx';
 
@@ -304,7 +304,10 @@ function KeptFile({ book, file, practise, open, log }) {
       {book.id === 'HRG-48' ? (
         <Scene phase={Number(file.choices[1])} room="shade" />
       ) : (
-        <Scene phase={book.court ? 3 : book.parts.length} room={roomFor(book.court, book.id)} />
+        <Scene
+          phase={book.court ? 3 : keptPhase(book.parts.length, file.choices)}
+          room={roomFor(book.court, book.id)}
+        />
       )}
       <Quotation row={last} translate />
       <p>{last.after}</p>

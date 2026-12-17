@@ -51,6 +51,7 @@ import { createRequire } from 'node:module';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { drawChoice } from '../../../src/revamp/inquiry/objects.js';
+import { stations } from '../../../src/revamp/inquiry/fields/stations.js';
 import { drawRoom, size } from '../../../src/revamp/inquiry/scene.js';
 const { PNG } = createRequire(import.meta.url)('playwright-core/lib/utilsBundle');
 const family = process.argv[3] || '';
@@ -456,5 +457,10 @@ for (let j = 0; j < 4; j++)
   sheet('markers-room' + j, 'By the northern stones', ...size, (plot, _paste, actor, take) =>
     paintMarkersRoom(plot, j, actor, take)
   );
+for (const [id, field] of Object.entries(stations))
+  for (const n of [0, 6, 7])
+    sheet('kept-' + id + '-' + n, field.title, ...size, (plot, _paste, actor, take) =>
+      drawRoom(plot, field.scene, n, actor, take)
+    );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);
