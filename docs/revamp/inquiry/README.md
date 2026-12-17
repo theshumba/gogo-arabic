@@ -131,3 +131,7 @@ The nineteenth hearing takes place between the Palace and the Observatory. It ad
 ## The second knock and the first crossing
 
 The twentieth and twenty-first hearings add 2,314 draft Arabic reading words, 496 words in constructed answers and 60 questions across twelve accounts. Try the shutter, shift the stone between the school boards, set the clock on the quay and uncover the basket handles. Read the captions to solve the same problems quietly. After the hearings, visit the light inside the Library instrument workshop and look at the lighthouse from the Coast harbour. Each of the two places has two endings.
+
+## The seat by the wall
+
+Hamid’s hearing adds 1,188 draft Arabic words to read and 252 in the model lines. A child who spots her grandfather in the picture and a learner whose writing has slipped into view both have a claim on the page. The painting contains no person. After the case inspect the passage board outside the Reading gallery.

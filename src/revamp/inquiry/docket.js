@@ -157,6 +157,13 @@ export const docket = [
     'For the first time in years. Nobody was ready.',
     () => import('./matters/HRG-21.js'),
   ],
+  [
+    'HRG-22',
+    'Palace',
+    'A portrait without permission',
+    'It is a good likeness. That is what he minds.',
+    () => import('./matters/HRG-22.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

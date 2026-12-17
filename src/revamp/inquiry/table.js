@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'gallery-court|passage board',
+    [
+      'HRG-22',
+      'A line of seven small squares has left a lighter strip on the board. The last one has a little chair on the back, two halves carefully brought together.',
+      'The empty frame is still on the board. In the corner someone has drawn a box for the children to tick if they want to take their pages home.',
+      'At the Palace, look at the passage board outside the Reading gallery.',
+    ],
+  ],
+  [
     'harbour-quay|lighthouse',
     [
       'HRG-21',

@@ -3,6 +3,50 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-22': [
+    {
+      title: 'A piece of blue paper',
+      clue: both(
+        'غَطِّ مَا كَتَبَهُ صَاحِبُ الدُّكَّانِ وَاتْرُكِ الْمِقَصَّ وَالْخَيْطَ ظَاهِرَيْنِ.',
+        'Cover the shopkeeper’s writing. Keep the scissors and thread in sight.'
+      ),
+      action: 'What was Hamid asking you to keep private?',
+      moves: ['By the stool', 'Under the table', 'On the paper stack'],
+      captions: [
+        'The cover hides the short leg with its red thread. The sheet of shrinking letters is in sight.',
+        'The small sheet on the floor is covered. The scissors and the red thread can still be seen.',
+        'The scissors disappear under the blue cover. The little sheet under the table remains in full view.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'The practice sheet blew off the table when the shutters opened.',
+      found: both(
+        'اِخْتَفَتْ وَرَقَةُ التَّمْرِينِ وَبَقِيَ الْمِقَصُّ وَالْخَيْطُ ظَاهِرَيْنِ.',
+        'The exercise sheet disappeared. The scissors and the thread are still visible.'
+      ),
+    },
+    {
+      title: 'The two halves of the chair',
+      clue: both(
+        'ضَعْ تَحْتَ الرَّسْمِ بِطَاقَةً لِكُلِّ يَوْمٍ مِنْ أَيَّامِ الْعَرْضِ.',
+        'Place one card under the drawing for each day it may be shown.'
+      ),
+      action: 'How long did Nawal and her daughter agree to leave the picture here?',
+      moves: ['Five days', 'Ten days', 'Seven days'],
+      captions: [
+        'Five squares of paper are hanging beneath the shared chair.',
+        'Ten paper squares fill the length of the sill.',
+        'Seven tabs are pinned in a single row beneath the two cushions.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'Their agreement for the gallery lasts a week. The book is a separate question.',
+      found: both(
+        'تَبْقَى الصُّورَةُ فِي الرِّوَاقِ سَبْعَةَ أَيَّامٍ ثُمَّ تَعُودُ إِلَى صَاحِبَتَيْهَا.',
+        'The picture stays in the gallery for seven days and then goes back to its two makers.'
+      ),
+    },
+  ],
   'HRG-21': [
     {
       title: 'The last stroke',

@@ -16,6 +16,7 @@ import { paintFare } from './fare.js';
 import { paintThreshold } from './threshold.js';
 import { paintSunThread } from './sunThread.js';
 import { paintSixBells } from './sixBells.js';
+import { paintFrame } from './emptyFrame.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -298,6 +299,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'HRG-19') return paintThreshold(plot, part, position, take);
   if (id === 'HRG-20') return paintSunThread(plot, part, position, take);
   if (id === 'HRG-21') return paintSixBells(plot, part, position, take);
+  if (id === 'HRG-22') return paintFrame(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

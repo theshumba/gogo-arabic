@@ -4718,4 +4718,10 @@ The lighthouse has two baskets with identical embroidery. One carries salt and t
 
 The ninetieth book adds 10,847 draft words, twelve letters and four repairs. In the quiet game the last page turned, the constructed reply passed and the book kept all 216 steps. The shelf now holds 6,278 passages and 197 repairs.
 
-Where the story stands, the local shelf has 90 books and 13 reading circles across 485 sittings with 255,295 draft Arabic story words. 9 books and one circle are shorter editions. The public game is 766ce7fc. Teacher review and timing are still open.
+### 607. The seat by the wall
+
+A child knows her grandfather by the red thread on a stool in an empty room. Work out what was agreed to, cover a private exercise and give a new drawing the number of days its makers promised.
+
+Two uncovered pixels below the sill failed the first rendering check. The wall now meets the floor and all nineteen tests pass. Hamid’s two sittings ran to the last question. Both endings left their note at the actual board in a muted game.
+
+Where the story stands, Hamid’s hearing adds 1,188 draft Arabic words to read and 252 in the model lines. A child who spots her grandfather in the picture and a learner whose writing has slipped into view both have a claim on the page. The painting contains no person. After the case inspect the passage board outside the Reading gallery.
