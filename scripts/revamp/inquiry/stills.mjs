@@ -22,6 +22,8 @@ import { paintReaderSeat } from '../../../src/revamp/inquiry/readerSeat.js';
 import { paintPastureBell } from '../../../src/revamp/inquiry/pastureBell.js';
 import { paintOnionPans } from '../../../src/revamp/inquiry/onionPans.js';
 import { paintWindPath } from '../../../src/revamp/inquiry/windPath.js';
+import { paintAppleGate } from '../../../src/revamp/inquiry/appleGate.js';
+import { paintHasanString } from '../../../src/revamp/inquiry/hasanString.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -284,6 +286,16 @@ for (let j = 0; j < 2; j++)
       'The baker and the house',
       ...size,
       (plot, _paste, _actor, take) => paintWindPath(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('gate-' + j + '-' + pos, 'Under the apple tree', ...size, (plot, _paste, _actor, take) =>
+      paintAppleGate(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('wool-' + j + '-' + pos, 'A letter and a name', ...size, (plot, _paste, _actor, take) =>
+      paintHasanString(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

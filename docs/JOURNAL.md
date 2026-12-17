@@ -4822,4 +4822,10 @@ The second Grade 6 book asks who gets paid to make the curtain. Follow a yellow 
 
 The fifty-six letters downstairs can remember 169 different answers. A single player cannot receive them all together. The harbour now follows one route through each district story and takes the reply to the first possible letter on that route. It leaves every recollection from a different telling and every alternative reply out.
 
-Where the story stands, By the lamp adds 1,571 Arabic reading words on that route after repeated sentences are taken out. It adds no new writing subjects or hours. The public word count stays with its own version until the next crossing.
+### 627. An apple tree and two Hasans
+
+When did the warning about the orchard wall reach Yahya? What did the binder know when he read past the first line? Walk to the apple tree in Farmland or to the letters at the Library courier desk after hearing both sides.
+
+A retired chair maker expects to give every fallen tree four legs. His daughter makes seats with three. The second hearing let a woman keep every word of her letter to her brother out of the record. Both routes through the two workshops and all four memories ran in a quiet game. There are 30 completed hearings.
+
+Where the story stands, The tree that fell and The letter opened by mistake add 2,479 draft reading words, 526 model words and four illustrated problems. Put a loose stone back in time, separate the cost of the broken wheel from the handles, hide a trade with three turns of wool and pick a card for the paper seller.

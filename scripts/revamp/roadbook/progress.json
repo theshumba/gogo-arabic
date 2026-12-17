@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-17T19:25:40Z",
+  "stamp": "2026-12-17T19:31:08Z",
   "release": "8599e78d",
   "next": ["2026-12-17T20:30:00Z", "2026-12-17T21:15:00Z"],
-  "note": "On the Library shelf, The interpreter’s notebook follows a visiting theatre company and a local sewing room. Manal writes what she heard, then what she said. Her daughter fills in the third line.",
+  "note": "When did the warning about the orchard wall reach Yahya? What did the binder know when he read past the first line? Walk to the apple tree in Farmland or to the letters at the Library courier desk after hearing both sides.",
   "recent": "Open The long table and choose Two paths. Try packing a parcel for Fatima or reading both sides of a story in the Witness book. Mountain and Coast each have seven District stories. There are five more serials, three more readings and four Palace hearings.",
-  "headline": "Manal’s third line",
+  "headline": "An apple tree and two Hasans",
   "writing": [
     ["Story scenes", 176, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -14,18 +14,18 @@
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
-    ["Inquiries", 143, 149, 192, "120 language patterns, 28 Palace hearings and a six-visit investigation in the grove."]
+    ["Inquiries", 143, 151, 192, "120 language patterns, 30 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T19:25:40Z", "8599e78d", "Manal’s third line", "On the Library shelf, The interpreter’s notebook follows a visiting theatre company and a local sewing room. Manal writes what she heard, then what she said. Her daughter fills in the third line.", 54, 1729, 1709],
     ["2026-12-17T19:16:31Z", "8599e78d", "Knots at the rail and letters from the shore", "On the Coast, Safiya’s crew vote by tying knots. Match the wishes of 24 crew members to their proposals. Help Nisrin put letters from both shores back in order by looking at the landmarks and the handwriting.", 54, 1728, 1709],
     ["2026-12-17T19:14:09Z", "8599e78d", "The oven between two fingers", "The dates on a long bread peel and in a picture of an orchard seem to disagree. Bring a single word back to a letter. One day an entire oven fits between a woman’s fingers.", 54, 1726, 1709],
     ["2026-12-17T19:06:09Z", "8599e78d", "The best seat in the courtyard", "Maryam wants to keep an old man out of the shade. Read a poem about seven doors in the Palace circle and work out what a child gave up when she offered him her place.", 54, 1725, 1709],
     ["2026-12-17T19:03:47Z", "8599e78d", "Two afternoons and one basket", "Help the keeper make a rest visible to anyone who calls for Filfil the donkey. At the weigh house fit two baskets into one window and balance six white onions against the ones Rana points to.", 54, 1724, 1709],
     ["2026-12-17T18:59:05Z", "8599e78d", "A carpenter in the index", "The first Grade 6 book is ready. A carpenter hears his name on a list of missing books. Count thirteen windows on a building with twelve, then find the one only a child could see.", 54, 1722, 1709],
-    ["2026-12-17T18:54:31Z", "8599e78d", "The pilot sails out", "A summer order for four thousand loaves has to fit on a stamp. On the Coast, Rima tries to give two travellers their first glimpse of home. Her father has brought three thousand ships in. This time he sets out for himself.", 54, 1721, 1709],
-    ["2026-12-17T18:47:57Z", "8599e78d", "A place at Harun’s table", "The last Mountain serial brings you to the soup house for 24 nights. Remember what each guest contributed. Count the bowls served and work out what should be left for the last person.", 54, 1720, 1709]
+    ["2026-12-17T18:54:31Z", "8599e78d", "The pilot sails out", "A summer order for four thousand loaves has to fit on a stamp. On the Coast, Rima tries to give two travellers their first glimpse of home. Her father has brought three thousand ships in. This time he sets out for himself.", 54, 1721, 1709]
   ],
-  "work": [11,2,0,15,28,1],
+  "work": [11,2,0,15,30,1],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["8599e78d",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",16935,309],["Handwriting",348,0],["Cases",13024,6219],["Evenings",102091,0],["Long letters",6030,2572],["Long shelf",255116,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",31182,5453],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [

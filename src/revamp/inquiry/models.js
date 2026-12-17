@@ -3,6 +3,96 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-30': [
+    {
+      title: 'The name that remained',
+      clue: both(
+        'اِجْعَلِ الْخَيْطَ يَسْتُرُ صَنْعَةَ الرَّجُلِ وَيَتْرُكُ اسْمَهُ ظَاهِرًا.',
+        'Let the cord hide the man’s trade and leave his name showing.'
+      ),
+      action: 'Where did the three turns sit on the wrapper?',
+      moves: ['At the left end', 'At the right end', 'Across the middle'],
+      captions: [
+        'The cord is over the water stain. The middle and the name on the right can both be read.',
+        'The name at the right is hidden. The middle shows his trade. A water mark is visible on the left.',
+        'The name at the right is clear. Three turns hide the middle. Water has taken out the end on the left.',
+      ],
+      start: 1,
+      answer: 2,
+      retry:
+        'Start at the right. His trade follows his name and comes before the address by the well.',
+      found: both(
+        'بَقِيَ اسْمُ حَسَنٍ وَحْدَهُ وَفِي الدَّرْبِ رَجُلَانِ لَهُمَا هَذَا الِاسْمُ.',
+        'Only the name Hasan remained. Two men in the lane have that name.'
+      ),
+    },
+    {
+      title: 'At the end of the lane',
+      clue: both(
+        'اِخْتَرْ لِأَخِي سَلْمَى الْبِطَاقَةَ الَّتِي تَدُلُّ عَلَى مَا يَبِيعُهُ.',
+        'Choose the card that shows what Salma’s brother sells.'
+      ),
+      action: 'Which card will take the letter to the right door?',
+      moves: ['Open book', 'Cloth measure', 'Roll of paper'],
+      captions: [
+        'A book lies open. You can see the writing and the binding.',
+        'A short gold measure has dark marks along one edge.',
+        'A roll of plain paper has a red tie around the middle.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'The open book goes to the man who puts on its cover. Who sells the blank sheets?',
+      found: both(
+        'هَذِهِ بِطَاقَةُ بَائِعِ الْوَرَقِ وَهُوَ أَخُو سَلْمَى.',
+        'This is the paper seller’s card. He is Salma’s brother.'
+      ),
+    },
+  ],
+  'HRG-29': [
+    {
+      title: 'Before the letter',
+      clue: both(
+        'أَرِنِي مَا رَآهُ سُلَيْمَانُ عِنْدَ رُجُوعِهِ مِنْ زِيَارَةِ أُخْتِهِ.',
+        'Show me what Sulayman saw on his way back from his sister’s.'
+      ),
+      action: 'What made the chair maker go to his daughter’s shop?',
+      moves: ['Morning visit', 'After noon', 'At closing time'],
+      captions: [
+        'A tree stands inside the wall. The top row of stones is complete.',
+        'The tree stands. A loose stone lies on the grass beneath a gap in the wall.',
+        'A tree lies across the wall. There is a stone and there are apples on the ground.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'When the message left the shop there was still time to tell the orchard workers before the crash.',
+      found: both(
+        'سَقَطَ الْحَجَرُ قَبْلَ سُقُوطِ الشَّجَرَةِ وَكَانَتِ الرِّسَالَةُ عَنِ الْحَجَرِ.',
+        'The stone fell before the tree. It was the stone the letter was about.'
+      ),
+    },
+    {
+      title: 'Before the crash',
+      clue: both(
+        'أَعِدِ الْعَرَبَةَ إِلَى مَا كَانَتْ عَلَيْهِ حِينَ تَرَكَتْهَا نَوَالٌ عِنْدَ الْبَابِ.',
+        'Put the barrow back the way it was when Nawal left it at the gate.'
+      ),
+      action: 'Which repair removes only the damage the keeper offered to pay for?',
+      moves: ['Leave it as found', 'Restore the handles', 'Mend the wheel'],
+      captions: [
+        'The wheel is split at the top. Both green grips lie on the ground.',
+        'The wheel is still split. The barrow has both handles with green grips.',
+        'The wheel is sound. Both handles are broken off.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'Had Nawal been able to wheel it home, she would have taken it with her.',
+      found: both(
+        'كَانَتِ الْعَجَلَةُ مَشْقُوقَةً وَكَانَ الْمِقْبَضَانِ سَلِيمَيْنِ قَبْلَ سُقُوطِ الشَّجَرَةِ.',
+        'The wheel was split and both handles were intact before the tree fell.'
+      ),
+    },
+  ],
   'HRG-28': [
     {
       title: 'Years between the two ovens',

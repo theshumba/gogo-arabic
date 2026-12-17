@@ -31,6 +31,24 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'courier-desk|letters',
+    [
+      'HRG-30',
+      'The letters have a new companion, a blank sheet with two holes in its tag. A little girl brings it back still tied. It is the only one whose picture she could not match to a door.',
+      'Among the letters is a practice wrapper with two sentences outside. There is enough space between them for a very small hand to lay a letter down.',
+      'In the Library, visit the letters at the courier desk.',
+    ],
+  ],
+  [
+    'sorting-yard|apple tree',
+    [
+      'HRG-29',
+      'At the apple tree there is a drawing of the gate and two messages pinned side by side. A seat under a neighbouring tree has four legs. The first line on the seat is the old carpenter’s. His daughter has written the rest.',
+      'A small board hangs from the apple tree. A barrow on the front is bigger than the tree itself. Two names on the back have been rubbed out and the two jobs have a neat green tick apiece.',
+      'In Farmland, visit the apple tree in the sorting yard.',
+    ],
+  ],
+  [
     'bakery|sign',
     [
       'HRG-28',

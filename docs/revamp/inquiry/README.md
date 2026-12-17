@@ -151,3 +151,7 @@ The two new hearings add 2,594 draft reading words and 503 model words. There ar
 ## The oven between two fingers
 
 Smoke adds 1,176 words of draft reading and 258 model words. Choose the view the neighbour grew up with, then follow a borrowed cloth from a bedroom to the baskets at the bridge. Look at the sign in Fatima’s bakery in Oasis Village for one of two drawings.
+
+## An apple tree and two Hasans
+
+The tree that fell and The letter opened by mistake add 2,479 draft reading words, 526 model words and four illustrated problems. Put a loose stone back in time, separate the cost of the broken wheel from the handles, hide a trade with three turns of wool and pick a card for the paper seller.

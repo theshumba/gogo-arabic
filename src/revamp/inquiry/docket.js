@@ -206,6 +206,20 @@ export const docket = [
     'From a bakery that was there first, into a house that was there first.',
     () => import('./matters/HRG-28.js'),
   ],
+  [
+    'HRG-29',
+    'Palace',
+    'The tree that fell',
+    'He had been told that it would. He had been told by a man who says that about every tree.',
+    () => import('./matters/HRG-29.js'),
+  ],
+  [
+    'HRG-30',
+    'Palace',
+    'The letter opened by mistake',
+    'And then read, also by mistake, to the end.',
+    () => import('./matters/HRG-30.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({
