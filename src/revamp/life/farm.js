@@ -43,6 +43,8 @@ import { rememberPrep, restorePrep } from './prepBook.js';
 import { restoreSuppers } from './tableCall.js';
 import { settlePlates, attachedPlate } from './dishLabels.js';
 import { settlePickings } from './pickings.js';
+import { restoreFieldPaths } from './fieldMarks.js';
+import { registerWalk } from './fieldPaths.js';
 import { nextSoil, restoreFields } from './fieldwork.js';
 import { foodGroup } from './nursery.js';
 import { guestAction, restoreVisitors, visiting } from './requests.js';
@@ -276,6 +278,7 @@ export function normalizeFarm(raw) {
   restoreVisitors(f);
   restoreFields(f);
   restoreSeason(f);
+  restoreFieldPaths(f);
   settlePurchases(f);
   settlePickings(f);
   restoreFieldSales(f);
@@ -332,6 +335,7 @@ export function step(f, act) {
   };
   const refuse = (msg) => [f, msg];
   const wrap = ([ok, msg]) => (ok ? say(msg) : refuse(msg));
+  if (type === 'fieldPath') return wrap(registerWalk(next, { ...act, place }));
   if (seasonActions.includes(type))
     return validPlot(place, i)
       ? wrap(seasonAction(next, { ...act, place }))

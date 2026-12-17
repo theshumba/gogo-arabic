@@ -103,7 +103,7 @@ export function orchardYield(cell, state, fruit, season, partner, rain) {
   return (
     1 +
     (inSeason && state.pollinated ? 1 : 0) +
-    (supported ? 1 : 0) +
+    (supported || state.carried ? 1 : 0) +
     (supported && partner ? 1 : 0)
   );
 }

@@ -4182,4 +4182,12 @@ Dates on the doorstep has 24 short nights, 216 replies, four recaps and 24 notes
 
 One account of the sea passes through twelve writers. Each has a sitting to change it. The first Grade 5 novel runs to 241 captioned pages and 11,045 words of draft Arabic. It opens again at the page where you left it.
 
-Where the story stands, there are 73 books and two reading circles on the local shelves, with 258 sittings in all. Six books and one circle are short editions.
+### 505. Walk the rows
+
+The water run, flower trail and leaf patrol follow the plots the player has actually planted. Read the row and column, ask for a meaning or take one hint at a time. A detour can leave more plants watered, pollinated or guarded. A heat day shortens the water run.
+
+The kitchen beds, fruit grove, bee garden and ranch offer eleven routes as planted. Place a hive and flowers on the ranch to open the twelfth. Thirty covered days are not assumed. Only confirmed work goes in the household. The crop, honey, season and pest rules apply at home.
+
+Both fresh Firefox runs completed all twelve paths, a rest, Undo and restoration. One used taps, the other mouse and drag. Both used the keyboard. There are 117 farm, household and keepsake tests and 83 distinct finished Arabic prompts in the round and leaf studies. These remain drafts.
+
+Where the story stands, 38 of the 64 game milestones now work here. The water, flower and patrol work and the fishing rod await publication.

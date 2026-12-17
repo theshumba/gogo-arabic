@@ -31,6 +31,7 @@ import { visit, directions, neighbour } from './walk.js';
 import RoomWalk, { StepPad } from './RoomWalk.jsx';
 import { Board, WalkPanel } from './Board.jsx';
 import { RoomEditor } from './RoomEditor.jsx';
+import { FieldWalk } from './FieldWalk.jsx';
 import { FieldTools } from './FieldTools.jsx';
 import { FarmEditor } from './FarmEditor.jsx';
 import { Kitchen, Market } from './Kitchen.jsx';
@@ -296,7 +297,9 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
       next = firstOpen(farm, tab) ?? next;
     const editing =
       spaces[tab] &&
-      ['Joinery', 'Stored', 'Plant', 'Meal', 'Furnish', 'Ribbons', 'Collect'].includes(sub);
+      ['Joinery', 'Stored', 'Plant', 'Meal', 'Furnish', 'Ribbons', 'Collect', 'Rounds'].includes(
+        sub
+      );
     if (editing) setWalking(false);
     if (sub === 'Welcome') setWalking(true);
     setMode('play');
@@ -307,15 +310,17 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     select(next);
     read(null);
     notify(
-      sub === 'Welcome'
-        ? 'Welcome your visitor with something from the pantry.'
-        : sub === 'Ribbons'
-          ? 'Choose a wall section for the ribbons.'
-          : sub === 'Meal'
-            ? 'Served ' + focus + '.'
-            : editing && !validPlot(tab, specific) && firstOpen(farm, tab) === undefined
-              ? 'No free plots. Move something first.'
-              : instructions(tab, walking && !editing)
+      sub === 'Rounds'
+        ? 'A new set of routes opens each morning.'
+        : sub === 'Welcome'
+          ? 'Welcome your visitor with something from the pantry.'
+          : sub === 'Ribbons'
+            ? 'Choose a wall section for the ribbons.'
+            : sub === 'Meal'
+              ? 'Served ' + focus + '.'
+              : editing && !validPlot(tab, specific) && firstOpen(farm, tab) === undefined
+                ? 'No free plots. Move something first.'
+                : instructions(tab, walking && !editing)
     );
     if (scroller.current) scroller.current.scrollTop = 0;
   }
@@ -420,6 +425,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     const key = (e) => {
       if (e.key !== 'Escape' || e.repeat) return;
       if (photo) setMode('play');
+      else if (section === 'Rounds') navigate(place, 'Collect', index);
       else if (move) startMove(null);
       else if (busy) {
         controls.current?.stop();
@@ -457,6 +463,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     startMove: () => startMove({ place, index }),
   };
   const mapped = outdoors(place) && place !== 'Wilds' && !walking && !photo;
+  const rounds = mapped && section === 'Rounds';
   const mapBoard = (scene) =>
     mapped ? (
       <FieldTools {...props} enterDoor={enterDoor} view={fieldView}>
@@ -471,13 +478,22 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
       <div
         className={
           'hs-page ppanel' +
+          (rounds ? ' hs-route-open' : '') +
           (inside ? ' hs-address' : street ? ' hs-streets' : '') +
           (photo ? ' hs-photo' : (inside ? walking : roving || street) ? ' hs-walk' : '')
         }
         ref={scroller}
       >
         <header>
-          <h2>{peace ? 'A quiet moment' : photo ? inside?.title || title(place) : 'Homestead'}</h2>
+          <h2>
+            {peace
+              ? 'A quiet moment'
+              : photo
+                ? inside?.title || title(place)
+                : rounds
+                  ? 'Walk the rows'
+                  : 'Homestead'}
+          </h2>
           <span>
             Day {farm.day} · {seasons[season(farm.day)]} · {weather(farm.day)}
           </span>
@@ -499,7 +515,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
           </p>
         )}
         {household.warning && <p role="alert">{household.warning}</p>}
-        {!photo && (
+        {!photo && !rounds && (
           <>
             <nav>
               {tabs.map((tab) => (
@@ -556,6 +572,8 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
             }}
             book={household.book}
           />
+        ) : rounds ? (
+          <FieldWalk key={viewKey} {...props} />
         ) : board ? (
           <div className="hs-content">
             {street ? (
@@ -773,7 +791,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
                   Undo
                 </button>
               )}
-              {board && (
+              {board && !rounds && (
                 <>
                   <button disabled={busy} onClick={() => setMode('photo')}>
                     Photo
@@ -783,7 +801,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
                   </button>
                 </>
               )}
-              {outdoors(place) && place !== 'Wilds' && (
+              {!rounds && outdoors(place) && place !== 'Wilds' && (
                 <button disabled={busy} onClick={() => act({ type: 'water' })}>
                   Water all
                 </button>

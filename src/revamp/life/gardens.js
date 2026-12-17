@@ -1,5 +1,6 @@
 // No wall clock. The parent household can advance all beds with a single
 // pure day transition, regardless of which room is on screen.
+import { fieldEffects } from './fieldMarks.js';
 import { markFresh } from './counter.js';
 import { alreadyCut, climate, daysGrowth, honeySeason, soilBonus } from './seasonWork.js';
 import { notePicking, cropGrade, produceGrade, jarLabel } from './pickings.js';
@@ -182,15 +183,20 @@ export function growth(f, i, place = 'Garden') {
   const near = (item, fn = () => true) =>
     Object.entries(grid).some(([j, b]) => b.item === item && fn(+j));
   const flow = watering(grid, i);
+  const effects = fieldEffects(f, place, i);
+  if (effects.carried) flow.irrigated = true;
   const watered = Boolean(c?.wet || c?.storedWater || weather(f.day) === 'Rain' || flow.irrigated);
   const shaded = flow.covered || weather(f.day) !== 'Heat';
   const bloom = c?.item === 'Hive' ? blooms(grid, i, flowers, f.day) : [];
   const nectar = bloom.includes(c?.flower) ? c.flower : bloom[0] || '';
   const local = (j) => adjacent(i, j);
-  const pollinated = near('Hive', local);
+  const pollinated = effects.gardenFlight || near('Hive', local);
+  const conditions = climate(f, place, i, weather(f.day), season(f.day));
+  if (effects.watched) conditions.guard = 'Leaf patrol';
   return {
     ...flow,
-    ...climate(f, place, i, weather(f.day), season(f.day)),
+    ...conditions,
+    ...effects,
     bloom,
     watered,
     shaded,
@@ -230,7 +236,7 @@ export function advance(f, next) {
         }
         if (b.pest) bugs++;
         if (b.mulch) b.storedWater = Boolean(b.wet || rain || state.irrigated);
-        b.wet = false;
+        b.wet = state.carried;
       } else if (b.item === 'Rain barrel' && weather(f.day) === 'Rain') {
         b.charge = Math.min(3, (b.charge || 0) + 1);
       } else if (b.item === 'Irrigation') {
@@ -289,6 +295,7 @@ export function advance(f, next) {
     }
   next.day++;
   delete next.mown;
+  delete next.fieldPaths;
   next.fresh = {};
   next.receipts = {};
   const count = (n, singular, plural) => n + ' ' + (n === 1 ? singular : plural);
@@ -444,7 +451,7 @@ export const lenses = ['Plots', 'Water', 'Glass', 'Bees', 'Pests'];
 export const hints = {
   Water: 'Channels and barrels supply the blue plots, even on dry days.',
   Glass: 'Covered beds grow twice as fast and avoid new pests.',
-  Bees: 'Beds beside a hive get an extra harvest. Trees need a matching season.',
+  Bees: 'Bees reach nearby beds and the flower trail. Trees need a matching season.',
   Pests: 'A red mark means pests are present or expected on the next rest.',
 };
 export function inspectBed(farm, place, i, view, state = growth(farm, i, place)) {
@@ -459,9 +466,9 @@ export function inspectBed(farm, place, i, view, state = growth(farm, i, place))
     Pests: !pest && Boolean(seed),
   }[view];
   const text = {
-    Water: 'channel or barrel',
+    Water: state.carried ? 'water round' : 'channel or barrel',
     Glass: 'glass cover',
-    Bees: 'hive nearby',
+    Bees: state.gardenFlight ? 'flower trail' : 'hive nearby',
     Pests: 'pest alert',
   }[view];
   return {

@@ -126,7 +126,9 @@ export function BedTools({ farm, place, index, cell, act }) {
   const potential = Math.max(1, Math.ceil((seed.days - cell.age) / progress));
   return (
     <div className="hs-field-card">
-      {state.guard && (
+      {state.watched && <small>Checked on the leaf patrol. No new pests on this rest.</small>}
+      {state.gardenFlight && <small>The flower trail reaches this bed today.</small>}
+      {state.guard && !state.watched && (
         <small>{state.guard} next door deters pests while the flowers stay uncut.</small>
       )}
       {bedReading({ cell, state, farm }) && <small>{bedReading({ cell, state, farm })}</small>}
@@ -138,13 +140,15 @@ export function BedTools({ farm, place, index, cell, act }) {
       )}
       <p>
         {potential} {potential === 1 ? 'rest' : 'rests'} with water.{' '}
-        {state.irrigated
-          ? 'This bed has a permanent supply.'
-          : cell.storedWater
-            ? 'Mulch holds water from yesterday.'
-            : weather(farm.day) === 'Rain'
-              ? 'Rain waters the field.'
-              : 'Turn a water gate or water by hand.'}
+        {state.carried
+          ? 'The water run supplies this bed and leaves water for tomorrow.'
+          : state.irrigated
+            ? 'This bed has a permanent supply.'
+            : cell.storedWater
+              ? 'Mulch holds water from yesterday.'
+              : weather(farm.day) === 'Rain'
+                ? 'Rain waters the field.'
+                : 'Turn a water gate or water by hand.'}
       </p>
       <div className="hs-row">
         {cell.mulch ? (

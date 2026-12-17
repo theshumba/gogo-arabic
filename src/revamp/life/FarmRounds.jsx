@@ -420,6 +420,7 @@ export function Morning({ farm, place, navigate, enterDoor, harvest }) {
   return (
     <div className="hs-form">
       <div className="hs-row">
+        <button onClick={() => navigate(place, 'Rounds')}>Walk the rows</button>
         {['Morning round', 'Harvest basket'].map((label) => (
           <button
             key={label}
