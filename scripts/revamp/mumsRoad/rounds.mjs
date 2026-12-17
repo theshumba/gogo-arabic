@@ -2,7 +2,34 @@
 export function rehearsal(game) {
   const list = [];
   const send = () => list.push(['send', 0]);
-  if (game.kind === 'count') {
+  if (game.kind === 'loom') {
+    for (const [at, [, [y, m]]] of game.rounds.entries()) {
+      if (at === 4) list.push(['unweave', 0]);
+      list.push(['weave', '0-' + y], ['weave', '1-' + m]);
+      send();
+    }
+  } else if (game.kind === 'bearing') {
+    for (const [, start, aim, arm] of game.rounds) {
+      const n = (4 + aim - start) % 4;
+      if (n === 3) list.push(['bear', 0]);
+      else for (let i = 0; i < n; i++) list.push(['bear', 1]);
+      list.push(['loaf', arm]);
+      send();
+    }
+  } else if (game.kind === 'dates') {
+    for (const [, choice] of game.rounds) {
+      list.push(['take', choice]);
+      send();
+      list.push(['pass', 0]);
+    }
+  } else if (game.kind === 'rocks') {
+    for (const [, , , order] of game.rounds) {
+      list.push(['voice', order < 0 ? 0 : 1]);
+      if (order === 1) list.push(['order', 0]);
+      send();
+      list.push(['pass', 0]);
+    }
+  } else if (game.kind === 'count') {
     for (const [, from, to] of game.rounds) {
       const gap = to - from;
       if (!to) list.push(['add', 0]);

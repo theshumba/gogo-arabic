@@ -140,7 +140,7 @@ it.each(Object.keys(games))(
     };
     localStorage.setItem(key, JSON.stringify(state));
     open({ entry: id });
-    if (['thread', 'count', 'calls'].includes(game.kind))
+    if (['thread', 'count', 'calls', 'loom'].includes(game.kind))
       vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockImplementation(() => null);
     tap(game.title);
     const sequence = rehearsal(game);
@@ -157,6 +157,19 @@ it.each(Object.keys(games))(
       at('send', 0);
       expect(screen.getByRole('status')).toBeTruthy();
       for (const [k, v] of sequence) at(k, v);
+      if (game.kind === 'loom') {
+        tap('Design my own strip');
+        at('day', 4);
+        at('weave', '0-3');
+        at('weave', '1-1');
+        expect(screen.getByText('Day 5 · Green · Steps')).toBeTruthy();
+        tap('Compare with Mum’s strip');
+        tap('Return to my strip');
+        tap('Undo edit');
+        tap('Undo edit');
+        expect(screen.getByText('Day 5 · Blue · Knot')).toBeTruthy();
+        expect(screen.getByRole('button', { name: 'Undo edit' }).disabled).toBe(true);
+      }
       tap('Play again');
       for (const [k, v] of sequence) at(k, v);
     } else if (game.kind === 'echo') {

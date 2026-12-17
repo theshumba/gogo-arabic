@@ -22,6 +22,12 @@ import frm3 from './stories/frm-3.js';
 import frm4 from './stories/frm-4.js';
 import frm5 from './stories/frm-5.js';
 import frm6 from './stories/frm-6.js';
+import cmp1 from './stories/cmp-1.js';
+import cmp2 from './stories/cmp-2.js';
+import cmp3 from './stories/cmp-3.js';
+import cmp4 from './stories/cmp-4.js';
+import cmp5 from './stories/cmp-5.js';
+import cmp6 from './stories/cmp-6.js';
 export const stories = [
   oas1,
   oas2,
@@ -47,5 +53,11 @@ export const stories = [
   frm4,
   frm5,
   frm6,
+  cmp1,
+  cmp2,
+  cmp3,
+  cmp4,
+  cmp5,
+  cmp6,
 ];
 export const catalogue = new Map(stories.map((w) => [w.id, w]));

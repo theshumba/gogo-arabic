@@ -240,6 +240,7 @@
 .mr-panel .mr-mill[data-beam='off'] {
   touch-action: pan-y;
 }
+.mr-panel [data-day],
 .mr-panel [data-add] {
   min-width: 42px;
   text-align: center;

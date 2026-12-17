@@ -151,7 +151,22 @@ try {
       if (sequence) {
         await p.setViewportSize(game.kind === 'tally' ? small : phone);
         await shot(w.id + '-table');
-        if (game.kind === 'count') {
+        if (game.kind === 'loom') {
+          await millTap(276, 137);
+          await choose('weave', '1-1');
+          await choose('send', 0);
+          await p.getByRole('status').filter({ hasText: 'No pattern' }).waitFor();
+          await choose('weave', '1-0');
+          await choose('send', 0);
+          sequence.splice(0, 3);
+          for (const [k, v] of sequence.splice(0, 9)) await choose(k, v);
+          await d('unweave', 0).waitFor();
+          await shot('loom-mistake');
+        } else if (game.kind === 'rocks') {
+          await choose('voice', 1);
+          await choose('send', 0);
+          await p.getByRole('status').filter({ hasText: 'between shelves' }).waitFor();
+        } else if (game.kind === 'count') {
           await millTap(288, 182);
           await p.locator('.mr-mill[aria-label*="30 of 30"]').waitFor();
           await choose('send', 0);
@@ -210,6 +225,28 @@ try {
           sequence.splice(0, 5);
         }
         for (const [k, v] of sequence) await choose(k, v);
+        if (game.kind === 'loom') {
+          await d('replay').waitFor();
+          await shot('loom-guided');
+          await choose('own-strip');
+          await millTap(137, 90); // fifth day up from the bottom
+          await p.getByText('Day 5 · Blue · Knot', { exact: true }).waitFor();
+          await millTap(276, 183);
+          await choose('weave', '1-2');
+          await p.getByText('Day 5 · Green · Diamonds', { exact: true }).waitFor();
+          await choose('undo-weave');
+          await choose('own-strip');
+          await p.locator('canvas[data-loom="6"][aria-label*="Blue knot"]').waitFor();
+          await choose('own-strip');
+          await p.getByText('Day 5 · Green · Knot', { exact: true }).waitFor();
+          const picture = await file('Download my strip (.png)');
+          assert.equal(picture.readUInt32BE(16), 960);
+          assert.equal(picture.readUInt32BE(20), 672);
+          await p.setViewportSize(small);
+          await shot('loom-custom-narrow');
+          await p.setViewportSize(desktop);
+          await shot('loom-custom');
+        }
         await p.setViewportSize(desktop);
       } else if (game.kind === 'echo') {
         for (const [, row] of game.rounds) {

@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { Weave } from './Loom.jsx';
+import { Bearing, Dates, Rocks } from './Camp.jsx';
 import { Thread } from './Thread.jsx';
 import { Count, Calls } from './Mill.jsx';
 import { Scales } from './Scales.jsx';
@@ -216,6 +218,10 @@ export function Workshop(props) {
     scales: Scales,
     count: Count,
     calls: Calls,
+    bearing: Bearing,
+    dates: Dates,
+    rocks: Rocks,
+    loom: Weave,
   }[game.kind];
   return (
     <>

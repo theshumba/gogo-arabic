@@ -1,4 +1,5 @@
 import { useState, useRef, useLayoutEffect } from 'react';
+import { Studio } from './Loom.jsx';
 import { roundCount, Workshop } from './Exercises.jsx';
 import { Action, Pair, Arabic } from './Line.jsx';
 import { games, checkLayout, listen } from './games.js';
@@ -131,6 +132,7 @@ export function TableGame({ story, help, explain, home, Form, draw }) {
       {done ? (
         <div className="mr-inset">
           <Pair row={game.ending} help={help} />
+          {game.kind === 'loom' && <Studio {...{ game, help }} />}
           {game.draw && (
             <Action first primary onClick={draw}>
               Draw my mark
@@ -139,7 +141,7 @@ export function TableGame({ story, help, explain, home, Form, draw }) {
           {game.kind === 'letter' && <Pair row={story.board.at(-1).slice(2)} help={help} />}
           <Action
             data-replay
-            first={!game.draw}
+            first={!game.draw && game.kind !== 'loom'}
             onClick={() => {
               put(game.initial);
               set(0);
@@ -151,9 +153,19 @@ export function TableGame({ story, help, explain, home, Form, draw }) {
       ) : (
         <>
           <p>{game.intro}</p>
-          {['repair', 'relay', 'tally', 'thread', 'scales', 'count', 'calls'].includes(
-            game.kind
-          ) ? (
+          {[
+            'repair',
+            'relay',
+            'tally',
+            'thread',
+            'scales',
+            'count',
+            'calls',
+            'bearing',
+            'dates',
+            'rocks',
+            'loom',
+          ].includes(game.kind) ? (
             <Workshop key={at} {...{ game, help, go, at, marks, put }} />
           ) : game.kind === 'arrange' ? (
             <Arrange game={game} help={help} finish={go} />

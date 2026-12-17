@@ -62,6 +62,21 @@ The mill is a view within the telling, drawn at 320 × 224. Count by touching or
 
 The old beam, windmill, fields and canal are based on 05-Farmland. The calls are additional incidents in Mum’s account. The practice measurements and seating plan remain at the table. Mum’s explanations of the timber, the thirty marks and the wet clothes leave room for the three WIT accounts. The lost voice remains unexplained. Marwan’s little wooden board waits for a reader on the mountain.
 
+## Camp
+
+| Source | Moment | Second activity | Reading | Copy |
+| --- | --- | --- | ---: | ---: |
+| MUM-CMP-1 | Left is where the sun is | Turn to face the road and put a loaf on the right side for each speaker | 638 | 51 |
+| MUM-CMP-2 | My best spoon | Write four drawer labels to tell the spoons apart | 637 | 52 |
+| MUM-CMP-3 | Three days without a question | Claim a date only when Mum asks you a direct question | 645 | 51 |
+| MUM-CMP-4 | The night the tent left | Recover the misplaced things and tell Arwa where they went | 653 | 52 |
+| MUM-CMP-5 | The strip I got wrong | Weave six days, undo Mum’s fifth stripe and make a cloth of your own | 656 | 52 |
+| MUM-CMP-6 | Two rocks | Rearrange questions and try two voices to hear the last word in writing | 649 | 49 |
+
+At Haniya’s loom the six stripes are woven from the bottom up. Touch a spindle or choose the name of its wool. The personal design opens once Mum’s strip is ready. Pick a day from the buttons or the cloth, change either the wool or the pattern, undo up to thirty edits, compare the two strips or download yours as a PNG. Keep the picture before leaving or replaying. The cloth is a private, temporary activity.
+
+The two ledgers, tent wall, three nights of hospitality, marked stone and echoing rocks follow the proposals in 06-Camp. The customs in this telling belong to these families. They need cultural review. The spoon the farmer kept and the one under the stone are different. Mum remembers a question in the letter, without keeping a copy. Her account leaves room for a witness who heard the first quiet word from the tents. She still knows nothing of the delayed letter.
+
 The writing brief comes from the local RETURN files, particularly 01-Continuity, 02-Oasis, 10-After-the-manuscript, 11-List-1-story and the MUM section in 11-Time-evidence. This is original prose. The well girl is understood here to be Sakina. The two girls first speak at the Library. Mum draws her flour sack and retraces the embroidered wheat, which outlasts the faint outline. The gate account stands alongside a future recollection from Jaddah. The camel’s kneeling, Sakina’s report and Rashid’s denial remain separate.
 
 The counts above are Arabic words. The read count uses only the uninterrupted common narrative. It excludes questions, replies, alternate routes, duplicate sentences, exercises, English and interface text. The six notebook lines give the copy count. The activities are optional. There is no timing, proficiency or completion credit for rereading. No voice recordings were created.

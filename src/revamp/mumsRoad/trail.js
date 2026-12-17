@@ -1,5 +1,54 @@
 // One line per region story. Moment numbers match the numbers at Mum's table.
 export const trail = {
+  'MUM-CMP-1': [
+    [2, 'لِبُرْهَانَ', 'li-Burhāna', 'Burhan has', 'Open both the books.'],
+    [4, 'الْوَادِي', 'al-wādī', 'the valley', 'Look for a single tree at the entrance.'],
+    [
+      1,
+      'يُسْعِدُنِي',
+      'yusʿidunī',
+      'it pleases me',
+      'Amal has worked it out on her first evening.',
+    ],
+  ],
+  'MUM-CMP-2': [
+    [4, 'عِمْرَانَ', 'ʿImrāna', 'Imran', 'A good piece of work by an apprentice.'],
+    [10, 'مَنْزِلٍ', 'manzil', 'a stopping place', 'Mum needs a spoon at the very next stop.'],
+    [9, 'تَمَنَّيْتُ', 'tamannaytu', 'I wished', 'If only she could meet the next traveller.'],
+  ],
+  'MUM-CMP-3': [
+    [7, 'أَرْوَى', 'Arwā', 'Arwa', 'Mum would like to be like her, just for an hour.'],
+    [2, 'الْخَيْمَةِ', 'al-khaymah', 'the tent', 'A pole meets its roof.'],
+    [
+      8,
+      'يُحْزِنُهَا',
+      'yuḥzinuhā',
+      'it saddens her',
+      'Mum worries that something has upset Sakina.',
+    ],
+  ],
+  'MUM-CMP-4': [
+    [12, 'يُسْرَى', 'Yusrā', 'Yusra', 'Her story brings an early crowd.'],
+    [2, 'الْوَادِي', 'al-wādī', 'the valley', 'Arwa’s family lives at the far end.'],
+    [
+      10,
+      'الدَّهْشَةُ',
+      'ad-dahshah',
+      'astonishment',
+      'The first thing she says is how good they are.',
+    ],
+  ],
+  'MUM-CMP-5': [
+    [11, 'هَانِيَةُ', 'Hāniyatu', 'Haniya', 'She winds red wool back onto its spool.'],
+    [9, 'الْوَاحَةِ', 'al-wāḥah', 'the Oasis', 'A caravan was going back there.'],
+    [8, 'أَعْجَبَنِي', 'aʿjabanī', 'it pleased me', 'Red is a lovely colour for stairs.'],
+  ],
+  'MUM-CMP-6': [
+    [6, 'زَيْنَبَ', 'Zaynaba', 'Zaynab', 'A helpful lesson from her daughter.'],
+    [2, 'الظِّلِّ', 'aẓ-ẓill', 'the shadow', 'One girl at either end of it.'],
+    [7, 'تَتَرَدَّدُ', 'tataraddad', 'she hesitates', 'Just before the call, a hand goes up.'],
+  ],
+
   'MUM-FRM-1': [
     [2, 'مَرْوَانَ', 'Marwāna', 'Marwan', 'The girl promises that he will pay.'],
     [3, 'الطَّاحُونَةِ', 'aṭ-ṭāḥūnah', 'the mill', 'The girl expects to hear its wheel.'],

@@ -62,7 +62,39 @@ for (const s of stories) {
   const game = games[id];
   if (game) {
     add(id, ...game.ending);
-    if (game.kind === 'count') {
+    if (game.kind === 'loom') {
+      for (const row of [...game.yarns, ...game.motifs]) add(id, ...row);
+      assert.equal(game.rounds.length, 6);
+      for (const [cue, [y, m], hints] of game.rounds) {
+        assert(game.yarns[y] && game.motifs[m] && hints.length === 2);
+        add(id, ...cue);
+      }
+    } else if (game.kind === 'bearing') {
+      for (const row of [...game.sides, ...game.choices, ...game.turns]) add(id, ...row);
+      for (const [cue, start, end, arm, face, hand] of game.rounds) {
+        assert(game.sides[start] && game.sides[end] && game.choices[arm] && face && hand);
+        add(id, ...cue);
+      }
+    } else if (game.kind === 'dates') {
+      for (const row of game.choices) add(id, ...row);
+      assert.equal(game.rounds.filter(([, answer]) => answer === 0).length, 3);
+      assert.equal(game.rounds.at(-1)[1], 0);
+      for (const [cue, answer, hint, why] of game.rounds) {
+        assert(game.choices[answer] && hint);
+        add(id, ...cue);
+        add(id, ...why);
+      }
+    } else if (game.kind === 'rocks') {
+      for (const row of [...game.voices, game.silence]) add(id, ...row);
+      for (const [cue, phrases, echoes, target, hint] of game.rounds) {
+        add(id, ...cue);
+        assert(hint && [-1, 0, 1].includes(target));
+        for (const row of [...phrases, ...echoes]) add(id, ...row);
+        for (const [i, [phrase]] of phrases.entries()) {
+          assert.equal(plainWords(phrase).at(-1), plainWords(echoes[i][0])[0]);
+        }
+      }
+    } else if (game.kind === 'count') {
       let last = 0;
       for (const [cue, from, to, hint, reply] of game.rounds) {
         add(id, ...cue);

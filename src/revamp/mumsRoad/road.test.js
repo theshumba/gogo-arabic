@@ -1,5 +1,6 @@
 import { it, expect } from 'vitest';
 import { spot, stitch, cell } from './cloth.js';
+import { spools, spoolAt, dayAt } from './loom.js';
 import { beamCount, tooth, callPositions, wheelAt, villageAt } from './mill.js';
 import { games } from './games.js';
 import { ids, isMumsRoad } from './archive.js';
@@ -38,6 +39,19 @@ it('finds every mark on the illustrated beam, all three routes and the brass whe
   expect(villageAt(33, 81)).toBe(-1);
   expect(wheelAt(33, 81)).toBe(true);
   expect(wheelAt(33, 55)).toBe(true);
+});
+it('can pick each illustrated spindle and each of six rows from bottom to top', () => {
+  for (const [index, [x, y]] of spools.entries()) {
+    expect(spoolAt(x, y)).toBe(index);
+    expect(dayAt(x, y)).toBe(-1);
+  }
+  for (let n = 0; n < 6; n++) {
+    const y = 169 - 20 * n;
+    expect(dayAt(135, y)).toBe(n);
+    expect(spoolAt(135, y)).toBe(-1);
+  }
+  expect(dayAt(135, 49)).toBe(-1);
+  expect(dayAt(135, 189)).toBe(-1);
 });
 it('retains only guided progress and refuses out of order, unknown and unsafe records', () => {
   const id = ids[0],

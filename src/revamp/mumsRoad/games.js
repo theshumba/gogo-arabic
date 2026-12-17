@@ -3,7 +3,9 @@
 import { libraryGames } from './games/library.js';
 import { marketplaceGames } from './games/marketplace.js';
 import { farmlandGames } from './games/farmland.js';
+import { campGames } from './games/camp.js';
 export const games = {
+  ...campGames,
   ...farmlandGames,
   ...marketplaceGames,
   ...libraryGames,

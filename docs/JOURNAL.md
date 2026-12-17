@@ -4216,4 +4216,8 @@ Dima has forty carts of books to unpack. Play her account over twenty-four night
 
 The new book has eight sittings and 4,846 words of draft Arabic. A reader can return to each account and try its missing lines again.
 
-Where the story stands, 75 books and two reading circles span 274 sittings and 96,520 words on the local shelf. Seven books and one circle have short editions.
+### 512. Six days on the loom
+
+Haniya’s wool sits on spindles to the right of the loom. Pick a thread and weave a strip in the order Mum remembers. Try your own design, compare it with hers or keep a picture for yourself.
+
+Where the story stands, Mum has thirty local evenings with 19,835 shared words of draft reading and 1,510 to copy. Camp is the fifth world. No new voice is claimed.
