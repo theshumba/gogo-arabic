@@ -75,6 +75,7 @@
     );
     insert('value', label);
     const bar = $('art');
+    document.title = $('percent').textContent + ' · GoGo Arabic · ' + $('cap').textContent;
     bar.setAttribute('aria-valuemax', total);
     bar.setAttribute('aria-valuenow', n);
     bar.setAttribute('aria-valuetext', label);
@@ -264,6 +265,16 @@
       d.open = !!open[i];
     });
   }
+  function waiting(minutes) {
+    if (minutes < 60) return Math.max(1, minutes) + ' min';
+    const h = Math.floor(minutes / 60),
+      m = minutes % 60;
+    return h + 'h' + (m ? ' ' + m + 'm' : '');
+  }
+  function countdown(text) {
+    insert('when', text);
+    insert('pocketTime', text);
+  }
   function dates() {
     if (!current) return;
     const d = Date.now(),
@@ -272,8 +283,9 @@
         Math.abs(d - stamp) < 86400000 &&
         time(d, false).slice(0, 6) === time(stamp, false).slice(0, 6);
     insert('fresh', (same ? 'Updated ' : 'As of ') + time(stamp, same));
+    insert('pocketFresh', $('fresh').textContent + ' UK');
     if (!current.next?.length) {
-      insert('when', 'To be set');
+      countdown('To be set');
       insert('window', 'The latest release is available below.');
       return;
     }
@@ -282,16 +294,17 @@
     const oneDay = time(lo, false).slice(0, 6) === time(hi, false).slice(0, 6);
     const range = time(lo, false) + ' to ' + time(hi, oneDay);
     if (d > hi) {
-      insert('when', 'Estimate passed');
+      countdown('Estimate passed');
       insert('window', 'Last target was ' + range + '. Waiting for a new checkpoint.');
     } else {
-      insert(
-        'when',
+      countdown(
         d >= lo
-          ? 'Within ' + min(hi) + ' min'
-          : min(lo) > 150
-            ? 'About ' + Math.round(min(hi) / 60) + ' hours'
-            : min(lo) + ' to ' + min(hi) + ' min'
+          ? 'Within ' + waiting(min(hi))
+          : min(lo) > 1440
+            ? 'About ' + Math.ceil(min(hi) / 1440) + ' days'
+            : min(hi) < 60
+              ? min(lo) + ' to ' + min(hi) + ' min'
+              : waiting(min(lo)) + ' to ' + waiting(min(hi))
       );
       insert('window', 'Rough target · ' + range);
     }
@@ -451,6 +464,7 @@
     if (!current || Date.parse(d.stamp) > Date.parse(current.stamp)) {
       current = d;
       insert('now', d.headline);
+      insert('pocketTitle', d.headline);
       insert('note', d.note);
       insert('recent', d.recent);
       lights(d.batch);
@@ -518,6 +532,16 @@
         $('art').scrollIntoView({ block: 'center', behavior: still ? 'instant' : 'smooth' });
     })
   );
+  function pocket(enabled) {
+    document.body.classList.toggle('pocket', enabled);
+    $('pocketNews').hidden = !enabled;
+    $('pocket').setAttribute('aria-pressed', String(enabled));
+    insert('pocket', enabled ? 'Full view' : 'Pocket view');
+    if (enabled && mode !== 'game') document.querySelector('[data-mode="game"]').click();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+  $('pocket').onclick = () => pocket(!document.body.classList.contains('pocket'));
+  pocket(hash.get('pocket') === '1');
   $('move').onclick = () => {
     still = !still;
     art();

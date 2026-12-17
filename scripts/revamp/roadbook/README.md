@@ -2,6 +2,8 @@
 
 Open [the live page](http://127.0.0.1:3131/scripts/revamp/roadbook/) with the development server running, or use the standalone GoGo-Arabic-Progress.html on the Desktop. They are personal build journals. The release bundle does not include them.
 
+Choose **Pocket view** to leave a small copy of the pier alongside another task. It has the workshop headline and a countdown to the next estimated public update. The full view keeps the remaining game milestones and the release notes. Both show the current count in the browser tab. For a direct link, append `?pocket=1` to the page address. Nothing opens another window or reads browser history.
+
 ## How Amal moves
 
 Eight areas each contain eight milestones taken from the brief. This is a practical grouping of the requested work. Every completed milestone moves the walker the same distance, even though the work takes different amounts of time. W covers unfinished work, including partial implementations. B means built and played locally. P means published. A checkpoint needs evidence from its game or release run.

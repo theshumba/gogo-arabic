@@ -76,6 +76,32 @@ try {
     await p.setViewportSize({ width: 390, height: 844 });
     await p.evaluate(() => window.scrollTo(0, 0));
     await shot('mobile-' + target);
+    await p.locator('#pocket').tap();
+    assert(await p.locator('footer').isHidden());
+    assert.equal(
+      await p.locator('#pocketTime').textContent(),
+      await p.locator('#when').textContent()
+    );
+    assert.equal(
+      await p.locator('#pocketTitle').textContent(),
+      await p.locator('#now').textContent()
+    );
+    for (const [width, height] of [
+      [460, 430],
+      [320, 400],
+    ]) {
+      await p.setViewportSize({ width, height });
+      await shot('pocket-' + width + '-' + target);
+      assert(
+        await p
+          .locator('#pocketNews')
+          .evaluate((e) => e.getBoundingClientRect().bottom <= innerHeight),
+        'Pocket view too tall'
+      );
+    }
+    await p.locator('#pocket').tap();
+    assert(await p.locator('footer').isVisible());
+    await p.setViewportSize({ width: 390, height: 844 });
     await p.locator('[data-mode=stories]').tap();
     assert.equal(await p.locator('details').count(), 9);
     await p.locator('details').last().locator('summary').tap();

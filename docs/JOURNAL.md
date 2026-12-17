@@ -4542,4 +4542,8 @@ At Farm Square, Salih asks you to sort out six family lunches, a decade apart. I
 
 Each story has 24 nights, a choice after each reading and four retellings. Correcting a mistaken find marker in the list kept the invitations distinct. Both local routes reached the last night and resumed after missing a choice. All 158 focused checks passed. Six new Camp picture studies pair 36 places with the first light of morning. The Camp serials themselves are still to come.
 
-Where the story stands, the local shelf has 216 evenings and 24 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 576. A pier in the corner of the screen
+
+Melusi is working on other things while the game grows. A small copy of the harbour now fits in a corner of the display. At 320 pixels across, Amal can still walk towards the lights. A glance shows the next update in hours and minutes, the current work and when the last checkpoint was made. Full view opens the list behind the number.
+
+Where the story stands, Pocket view and the full page both worked from the local server and the standalone file with motion on or off. The tab title follows the selected count. The estimate for the complete game still depends on recording, full journeys and human Arabic review. The public game remains b673b17d.

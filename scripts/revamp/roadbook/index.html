@@ -11,7 +11,7 @@
  <main>
    <header>
      <div class="brand"><svg width="38" height="38" viewBox="0 0 19 19" aria-hidden="true" shape-rendering="crispEdges"><path fill="var(--gold)" d="M9 0h1v2h2v1h4v4h1v2h2v1h-2v2h-1v4h-4v1h-2v2H9v-2H7v-1H3v-4H2v-2H0V9h2V7h1V3h4V2h2z"/><path fill="var(--plum)" d="M9 3h1v2h4v4h2v1h-2v4h-4v2H9v-2H5v-4H3V9h2V5h4z"/><path fill="var(--mint)" d="M9 6h1v1h1v1h1v1h1v1h-1v1h-1v1h-1v1H9v-1H8v-1H7v-1H6V9h1V8h1V7h1z"/></svg> GoGo Arabic</div>
-     <div class="updates"><span id="fresh">Build journal</span><button type="button" id="sync" title="Read the latest checkpoint" aria-label="Refresh progress"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 1h7v2H4v2H2v6H0V5h2V3h2zm7 2h2v2h2V3h1v6H9V7h4V5h-2zM2 11h2v2h8v-2h2v2h-2v2H4v-2H2z"/></svg></button></div>
+     <div class="updates"><button id="pocket" type="button" aria-pressed="false">Pocket view</button><span id="fresh">Build journal</span><button type="button" id="sync" title="Read the latest checkpoint" aria-label="Refresh progress"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 1h7v2H4v2H2v6H0V5h2V3h2zm7 2h2v2h2V3h1v6H9V7h4V5h-2zM2 11h2v2h8v-2h2v2h-2v2H4v-2H2z"/></svg></button></div>
    </header>
    <article class="frame" aria-label="Game development progress">
      <div class="lead">
@@ -23,6 +23,11 @@
      </div>
      <div class="legend"><span id="legend">Each completed milestone moves Amal along the pier.</span><button id="move" type="button">Pause motion</button></div>
    </article>
+   <section id="pocketNews" aria-label="At a glance" hidden>
+       <div><span class="eyebrow">In the workshop</span><strong id="pocketTitle"></strong></div>
+       <div><span class="eyebrow">Next update</span><strong id="pocketTime"></strong></div>
+       <p><span id="pocketFresh"></span>Full game estimate · Months, including Arabic review</p>
+     </section>
    <section class="status">
      <div><div class="eyebrow">Next playable update</div><b id="when"></b><div id="window"></div></div>
      <div><div class="eyebrow">Full game estimate</div><b>Months</b><div>No fixed date yet. Arabic review, recording and play time are still open.</div>

@@ -779,3 +779,159 @@ th {
 #lanterns i.wick {
   --centre: var(--gold-lite);
 }
+#pocket {
+  font: 13px/1.45 var(--pix);
+  color: var(--gold-lite);
+  padding: 8px 10px;
+  margin-right: 9px;
+  border: 1px solid var(--edge);
+  background: var(--ink);
+}
+#pocket[aria-pressed='true'] {
+  border-color: var(--brass);
+}
+#pocket:hover {
+  border-color: var(--gold);
+}
+#when {
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(16px, 1.62vw, 23px);
+}
+.pocket main {
+  max-width: 520px;
+  padding: 5px 0 12px;
+}
+.pocket :is(.status, footer, nav, #content, #horizon, #harbour, .foot, #legend, #cap) {
+  display: none;
+}
+.pocket header {
+  margin: 0 0 6px;
+  gap: 6px;
+}
+.pocket .brand {
+  font-size: 15px;
+  gap: 6px;
+}
+.pocket .brand svg {
+  width: 23px;
+  height: 26px;
+}
+.pocket .updates {
+  font-size: 12px;
+}
+.pocket #sync {
+  width: 29px;
+}
+.pocket #pocket {
+  font-size: 12px;
+  padding: 7px;
+  margin-right: 3px;
+}
+.pocket h1 {
+  font-size: 16px;
+  line-height: 1.25;
+  margin: 0;
+}
+.pocket .lead {
+  padding: 9px 12px;
+  gap: 9px;
+}
+.pocket .figure {
+  gap: 1px;
+}
+.pocket .figure strong {
+  font-size: 24px;
+}
+.pocket .figure span {
+  font-size: 12px;
+}
+.pocket .legend {
+  gap: 5px;
+  font-size: 12px;
+  padding: 0 10px 4px;
+  line-height: 1.15;
+  justify-content: space-between;
+}
+.pocket .legend::before {
+  content: 'Game milestones';
+}
+.pocket #move {
+  font-size: 12px;
+  min-height: 32px;
+  padding: 3px 0;
+}
+#pocketNews:not([hidden]) {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 9px 14px;
+  margin: 17px 0 0;
+}
+#pocketNews strong {
+  display: block;
+  color: var(--text);
+  font: 14px/1.4 var(--pix);
+}
+#pocketNews .eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+}
+#pocketNews > div + div {
+  text-align: right;
+}
+#pocketTime {
+  color: var(--mint);
+  font-variant-numeric: tabular-nums;
+}
+#pocketFresh {
+  display: none;
+}
+#pocketNews p {
+  margin: 0;
+  grid-column: 1/-1;
+  color: var(--body);
+  font-size: 12px;
+}
+@media (max-width: 525px) {
+  header {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  #pocket {
+    padding-inline: 6px;
+    margin-right: 3px;
+    font-size: 12px;
+  }
+  #fresh {
+    display: none;
+  }
+  #pocketFresh {
+    display: block;
+    margin-bottom: 3px;
+  }
+  .pocket #pocketNews strong {
+    font-size: 12px;
+  }
+  .pocket #pocketNews p {
+    font-size: 11px;
+  }
+  .pocket h1 {
+    font-size: 15px;
+  }
+}
+@media (max-width: 335px) {
+  .pocket .brand {
+    font-size: 13px;
+  }
+  .pocket .lead {
+    padding-inline: 8px;
+  }
+  .pocket h1 {
+    font-size: 14px;
+  }
+  .pocket .figure strong {
+    font-size: 21px;
+  }
+  #when {
+    font-size: 14px;
+  }
+}
