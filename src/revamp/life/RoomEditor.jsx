@@ -17,6 +17,7 @@ import {
   interior,
 } from './furnishings.js';
 import { Pin } from './Project.jsx';
+import { MealNote } from './Tasting.jsx';
 import { MealArt } from './MealArt.jsx';
 import { byRecipe } from './catalog.js';
 import { covers, describe, difference } from './workshop.js';
@@ -225,6 +226,7 @@ function Occupied({
           <div>
             <small>Served today</small>
             <h3>{dish.name}</h3>
+            <MealNote {...{ farm, meal, navigate }} />
             <button onClick={relax}>Sit down to eat</button>
             <button onClick={() => act({ type: 'clearTable' })}>Clear meal</button>
           </div>

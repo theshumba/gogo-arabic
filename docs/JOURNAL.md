@@ -4226,4 +4226,12 @@ The public build now takes a rod to six shores. The work in the fields has twelv
 
 The game was packaged at 29a8f546. All 876 tests passed. The private Firefox run opened nineteen destinations both locally and on Pages, including a keyboard move on the new fishing line and a hint in the garden. After downloading 1,775 files the offline copy opened a save, a lesson and the Palace with the network disconnected. This used a test save with earlier trials supplied.
 
-Where the story stands, the public build is daf5cec4. It contains 1,492 of 1,850 writing subjects as drafts, with 219,563 reading words and 28,175 model words across the ten counted collections. Human review and measured 2,200-hour routes are outstanding.
+### 514. Supper by the window
+
+The earlier pictures showed a meal once it was ready. Melusi wanted to cook. Now the light changes through a kitchen window as the cook counts jars, cuts dough, turns bread and divides the last portion. A slip can be put right. A half-made supper waits through a closed game. The shop takes its money once, when the dish is finished.
+
+Three dishes went through the same kitchen on a phone-sized screen and a larger one. The ice cream reached the dining table but the Arabic word cards only appeared at a neighbour’s house. They now sit beside the dish at home too. At the end of the meal the cook can sit down for a quiet picture.
+
+From empty cupboards and a shopping budget all 2,569 recipes reached the table. Even leaving aside the simple variations and counting different amounts and crop varieties together, there were 1,238 sets of ingredients. The new Arabic is draft reading. The progress boat has reached 39 of 64 markers on this Mac.
+
+Where the story stands, the public game is daf5cec4. Supper by the window, the boatbuilder’s book and six evenings in Camp are waiting for the next sailing. No measured 2,200-hour route has been established.

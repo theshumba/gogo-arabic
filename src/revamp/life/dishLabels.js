@@ -6,7 +6,14 @@ import { foodGroup } from './nursery.js';
 import { validLots, fromCrop } from './pickings.js';
 import { batchKey } from './dayMarket.js';
 const limit = 100;
-const styles = ['Kitchen', 'Kitchen round', 'Hearth', 'Pastry board', 'Measured pour'];
+const styles = [
+  'Kitchen',
+  'Kitchen round',
+  'Hearth',
+  'Pastry board',
+  'Measured pour',
+  'Window kitchen',
+];
 const validDay = (n, last) => Number.isSafeInteger(n) && n > 0 && n <= last;
 export function pantryLots(farm, need) {
   const seen = new Set();
@@ -29,15 +36,17 @@ export function pickLot(farm, recipe, need, label, preferred) {
 }
 export function plateDish(farm, recipe, need, act) {
   const source = pickLot(farm, recipe, need, act.label, act.preferred);
-  const style = act.prep
-    ? recipe.category === 'Bakery'
-      ? styles[3]
-      : styles[4]
-    : act.stove
-      ? styles[2]
-      : act.round
-        ? styles[1]
-        : styles[0];
+  const style = act.supper
+    ? styles[5]
+    : act.prep
+      ? recipe.category === 'Bakery'
+        ? styles[3]
+        : styles[4]
+      : act.stove
+        ? styles[2]
+        : act.round
+          ? styles[1]
+          : styles[0];
   const plate = { name: recipe.name, day: farm.day, style };
   if (source) {
     plate.picking = { ...source, count: 1 };

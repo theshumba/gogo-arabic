@@ -35,6 +35,7 @@ const staples = {
 };
 const whole = ['Breakfast', 'Hearth', 'Cold table', 'Dessert', 'Bakery', 'Drinks', 'Preserves'];
 const means = {
+  'Window kitchen': 'I could see your lamp from here. The water glass is just where I like it.',
   'Kitchen round': 'I saw you lay out every ingredient first. That’s how I learnt, too.',
   Hearth: 'You let it settle before you brought it over.',
   'Pastry board': 'I’ll take the piece on the corner. That crisp edge is my favourite.',

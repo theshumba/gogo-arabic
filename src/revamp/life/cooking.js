@@ -1,3 +1,4 @@
+import { finishWindow, servedWindow } from './windowLedger.js';
 import { solvedPrep } from './trayWork.js';
 import { finishPrep } from './prepBook.js';
 import { plateDish, servePlate, pickLot } from './dishLabels.js';
@@ -95,6 +96,11 @@ export function cook(next, act) {
     return [null, 'Finish the three station steps.'];
   if (act.prep && (act.stove || act.round || !solvedPrep(recipe, act.prep)))
     return [null, 'Finish the whole board first.'];
+  if (
+    act.supper !== undefined &&
+    (act.stove || act.round || act.prep || !servedWindow(next, recipe, act.supper))
+  )
+    return [null, 'Finish supper by the window first.'];
   if (act.label) {
     const p = pickLot(next, recipe, need, act.label, act.preferred);
     if (!p || batchKey(p) !== act.label) return [null, 'Choose a harvest still on the shelf.'];
@@ -106,8 +112,9 @@ export function cook(next, act) {
   gain(next.dishes, recipe.name);
   next.found[recipe.name] = true;
   gain(next.prepared, recipe.name);
-  if (act.stove || act.round || act.prep) {
-    if (act.prep) finishPrep(next, recipe, act.prep.moves);
+  if (act.stove || act.round || act.prep || act.supper) {
+    if (act.supper) finishWindow(next, recipe);
+    else if (act.prep) finishPrep(next, recipe, act.prep.moves);
     else if (act.stove) {
       next.stoveBests ||= {};
       next.stoveBests[recipe.name] = Math.min(

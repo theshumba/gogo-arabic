@@ -1,5 +1,6 @@
 import { quickLot, sourceText } from '../household/labels.js';
 import { bought, homeCount } from './purchases.js';
+import { Supper, ReturnToSupper } from './Supper.jsx';
 import { PrepBench } from './PrepBench.jsx';
 import { PrepJump } from './PrepJump.jsx';
 import { CarryDish } from './Tasting.jsx';
@@ -91,11 +92,13 @@ function Round({ recipe, finish, cancel, allowed, charge }) {
 function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, lotHint, round, play }) {
   const station = stationFor(recipe);
   const record = farm.prepDrafts?.[recipe.name];
-  const [auto, setAuto] = useState(record?.groceries !== false);
-  const [chosenLot, pickLabel] = useState(lotHint || record?.label || '');
+  const supper = farm.windowDrafts?.[recipe.name];
+  const saved = round === 'prep' ? record || supper : supper || record;
+  const [auto, setAuto] = useState(saved?.groceries !== false);
+  const [chosenLot, pickLabel] = useState(lotHint || saved?.label || '');
   const stocked = equivalents(farm.crops);
   const options = Object.keys(recipe.ingredients).flatMap((name) => stocked.get(name) || []);
-  const [wanted, prefer] = useState(preferredSeed || record?.preferred || 'Use stock');
+  const [wanted, prefer] = useState(preferredSeed || saved?.preferred || 'Use stock');
   const preferred = options.includes(wanted) || wanted === 'Exact stock' ? wanted : 'Use stock';
   const { short, charge, missing, need, swaps } = recipeCost(
     farm.crops,
@@ -110,15 +113,44 @@ function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, lotHin
   const payable = charge === 0 || (auto && charge <= farm.coins);
   const allowed = !short && payable;
   const favourite = Boolean(farm.bookmarks[recipe.name]);
-  const finish = (game, stove = null, prep = null) => {
+  const finish = (game, stove = null, prep = null, supperLog) => {
     if (!allowed) return;
     if (
-      act({ type: 'cook', recipe, groceries: auto, round: game, stove, preferred, label, prep })
+      act({
+        type: 'cook',
+        recipe,
+        groceries: auto,
+        round: game,
+        stove,
+        preferred,
+        label,
+        prep,
+        supper: supperLog,
+      })
     ) {
       play(false);
-      served(recipe);
+      const table = supperLog?.atTable;
+      if (table) navigate(table.place, 'Meal', table.i, recipe.name);
+      else served(recipe);
     }
   };
+  if (round === 'supper')
+    return (
+      <Supper
+        {...{ recipe, act, allowed, charge, preferred, label, auto, origin, need, missing }}
+        tables={servingPlaces(farm).filter(
+          (t) =>
+            farm.lastMeal?.day !== farm.day ||
+            farm.lastMeal?.place !== t.place ||
+            farm.lastMeal?.i !== t.i
+        )}
+        record={supper}
+        stock={farm.crops}
+        best={farm.windowBests?.[recipe.name]}
+        finish={(log) => finish(null, null, null, log)}
+        cancel={() => play(false)}
+      />
+    );
   if (round === 'prep')
     return (
       <PrepBench
@@ -238,6 +270,11 @@ function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, lotHin
         <p>You have every ingredient.</p>
       )}
       <div className="hs-row">
+        {(allowed || supper) && (
+          <button className="hs-primary" onClick={() => play('supper')}>
+            {supper ? 'Resume supper' : 'Cook by the window'}
+          </button>
+        )}
         {allowed ? (
           <>
             {station && (
@@ -250,9 +287,7 @@ function RecipeCard({ farm, act, recipe, navigate, served, preferredSeed, lotHin
               </button>
             )}
             {station && <button onClick={() => play('stove')}>{station.title}</button>}
-            <button className={station ? undefined : 'hs-primary'} onClick={() => play(true)}>
-              Play kitchen round
-            </button>
+            <button onClick={() => play(true)}>Play kitchen round</button>
             <button onClick={() => finish(null)}>
               Make now{charge ? ' · ' + charge + ' coins' : ''}
             </button>
@@ -343,7 +378,7 @@ function Cookbook({ farm, act, section, navigate, serve, focusName, stand, enter
   const list =
     index < 1 ? ranked : [ranked[index], ...ranked.slice(0, index), ...ranked.slice(index + 1)];
   const selected = chosen && list.includes(chosen) ? chosen : list[0];
-  const jump = (recipe, resume) => {
+  const jump = (recipe, resume, mode = 'prep') => {
     if (resume) {
       setFilter('All recipes');
       setSource('Whole book');
@@ -352,15 +387,21 @@ function Cookbook({ farm, act, section, navigate, serve, focusName, stand, enter
     }
     pick(recipe);
     finish(null);
-    play('prep');
+    play(mode);
   };
   return (
     <div
       className={
-        'hs-split hs-book' + (finished ? ' hs-complete' : '') + (round ? ' hs-active-round' : '')
+        'hs-split hs-book' +
+        (finished ? ' hs-complete' : '') +
+        (round ? ' hs-active-round' : '') +
+        (round === 'supper' ? ' hs-at-window' : '')
       }
     >
       <section className="hs-form">
+        {!round && !ticket && (
+          <ReturnToSupper farm={farm} resume={(recipe) => jump(recipe, true, 'supper')} />
+        )}
         {!round && !ticket && <PrepJump {...{ farm, pantry, list }} start={jump} />}
         <Search
           value={query}
@@ -437,7 +478,8 @@ function Cookbook({ farm, act, section, navigate, serve, focusName, stand, enter
           {Object.keys(farm.found).length} / {recipes.length} discoveries ·{' '}
           {Object.keys(farm.mastered).length} kitchen rounds ·{' '}
           {Object.keys(farm.stoveBests || {}).length} station records ·{' '}
-          {Object.keys(farm.prepBests || {}).length} boards
+          {Object.keys(farm.prepBests || {}).length} boards ·{' '}
+          {Object.keys(farm.windowBests || {}).length} suppers
         </p>
       </section>
       <section ref={result} className="hs-ticket hs-form">

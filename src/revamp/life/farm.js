@@ -39,6 +39,7 @@ import { homeCount, recordPurchase, settlePurchases } from './purchases.js';
 import { tradeMeal, restoreCounter, settleHarvest } from './counter.js';
 import { seasonAction, seasonActions, restoreSeason } from './seasonWork.js';
 import { sellToHost, restoreFieldSales } from './dayMarket.js';
+import { rememberWindow, restoreWindow } from './windowLedger.js';
 import { rememberPrep, restorePrep } from './prepBook.js';
 import { restoreSuppers } from './tableCall.js';
 import { settlePlates, attachedPlate } from './dishLabels.js';
@@ -53,7 +54,7 @@ import { newRooms, roomAction, makePiece, makeSupplies } from './rooms.js';
 import { gain, starterMaterials, entries } from './workshop.js';
 import { targetInfo } from './plans.js';
 import { finishChallenge, recordPairs } from './challenges.js';
-import { counterPrice, cook, groceryPrices, offer } from './cooking.js';
+import { counterPrice, cook, groceryPrices, offer, servingPlaces } from './cooking.js';
 
 export { season, weather, ready, yieldOf, growth } from './gardens.js';
 export const key = 'gogo-revamp:homestead-v1';
@@ -270,6 +271,7 @@ export function normalizeFarm(raw) {
     else delete f.recentSale;
   }
   restorePrep(f);
+  restoreWindow(f);
   restoreSuppers(f);
   settlePlates(f, true);
   restorePlans(f);
@@ -386,15 +388,32 @@ export function step(f, act) {
   }
   if (type === 'pairs') return wrap(recordPairs(next, act.table));
   if (type === 'challenge') return wrap(finishChallenge(next, act.tray));
+  if (type === 'windowCook') return wrap(rememberWindow(next, act));
   if (type === 'prep') return wrap(rememberPrep(next, act));
-  if (type === 'cook') return wrap(cook(next, act));
-  if (type === 'serve') {
-    const served = offer(next, name, act.table);
+  if (type === 'cook' && act.supper?.atTable == null) return wrap(cook(next, act));
+  if (type === 'serve' || type === 'cook') {
+    const immediate = type === 'cook';
+    const table = immediate ? act.supper.atTable : act.table;
+    let dish = name;
+    if (immediate) {
+      if (!servingPlaces(next).some((t) => t.place === table?.place && t.i === table?.i))
+        return refuse('Choose a table in the house.');
+      if (
+        next.lastMeal?.day === next.day &&
+        next.lastMeal.place === table.place &&
+        next.lastMeal.i === table.i
+      )
+        return refuse('There is already food here. Keep this dish for later.');
+      const made = cook(next, act);
+      if (!made[0]) return wrap(made);
+      dish = act.supper.meal;
+    }
+    const served = offer(next, dish, table);
     if (!served[0]) return wrap(served);
     const visitor = visiting(next, next.lastMeal.place);
     if (visitor) {
       next.lastMeal.sharedWith = visitor.id;
-      visitor.memory.dish = name;
+      visitor.memory.dish = dish;
       return say('Set the table for ' + visitor.guest.name + '.');
     }
     return wrap(served);

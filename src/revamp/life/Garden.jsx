@@ -203,7 +203,7 @@ export default function Garden({ onClose, sound, entry, onActivity }) {
     } else if (['move', 'clear', 'put', 'day'].includes(a.type)) noteHarvest(null);
     undo(household.book);
     household.change('farm', next);
-    if (a.type !== 'moment' && a.type !== 'prep') sound?.shot?.('page');
+    if (a.type !== 'moment' && a.type !== 'prep' && a.type !== 'windowCook') sound?.shot?.('page');
     return true;
   }
   function talk(person) {
