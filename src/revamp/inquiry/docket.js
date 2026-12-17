@@ -283,6 +283,20 @@ export const docket = [
     'He found it. He had also lost it.',
     () => import('./matters/HRG-39.js'),
   ],
+  [
+    'HRG-40',
+    'Palace',
+    'The gate that was left open',
+    'Three people came through it and each of them shut it, they say.',
+    () => import('./matters/HRG-40.js'),
+  ],
+  [
+    'HRG-41',
+    'Palace',
+    'The apprentice’s invention',
+    "In the master's time, with the master's wood, out of his own head.",
+    () => import('./matters/HRG-41.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

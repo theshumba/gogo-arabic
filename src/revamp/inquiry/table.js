@@ -31,6 +31,24 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'timber-shop|tool rack',
+    [
+      'HRG-41',
+      'The comb is back on its hook. Under the leather, where you would put your hand, is a second drawing of the boat with the narrow gap picked out in chalk.',
+      'There is a new space on the tool rack and a small wooden chest under the bench. A stick of chalk sticks out where a handle ought to be. Bilal says he is waiting for his new apprentice to explain.',
+      'On the Coast, look at the tool rack in Bilal’s timber shop at the boatyard.',
+    ],
+  ],
+  [
+    'keepers-yard|pasture gate',
+    [
+      'HRG-40',
+      'Nuha nudges the gate with her knee. Through the gap between the boards you can see a row of green onion shoots. The one you planted is leaning towards the kitchen window.',
+      'One bright line runs across the bar and the post. Under it is a new mark in chalk. Nuha’s little sister comes all the way up to the mark if she stands on her toes.',
+      'In Farmland, look at the pasture gate in the keeper’s yard.',
+    ],
+  ],
+  [
     'archive-gate|box of documents',
     [
       'HRG-39',

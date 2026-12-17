@@ -3,6 +3,98 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-41': [
+    {
+      title: 'The shape of the bow',
+      clue: both(
+        'ضَعِ الْمِشْطَ عَلَى رَسْمِ الضِّلْعِ حَتَّى تَلْمَسَ أَسْنَانُهُ الْخَطَّ كُلَّهُ.',
+        'Lay the comb over the drawing of the rib so that the teeth touch the line all the way along.'
+      ),
+      action: 'Which impression will fit at the bow?',
+      moves: ['Long left', 'Long right', 'All level'],
+      captions: [
+        'The long teeth cross the curve on the left. A wide gap opens on the right.',
+        'The teeth reach further down on the right. Their ends follow the curve.',
+        'The teeth end in a straight line. Only a few touch the high part of the curve.',
+      ],
+      start: 0,
+      answer: 1,
+      retry:
+        'Start on the left and run a finger along the drawing. The curve drops away on one side.',
+      found: both(
+        'كَانَ الطَّرَفُ الطَّوِيلُ عَلَى الْيَمِينِ عِنْدَ مُقَدَّمَةِ الْمَرْكَبِ.',
+        'At the bow of the boat the long end was on the right.'
+      ),
+    },
+    {
+      title: 'Afra closes her eyes',
+      clue: both(
+        'ضَعْ عَلَى السَّيْرِ عَلَامَةً تَعْرِفُ بِهَا عَفْرَاءُ طَرَفًا مِنْ طَرَفٍ وَهِيَ مُغْمِضَةُ الْعَيْنَيْنِ.',
+        'Mark the strap so that Afra can tell one end from the other with her eyes shut.'
+      ),
+      action: 'Which mark can she feel on her right alone?',
+      moves: ['Ink', 'Two knots', 'One knot'],
+      captions: [
+        'A thin red line runs along the middle of the smooth strap.',
+        'One raised knot at each end. The two feel exactly alike.',
+        'A single raised knot on the right. The other end is smooth.',
+      ],
+      start: 1,
+      answer: 2,
+      retry:
+        'Try this in the dark. If you turn the comb round, can you still tell which end you are holding?',
+      found: both(
+        'دَلَّتْهَا عُقْدَةٌ وَاحِدَةٌ عَلَى الطَّرَفِ الَّذِي تُرِيدُهُ.',
+        'One knot told her which end she wanted.'
+      ),
+    },
+  ],
+  'HRG-40': [
+    {
+      title: 'From where Nuha stands',
+      clue: both(
+        'ضَعْ طَرَفَ الْخَشَبَةِ عَلَى رَأْسِ الْخُطَّافِ فَوْقَ النُّقْطَةِ الصَّفْرَاءِ مُبَاشَرَةً.',
+        'Rest the end of the bar on the tip of the hook, right above the yellow spot.'
+      ),
+      action: 'Which position makes the sound but lets the gate swing open?',
+      moves: ['Raise it', 'Drop it in', 'Rest it on top'],
+      captions: [
+        'You can see the sky between the bar and the hook.',
+        'The bar is down inside the hook. Its painted lip hides a piece of the wood.',
+        'The wood touches the iron just above the spot. There is a gap underneath the wood.',
+      ],
+      start: 1,
+      answer: 2,
+      retry:
+        'Listen in your head. Wood has to touch iron to make that sound. The bar would hold the gate if it fell right in.',
+      found: both(
+        'سَمِعَتْ نُهَى صَوْتَ الْخَشَبَةِ وَلَمْ تَرَ قَعْرَ الْخُطَّافِ.',
+        'Nuha heard the wood. She could not see the bottom of the hook.'
+      ),
+    },
+    {
+      title: 'The third hand',
+      clue: both(
+        'اِنْقُلِ الْوَتِدَ إِلَى الْعَمُودِ الْبَعِيدِ عَنِ الشَّرِيطِ وَالْخُطَّافِ مَعًا.',
+        'Move the peg to the post well away from both ribbon and hook.'
+      ),
+      action: 'Where can Zaynab put her basket and leave Nuha a clear view?',
+      moves: ['Other post', 'Below the bar', 'Near the hook'],
+      captions: [
+        'The basket hangs on the left post. The loop is free and the whole hook is in view.',
+        'The loop is caught under the peg. The bar rests on the tip of the hook.',
+        'The loop is free. The handle of the basket runs right across the catch.',
+      ],
+      start: 1,
+      answer: 0,
+      retry:
+        'Look for a place where a full basket would be out of the way of both the ribbon and the new line.',
+      found: both(
+        'تَسْتَطِيعُ نُهَى الْآنَ أَنْ تَرَى الْخَطَّ وَهِيَ وَاقِفَةٌ عَلَى الْأَرْضِ.',
+        'Nuha can see the line now with her feet on the ground.'
+      ),
+    },
+  ],
   'HRG-39': [
     {
       title: 'The ribbon left behind',

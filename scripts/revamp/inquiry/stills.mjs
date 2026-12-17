@@ -33,6 +33,8 @@ import { paintWarmBread } from '../../../src/revamp/inquiry/warmBread.js';
 import { paintPaperBoat } from '../../../src/revamp/inquiry/paperBoat.js';
 import { paintFourthButton } from '../../../src/revamp/inquiry/fourthButton.js';
 import { paintWax } from '../../../src/revamp/inquiry/wax.js';
+import { paintPasture } from '../../../src/revamp/inquiry/pasture.js';
+import { paintRib } from '../../../src/revamp/inquiry/rib.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -359,6 +361,16 @@ for (let j = 0; j < 2; j++)
   for (let pos = 0; pos < 3; pos++)
     sheet('wax-' + j + '-' + pos, 'First on the steps', ...size, (plot, _paste, _actor, take) =>
       paintWax(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('pasture-' + j + '-' + pos, 'The gate', ...size, (plot, _paste, _actor, take) =>
+      paintPasture(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('rib-' + j + '-' + pos, 'A piece of wood', ...size, (plot, _paste, _actor, take) =>
+      paintRib(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

@@ -4932,4 +4932,10 @@ The author keeps the exact answer and can specify the two other extracts in full
 
 The seventh shorter Grade Six book adds 4,964 draft Arabic words in 169 captioned passages. Readers can keep their place through twenty visits, each with a restoration and an evidence question.
 
-Where the story stands, the local shelf has 100 books and 17 reading circles across 681 sittings with 335,416 draft Arabic story words. 16 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 649. Nuha’s ribbon and Kamal’s comb
+
+Can you tell whether a bar has fallen into its hook just by the sound? Take a new look at the gate in Farmland. On the Coast a young carpenter finds a way to carry the curve of a boat up a flight of steps.
+
+Follow Nuha’s ribbon to a little peg known as the third hand. Follow the pale line in a piece of wood to a pair of handles someone promised Afra.
+
+Where the story stands, the fortieth and forty-first Palace hearings add 2,542 draft Arabic reading words and 472 words in 48 written notes. Both decisions survive a return to the pasture gate and to the tool rack at the timber shop. The four models have twelve views with descriptions. The proceedings take place after the original repairs, which stay in their districts.
