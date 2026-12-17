@@ -3,6 +3,50 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-28': [
+    {
+      title: 'Years between the two ovens',
+      clue: both(
+        'أَرِنِي الشَّارِعَ حِينَ كَانَ سِرَاجٌ يَعُدُّ قِطَعَ الْقُمَاشِ مِنْ نَافِذَتِهِ.',
+        'Show me the street when Siraj used to count the cloths from his window.'
+      ),
+      action: 'Which street can Siraj remember from the upstairs room?',
+      moves: ['Grandfather’s street', 'Father’s street', 'Adil’s street'],
+      captions: [
+        'An orchard faces the bakery. A small chimney stands near the palm.',
+        'Three cloths hang opposite two open shutters. The chimney is behind the cloths.',
+        'A red brick chimney stands opposite the window. There is no line of washing.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'He needs the house as well as the cloths that Zaynab used for the dough.',
+      found: both(
+        'سَبَقَ الْمَخْبَزُ الدَّارَ وَسَبَقَتِ الدَّارُ الْفُرْنَ الْجَدِيدَ.',
+        'The bakery came before the house. The house came before the new oven.'
+      ),
+    },
+    {
+      title: 'The order from the cart',
+      clue: both(
+        'ضَعْ سَلَّةَ أَهْلِ سِرَاجٍ بَيْنَ سَلَّةِ حَلِيمَةَ وَسَلَّةِ صَاحِبِ الدُّكَّانِ.',
+        'Put the basket for Siraj’s family between Halima’s basket and the shopkeeper’s.'
+      ),
+      action: 'Where does the cloth from the children’s room go?',
+      moves: ['By the right post', 'By the left post', 'Between the two'],
+      captions: [
+        'Left to right, blue, green, red. None of the ties have been opened.',
+        'Left to right, red, blue, green. All three baskets are still tied up.',
+        'Left to right, green, red, blue. The red cloth lies under the middle tie.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'The colour matched the sail in the picture above the boys’ heads.',
+      found: both(
+        'رَدَّ الرَّجُلُ السَّلَّةَ قَبْلَ أَنْ يَرْفَعَ عَنْهَا الْغِطَاءَ الْأَحْمَرَ.',
+        'The man returned the basket before he lifted the red cover.'
+      ),
+    },
+  ],
   'HRG-27': [
     {
       title: 'The handle in the street',

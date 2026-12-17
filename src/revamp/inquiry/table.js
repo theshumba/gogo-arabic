@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'bakery|sign',
+    [
+      'HRG-28',
+      'Two old friends have drawn a single soft loaf under the sign. A line goes down the middle. On one side is a child’s hand and on the other a hand very much like it.',
+      'A little drawing under the bread sign has a fresh copy of the letter on the back. A space below it exactly fits Lubna’s short pen. The word for oven is there twice, just in case.',
+      'In Oasis Village, look at the sign in Fatima’s bakery.',
+    ],
+  ],
+  [
     'weigh-house|scale',
     [
       'HRG-27',

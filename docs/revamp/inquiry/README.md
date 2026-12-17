@@ -147,3 +147,7 @@ The twenty-fifth hearing has 1,260 Arabic reading words and 246 words in the mod
 ## Two afternoons and one basket
 
 The two new hearings add 2,594 draft reading words and 503 model words. There are 27 hearings and one longer inquiry. Look at the trough in the keeper’s yard and the scale in the weigh house to see where the two listeners went next.
+
+## The oven between two fingers
+
+Smoke adds 1,176 words of draft reading and 258 model words. Choose the view the neighbour grew up with, then follow a borrowed cloth from a bedroom to the baskets at the bridge. Look at the sign in Fatima’s bakery in Oasis Village for one of two drawings.

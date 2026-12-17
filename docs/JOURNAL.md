@@ -4802,4 +4802,10 @@ The traveller on the pier had taken fifty-four of her sixty-four steps. That was
 
 The fifteenth circle takes five sittings. The readers have to bring an unfinished poem home together. One passage needs a repair, and sixty-four sets of loose pages let a reader pick up the story by its own clues. The new circle adds 3,515 Arabic story words in 74 passages.
 
-Where the story stands, the local shelf has 92 books and 15 reading circles across 527 sittings with 277,259 draft Arabic story words. 10 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 623. The oven between two fingers
+
+The dates on a long bread peel and in a picture of an orchard seem to disagree. Bring a single word back to a letter. One day an entire oven fits between a woman’s fingers.
+
+The three views keep one bread sign in place. On a small screen the shutters, palm, line of washing and chimney still tell the story. Both endings came back to the right sign after 56 turns. There are now 28 Palace hearings and one six-part investigation.
+
+Where the story stands, Smoke adds 1,176 words of draft reading and 258 model words. Choose the view the neighbour grew up with, then follow a borrowed cloth from a bedroom to the baskets at the bridge. Look at the sign in Fatima’s bakery in Oasis Village for one of two drawings.
