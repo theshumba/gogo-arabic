@@ -92,4 +92,10 @@ export const editions = [
     true,
     () => import('./stories/weather.js'),
   ],
+  [
+    "SHE-4-14|Coast|The boatbuilder's mistakes|أَخْطَاءُ صَانِعِ الْقَوَارِبِ|Sahar|Wave|Grandad wants an exhibition of nine mistakes. I can find eight items on the shelf. The ninth one just walked through the door.",
+    4846,
+    false,
+    () => import('./stories/mistakes.js'),
+  ],
 ];

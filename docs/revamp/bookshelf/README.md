@@ -49,3 +49,5 @@ A letter with two meanings is the first full-length reading in the Palace circle
 The house of unfinished books opens Grade 5 at the Library with twelve full sittings, 11,045 Arabic words and 241 captioned passages. An innkeeper, a boat repairer, a schoolboy and nine others take turns writing about a village that found the sea on its doorstep. Watch how each writer changes the same day and how clues migrate between the inn and the story. Each sitting has a word restoration and a reading question with its own evidence.
 
 The diary of a man who hated weather is a shorter Mountain edition in eight entries, 1,179 Arabic words. Compare a railway clerk’s first impressions with his observations. Tuesday’s confusion between cold and hail depends on a single vowel mark.
+
+The boatbuilder’s mistakes adds eight full Coast sittings and 4,846 Arabic words. Sahar prepares her grandfather’s exhibition. A ferry sign costs a passenger a day. A cropped photograph brings a stranger to the workshop, and a change in one word settles who may claim to have built a boat.

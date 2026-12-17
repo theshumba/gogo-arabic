@@ -1,29 +1,29 @@
 {
-  "stamp": "2026-12-17T01:46:45Z",
+  "stamp": "2026-12-17T01:51:23Z",
   "release": "d71c8b89",
   "next": ["2026-12-17T02:00:00Z", "2026-12-17T03:00:00Z"],
-  "note": "Dima has forty carts of books to unpack. Read a night, help the porter and match the missing dispatch notes. Her story runs for twenty-four nights.",
+  "note": "The boatbuilder has kept eight accounts of things that went wrong. His book adds 4,846 words of draft Arabic to the long shelf.",
   "recent": "After Mum’s first errand, visit a date palm and follow the crooked row. The small court has five cases, all 192 writing projects are open to earn and Husna has a key for seven doors.",
-  "headline": "The library that moved house",
+  "headline": "The boatbuilder’s mistakes",
   "writing": [
     ["Story scenes", 8, 26, 182, "Sentences, Faris’s account and Mum’s twenty-four evenings across four worlds."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 220, 223, 264, "One evening or one complete serial counts as a title."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 72, 76, 176, "74 books, including seven short editions. Two reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 72, 77, 176, "75 books, including seven short editions. Two reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 126, 131, 192, "120 language patterns, 10 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T01:46:45Z", "d71c8b89", "The library that moved house", "Dima has forty carts of books to unpack. Read a night, help the porter and match the missing dispatch notes. Her story runs for twenty-four nights.", 38, 1492, 1462],
     ["2026-12-17T01:42:57Z", "d71c8b89", "Two doorsteps", "Turn Wafa’s old family drawing to find the well. Her sister has kept a record of four days’ work on a string and a separate promise in a drawing of three fish.", 38, 1491, 1462],
     ["2026-12-17T01:35:30Z", "d71c8b89", "A thread you can pull", "Khalaf remembered the number of loaves and forgot how many reels to look for above the door. Find his letter, then lift the flowers from Naima’s dress without undoing her grandmother’s work.", 38, 1490, 1462],
     ["2026-12-17T01:28:47Z", "d71c8b89", "A railway clerk reads the sky", "Read eight short entries from the Mountain diary. A change in the vowel marks turns cold into hail. Nabil needs to know which one his passengers are facing.", 38, 1489, 1462],
     ["2026-12-17T01:26:25Z", "d71c8b89", "Four calls from the mill", "Look out from the wheel across Fig, Palm and Wheat villages. Follow Mum’s thirty marks in the wood and put the miller’s four morning calls in order.", 38, 1488, 1462],
     ["2026-12-17T01:22:24Z", "d71c8b89", "Walk the rows", "Open Homestead and choose Walk the rows. Draw a water run, follow the flower trail and check leaves for pests. Place a hive and flowers at the ranch to open all twelve routes.", 38, 1482, 1462],
-    ["2026-12-17T01:16:28Z", "d71c8b89", "The house of unfinished books", "Twelve narrators pass one unfinished story from hand to hand. Read the first Grade 5 novel across twelve sittings and see how each traveller imagines the sea.", 37, 1482, 1462],
-    ["2026-12-17T01:16:18Z", "d71c8b89", "Who leaves the dates?", "Stay for The evening before the caravan. Safiya’s story runs for 24 nights. Keep six private guesses, including “I don’t know yet”, and compare them with the clues.", 37, 1481, 1462]
+    ["2026-12-17T01:16:28Z", "d71c8b89", "The house of unfinished books", "Twelve narrators pass one unfinished story from hand to hand. Read the first Grade 5 novel across twelve sittings and see how each traveller imagines the sea.", 37, 1482, 1462]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["d71c8b89",["Mum’s road",3957,293],["Cases",13024,6219],["Evenings",32619,0],["Long letters",6047,2578],["Long shelf",71045,0],["At work",5203,1187],["Conversations",13019,2373],["Writing room",3388,6827],["Patterns",15293,5177],["Inquiries",10584,1508]],

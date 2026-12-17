@@ -1,6 +1,8 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'SHE-4-14':
+    'Which name belongs on the workshop door? Keep the old photograph, Munir’s drawing and the inscription together.',
   'SHE-4-13':
     'Take the same measurements twice. What changes when he goes outside, and what only looks like a change in the weather?',
   'SHE-5-01':

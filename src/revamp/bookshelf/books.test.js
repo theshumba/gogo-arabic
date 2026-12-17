@@ -127,7 +127,9 @@ it('checks the complete text, attached glossary, answers and evidence on every p
       (t.grade > 0 && t.grade <= 3) ||
       t.id === 'CIR-02' ||
       t.id === 'SHE-5-01' ||
-      ['SHE-4-01', 'SHE-4-04', 'SHE-4-06', 'SHE-4-08', 'SHE-4-10', 'SHE-4-12'].includes(t.id)
+      ['SHE-4-01', 'SHE-4-04', 'SHE-4-06', 'SHE-4-08', 'SHE-4-10', 'SHE-4-12', 'SHE-4-14'].includes(
+        t.id
+      )
     ) {
       expect(t.shortEdition, t.id).toBe(false);
       for (const h of t.chapters)

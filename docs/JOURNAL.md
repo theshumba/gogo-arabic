@@ -4212,4 +4212,8 @@ Turn Wafa’s old family drawing to find the well. Her sister has kept a record 
 
 Dima has forty carts of books to unpack. Play her account over twenty-four nights. Match the dispatch notes, follow a volume into the new reading room and put the journey back together in four summaries.
 
-Where the story stands, seven of the forty-eight serials have short playable editions. Dima’s nights have 90 to 94 words each, 216 replies across the story and four 70-word summaries.
+### 511. The boatbuilder’s mistakes
+
+The new book has eight sittings and 4,846 words of draft Arabic. A reader can return to each account and try its missing lines again.
+
+Where the story stands, 75 books and two reading circles span 274 sittings and 96,520 words on the local shelf. Seven books and one circle have short editions.
