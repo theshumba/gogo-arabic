@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'departure-quay|gangway',
+    [
+      'HRG-18',
+      'Each slot now carries a different mark. There is a fourth mark on the back of the ticket box, a large arrow pointing to the front. Suhail’s brother has signed it.',
+      'A blue ticket is tied to the gangway by two threads. Between the two holes is a drawing of a chair. Its two arms are exactly one piece of wool apart.',
+      'On the Coast, look at the gangway on the departure quay.',
+    ],
+  ],
+  [
     'mountain-arrival|weather post',
     [
       'HRG-17',

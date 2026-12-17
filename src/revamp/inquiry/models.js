@@ -3,6 +3,51 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-18': [
+    {
+      title: 'The little ship',
+      clue: both(
+        'حَرِّكْ وَرَقَةَ نُورَةَ حَتَّى تَتِمَّ الدَّائِرَةُ الْحَمْرَاءُ.',
+        'Move Nura’s slip until the red circle is complete.'
+      ),
+      action: 'Where do the two halves belong?',
+      moves: ['Up one step', 'In line', 'Down one step'],
+      captions: [
+        'The number on the right is high. The two pieces of the boat sit at different heights.',
+        'Both numbers are level. A sail and a hull appear inside a single red circle.',
+        'The half with the blue thread is low. The bottom of the hull has split in two.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Watch where the red lines meet, just above the sail and below the water.',
+      found: both(
+        'ظَهَرَ قَارِبٌ فِي وَسَطِ الْخَتْمِ وَعَلَى جَانِبَيْهِ الرَّقْمُ نَفْسُهُ.',
+        'A boat appears inside the seal with the same number on either side.'
+      ),
+    },
+    {
+      title: 'The three openings',
+      clue: both(
+        'ضَعِ النِّصْفَ الَّذِي لَا ثُقْبَ فِيهِ مَعَ أَمْثَالِهِ.',
+        'Put the half that has no hole with others like it.'
+      ),
+      action: 'Which opening holds the parts Mahmud keeps after each sale?',
+      moves: ['To the left', 'In the middle', 'To the right'],
+      captions: [
+        'You are holding a single slip beneath a picture of a half with a toothed edge.',
+        'The picture above the opening shows a whole sheet with the red seal in the middle.',
+        'The picture shows two separate slips with a red cross through the pair.',
+      ],
+      start: 1,
+      answer: 0,
+      retry:
+        'Mahmud has just sold a place. One half is on its way to the ship. Which picture matches the piece still in his hand?',
+      found: both(
+        'بَقِيَ نِصْفُ الْوَرَقَةِ فِي الصُّنْدُوقِ وَسَافَرَ النِّصْفُ الْآخَرُ.',
+        'One half stayed in the box and the other travelled.'
+      ),
+    },
+  ],
   'HRG-17': [
     {
       title: 'A shirt on the hill',

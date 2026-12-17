@@ -119,3 +119,7 @@ The sixteenth hearing has 1,213 words of draft reading and 224 to reconstruct. F
 ## Four white knots
 
 The seventeenth Palace hearing includes two visits and 56 decisions. Turn the little millstone in your hands by moving its handle clear of the grain. The last message comes back at the weather post in Mountain Village. Both endings are accessible. The 18 files on the desk now contain 25,351 reading words and 4,212 words in reconstruction prompts. The draft still needs a human reader.
+
+## Two tickets for one place
+
+The eighteenth Palace hearing follows two fares, a squeaking chair and a little boy who knows how to measure things with wool. Read six accounts over two sittings. There are 30 extracts and 24 written lines. Return to the gangway on the departure quay after the final decision. These are draft captions with no new speech.

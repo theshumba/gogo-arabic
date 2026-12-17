@@ -4446,4 +4446,8 @@ The eighth reading circle follows Layla and her sister to the book room. In Spin
 
 The final bread hearing takes you into the Palace. Open the teaching road and put a cushion at the door for a child who is still deciding whether to come inside. Look at the book again. Who has turned it upside down?
 
-Where the story stands, the trader’s six stops and the first teaching stop have 168 replies and 42 tasks. Yahya and Layla remember separate decisions you made in the Oasis. The next five classrooms and the third road are still being written. The speech and captions need review.
+### 555. Two tickets for one place
+
+Nura and Zayd have both bought seat twelve on the island ship. Each wants the other to take it. The ship sets off with a leather case in the seat. Fit the paper together at Sadiqa’s table and open the ticket chest.
+
+Where the story stands, the eighteenth Palace hearing follows two fares, a squeaking chair and a little boy who knows how to measure things with wool. Read six accounts over two sittings. There are 30 extracts and 24 written lines. Return to the gangway on the departure quay after the final decision. These are draft captions with no new speech.

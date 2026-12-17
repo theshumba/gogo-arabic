@@ -129,6 +129,13 @@ export const docket = [
     'He says that it was the weather. They say that it was lunch.',
     () => import('./matters/HRG-17.js'),
   ],
+  [
+    'HRG-18',
+    'Palace',
+    'Two tickets for one place',
+    'The ship has sailed, so there is time to think.',
+    () => import('./matters/HRG-18.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({
