@@ -1,0 +1,51 @@
+export const hold = `5|One hand too long
+حَمَلْنَا الْمَقَاعِدَ مِنَ الْعَرَبَةِ إِلَى السَّفِينَةِ مَقْعَدًا مَقْعَدًا فِي حَرِّ الظَّهِيرَةِ، وَوَضَعَ سَامِي فِي الْمَخْزَنِ مَقْعَدَيْنِ فِي كُلِّ صَفٍّ. وَلَمَّا جَاءَ دَوْرُ الْأَخِيرِ ضَحِكَ وَقَالَ: «عَرَفْتُ سَبَبَ الرِّسَالَةِ! هَذَا أَطْوَلُ مِنْ أَخِيهِ بِمِقْدَارِ شِبْرٍ كَامِلٍ.»|We carried the benches one at a time from the cart to the ship in the heat of midday. Sami stowed two to a row in the hold. When it came to the last one he laughed. “Now I know why they wrote! This one is a whole handspan longer than its brother.”
+قَاسَ سَامِي الْفَرَاغَ بَيْنَ الصَّفِّ الْأَوَّلِ وَالْبَابِ. قَالَ: «هُنَا مَكَانٌ لَهُ إِذَا جَعَلْنَاهُ بِالطُّولِ وَحَوَّلْنَا أَكْيَاسَ الدَّقِيقِ إِلَى الْجَانِبِ الْآخَرِ.» فَبَسَطَتْ نَهْلَةُ ذِرَاعَيْهَا كَأَنَّهَا تَحْمِلُ كِيسًا وَدَخَلَتْ مِنَ الْبَابِ.|Sami measured the gap between the first row and the door. “Room here if we set it lengthways and move the flour sacks to the other side.” Nahla spread her arms as if carrying a sack and came in through the door.
+مَرَّتْ بِسُهُولَةٍ، ثُمَّ عَادَتْ فَعَلِقَ مِئْزَرُهَا بِطَرَفِ الْمَقْعَدِ. قَالَتْ: «دَخَلْتُ خَفِيفَةً وَخَرَجْتُ بِمَقْعَدٍ!» فَتَرَكْنَاهُ عَلَى سَطْحِ السَّفِينَةِ إِلَى أَنْ نَجِدَ لَهُ مَوْضِعًا آخَرَ. وَلَمْ يَعْقِدْ أَحَدٌ حَبْلَهُ.|She passed easily, then her apron caught on the end of the bench on the way back. “I went in light and came out with a bench!” We left it on deck until we could find it another spot. Nobody tied a knot.
+كَمْ مَقْعَدًا فِي الصَّفِّ؟|How many benches per row?|مَقْعَدَانِ|Two|أَرْبَعَةٌ|Four|A pair.
+بِكَمْ زَادَ طُولُ الْأَخِيرِ؟|How much longer was the last one?|بِشِبْرٍ|One handspan|بِذِرَاعٍ|One cubit|He measured with a hand.
+أَيْنَ وَجَدَ سَامِي فَرَاغًا؟|Where did Sami spot a gap?|قُرْبَ الْبَابِ|Near the door|فِي الْمَطْبَخِ|In the galley|Before the first row.
+مَاذَا مَثَّلَتْ نَهْلَةُ؟|What did Nahla mime?|حَمْلَ كِيسٍ|Carrying a sack|جَرَّ عَرَبَةٍ|Pulling a cart|Arms spread wide.
+مَتَى عَلِقَ الْمِئْزَرُ؟|When did the apron catch?|عِنْدَ الْخُرُوجِ|On her way out|عِنْدَ الدُّخُولِ|On her way in|She passed easily at first.
+أَيْنَ تَرَكُوا الْمَقْعَدَ؟|Where did they leave the bench?|عَلَى السَّطْحِ|On deck|فِي الْعَرَبَةِ|In the cart|Still aboard.
+أَبْسُطُ يَدِي عَلَى الْخَشَبِ.|I’ll spread my hand on the wood.|كَانَ شِبْرُ سَامِي أَطْوَلَ مِنْ شِبْرِكَ.|Sami’s handspan was longer than yours.
+أُجَرِّبُ الْمُرُورَ.|I’ll try walking through.|قَالَتْ نَهْلَةُ إِنَّكَ نَسِيتَ الْكِيسَ.|Nahla said you forgot the sack.
+
+6|A narrow drawer
+طَلَبَ مِنَّا سَعْدٌ أَنْ نَقْلِبَ الْمَقْعَدَ الْأَخِيرَ عَلَى ظَهْرِهِ قَلِيلًا. جَرَى بِإِبْهَامِهِ عَلَى حَافَةِ اللَّوْحِ حَتَّى بَلَغَ مَوْضِعًا نَاعِمًا بَيْنَ مِسْمَارَيْنِ. قَالَ: «هُنَا كَانَتْ يَدٌ صَغِيرَةٌ تَجُرُّ شَيْئًا كُلَّ يَوْمٍ، فَانْظُرُوا مَعِي جَيِّدًا.»|Saad asked us to tip the last bench back a little. He ran his thumb along the edge of the plank until he reached a smooth spot between two nails. “A little hand used to pull something here every day. Have a good look with me.”
+كُنَّا نَظُنُّ أَنَّهُ سَيَقْطَعُ الشِّبْرَ الزَّائِدَ. فَقَالَ: «تَحْتَ اللَّوْحِ دُرْجٌ ضَيِّقٌ، وَالْخَشَبُ انْتَفَخَ مِنَ الرُّطُوبَةِ. دَعُونِي أَفْتَحْهُ دُونَ أَنْ أُفْسِدَ حَافَتَهُ.» وَمَرَّرَ بَيْنَ اللَّوْحَيْنِ صَفِيحَةً رَقِيقَةً فَتَحَرَّكَ الدُّرْجُ قَلِيلًا.|We thought he was going to cut off the extra handspan. “There’s a narrow drawer under the board. The wood’s swelled with the damp. Let me open it without spoiling the edge.” He slid a thin sheet of metal between two boards. The drawer shifted.
+وَجَدْنَا فِيهِ سِتَّ قِطَعٍ مِنَ الطَّبَاشِيرِ وَشَرِيطًا أَخْضَرَ وَدَفْتَرًا عَلَيْهِ أَثَرُ كَفٍّ صَغِيرَةٍ. قَرَأَ جَمِيلٌ عُنْوَانَهُ: «دَفْتَرُ مَنْ لَمْ يَحْضُرْ.» ثُمَّ أَعَادَهُ إِلَى مَكَانِهِ مِنْ غَيْرِ أَنْ يَفْتَحَهُ.|Inside were six pieces of chalk, a green ribbon and a notebook bearing a small handprint. Jamil read out its title. “Book of those who weren’t there.” Then he put it back unopened.
+بِمَ فَحَصَ سَعْدٌ اللَّوْحَ؟|What did Saad feel the board with?|بِإِبْهَامِهِ|His thumb|بِقَلَمِهِ|His pen|One digit.
+كَيْفَ كَانَ الْمَوْضِعُ؟|What did the spot feel like?|نَاعِمًا|Smooth|خَشِنًا|Rough|Much handling.
+مَا سَبَبُ انْتِفَاخِ الْخَشَبِ؟|What made the wood swell?|الرُّطُوبَةُ|Damp|الْحَرَارَةُ|Heat|Water in the air.
+مَا شَكْلُ الدُّرْجِ؟|What was the drawer like?|ضَيِّقٌ|Narrow|وَاسِعٌ|Wide|It fits under a board.
+مَا لَوْنُ الشَّرِيطِ؟|What colour was the ribbon?|أَخْضَرُ|Green|أَحْمَرُ|Red|Between the chalk and book.
+هَلْ قَرَأَ جَمِيلٌ الصَّفَحَاتِ؟|Did Jamil read the pages?|لَا، قَرَأَ الْعُنْوَانَ فَقَطْ.|No, only the title.|نَعَمْ، قَرَأَهَا كُلَّهَا.|Yes, all of them.|The covers stayed shut.
+أَقِيسُ أَثَرَ الْكَفِّ.|I’ll measure the handprint.|كَانَ أَقْصَرَ مِنْ إِصْبَعِ سَعْدٍ.|It was shorter than Saad’s finger.
+أَحْفَظُ الْعُنْوَانَ.|I’ll learn the title.|رَدَّدَتْهُ نَدَى مَعَكَ مَرَّتَيْنِ.|Nada repeated it twice with you.
+
+7|Who hasn’t come?
+قَالَ جَمِيلٌ: «هَذَا دَفْتَرُ مَنْ لَمْ يَحْضُرْ، فَمَنْ مِنَّا غَائِبٌ؟» ضَحِكْنَا وَأَشَرْنَا إِلَى حِبَالِنَا السِّتَّةِ الَّتِي تَتَأَرْجَحُ أَمَامَنَا. وَأَشَارَ هُوَ إِلَى الْجَيْبِ الْمُعَلَّقِ بَيْنَهَا. «لَيْلَى وَأَصْحَابُهَا غَائِبُونَ، وَنَحْنُ نُقَرِّرُ مَاذَا نَفْعَلُ بِمَقْعَدِهِمْ.»|“A book of those who weren’t there,” said Jamil. “Which of us is missing?” We laughed and pointed at our six cords swinging in front of us. He pointed to the pocket hanging between them. “Layla and her friends aren’t here, and we’re deciding what to do with their bench.”
+قَالَ: «فِي مَحْضَرِ الْجَلْسَةِ سِتَّةُ أَسْمَاءٍ. سَأَضَعُ فِي أَوَّلِ الصَّفْحَةِ سَطْرًا لِمَنْ يَعْنِيهِ الْأَمْرُ مِنَ الْغَائِبِينَ.» وَنَقَلَ عِبَارَةَ التَّلَامِيذِ كَمَا هِيَ بِخَطٍّ وَاضِحٍ، ثُمَّ وَضَعَ نُقْطَةً تَحْتَ كَلِمَةِ «آخِرِ».|“There are six names in the minutes. I’ll put a line at the top of the page for anyone concerned who isn’t here.” He copied the pupils’ sentence exactly in a clear hand. Then he put a dot under the word “last”.
+قُلْتُ: «وَمَا يَمْنَعُنَا أَنْ نَجْعَلَ الْأَخِيرَ أَوَّلًا؟» وَحَمَلْنَاهُ إِلَى مُقَدَّمِ السَّفِينَةِ. فَقَالَ سَامِي: «وَأَيْنَ نَجْعَلُ الْأَوَّلَ؟» وَعَادَ كُلُّ وَاحِدٍ مِنَّا يَحُكُّ رَأْسَهُ فِي الْمَكَانِ نَفْسِهِ الَّذِي كَانَ يَحُكُّهُ فِي الصَّبَاحِ.|“Why can’t we make the last one first?” I said. We carried it to the bow. “And where do we put the first one?” asked Sami. Each of us went back to scratching exactly the same spot on our head that we’d scratched that morning.
+إِلَى مَاذَا أَشَارَ جَمِيلٌ؟|What did Jamil point to?|إِلَى الْجَيْبِ|The pocket|إِلَى السَّاحِلِ|The shore|Where the letter was.
+مَنِ الْغَائِبُونَ؟|Who wasn’t there?|لَيْلَى وَأَصْحَابُهَا|Layla and her friends|أَصْحَابُ السَّفِينَةِ|The ship’s owners|The bench belongs to them.
+أَيْنَ جَعَلَ السَّطْرَ؟|Where did he put the line?|فِي أَوَّلِ الصَّفْحَةِ|At the top of the page|فِي آخِرِ الدَّفْتَرِ|At the back of the book|It comes before the discussion.
+مَاذَا رَسَمَ تَحْتَ الْكَلِمَةِ؟|What did he mark below the word?|نُقْطَةً|A dot|دَائِرَةً|A circle|A single mark.
+إِلَى أَيْنَ حَمَلُوا الْمَقْعَدَ؟|Where did they carry the bench?|إِلَى الْمُقَدَّمِ|The bow|إِلَى الرَّصِيفِ|The quay|Front of the ship.
+عَنْ أَيِّ مَقْعَدٍ سَأَلَ سَامِي؟|Which bench did Sami ask about?|عَنِ الْأَوَّلِ|The first|عَنِ الثَّانِي|The second|Its place was taken.
+أَقْرَأُ السَّطْرَ جَهْرًا.|I’ll read the line aloud.|أَنْصَتُوا إِلَيْكَ كَأَنَّ لَيْلَى حَضَرَتْ.|They listened to you as though Layla were there.
+أَحُكُّ رَأْسِي أَيْضًا.|I’ll scratch my head too.|قَالَ سَامِي إِنَّ الْمَسْأَلَةَ تَحْتَاجُ إِلَى رَأْسٍ سَابِعٍ.|Sami said it was a seven-head problem.
+
+8|Six private stools
+نَزَلَ سَامِي إِلَى الْمَخْزَنِ وَصَعِدَ وَمَعَهُ كُرْسِيٌّ صَغِيرٌ مُسْتَدِيرٌ أَزْرَقُ مِنْ غَيْرِ ظَهْرٍ. قُلْتُ: «هَذَا كُرْسِيِّي، أَجْلِسُ عَلَيْهِ عِنْدَ رَسْمِ الْخَرَائِطِ.» فَصَفَّ إِلَى جَانِبِهِ خَمْسَةَ كَرَاسِيَّ مِثْلَهُ. وَلِكُلِّ كُرْسِيٍّ صَاحِبٌ يُحِبُّهُ.|Sami went down to the hold and came up with a little round blue stool with no back. “That’s mine,” I said. “I sit on it to draw my charts.” He lined up five just like it beside it. Every stool had an owner fond of it.
+قَالَ: «هَذِهِ الْكَرَاسِيُّ تَشْغَلُ فِي مَخْزَنِي مَكَانَ الْمَقْعَدِ الطَّوِيلِ وَتَزِيدُ عَلَيْهِ شِبْرًا. فَمَا رَأْيُكُمْ أَنْ نَتْرُكَهَا فِي مَطْعَمِ الرُّبَّانِ حَتَّى نَرْجِعَ، وَنَفْتَرِشَ الْحُصُرَ فِي هَذِهِ الرِّحْلَةِ؟» وَحَمَلَ كُرْسِيَّهُ إِلَى الرَّصِيفِ أَوَّلًا.|“In my hold these stools take up the space of the long bench with a handspan to spare. Shall we leave them in the captain’s restaurant till we return, and sit on mats this trip?” He carried his own stool to the quay first.
+وَجَدْنَا مَكَانًا لِلْمَقْعَدِ وَالْأَكْيَاسِ وَمِئْزَرِ نَهْلَةَ أَيْضًا. وَحِينَ ابْتَعَدْنَا عَنِ الرَّصِيفِ قَلِيلًا رَأَيْتُ أُمَّ الرُّبَّانِ جَالِسَةً عَلَى كُرْسِيِّي تَقْشِرُ الْبَصَلَ، وَعَلَى كُلِّ كُرْسِيٍّ مِنَ الْخَمْسَةِ سَلَّةٌ تَنْتَظِرُ دَوْرَهَا.|We found room for the bench, the sacks and Nahla’s apron too. A little way out from the quay I saw the captain’s mother on my stool peeling onions. A basket on each of the other five stools waited its turn.
+مَتَى تَسْتَعْمِلُ صَفِيَّةُ كُرْسِيَّهَا؟|When does Safiya use her stool?|عِنْدَ رَسْمِ الْخَرَائِطِ|Drawing charts|عِنْدَ غَسْلِ الثِّيَابِ|Doing laundry|She works seated.
+مَا الَّذِي يَنْقُصُ الْكُرْسِيَّ؟|What does the stool lack?|الظَّهْرُ|A back|الْأَرْجُلُ|Legs|Look at the first sentence.
+مَنْ سَبَقَ إِلَى الرَّصِيفِ؟|Who went to the quay first?|سَامِي|Sami|نَهْلَةُ|Nahla|The one who brought up the stools.
+عَلَى مَاذَا يَجْلِسُونَ فِي الرِّحْلَةِ؟|What will they sit on aboard ship?|عَلَى الْحُصُرِ|Mats|عَلَى الْأَكْيَاسِ|Sacks|Something spread on the floor.
+مَنْ جَلَسَ عَلَى كُرْسِيِّ صَفِيَّةَ؟|Who sat on Safiya’s stool?|أُمُّ الرُّبَّانِ|The captain’s mother|لَيْلَى|Layla|She was peeling onions.
+كَمْ سَلَّةً رَأَتْ؟|How many baskets did she see?|خَمْسًا|Five|سِتًّا|Six|One stool had a person on it.
+أَبْسُطُ حَصِيرًا.|I’ll spread a mat.|أَفْسَحَ لَكَ سَامِي مَكَانًا عِنْدَ الْحَافَةِ.|Sami made room for you at the rail.
+أُلَوِّحُ لِلْمَرْأَةِ.|I’ll wave to the woman.|رَفَعَتْ لَكَ بَصَلَةً فِي حَجْمِ التُّفَّاحَةِ.|She held up an onion as big as an apple.`;

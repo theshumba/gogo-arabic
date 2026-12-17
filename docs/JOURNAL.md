@@ -4808,4 +4808,10 @@ The dates on a long bread peel and in a picture of an orchard seem to disagree. 
 
 The three views keep one bread sign in place. On a small screen the shutters, palm, line of washing and chimney still tell the story. Both endings came back to the right sign after 56 turns. There are now 28 Palace hearings and one six-part investigation.
 
-Where the story stands, Smoke adds 1,176 words of draft reading and 258 model words. Choose the view the neighbour grew up with, then follow a borrowed cloth from a bedroom to the baskets at the bridge. Look at the sign in Fatima’s bakery in Oasis Village for one of two drawings.
+### 624. Knots at the rail and letters from the shore
+
+On the Coast, Safiya’s crew vote by tying knots. Match the wishes of 24 crew members to their proposals. Help Nisrin put letters from both shores back in order by looking at the landmarks and the handwriting.
+
+A fourth year box at the blue door brings back a story about a bottle. Each new invitation begins in an earlier evening. The two serials lead through 48 nights with 432 replies, eight recaps and two dozen more choices in each notebook. The journeys ran quietly through to the end, including the invitation, interruptions and return.
+
+Where the story stands, the local shelf has 216 evenings and 38 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

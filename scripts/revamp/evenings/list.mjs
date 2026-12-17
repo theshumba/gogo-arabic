@@ -38,6 +38,8 @@ import {
   APPRENTICE,
   PROMISE,
   SOUP,
+  HELM,
+  SHORE,
   LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
@@ -114,6 +116,8 @@ const titles = {
   [APPRENTICE]: 'The apprentice who listened',
   [PROMISE]: 'The bridge that was promised',
   [SOUP]: 'The soup house',
+  [HELM]: 'The ship with no captain',
+  [SHORE]: 'Letters from the far shore',
   [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',

@@ -42,6 +42,10 @@ import {
   APPRENTICE,
   PROMISE,
   SOUP,
+  HELM,
+  SHORE,
+  BOTTLE_BOOK,
+  ONION_BOOK,
   CLOUD_BOOK,
   GOAT_BOOK,
   ROPE_BOOK,
@@ -77,6 +81,8 @@ import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
 import { letters as skyLetters } from './tales/letters/index.js';
+import { shore } from './tales/shore/index.js';
+import { helm } from './tales/helm/index.js';
 import { soup } from './tales/soup/index.js';
 import { promise } from './tales/promise/index.js';
 import { apprentice } from './tales/apprentice/index.js';
@@ -129,6 +135,14 @@ vi.mock('./art/village.js', () => ({
 }));
 vi.mock('./art/letters.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/shore.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Two gaps in the pigeonholes' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/helm.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'A wheel between two sails' }] }),
   scene: () => null,
 }));
 vi.mock('./art/soup.js', () => ({
@@ -817,6 +831,70 @@ describe('an observatory letter', () => {
     click(/^Correspondence/);
     expect(screen.getByText(b.heading.ar)).toBeTruthy();
     expect(status().long).toBe(23);
+  });
+});
+describe('Letters from the far shore', () => {
+  it('returns to the invitation between the two pages, with the wrong year corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: BOTTLE_BOOK, placeId: 'harbour-quay', onSection: section });
+    click('Next line');
+    click('Ask Nisrin · Letters from the far shore');
+    expect(section).toHaveBeenLastCalledWith(SHORE);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = shore[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[SHORE].corrections).toBe(1);
+    click('Your nights');
+    click('A letter in a bottle');
+    expect(section).toHaveBeenLastCalledWith(BOTTLE_BOOK);
+    expect(loadLog().files[BOTTLE_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: SHORE });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[SHORE].step).toBe(2);
+    click('Where were we?');
+    for (const q of shore[0].questions) click(q.answer);
+    click(shore[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[SHORE]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
+  });
+});
+describe('The ship with no captain', () => {
+  it('returns to the invitation between the two pages, with the wrong trade corrected on return', async () => {
+    fixture({ long: 21 });
+    const section = vi.fn();
+    const app = show({ entry: ONION_BOOK, placeId: 'harbour-quay', onSection: section });
+    click('Next line');
+    click('Ask Captain Safiya · The ship with no captain');
+    expect(section).toHaveBeenLastCalledWith(HELM);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const { connect } = helm[0];
+    click(connect.choices.find((c) => c !== connect.answer).ar);
+    expect(loadLog().series[HELM].corrections).toBe(1);
+    click('Your nights');
+    click('The captain who steered by smell');
+    expect(section).toHaveBeenLastCalledWith(ONION_BOOK);
+    expect(loadLog().files[ONION_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: HELM });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(connect.answer.ar);
+    expect(loadLog().series[HELM].step).toBe(2);
+    click('Where were we?');
+    for (const q of helm[0].questions) click(q.answer);
+    click(helm[0].keepsakes[0].ar);
+    click('Start night 2');
+    expect(loadLog().series[HELM]).toMatchObject({ step: 0, marks: '0' });
+    expect(status().long).toBe(21);
   });
 });
 describe('The soup house', () => {

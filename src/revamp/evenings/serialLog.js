@@ -1,5 +1,31 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const SHORE = 'SER-CST-2';
+export const BOTTLE_BOOK = 'EVE-CST-12';
+export const shoreLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskNisrin(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[SHORE] ||
+    log.files?.[BOTTLE_BOOK] ||
+    f?.coastalDeliveriesPassed ||
+    f?.coastalMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const HELM = 'SER-CST-1';
+export const ONION_BOOK = 'EVE-CST-05';
+export const helmLimit = (file) => 4 * Math.floor(file.marks.length / 4);
+export function canAskCaptainSafiya(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[HELM] ||
+    log.files?.[ONION_BOOK] ||
+    f?.coastalVoyagePassed ||
+    f?.coastalMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const SOUP = 'SER-MTN-6';
 export const CLOUD_BOOK = 'EVE-MTN-18';
 export const soupLimit = (file) => 4 * Math.floor(file.marks.length / 4);
@@ -428,6 +454,8 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === SHORE && k === 'postmarks') &&
+        !(id === HELM && k === 'motions') &&
         !(id === SOUP && k === 'bowls') &&
         !(id === PROMISE && k === 'bridges') &&
         !(id === APPRENTICE && k === 'gestures') &&
@@ -478,6 +506,13 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === SHORE) {
+    if (Object.hasOwn(file, 'postmarks') && !indexed(file.postmarks, shoreLimit(file)))
+      return false;
+  }
+  if (id === HELM) {
+    if (Object.hasOwn(file, 'motions') && !indexed(file.motions, helmLimit(file))) return false;
+  }
   if (id === SOUP) {
     if (Object.hasOwn(file, 'bowls') && !indexed(file.bowls, soupLimit(file))) return false;
   }
@@ -689,6 +724,8 @@ export function validSeries(series) {
         APPRENTICE,
         PROMISE,
         SOUP,
+        HELM,
+        SHORE,
       ].includes(id) && validEpisodeState(file, id)
   );
 }

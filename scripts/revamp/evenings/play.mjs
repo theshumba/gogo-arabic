@@ -24,6 +24,8 @@ import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/in
 import { gate as gateNights, nextGap } from '../../../src/revamp/evenings/tales/gate/index.js';
 import { receipts, nextReceipt } from '../../../src/revamp/evenings/tales/receipts/index.js';
 import { counter, nextParcel } from '../../../src/revamp/evenings/tales/counter/index.js';
+import { shore, nextYear } from '../../../src/revamp/evenings/tales/shore/index.js';
+import { helm, nextMotion } from '../../../src/revamp/evenings/tales/helm/index.js';
 import { soup, nextBowl } from '../../../src/revamp/evenings/tales/soup/index.js';
 import { promise, nextPledge } from '../../../src/revamp/evenings/tales/promise/index.js';
 import { apprentice, nextListener } from '../../../src/revamp/evenings/tales/apprentice/index.js';
@@ -86,6 +88,10 @@ import {
   APPRENTICE,
   PROMISE,
   SOUP,
+  HELM,
+  SHORE,
+  BOTTLE_BOOK,
+  ONION_BOOK,
   CLOUD_BOOK,
   GOAT_BOOK,
   ROPE_BOOK,
@@ -133,6 +139,8 @@ await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
 const inLetters = mode.includes('letters') || mode.includes('all');
 const inReaders = mode.includes('readers') || mode.includes('all');
+const inShore = mode.includes('shore') || mode.includes('all');
+const inHelm = mode.includes('helm') || mode.includes('all');
 const inSoup = mode.includes('soup') || mode.includes('all');
 const inPromise = mode.includes('promise') || mode.includes('all');
 const inApprentice = mode.includes('apprentice') || mode.includes('all');
@@ -173,6 +181,7 @@ const inFarm = mode.includes('farm') || mode.includes('all');
 const inHome = mode.includes('home') || mode.includes('all');
 const inPalace = mode.includes('palace') || mode.includes('all');
 const inCoast = mode.includes('coast') || mode.includes('all');
+const needsCoast = inCoast || inShore || inHelm;
 const inMountain = mode.includes('mountain') || mode.includes('all');
 const needsMountain =
   inMountain || inWinters || inGuide || inApprentice || inPromise || inSoup || inMist;
@@ -215,7 +224,7 @@ try {
         inSaddle ||
         inNames ||
         inCrossing ||
-        inCoast ||
+        needsCoast ||
         inPalace ||
         inHome
         ? [
@@ -223,8 +232,8 @@ try {
             ...WORLDS.market.trials,
             ...WORLDS.farm.trials,
             ...WORLDS.camp.trials,
-            ...(needsMountain || inCoast || inPalace || inHome ? WORLDS.mountain.trials : []),
-            ...(inCoast || inPalace || inHome ? WORLDS.coast.trials : []),
+            ...(needsMountain || needsCoast || inPalace || inHome ? WORLDS.mountain.trials : []),
+            ...(needsCoast || inPalace || inHome ? WORLDS.coast.trials : []),
             ...(inPalace || inHome ? WORLDS.palace.trials : []),
           ]
         : inFarm || inRiver || inFence || inFlowers || inMill || inHarvest || inStable
@@ -2379,6 +2388,148 @@ try {
         await button('Close the sheet').scrollIntoViewIfNeeded();
         await snap('readers-marked-small');
         await page.setViewportSize(wide);
+      },
+    });
+  if (inShore)
+    await playSerial({
+      id: SHORE,
+      bookId: BOTTLE_BOOK,
+      title: 'Letters from the far shore',
+      teller: 'Nisrin',
+      first: 'shore',
+      returnTo: 'A letter in a bottle',
+      journey: shore,
+      world: 'Coast',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('shore-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Ask for a date clue');
+          await button('Ask for a date clue').scrollIntoViewIfNeeded();
+          await snap('shore-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextYear(await state())) return;
+        await tap(/^Match the letters/);
+        for (let w = nextYear(await state()); w; w = nextYear(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('shore-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the letters/);
+            assert.equal((await state()).postmarks, 1);
+            await tap('Meaning');
+            await tap('Ask Nisrin');
+            await snap('shore-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the letters/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('shore-postmarks-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).postmarks, w.cursor + 1);
+        }
+        await tap('Back to Nisrin');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).postmarks, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the four years/);
+        await tap('Meaning');
+        await snap('shore-list');
+        await tap('Back to Nisrin');
+        await tap('Meaning');
+      },
+    });
+  if (inHelm)
+    await playSerial({
+      id: HELM,
+      bookId: ONION_BOOK,
+      title: 'The ship with no captain',
+      teller: 'Captain Safiya',
+      first: 'helm',
+      returnTo: 'The captain who steered by smell',
+      journey: helm,
+      world: 'Coast',
+      streetEntry: false,
+      exercise: async ({ b, n, state, visit, cards }) => {
+        if (n === 1) {
+          await tap(b.connect.choices.find((c) => c !== b.connect.answer).ar);
+          await snap('helm-order');
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 1/);
+          assert.equal((await state()).step, 1);
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await tap('Ask for a clue');
+          await button('Ask for a clue').scrollIntoViewIfNeeded();
+          await snap('helm-order-small');
+          await tap('Meaning');
+        }
+        await cards.nth(b.connect.choices.indexOf(b.connect.answer)).tap();
+      },
+      atDesk: async ({ state, visit, cards }) => {
+        if (!nextMotion(await state())) return;
+        await tap(/^Match the concerns/);
+        for (let w = nextMotion(await state()); w; w = nextMotion(await state())) {
+          if (w.cursor === 0) {
+            await cards.nth(w.choices.findIndex((p) => p !== w.answer)).tap();
+            await snap('helm-first');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the concerns/);
+            assert.equal((await state()).motions, 1);
+            await tap('Meaning');
+            await tap('Ask Captain Safiya');
+            await snap('helm-back');
+            await tap('Meaning');
+          }
+          if (w.cursor === 16) {
+            await tap('Close');
+            await visit();
+            await tap(/^Match the concerns/);
+            await page.setViewportSize(phone);
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('helm-motions-phone');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(w.choices.indexOf(w.answer)).tap();
+          assert.equal((await state()).motions, w.cursor + 1);
+        }
+        await tap('Back to Captain Safiya');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).motions, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Read the ship’s minutes/);
+        await tap('Meaning');
+        await snap('helm-list');
+        await tap('Back to Captain Safiya');
+        await tap('Meaning');
       },
     });
   if (inSoup)

@@ -577,6 +577,8 @@ export default function Serial({ tale, title, log, commit, onClose, leave, leave
         file.gestures ??
         file.bridges ??
         file.bowls ??
+        file.motions ??
+        file.postmarks ??
         0)
       : view === 'long'
         ? file.long
