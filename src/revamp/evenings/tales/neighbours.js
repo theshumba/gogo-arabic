@@ -30,7 +30,7 @@ const meetings = `1|13
 4|16
 صَارَتْ حَصَاةُ سَامِي ذَاتُ الْخُطُوطِ الْبَيْضَاءِ دَلِيلَ الْقَافِلَةِ فِي الرَّمْلِ.|Sami’s pebble with its white bands became the caravan guide in the sand.
 كَوَّنَ سَامِي مِنْ حَصَيَاتِهِ كَلِمَةَ «نَجْمٌ» وَتَرَكَ مَكَانًا لِلنُّقْطَتَيْنِ.|Sami spelt “star” with his pebbles, leaving room for the two dots.
-نَقَلَ سَامِي نِقَاطَ سُهَيْبٍ الْأَرْبَعَ إِلَى حَجَرٍ مُسَطَّحٍ.|Sami copied Suhayb’s four dots onto a flat stone.
+نَقَلَ سَامِي نِقَاطَ صُهَيْبٍ الْأَرْبَعَ إِلَى حَجَرٍ مُسَطَّحٍ.|Sami copied Suhayb’s four dots onto a flat stone.
 بَسَطَ سَامِي كَفَّهُ. وَضَعَ حَصَاةً عَلَى كُلِّ إِصْبَعٍ إِلَّا الْإِبْهَامَ.|Sami opened his hand and put a pebble on each finger except the thumb.
 
 5|18

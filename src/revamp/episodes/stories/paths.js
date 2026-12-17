@@ -41,8 +41,8 @@ export const paths = district(
 +عَلَى يَمِينِهَا.|On her right.|From the well she can keep the palms and her cup on the same side.
 !عَلَى يَسَارِهَا.|On her left.|That’s your left. Stand in her place at the well.
 
-@Rashid|عَرَفْتُ أَنَّكِ مَعَ حَفْصَةَ فَتَرَكْتُ اسْمَكِ إِلَى آخِرِ الصَّفْحَةِ. نَحْنُ نَرْحَلُ عِنْدَ الْغُرُوبِ وَسُهَيْبٌ يَخْرُجُ مَعَ أَوَّلِ الضَّوْءِ. مَعَ مَنْ تَذْهَبِينَ إِنْ فَاتَتْكِ الْقَافِلَةُ؟|I knew you were with Hafsa so I left your name till the end. We go at sunset. Suhayb leaves at first light. Who will you go with if you miss the caravan?
-+مَعَ سُهَيْبٍ.|With Suhayb.|Suhayb leaves space at his side.
+@Rashid|عَرَفْتُ أَنَّكِ مَعَ حَفْصَةَ فَتَرَكْتُ اسْمَكِ إِلَى آخِرِ الصَّفْحَةِ. نَحْنُ نَرْحَلُ عِنْدَ الْغُرُوبِ وَصُهَيْبٌ يَخْرُجُ مَعَ أَوَّلِ الضَّوْءِ. مَعَ مَنْ تَذْهَبِينَ إِنْ فَاتَتْكِ الْقَافِلَةُ؟|I knew you were with Hafsa so I left your name till the end. We go at sunset. Suhayb leaves at first light. Who will you go with if you miss the caravan?
++مَعَ صُهَيْبٍ.|With Suhayb.|Suhayb leaves space at his side.
 !مَعَ رَشِيدٍ.|With Rashid.|By then he’ll already be on the road.
 
 @Hafsa|بَقِيَ عِنْدِي مِنَ الْمَاءِ مَا يَكْفِي لِاثْنَيْنِ. أَرَى آخِرَ الْجِمَالِ وَقَدْ بَلَغَ طَرَفَ الرَّمْلِ. إِنْ أَسْرَعْتِ لَحِقْتِ بِهَا وَإِنْ جَلَسْتِ مَعِي بَاتَتْ عِنْدَنَا حِكَايَةٌ. مَاذَا تَخْتَارِينَ؟|I have water enough for two. The last camel is at the edge of the sand. Hurry and you can catch it. Sit with me and we’ll have a story for the night. What will it be?

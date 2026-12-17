@@ -5042,4 +5042,8 @@ Basim’s question about tomorrow takes him over the stones of the road Asim lai
 
 The next short Grade Six book takes place in a single room at the Palace. A door opens once in each of its twenty sittings. Watch the person a speaker looks at before answering. That small gesture matters when the same notice is read aloud a second time.
 
-Where the story stands, the local shelf has 111 books and 19 reading circles across 903 sittings with 414,865 draft Arabic story words. 24 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 673. One guide on the Caravan Road
+
+A pupil first sees Suhayb’s name with a ṣād on the road. The return journey with Rashid and the short evening about Sami’s pebbles now use the same spelling. The review copy of the next investigation follows the same guide.
+
+Where the story stands, 360 local story and evening checks passed. No change to save keys or speakers.
