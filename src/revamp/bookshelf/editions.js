@@ -152,4 +152,16 @@ export const editions = [
     false,
     () => import('./stories/apron.js'),
   ],
+  [
+    'SHE-5-02|Library|What the binder found|مَا وَجَدَهُ الْمُجَلِّدُ|Abd al-Karim|Thread|The woman left one book on my bench and asked for a receipt. By noon I had to send my son running after her. How many books did I owe her now?',
+    11052,
+    false,
+    () => import('./stories/spine.js'),
+  ],
+  [
+    'CIR-06|Palace|The house without a mirror|الْبَيْتُ الَّذِي لَا مِرْآةَ فِيهِ|Abeer|Cloth|Every winter the family describe what they look like on the inside of a cupboard door. This year they invite a visitor to try. She finds a fifth member of a family of four.',
+    3531,
+    false,
+    () => import('./stories/mirror.js'),
+  ],
 ];

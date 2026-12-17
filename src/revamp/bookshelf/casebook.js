@@ -1,6 +1,10 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-06':
+    'Keep a hand on the curtain, a book up a sleeve and an empty chair by the door. How much of someone else would you find in a portrait of yourself?',
+  'SHE-5-02':
+    'Compare what the child wrote above the line with what the grown man recalls below it. Keep the same square in view on a sheet, on a carpet and in the market book.',
   'CIR-04':
     'Keep the sound at the window, the last turn of the jar and the line Mother wants to change. Which detail belongs to which woman?',
   'CIR-05':

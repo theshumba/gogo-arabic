@@ -4364,4 +4364,8 @@ The second shift has five parcels and two customers. Follow Bashir’s shop for 
 
 The Marketplace rooms have new counters, a kiln, a kitchen at the inn and a place to compare the original with a torn sheet. The three new serials each have 216 replies and four longer summaries. In the shop, a first choice matters when the next customer arrives.
 
-Where the story stands, the local shelf has 216 evenings and 14 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 539. The house without a mirror
+
+The new circle opens the cupboard with Abeer. In the Library a woman leaves one book to bind, takes her receipt and leaves. By noon the binder has sent his son running after her.
+
+Where the story stands, the local shelf has 82 books and 6 reading circles across 354 sittings with 143,545 draft Arabic story words. 9 books and one circle are shorter editions. The public game is 25ce0a9a. Language review and measured study time are open.
