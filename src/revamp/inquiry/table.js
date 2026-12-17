@@ -31,6 +31,24 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'harbour-quay|lighthouse',
+    [
+      'HRG-21',
+      'At six sharp the keeper turns a key in a little box on the ferry. Behind the glass are two lines. One says night book and the other says breakfast.',
+      'The clock at the quay reads a quarter past six. Anas has stitched a knot under the handle of the key box. Even in the dark his thumb will find it.',
+      'On the Coast, look at the lighthouse from the harbour quay.',
+    ],
+  ],
+  [
+    'instrument-workshop|beam of light',
+    [
+      'HRG-20',
+      'A white ribbon brushes the floor beside the cord. Eight small blue lines on the hem remind the pupil at the door to count everyone out.',
+      'The room next door has gone quiet. Under the blue chalk are eleven slips of paper, each asking for the beginning of the speech again.',
+      'In the Library, go inside the instrument workshop at the Observatory and look at the beam of light.',
+    ],
+  ],
+  [
     'observatory-court|the instrument workshop',
     [
       'HRG-19',

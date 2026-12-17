@@ -143,6 +143,20 @@ export const docket = [
     'He knew about the step. He thought that everybody did.',
     () => import('./matters/HRG-19.js'),
   ],
+  [
+    'HRG-20',
+    'Palace',
+    'The warning that was given too quietly',
+    'He did say it. Two people agree that he said something.',
+    () => import('./matters/HRG-20.js'),
+  ],
+  [
+    'HRG-21',
+    'Palace',
+    'The ferry that left on time',
+    'For the first time in years. Nobody was ready.',
+    () => import('./matters/HRG-21.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

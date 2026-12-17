@@ -4706,6 +4706,12 @@ Two new serials keep 48 nights, eight recaps, 24 pairs of memories and 24 questi
 
 Seven Coast stories have landed. Husam’s nod changes the arrival. Four patches mend a real sail. A jar at the quay can have five different histories, depending on what happened at the stall.
 
-The Coast adds 76 replies including 43 to write. Zaki’s small boat never leaves its mooring. Twenty-nine muted journeys included three tellings of each new story, four more jar variants and four earlier decisions restored from the market. The other three worlds beyond the Coast in the wider atlas cannot pass the Palace trials.
+The Coast adds 76 replies including 43 to write. Zaki’s small boat never leaves its mooring. Twenty-nine muted journeys included three tellings of each new story, four more jar variants and four earlier decisions restored from the market. The seventh world now has all seven visits. The Palace is next.
 
-Where the story stands, 49 of the 56 district scenes have their own playable stories. The first writing list has 176 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.
+### 605. The second knock and the first crossing
+
+Two Palace hearings are ready here. Recover the part of a warning that Nabil missed. Then look at the clock on the quay, work out why the ferry left on time and decide what the village should do tomorrow.
+
+The lighthouse has two baskets with identical embroidery. One carries salt and the other the night book. The regular sailor can tell the two apart with a thumb under the handle. The replacement is reading the list he was given. A muted playthrough took each of the two hearings to turn 56, then used both choices at their real objects.
+
+Where the story stands, The twentieth and twenty-first hearings add 2,314 draft Arabic reading words, 496 words in constructed answers and 60 questions across twelve accounts. Try the shutter, shift the stone between the school boards, set the clock on the quay and uncover the basket handles. Read the captions to solve the same problems quietly. After the hearings, visit the light inside the Library instrument workshop and look at the lighthouse from the Coast harbour. Each of the two places has two endings.

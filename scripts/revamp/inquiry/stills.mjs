@@ -13,6 +13,8 @@ import { paintPan } from '../../../src/revamp/inquiry/pan.js';
 import { paintPole } from '../../../src/revamp/inquiry/pole.js';
 import { paintFare } from '../../../src/revamp/inquiry/fare.js';
 import { paintThreshold } from '../../../src/revamp/inquiry/threshold.js';
+import { paintSunThread } from '../../../src/revamp/inquiry/sunThread.js';
+import { paintSixBells } from '../../../src/revamp/inquiry/sixBells.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -211,6 +213,16 @@ for (let j = 0; j < 2; j++)
       'The height of the step',
       ...size,
       (plot, _paste, _actor, take) => paintThreshold(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('knock-' + j + '-' + pos, 'A light on the floor', ...size, (plot, _paste, _actor, take) =>
+      paintSunThread(plot, j, pos, take)
+    );
+for (let j = 0; j < 2; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet('ferry-' + j + '-' + pos, 'The breakfast boat', ...size, (plot, _paste, _actor, take) =>
+      paintSixBells(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

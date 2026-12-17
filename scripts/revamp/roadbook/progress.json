@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-17T17:59:13Z",
+  "stamp": "2026-12-17T18:00:21Z",
   "release": "766ce7fc",
   "next": ["2026-12-17T18:30:00Z", "2026-12-17T19:15:00Z"],
-  "note": "Seven Coast stories have landed. Husam’s nod changes the arrival. Four patches mend a real sail. A jar at the quay can have five different histories, depending on what happened at the stall.",
+  "note": "Two Palace hearings are ready here. Recover the part of a warning that Nabil missed. Then look at the clock on the quay, work out why the ferry left on time and decide what the village should do tomorrow.",
   "recent": "Open The borrowed ladder in The reading room, choose a note and tap Read in steps. In District stories try Farmland’s shuttered garden or tell an old story at the Camp fire. There are four new serials at Camp and two more long readings.",
-  "headline": "Five stories for the same jar",
+  "headline": "The second knock and the first crossing",
   "writing": [
     ["Story scenes", 162, 176, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 49 district scenes. Sentences also has a district retelling and counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -14,16 +14,16 @@
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
-    ["Inquiries", 139, 140, 192, "120 language patterns, 19 Palace hearings and a six-visit investigation in the grove."]
+    ["Inquiries", 139, 142, 192, "120 language patterns, 21 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T17:59:13Z", "766ce7fc", "Five stories for the same jar", "Seven Coast stories have landed. Husam’s nod changes the arrival. Four patches mend a real sail. A jar at the quay can have five different histories, depending on what happened at the stall.", 52, 1703, 1683],
     ["2026-12-17T17:46:27Z", "766ce7fc", "Three winters and the last guide", "Eight days on the mountain look different through three sets of eyes. Separate what Hana, Fawzi and Lubna saw from what they thought, then help Samir find the questions behind the guide’s answers.", 52, 1696, 1683],
     ["2026-12-17T17:42:41Z", "766ce7fc", "Two fingers higher", "The carpenter has seen Hind’s name every Thursday. Does that mean she has been here before? Compare the three rises, turn the handles and see what became of her blue pass.", 52, 1694, 1683],
     ["2026-12-17T17:33:52Z", "766ce7fc", "Two paths through the village", "Choose Parcel rounds or the Witness book at The long table. Each path has 56 visits and a separate bookmark. At seven stitches send something ahead. The last delivery finds Mum.", 52, 1693, 1683],
     ["2026-12-17T17:27:16Z", "766ce7fc", "A knock at the shelter", "Seven Mountain stories are on this Mac. At supper the loaf you chose and your orchard label turn up together. When someone knocks, listen for Layla’s account before you pull the curtain.", 51, 1693, 1683],
     ["2026-12-17T17:24:34Z", "766ce7fc", "Half an apology", "In the Palace reading circle a pupil gets just six stones on the school wall. Which six words would tell the street which Nada the apology belongs to?", 51, 1686, 1683],
-    ["2026-12-17T17:23:32Z", "766ce7fc", "An apple fair from both ends", "In The rope a girl with two pockets changes the guest list. Follow the fair from the rope maker’s workshop, a seat over the square and the winning team’s end of the rope.", 51, 1685, 1683],
-    ["2026-12-17T17:19:07Z", "766ce7fc", "Behind the shutters", "Read in steps is live across all nine writing collections. So are seven stories apiece in Farmland and Camp. On this Mac the first Mountain serial is ready and the travelling balcony is taking shape.", 51, 1684, 1683]
+    ["2026-12-17T17:23:32Z", "766ce7fc", "An apple fair from both ends", "In The rope a girl with two pockets changes the guest list. Follow the fair from the rope maker’s workshop, a seat over the square and the winning team’s end of the rope.", 51, 1685, 1683]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["766ce7fc",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",12176,219],["Handwriting",348,0],["Cases",13024,6219],["Evenings",91198,0],["Long letters",6032,2577],["Long shelf",229933,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3379,6821],["Patterns",15289,5177],["Inquiries",26552,4457],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0]],

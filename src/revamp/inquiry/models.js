@@ -3,6 +3,94 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'HRG-21': [
+    {
+      title: 'The last stroke',
+      clue: both(
+        'حَرِّكِ السَّاعَةَ إِلَى اللَّحْظَةِ الَّتِي تَرَكَتْ فِيهَا الْعَبَّارَةُ الرَّصِيفَ.',
+        'Move the clock to the instant the ferry left the pier.'
+      ),
+      action: 'When was the first strip of water visible between the boat and the pier?',
+      moves: ['Half past five', 'Six o’clock', 'Quarter past six'],
+      captions: [
+        'The long hand points down. The ferry is still tied up at the last post.',
+        'The long hand points up. There is a small gap between the post and the ferry. The boat has yet to reach the lighthouse.',
+        'The long hand points to the right. The green roof is now beyond the lighthouse.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Find a time after Idris came on board and before Ruqayya reached the salt store.',
+      found: both(
+        'مَعَ آخِرِ ضَرْبَةٍ مِنَ الضَّرَبَاتِ السِّتِّ ظَهَرَ الْمَاءُ بَيْنَ الْعَبَّارَةِ وَالرَّصِيفِ.',
+        'Water showed between the boat and the pier on the last of the six strokes.'
+      ),
+    },
+    {
+      title: 'Two lids, one lighthouse',
+      clue: both(
+        'أَشِرْ إِلَى سَلَّةِ الدَّفْتَرِ مِنْ غَيْرِ أَنْ تَفْتَحَ غِطَاءَهَا.',
+        'Point to the basket with the register without opening the lid.'
+      ),
+      action: 'Slip back the two little bands. Which handle would Zahir recognise with his thumb?',
+      moves: ['Leave both bands on', 'Try the left handle', 'Try the right handle'],
+      captions: [
+        'Both lids have the same white lighthouse. Blue cloth wraps the middle of each handle.',
+        'The pointer is under the left basket. The curve of its handle is smooth. There is a knot beneath the other handle.',
+        'The pointer is under the right basket. A raised knot protrudes below its handle. The other one is smooth.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'The mother made the covers from the same cloth. Feel for a knot beneath the handle.',
+      found: both(
+        'فِي السَّلَّةِ ذَاتِ الْعُقْدَةِ دَفْتَرُ اللَّيْلِ وَفِي الْأُخْرَى مِلْحٌ لِأَهْلِ الْجَزِيرَةِ.',
+        'The basket with the knot holds the night book. The other holds salt for the islanders.'
+      ),
+    },
+  ],
+  'HRG-20': [
+    {
+      title: 'Where the thread crossed',
+      clue: both(
+        'أَظْهِرْ قُرْصَ النُّورِ كُلَّهُ عَلَى الْبَلَاطِ.',
+        'Make the full disc of light visible on the tiles.'
+      ),
+      action: 'When could Amina see both edges of the disc?',
+      moves: ['Cover the pinhole', 'Open the pinhole', 'Lift the curtain'],
+      captions: [
+        'The cloth hangs over the door. The shutter is covered too. A blue line lies across the dark tiles.',
+        'The cloth is down. One beam from the shutter lands on the floor. The blue thread crosses both edges of a bright disc.',
+        'Light pours through the open doorway. Part of the disc merges into the patch of daylight.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Look for a small patch of light with a dark floor all around it.',
+      found: both(
+        'وَضَحَتْ حَافَّةُ الْقُرْصِ لَمَّا أَسْدَلْنَا السِّتَارَةَ وَتَرَكْنَا الثُّقْبَ مَفْتُوحًا.',
+        'The edge of the disc became clear when we lowered the curtain and left the pinhole open.'
+      ),
+    },
+    {
+      title: 'The second knock',
+      clue: both(
+        'ضَعِ الْحَصَاةَ حَيْثُ تَمْنَعُ اللَّوْحَيْنِ مِنَ التَّلَاقِي.',
+        'Place the pebble where it will keep the boards apart.'
+      ),
+      action: 'Look at the narrow edges to the right. Can you take away the second tap?',
+      moves: ['Left of the pair', 'Between them', 'Right of the pair'],
+      captions: [
+        'The pebble lies on the left. The split board leans to the right until its top touches the other board.',
+        'The pebble rests between the two edges. Both boards stand upright. There is a gap at the top.',
+        'The pebble sits to the right of both boards. The two top edges touch again.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'It is the cracked board that falls against its neighbour. Keep it standing upright.',
+      found: both(
+        'بَقِيَ اللَّوْحُ الْمَشْقُوقُ فِي مَكَانِهِ فَلَمْ نَسْمَعْ غَيْرَ ضَرْبَةٍ وَاحِدَةٍ.',
+        'The split board stayed in place. We heard only one tap.'
+      ),
+    },
+  ],
   'HRG-19': [
     {
       title: 'Sahar’s rule',

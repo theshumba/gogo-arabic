@@ -127,3 +127,7 @@ The eighteenth Palace hearing follows two fares, a squeaking chair and a little 
 ## Two fingers higher
 
 The nineteenth hearing takes place between the Palace and the Observatory. It adds 1,128 draft Arabic words to read and 248 to rebuild. After the second decision, inspect the instrument workshop from the courtyard. The model now carries something the size of a bean, or it shows the mark of two wet fingers.
+
+## The second knock and the first crossing
+
+The twentieth and twenty-first hearings add 2,314 draft Arabic reading words, 496 words in constructed answers and 60 questions across twelve accounts. Try the shutter, shift the stone between the school boards, set the clock on the quay and uncover the basket handles. Read the captions to solve the same problems quietly. After the hearings, visit the light inside the Library instrument workshop and look at the lighthouse from the Coast harbour. Each of the two places has two endings.
