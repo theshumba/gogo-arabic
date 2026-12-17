@@ -4918,4 +4918,8 @@ Jalal found the wax box. He lost it too. Two children have been promised first p
 
 Five evenings in the Palace circle add 3,520 draft Arabic words. Follow the two grandmothers upstairs, put the loose pages in order and listen for a laugh Iman is trying to translate.
 
-Where the story stands, the local shelf has 99 books and 17 reading circles across 661 sittings with 330,452 draft Arabic story words. 15 books and one circle are shorter editions. The separate classical texts, teacher readings and measured play time are still open.
+### 646. Six Palace stories after sunset
+
+Each series has six pictures, from Badia’s row of painted doors to the empty chair in Rashida’s library. Naima’s last planting is legible if you put the pieces of the garden together. The daylight and night versions share the woodwork and put the light in different places.
+
+Where the story stands, these settings have been shown beside the streets and rooms the player knows. They have no entry on the long table until their own evenings are ready.

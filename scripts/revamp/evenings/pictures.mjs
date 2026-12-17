@@ -8,6 +8,72 @@ const route = process.env.GOGO_STUDY || 'oasis';
 const out = '/tmp/gogo-evenings' + (route === 'oasis' ? '' : '/' + route);
 
 const studies = {
+  mural: [
+    [
+      'gallery-court',
+      'palace-gate',
+      'writing-room',
+      'petition-register',
+      'palace-gardens',
+      'gallery-court',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  deputy: [
+    [
+      'chancery-court',
+      'petition-register',
+      'chancery-court',
+      'palace-gate',
+      'council-court',
+      'writing-room',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  arbour: [
+    [
+      'palace-gardens',
+      'seed-room',
+      'garden-office',
+      'palace-gardens',
+      'writing-room',
+      'palace-gardens',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  courtesy: [
+    [
+      'audience-court',
+      'palace-gardens',
+      'council-court',
+      'petition-register',
+      'palace-gate',
+      'audience-court',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  tongues: [
+    [
+      'writing-room',
+      'chancery-court',
+      'council-court',
+      'palace-gardens',
+      'consultation-court',
+      'audience-court',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
+  reserved: [
+    [
+      'manuscript-room',
+      'palace-scholar-room',
+      'gallery-court',
+      'audience-court',
+      'writing-room',
+      'manuscript-room',
+    ],
+    [1, 5, 9, 13, 17, 24],
+  ],
   helm: [
     ['departure-quay', 'boatyard', 'sail-loft', 'harbour-quay', 'islets', 'departure-quay'],
     [1, 5, 9, 13, 17, 24],
