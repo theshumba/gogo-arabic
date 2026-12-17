@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { exerciseFor, independent, questionForm } from './rounds.js';
 import { mix, canonical } from '../study/text.js';
@@ -8,7 +9,7 @@ export const Ar = ({ children }) => (
     {children}
   </span>
 );
-export function Note({ line, show = false }) {
+export function Note({ line, show = false, onHelp }) {
   const [caption, toggle] = useState(show),
     [cursor, step] = useState(-1),
     [run, play] = useState(false);
@@ -34,9 +35,23 @@ export function Note({ line, show = false }) {
           </span>
         ))}
       </p>
+      <ReadingGuide
+        row={line}
+        onHelp={() => {
+          play(false);
+          onHelp?.();
+        }}
+      />
       {caption && <p>{line.en}</p>}
       <div className="tc-row">
-        <button data-nav aria-expanded={caption} onClick={() => toggle(!caption)}>
+        <button
+          data-nav
+          aria-expanded={caption}
+          onClick={() => {
+            if (!caption) onHelp?.();
+            toggle(!caption);
+          }}
+        >
           {caption ? 'Hide meaning' : 'Show meaning'}
         </button>
         <button
@@ -533,7 +548,7 @@ export function Inference({ side, kind, guide, done, label }) {
     <>
       <small>{source[kind]}</small>
       <h3>Can the speaker’s words support this?</h3>
-      <Note line={side.test} />
+      <Note line={side.test} onHelp={guide} />
       {result === null ? (
         <div className="tc-row">
           <button data-nav data-nav-first onClick={() => consider(true)}>

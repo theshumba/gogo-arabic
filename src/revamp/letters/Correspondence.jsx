@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useState, useEffect, useRef } from 'react';
 import { useSettings } from '../shell/settings.js';
 import { useNavKeys } from '../shell/keys.js';
@@ -137,6 +138,7 @@ function Sheet({ line, caption = false, controls = true }) {
           </span>
         ))}
       </p>
+      {controls && <ReadingGuide row={line} onHelp={() => play(0)} />}
       {(caption || shown) && <p className="ink-sub">{line.en}</p>}
       {controls && (
         <div className="ink-controls">

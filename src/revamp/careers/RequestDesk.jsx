@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { WORDS } from '../../data/opening/learning.js';
 import { quiet, voiceFor, playWord, stopWord } from '../shell/sound.js';
@@ -384,6 +385,7 @@ function Question({ r, help, send }) {
     <>
       <p>{r.setup}</p>
       <Speech line={r.speech} who={r.client} help={help} />
+      <ReadingGuide row={r.speech} />
       <Word word={r.word} />
       <strong>What will you ask?</strong>
       {r.paths.map((p, i) => (

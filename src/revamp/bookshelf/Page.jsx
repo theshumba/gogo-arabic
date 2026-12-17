@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { canonical, mix } from '../study/text.js';
 import { wordGuide, clues, noteWords, sufficient, tileFeedback } from './catalogue.js';
@@ -58,6 +59,7 @@ export function Reading({ line, t, first = false }) {
           );
         })}
       </p>
+      <ReadingGuide row={line} onHelp={() => play(false)} />
       {entry && (
         <p className="ls-gloss" role="status">
           <Ar>{entry.ar}</Ar> <span>{entry.say}</span> · {entry.en}

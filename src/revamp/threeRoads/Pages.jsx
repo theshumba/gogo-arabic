@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useState, useEffect } from 'react';
 import { textTiming, useSettings } from '../shell/settings.js';
 import { guide } from '../mumsRoad/guide.js';
@@ -74,6 +75,7 @@ function Line({ story, text, meaning, help, toggle }) {
           );
         })}
       </p>
+      <ReadingGuide ar={text} en={meaning} onHelp={() => play(false)} />
       {term && (
         <div role="status" className="mr-strip">
           <bdi dir="rtl" lang="ar">

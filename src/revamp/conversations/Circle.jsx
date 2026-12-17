@@ -186,7 +186,7 @@ function Sitting({ topic, visit, book, record, back, again, practice, journal })
                       : 'At the lectern'}
             </small>
             <h3>{voice.name}</h3>
-            <Note line={voice.voice} />
+            <Note line={voice.voice} onHelp={help} />
             <button
               className="tc-next"
               data-nav
@@ -264,7 +264,7 @@ function Sitting({ topic, visit, book, record, back, again, practice, journal })
             {deb && <p role="status">{opponent.name} nods. You have the floor.</p>}
             <small>{caseFor.name}</small>
             <h3>{cue[kind]}</h3>
-            <Note line={caseFor.clue} />
+            <Note line={caseFor.clue} onHelp={help} />
             <button data-nav data-nav-first className="tc-next" onClick={() => turn('recall')}>
               Fold the note
             </button>

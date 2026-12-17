@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { PageCard } from '../shell/PageEarned.jsx';
 import { firstAttempt } from '../shell/active.js';
@@ -169,6 +170,10 @@ export function Spread({ page, opening, back, turn, slots }) {
             {help ? 'Hide meanings' : 'Meanings'}
           </button>
         </div>
+        <ReadingGuide
+          ar={chosen.map(([ar]) => ar).join(' ')}
+          en={chosen.map(([, en]) => en).join(' ')}
+        />
         <div className="ms-tools ms-details">
           <button
             type="button"

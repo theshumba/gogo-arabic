@@ -1,0 +1,205 @@
+.revamp .sl-strip {
+  --sl-board: var(--surface-panel);
+  --sl-page: var(--surface-panel-light);
+  --sl-text: var(--ink);
+  --sl-rule: var(--accent-dark);
+  --sl-trim: var(--surface-frame);
+  --sl-light: var(--accent-light);
+  --sl-hot: var(--accent-red);
+  max-width: 100%;
+  width: fit-content;
+  margin: 5px 0;
+  text-align: start;
+}
+.revamp .sl-strip button.sl-tab {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  gap: 7px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 5px 9px;
+  font: 14px/1.25 var(--font-ui);
+  letter-spacing: normal;
+  text-transform: none;
+  background: var(--sl-page);
+  color: var(--sl-text);
+  border: 1px solid var(--sl-rule);
+  box-shadow: inset 0 -2px var(--surface-panel-shade);
+  cursor: pointer;
+}
+.revamp .sl-strip .sl-tab svg {
+  flex: none;
+  color: var(--sl-trim);
+}
+.revamp .sl-strip .sl-ink {
+  fill: var(--sl-light);
+}
+.revamp .sl-strip dialog.sl-lamp {
+  position: fixed;
+  margin: auto;
+  inset: 0;
+  color: var(--sl-text);
+  background: var(--sl-board);
+  border: 4px solid var(--sl-trim);
+  padding: 0;
+  max-height: calc(100dvh - 32px);
+  width: min(512px, calc(100vw - 24px));
+  max-width: none;
+  height: max-content;
+  overflow: auto;
+  overscroll-behavior: contain;
+  box-shadow: var(--shadow-panel);
+  font: 16px/1.55 var(--font-ui);
+  isolation: isolate;
+  text-align: left;
+  box-sizing: border-box;
+}
+.revamp .sl-strip dialog.sl-lamp::backdrop {
+  background: var(--surface-dim);
+  backdrop-filter: blur(7px);
+}
+.revamp .sl-strip .sl-paper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  padding: clamp(9px, 3vw, 19px);
+  border: 3px double var(--sl-rule);
+}
+.revamp .sl-lamp .sl-row,
+.revamp .sl-lamp .sl-words,
+.revamp .sl-lamp .sl-tray,
+.revamp .sl-lamp .sl-beads,
+.revamp .sl-lamp .sl-sense {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+}
+.revamp .sl-strip .sl-lamp button {
+  flex: 0 1 auto;
+  width: auto;
+  max-width: 100%;
+  min-width: 36px;
+  min-height: 42px;
+  padding: 5px 9px;
+  border: 2px solid var(--sl-trim);
+  border-radius: 0;
+  cursor: pointer;
+  background: var(--sl-page);
+  color: var(--sl-text);
+  font: 14px/1.35 var(--font-ui);
+  letter-spacing: normal;
+  text-transform: none;
+  overflow-wrap: anywhere;
+  text-align: center;
+  box-shadow: none;
+}
+.revamp .sl-strip .sl-lamp .sl-top button {
+  flex: 1;
+}
+.revamp .sl-lamp .sl-words {
+  padding: 10px 0;
+  border-block: 2px dotted var(--sl-rule);
+  margin-block: 10px;
+  min-height: 54px;
+}
+.revamp .sl-strip .sl-lamp [lang='ar'],
+.revamp .sl-strip .sl-lamp [lang='ar'] button {
+  font: 600 27px/1.65 var(--font-ar);
+  text-align: center;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+.revamp .sl-strip .sl-lamp [lang='ar'] button {
+  padding: 1px 7px;
+}
+.revamp .sl-lamp .sl-words span,
+.revamp .sl-lamp .sl-words button {
+  animation-duration: 100ms;
+  animation-fill-mode: backwards;
+}
+@keyframes sl-arrive {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.revamp .sl-strip .sl-lamp .sl-joined {
+  font-size: 48px;
+  line-height: 1.7;
+  margin-block: 3px;
+}
+.revamp .sl-lamp .sl-blank {
+  width: 2em;
+  height: 1em;
+  border-bottom: 3px solid var(--sl-rule);
+}
+.revamp .sl-lamp .sl-answer {
+  min-height: 52px;
+  padding: 4px;
+  margin: 8px 0;
+  background: var(--sl-page);
+}
+.revamp .sl-lamp .sl-current {
+  background: var(--sl-light);
+  box-shadow: inset 0 -3px var(--sl-rule);
+}
+.revamp .sl-lamp .sl-miss {
+  text-decoration: underline var(--sl-hot) 3px;
+}
+.revamp .sl-lamp .sl-tiny {
+  margin: 6px 0;
+  text-align: center;
+  font-size: 14px;
+}
+.revamp .sl-lamp .sl-sense {
+  margin-top: 10px;
+  padding: 6px 10px;
+  background: var(--sl-page);
+  gap: 12px;
+}
+.revamp .sl-lamp .sl-sense span {
+  flex: 1 1 120px;
+}
+.revamp .sl-lamp .sl-route {
+  gap: 18px;
+  border-top: 2px dotted var(--sl-rule);
+  padding-top: 10px;
+}
+.revamp .sl-lamp .sl-english {
+  color: var(--sl-text);
+  background: var(--sl-page);
+  padding: 9px;
+}
+.revamp .sl-strip button[aria-pressed='true'],
+.revamp .sl-strip button:hover:not(:disabled) {
+  background: var(--sl-light);
+  color: var(--sl-text);
+}
+.revamp .sl-strip button:focus-visible {
+  outline: 3px solid var(--sl-hot);
+  outline-offset: 1px;
+}
+.revamp .sl-strip button:disabled {
+  opacity: 0.52;
+  cursor: default;
+}
+.revamp.is-large .sl-strip .sl-lamp [lang='ar'] button {
+  font-size: 32px;
+}
+@media (max-width: 400px) {
+  .revamp .sl-strip .sl-lamp .sl-top button {
+    padding-inline: 3px;
+    font-size: 13px;
+  }
+  .revamp .sl-strip .sl-lamp {
+    font-size: 15px;
+  }
+}
+.revamp .sl-strip dialog.sl-lamp:has(.sl-blank)::backdrop {
+  background: var(--surface-frame-deep);
+}

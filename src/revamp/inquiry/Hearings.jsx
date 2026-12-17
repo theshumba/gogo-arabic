@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useState, useEffect, useLayoutEffect, useRef } from 'react';
 import { currentTurn } from './testimony.js';
 import { isHearing, resultOf, turns, questions } from './progress.js';
@@ -460,6 +461,7 @@ function HearingTurn({ book, turn, file, at, send, review, style, swap }) {
                     <>
                       <div className="rr-quote">
                         <Line ar={t.ar} />
+                        <ReadingGuide row={t} onHelp={help} />
                         <Fold label="See the meaning" onOpen={help}>
                           <p>{t.en}</p>
                         </Fold>

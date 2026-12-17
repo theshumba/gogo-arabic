@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useEffect, useState } from 'react';
 import { Action, Arabic } from '../mumsRoad/Line.jsx';
 import { words, tiles, plainWords, comparison } from '../mumsRoad/script.js';
@@ -90,6 +91,7 @@ function Caption({ story, pair, help, change }) {
           {term.say} · {term.en}
         </aside>
       )}
+      <ReadingGuide ar={pair[0]} en={pair[1]} onHelp={() => run(false)} />
       {help && <p className="mr-help">{pair[1]}</p>}
       {open && (
         <div className="mr-inset">

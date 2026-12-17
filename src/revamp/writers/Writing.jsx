@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useState, useEffect } from 'react';
 import { ids as told } from '../mumsRoad/archive.js';
 import { roleName } from './proofs.js';
@@ -64,6 +65,7 @@ export function ReadingSlip({ v, help, show }) {
   return (
     <div className="wl-inset">
       <strong>{page.person}</strong>
+      <ReadingGuide row={page.witness} />
       <Language key={t} text={page.witness} help={help} />
       <div className="wl-row">
         <Button onClick={() => again(t + 1)}>Read again</Button>
@@ -172,6 +174,7 @@ function Margin({ s, v, act, help, show }) {
       <div className="wl-inset">
         <strong>{page.person}</strong>
         <Language text={page.witness} help={help} />
+        <ReadingGuide row={page.witness} />
         {!!page.answers && <Repeat line={page.witness} />}
         <Button onClick={() => show(!help)}>{help ? 'Hide meaning' : 'Help with Arabic'}</Button>
       </div>

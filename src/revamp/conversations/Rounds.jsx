@@ -100,7 +100,7 @@ export function Rounds({ topic, index, guide, done }) {
             {reverseTitles[topic.kind]} · {step + 1} of {cards.length}
           </small>
           <h3>{card.heading}</h3>
-          <Note line={card.prompt} />
+          <Note line={card.prompt} onHelp={guide} />
           {!pair ? (
             <>
               <p>{card.question}</p>

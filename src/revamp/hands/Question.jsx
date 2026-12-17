@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useState } from 'react';
 import { mix } from '../study/text.js';
 import { Ar, Btn } from './Pieces.jsx';
@@ -28,6 +29,7 @@ export function Question({ l, help }) {
     <section className="hb-stack">
       <div className="hb-quote">
         {(!open || model || done) && <Ar>{line}</Ar>}
+        {(!open || model || done) && <ReadingGuide ar={line} en={translation} />}
         {help && <p>{translation}</p>}
         {open && !done && <Ar>{used.map((k) => words[k]).join(' ')} …</Ar>}
       </div>

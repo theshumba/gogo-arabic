@@ -5,7 +5,7 @@ import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import assert from 'node:assert/strict';
 
-export function sink(canonical) {
+export function sink(canonical, onText) {
   const seen = new Set();
   const counts = new Map();
   function group(label) {
@@ -15,6 +15,7 @@ export function sink(canonical) {
     function add(row, col) {
       const text = typeof row === 'string' ? row : row?.ar;
       assert(text && /\p{Script=Arabic}/u.test(text), label + ' has no Arabic');
+      onText?.(label, text, col);
       for (const sentence of text.split(/[.؟!…\n]+/u)) {
         const clean = canonical(sentence, false)
           .normalize('NFC')
@@ -30,12 +31,12 @@ export function sink(canonical) {
   }
   return { group, rows: () => Array.from(counts, ([label, [r, m]]) => [label, r, m]) };
 }
-export async function countDrafts(root) {
+export async function countDrafts(root, onText) {
   const source = resolve(root, 'src/revamp');
   const get = (f) => import(pathToFileURL(resolve(source, f + '.js')).href);
   const present = (f) => existsSync(resolve(source, f + '.js'));
   const { canonical } = await get('study/text');
-  const { group, rows } = sink(canonical);
+  const { group, rows } = sink(canonical, onText);
   if (present('mumsRoad/stories')) {
     const { stories } = await get('mumsRoad/stories');
     const { script } = await get('mumsRoad/script');

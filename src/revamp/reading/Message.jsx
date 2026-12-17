@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Line } from '../thread/Reading.jsx';
 import { OwnVoice, LetterTray } from '../study/Practice.jsx';
@@ -95,6 +96,15 @@ export function Evidence({ page, change }) {
       {l.lines.slice(0, f.open).map((r, i) => (
         <Quotation row={r} translate={translate} key={i} />
       ))}
+      {f.open > 0 && (
+        <ReadingGuide
+          row={l.lines[f.open - 1]}
+          onHelp={() => {
+            clock.pause();
+            if (!(bits & flag.help)) change('help');
+          }}
+        />
+      )}
       {phase === 'read' ? (
         <Button main first data-open-next onClick={open}>
           {f.open ? 'Next note' : 'Open first note'} · {l.lines[f.open].name}

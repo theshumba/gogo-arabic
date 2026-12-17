@@ -4618,4 +4618,10 @@ The first public attempt at a full download reported an interruption. A fresh de
 
 Nineteen checks ran in the keepsake group. On a private build in Firefox the first pack was deliberately damaged and rejected. The second installation was cancelled. A temporary failure on part two of the next download fetched only the missing part again, then opened a cold offline tab, a saved game, the reading desk and the Palace. The public download exercise reports an error as soon as the page says it has stopped.
 
-Where the story stands, the retry is local. The public c0fd1439 edition is open, including its offline option.
+### 589. The ladder in Omar’s note
+
+Read in steps brings a small reading desk to the text already in front of you. It starts from the separate reading preference in My Arabic. Try a letter, read a short group of words or close the paper and rebuild a line. The strip keeps marks with letters. A letter that is right except for its marks receives a different hint. An exact glossary of 348 written forms sits beside the established vocabulary and recordings. The whole meaning is the author’s translation when supplied. There is no new voice or claim of assessed skill.
+
+The first case worked in a private Firefox session on desktop and a 320-pixel touch screen, including a wrong word, a restored line, the next note and a return to the choice in the case. The text audit tried the selected reading inventory without repurposing a learner save. For the entry points see docs/revamp/reading-guide.md. The evening pages travel with the next Camp chapter.
+
+Where the story stands, the reading tools and recovery after a brief interruption are local. Pages is still on c0fd1439.

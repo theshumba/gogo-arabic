@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useLayoutEffect, useState, useEffect, useRef } from 'react';
 import { drawChoice, badgeSize } from './objects.js';
 import { Scene } from './Scene.jsx';
@@ -150,6 +151,7 @@ function Examples({ example, bins, preview, bare, aid }) {
           <div key={group} className="rr-quote">
             <span className="rr-by">{bins[group]}</span>
             <Line ar={bare && !marks ? unpointed(ar) : ar} />
+            {(!bare || marks) && <ReadingGuide ar={ar} en={en} onHelp={aid} />}
             {translate && <div className="rr-english">{en}</div>}
           </div>
         ))}

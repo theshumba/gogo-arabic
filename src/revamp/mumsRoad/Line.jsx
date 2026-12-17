@@ -1,3 +1,4 @@
+import ReadingGuide from '../study/slips/Slip.jsx';
 import { useEffect, useState } from 'react';
 import { textTiming, useSettings } from '../shell/settings.js';
 import { trail } from './trail.js';
@@ -162,6 +163,7 @@ export function Passage({ story, at, help, explain, track, follow }) {
           );
         })}
       </p>
+      <ReadingGuide ar={text} en={en} onHelp={() => set(false)} />
       {current && (
         <aside className="mr-strip" role="status">
           <bdi dir="rtl" lang="ar">
