@@ -279,6 +279,8 @@ function Room({ opening: o, entry, onSection, onClose }) {
           <div className="mr-window">
             <Picture
               p={receipt?.before ?? p}
+              sour={s.records['STO-FRM-3']?.route?.[6] === '2'}
+              long={s.records['STO-FRM-5']?.route?.[6] !== '0'}
               clayNail={
                 s.records['STO-MKT-3']?.route?.[3] === '1' ||
                 s.records['STO-MKT-3']?.route?.[10] === '0'

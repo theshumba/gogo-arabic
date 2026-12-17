@@ -33,6 +33,13 @@ import { fire } from './fire.js';
 import { contours } from './contours.js';
 import { changed } from './changed.js';
 import { house } from './house.js';
+import { arm } from './arm.js';
+import { threshold } from './threshold.js';
+import { hope } from './hope.js';
+import { ropes } from './ropes.js';
+import { knock } from './knock.js';
+import { pass } from './pass.js';
+import { white } from './white.js';
 export const stories = [
   basket,
   dates,
@@ -69,5 +76,12 @@ export const stories = [
   contours,
   changed,
   house,
+  arm,
+  threshold,
+  hope,
+  ropes,
+  knock,
+  pass,
+  white,
 ];
 export const books = Object.fromEntries(stories.map((s) => [s.id, s]));

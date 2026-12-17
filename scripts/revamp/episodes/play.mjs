@@ -151,6 +151,20 @@ try {
     await p.setViewportSize(desktop);
     if (first) {
       const r = { ...empty(), active: id };
+      if (second && chapter === 5) {
+        for (const [past, turn, a] of [
+          ['STO-OAS-5', 4, 2],
+          ['STO-FRM-3', 6, 2],
+          ['STO-FRM-5', 6, 0],
+          ['STO-MKT-5', 5, 1],
+          ['STO-CMP-5', 6, 1],
+        ]) {
+          const route = Array.from(choices[past], (_, j) => (j === turn ? String(a) : '0')).join(
+            ''
+          );
+          r.records[past] = { route, stage: 0 };
+        }
+      }
       if (second && chapter === 4) {
         for (const past of ['STO-MKT-1', 'MAS-FRM', 'STO-LIB-3', 'STO-LIB-5', 'STO-MKT-3']) {
           const route = Array.from(choices[past], (limit, j) =>
@@ -186,6 +200,14 @@ try {
       const pending = action && !action.ready;
       const spots = targets(id, at, sceneState(story, route, at, stage), action);
       const intro = first && at === 0;
+      if (id === 'STO-MTN-3' && at === 8)
+        assert.equal(
+          await p.locator('.ep-art canvas').getAttribute('data-loaf'),
+          second ? 'short-sour' : 'long-sweet'
+        );
+      if (id === 'STO-MTN-5' && at === 6) await shot(id + '-work-door');
+      if (id === 'MAS-MTN' && at === 14) await shot(id + '-warm');
+      if (id === 'STO-MTN-6' && at === 9) await shot(id + '-work-up');
       if (id === 'STO-CMP-4' && at === 10) await shot(id + '-work-rain');
       if (pending) {
         const correct = action.mask
@@ -202,6 +224,8 @@ try {
         await tap(spots[correct] && !second ? 'spot' : 'item', correct);
         if (
           (action.mask && (stage === 3 || (stage === 1 && id === 'STO-MKT-4'))) ||
+          (id === 'MAS-MTN' && at === 10 && stage === 2) ||
+          (id === 'STO-MTN-6' && at === 8 && stage === 1) ||
           (id === 'STO-CMP-4' && at === 9 && stage === 1) ||
           (id === 'STO-CMP-6' && stage === 4) ||
           (id === 'STO-MKT-1' && stage === 1) ||

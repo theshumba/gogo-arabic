@@ -91,3 +91,19 @@ The welcome here belongs to this fictional household. The sayings, marks and wov
 | MAS-CMP | Store tent | Explain a house to someone travelling with theirs. Set Sufyan’s sketch beside yours, choose which details to leave and return Hafsa’s explanation. |
 
 At least 1,926 draft Arabic words in captions, 351 on paper, 77 replies and 43 words to write across Camp. No new audio or measured hours.
+
+## Mountain
+
+The choices here apply only to the model, fictional reports and story voices. No route, forecast or medical advice. Let every voice finish. Time away during the white evening never costs a turn.
+
+| Story | Where to find it | What changes |
+| --- | --- | --- |
+| STO-MTN-1 | Last bend | Listen to Kamal, offer three kinds of help on the mat and decide how long to keep his arrival a surprise. |
+| STO-MTN-2 | Waiting garden | Match the voices with their speakers. Give Badr her words, your impression or both. Watch where he puts his feet. |
+| STO-MTN-3 | Long table | Hope in one hand, work in the other. Your choice changes the woodpile. Fill six places. The actual label in the orchard and the loaf from the baking story travel to this supper. |
+| STO-MTN-4 | Lower station | Practise three signals. Decide how certain to sound and see who lights a window. Sort the evidence before the next watch. |
+| STO-MTN-5 | Lower shelter | Distinguish entry and exit at the curtain. A reply recalls the book at the Oasis, including a different answer if you gave away a secret. |
+| STO-MTN-6 | Crossing | Flood the model. Pass on a message to three people, hear three different answers and see the effect of Husam’s nod. The third name waits for the Coast. |
+| MAS-MTN | Register board | Use Adila’s drawing to find the travellers and relay a whole set of movements with a voice or slate. Everyone arrives. The guide is last. |
+
+At least 1,936 draft Arabic words in captions, 355 on paper, 77 replies and 47 words to write. Quiet written scenes, no hours claimed.

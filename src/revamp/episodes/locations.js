@@ -91,6 +91,24 @@ const worlds = [
       ['store-tent', 'sacks', 'What is a house?', 'Sketch your house with Sufyan'],
     ],
   ],
+  [
+    'MTN',
+    'Mountain',
+    [
+      ['mountain-arrival', 'the last bend', 'An arm, not a back', 'Ask Kamal what he needs'],
+      ['healer-court', 'waiting garden', 'What to tell Badr', 'Wait by the garden bench'],
+      ['hearth-lane', 'long table', 'Hope or work', 'Help Fawzi serve two families'],
+      [
+        'weather-station',
+        'lower station',
+        'As strong as the evidence',
+        'Choose a warning for the terraces',
+      ],
+      ['shelter-yard', 'the lower shelter', 'The knock', 'Take the first watch with Samir'],
+      ['pass-gate', 'the crossing', 'Mariam changes her mind', 'Hear the new route at dawn'],
+      ['pass-gate', 'register board', 'Stay until they come', 'Keep watch from Adila’s doorway'],
+    ],
+  ],
 ];
 export const locations = worlds.flatMap(([code, world, rows], chapter) =>
   rows.map(([place, object, title, label], i) => ({

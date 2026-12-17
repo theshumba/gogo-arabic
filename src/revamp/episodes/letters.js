@@ -98,6 +98,42 @@ const road = {
     'You left your good spoon.',
     'Murad decided what to leave.',
   ],
+  'STO-MTN-1': [
+    'MTN-4',
+    'You told Latifa where Kamal was.',
+    'You walked slowly together.',
+    'Mahir brought Kamal round the bend.',
+  ],
+  'STO-MTN-2': [
+    'MTN-6',
+    'You gave Badr Ruqayya’s own words.',
+    'You invited Badr to the doorway.',
+    'Muna asked Badr to wait.',
+  ],
+  'STO-MTN-4': [
+    'MTN-5',
+    'You sent the possibility with both reports.',
+    'You announced a certain storm.',
+    'Bushra read both notes.',
+  ],
+  'STO-MTN-5': [
+    'MTN-2',
+    'You called out that there was room.',
+    'You asked who was there.',
+    'Rahat opened the door.',
+  ],
+  'STO-MTN-6': [
+    'MTN-1',
+    'You spoke to each traveller separately.',
+    'You left the message on the slate.',
+    'Iyad called it from the wall.',
+  ],
+  'MAS-MTN': [
+    'MTN-3',
+    'You described the storyteller on the cover.',
+    'You wrote just the name.',
+    'No letter went in the bag.',
+  ],
 };
 export function original(s, j) {
   const info = road[s.active];
@@ -522,11 +558,194 @@ export const letters = [
       ],
     ],
   ],
+  [
+    'STO-MTN-1',
+    0,
+    'STO-MKT-5',
+    5,
+    'Kamal · the last seat',
+    [
+      [
+        'تَرَكْتِ لِي آخِرَ مَقْعَدٍ فِي الْعَرَبَةِ. هَذِهِ الْمَرَّةَ الْمَقْعَدُ لَكِ.',
+        'You left me the last seat in the cart. This time the seat’s yours.',
+      ],
+      [
+        'سَافَرْتِ فِي الْعَرَبَةِ وَبَقِيتُ فِي السُّوقِ. وَالْآنَ سَبَقْتُكِ إِلَى الْمَقْعَدِ.',
+        'You rode off and I stayed in the market. Now I’ve beaten you to the seat.',
+      ],
+      [
+        'تَرَكْنَا الْمَقْعَدَ لِغَيْرِنَا. هَلْ بَقِيَ عِنْدَكِ لُغْزٌ لِلطَّرِيقِ؟',
+        'We left the seat for somebody else. Got one more riddle for the road?',
+      ],
+    ],
+  ],
+  [
+    'STO-MTN-2',
+    9,
+    'STO-MTN-1',
+    6,
+    'Latifa · the bench',
+    [
+      [
+        'أَحْسَنْتِ حِينَ تَرَكْتِ لَهُ أَنْ يَذْكُرَ اسْمَهُ. عَرَفْتُهُ مِنْ خُطُوَاتِهِ.',
+        'Glad you let him say his own name. I knew him by his steps.',
+      ],
+      [
+        'لَمَّا قُلْتِ اسْمَهُ خَرَجْتُ أَبْحَثُ عَنْهُ. نَسِيتُ أَنَّ فِي يَدِي طَبَقًا.',
+        'When you said his name I went out to look for him. I forgot I was holding a plate.',
+      ],
+      [
+        'حَتَّى وَهُوَ يَمْشِي بِبُطْءٍ أَعْرِفُ خُطُوَاتِهِ مِنْ بَعِيدٍ.',
+        'Even walking slowly, I know his steps from a distance.',
+      ],
+    ],
+  ],
+  [
+    'STO-MTN-3',
+    8,
+    'STO-FRM-3',
+    6,
+    'Salwa · beneath your label',
+    [
+      [
+        'قَرَأْنَا كَلِمَةَ حَامِضٍ فَتَرَكْنَا الرُّمَّانَ لِلْقِدْرِ. فِي هَذِهِ الْجَرَّةِ تِينٌ حُلْوٌ.',
+        'We read “sour” and left the pomegranate for the pot. This jar’s full of sweet figs.',
+      ],
+      [
+        'كَتَبْتِ أَنَّ الرُّمَّانَ يَصْلُحُ لِلْعَدَسِ. قَالَ فَوْزِيٌّ إِنَّ هَذِهِ الْجَرَّةَ لِلْمُسَافِرِ وَفِيهَا تِينٌ.',
+        'You wrote that pomegranate goes with lentils. Fawzi says this is the traveller’s jar and it’s full of figs.',
+      ],
+      [
+        'قُلْتِ حُلْوٌ. مَا رَأَيْتُ أَهْلَ بَيْتَيْنِ يُغْمِضُونَ أَعْيُنَهُمْ فِي لَحْظَةٍ وَاحِدَةٍ قَبْلَ الْيَوْمِ. مَا أَحْمَضَهُ!',
+        'You said sweet. I’d never seen two families squeeze their eyes shut at the same instant before today. It’s so sour!',
+      ],
+    ],
+  ],
+  [
+    'STO-MTN-3',
+    11,
+    'STO-FRM-5',
+    6,
+    'Imran · a line under the loaf',
+    [
+      [
+        'عَادَتْ إِلَيَّ الْخَشَبَةُ وَعَلَيْهَا مَقَاسُ الْفُرْنِ. هَلْ وَصَلَ الرَّغِيفُ كَامِلًا؟',
+        'The board came back with the oven’s length marked on it. Did the loaf arrive whole?',
+      ],
+      [
+        'رَجَاءً، مَنْ يَجِدُ الطَّرَفَ الْآخَرَ مِنَ الرَّغِيفِ فَلْيُخْبِرْنِي. مَا زِلْتُ أَبْحَثُ عَنْهُ.',
+        'Please tell me if anyone finds the other end of this loaf. I’m still looking for it.',
+      ],
+    ],
+  ],
+  [
+    'STO-MTN-4',
+    8,
+    'STO-MTN-2',
+    5,
+    'Badr · the evening call',
+    [
+      [
+        'بَلَّغَتْنِي كَلَامَ أُخْتِي كَمَا قَالَتْهُ. أَسْمَعُونِي مَا قَالَتْهُ وِدَادُ أَيْضًا.',
+        'She gave me my sister’s words just as she said them. Let me hear what Widad said too.',
+      ],
+      [
+        'خُطُوَاتِي سَرِيعَةٌ. أَعِيدُوا الْكَلَامَ حَتَّى لَا أَسْبِقَهُ مَرَّةً أُخْرَى.',
+        'My feet are quick. Say it again so I don’t get ahead of the words this time.',
+      ],
+      [
+        'لَا تُخِيفُ أَحَدًا وَلَا تَحْكِي لَنَا حِكَايَاتٍ. أَنَا أَعْرِفُهَا.',
+        'She doesn’t frighten anyone and she doesn’t tell us stories. I know her.',
+      ],
+    ],
+  ],
+  [
+    'STO-MTN-5',
+    4,
+    'STO-OAS-5',
+    4,
+    'The one thing the wind didn’t take',
+    [
+      [
+        'جَلَسْتِ إِلَى جَانِبِي. كَانَ الْكِتَابُ مَقْلُوبًا!',
+        'You sat beside me. The book was upside down!',
+      ],
+      [
+        'أَدَرْنَا الْكِتَابَ مَعًا فَعَادَ مَقْلُوبًا مَرَّةً أُخْرَى!',
+        'We turned the book round together and it ended up upside down again!',
+      ],
+      [
+        'أَخْبَرْتِ الْجَمِيعَ! بَقِيَ لِي عِنْدَكِ بَابٌ تَفْتَحِينَهُ لِي.',
+        'You told everybody! You owe me a door. Open it for me.',
+      ],
+    ],
+  ],
+  [
+    'STO-MTN-6',
+    1,
+    'STO-CMP-5',
+    6,
+    'Mariam · Siham’s chart',
+    [
+      [
+        'كَانَتِ الْعَلَامَةُ فِي الْغَرْبِ. لَمْ تَذْكُرِ الْخَرِيطَةُ مَتَى يَعْلُو الْمَاءُ.',
+        'The mark was in the west. The map didn’t say when the water would rise.',
+      ],
+      [
+        'ذَهَبْتُ شَرْقًا كَمَا رَسَمْتِ. وَصَلَ التَّصْحِيحُ بَعْدَ أَنْ تَبَلَّلَ حِذَائِي.',
+        'I went east as you drew it. The correction arrived once my boots were soaked.',
+      ],
+    ],
+  ],
+  [
+    'STO-MTN-6',
+    4,
+    'STO-MTN-4',
+    5,
+    'Rana · one boot on',
+    [
+      [
+        'أَنْتِ الَّتِي وَعَدْتِنَا بِعَاصِفَةٍ. نُرِيدُ أَنْ نَسْمَعَ خَبَرَ الْيَوْمِ مَرَّتَيْنِ.',
+        'You’re the one who promised us a storm. We want to hear today’s news twice.',
+      ],
+      [
+        'قُلْتِ رُبَّمَا فَانْتَظَرْنَا. مَا الَّذِي نَنْتَظِرُهُ الْيَوْمَ؟',
+        'You said perhaps so we waited. What are we waiting for today?',
+      ],
+      [
+        'عَرَفْنَا مِنْ رِسَالَتِكِ أَنَّ السَّمَاءَ صَافِيَةٌ. هَلْ مَا زَالَتْ كَذَلِكَ؟',
+        'We knew from your note that the sky was clear. Is it still clear now?',
+      ],
+    ],
+  ],
+  [
+    'MAS-MTN',
+    9,
+    'STO-MTN-6',
+    7,
+    'Ruba · the traveller who nodded',
+    [
+      [
+        'طَلَبْتِ مِنْ حُسَامٍ أَنْ يَقُولَ مَا فَهِمَ. اِسْأَلِي صَاحِبَ الصَّوْتِ الثَّالِثِ أَيْضًا.',
+        'You asked Husam to say what he understood. Ask the third voice too.',
+      ],
+      [
+        'هَزَّ حُسَامٌ رَأْسَهُ فَتَرَكْنَاهُ يَرْحَلُ. مَاذَا لَوْ سَأَلْنَاهُ مَاذَا فَهِمَ؟',
+        'Husam nodded and we let him go. What if we’d asked him what he understood?',
+      ],
+      [
+        'مَشَى حُسَامٌ بِإِصْبَعَيْهِ. حَاوَلْتُ أَنْ أَمْشِي مِثْلَهُ فَابْتَلَّ كُمِّي.',
+        'Husam walked with his fingers. I tried to walk like him and got my sleeve wet.',
+      ],
+    ],
+  ],
 ];
 export function carried(s, n) {
   const letter = letters.find(([id, at]) => s.active === id && at === n);
   if (!letter) return null;
   const [, , earlier, turn, from, all] = letter;
   const pick = s.records[earlier]?.route?.[turn];
+  if (s.active === 'STO-MTN-5' && n === 4 && pick === undefined)
+    return { from, pair: ['كَانَ الْكِتَابُ مَقْلُوبًا!', 'The book was upside down!'] };
   return pick === undefined || !all[pick] ? null : { from, pair: all[pick] };
 }

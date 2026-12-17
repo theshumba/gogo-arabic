@@ -4678,4 +4678,10 @@ The full Mountain novel adds 10,840 draft story words in twelve sittings. Find T
 
 Half an apology adds 3,513 draft words, one more restoration and five sittings. The full reading and all twelve sittings of The rope reached their closing pages in muted Firefox. The long shelf has 6,074 passages and 193 repairs.
 
-Where the story stands, the local shelf has 89 books and 13 reading circles across 473 sittings with 244,448 draft Arabic story words. 9 books and one circle are shorter editions. The public game is 766ce7fc. Teacher review and direct timing remain open.
+### 600. A knock at the shelter
+
+Seven Mountain stories are on this Mac. At supper the loaf you chose and your orchard label turn up together. When someone knocks, listen for Layla’s account before you pull the curtain.
+
+The three warning ropes, the model pass and Adila’s fog make different demands on a report. There are 77 Arabic replies and 47 written turns. Twenty-one muted routes covered the branches, a half-served table and the return from an earlier promise. The learner keeps a separate practice row. No audio or active hours are inferred from a reply.
+
+Where the story stands, 42 of the 56 district scenes have their own playable stories. The first writing list has 169 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.

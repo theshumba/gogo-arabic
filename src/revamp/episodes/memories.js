@@ -264,6 +264,60 @@ export function memories(s, o) {
           ? 'It started with a little errand for bread. See if Sufyan can draw what you left behind.'
           : '',
       ].filter(Boolean);
+    case 'STO-MTN-1':
+      return [
+        route('STO-MKT-5')[5] === '0'
+          ? 'Kamal has kept a space for you. It’s no longer the last seat on a cart.'
+          : '',
+        route('MAS-CMP')[7] === '1'
+          ? 'In your bag, Sufyan’s impossible house. Here you can see another roof from below.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-MTN-2':
+      return [
+        route('STO-MTN-1')[6] === '1'
+          ? 'Latifa was halfway down the path before she heard the rest of your message. Badr has even less distance to cover.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-MTN-3':
+      return [
+        route('STO-FRM-3')[6]
+          ? 'The jars in the cupboard are still wearing the labels you chose for Dalia.'
+          : '',
+        route('STO-FRM-5')[6] === '1'
+          ? 'The baker’s long loaf has arrived. The children want to know if there’s a plate big enough.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-MTN-4':
+      return [
+        route('STO-MTN-3')[4] === '1'
+          ? 'Widad has heard what happened at supper. She says the village has enough wood for a very long storm.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-MTN-5':
+      return [
+        route('STO-MTN-4')[5] === '0'
+          ? 'Samir moved all his blankets down from the hill when you promised a storm. He’s just fetched them back.'
+          : '',
+      ].filter(Boolean);
+    case 'STO-MTN-6':
+      return [
+        route('STO-CMP-5')[6] === '1'
+          ? 'Lamis’s separate correction has nearly caught up with the chart.'
+          : '',
+        route('STO-MTN-4')[5] === '0'
+          ? 'Everyone still remembers what happened when you promised a storm.'
+          : '',
+      ].filter(Boolean);
+    case 'MAS-MTN':
+      return [
+        route('MAS-FRM')[9] === '2'
+          ? 'The path from Adila’s window bends like the row you planted behind the shutters.'
+          : '',
+        route('STO-MTN-6')[7] === '1'
+          ? 'Ruba remembers someone who said he understood a little too readily.'
+          : '',
+      ].filter(Boolean);
     default:
       return [];
   }

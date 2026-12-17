@@ -9,7 +9,8 @@ import { paint as library } from './art/library.js';
 import { paint as market } from './art/market.js';
 import { paint as farm } from './art/farm.js';
 import { paint as camp } from './art/camp.js';
-const render = [oasis, library, market, farm, camp];
+import { paint as mountain } from './art/mountain.js';
+const render = [oasis, library, market, farm, camp, mountain];
 function getKit() {
   try {
     const p = readCharacter();
@@ -28,7 +29,18 @@ function image() {
     im.src = CAST_URL;
   }));
 }
-export function Picture({ p, dispatch, swap, enabled, firstRow, delivery, clayNail, spring }) {
+export function Picture({
+  p,
+  dispatch,
+  swap,
+  enabled,
+  firstRow,
+  delivery,
+  clayNail,
+  sour,
+  long,
+  spring,
+}) {
   const [kit] = useState(getKit),
     surface = useRef(null);
   const calm = useSettings().reducedMotion;
@@ -46,6 +58,10 @@ export function Picture({ p, dispatch, swap, enabled, firstRow, delivery, clayNa
       const s = sceneState(story, route, at, stage, swap);
       if (id === 'STO-FRM-1' && s.sacks === null && delivery !== undefined)
         s.sacks = delivery === '2';
+      if (id === 'STO-MTN-3') {
+        s.long = long;
+        s.sour = sour;
+      }
       if (id === 'STO-CMP-5') s.peg = clayNail;
       if (id === 'MAS-FRM') {
         if (firstRow) {
@@ -58,7 +74,7 @@ export function Picture({ p, dispatch, swap, enabled, firstRow, delivery, clayNa
         if (!alive) return;
         const tick = calm ? 0 : Math.floor(performance.now() / 182);
         render[story.chapter](g, people, { ...s, ...kit }, tick);
-        if (!calm && ['STO-OAS-1', 'STO-OAS-3', 'STO-CMP-4'].includes(id))
+        if (!calm && ['STO-OAS-1', 'STO-OAS-3', 'STO-CMP-4', 'STO-MTN-3'].includes(id))
           frame = setTimeout(draw, 180);
       }
       draw();
@@ -67,13 +83,31 @@ export function Picture({ p, dispatch, swap, enabled, firstRow, delivery, clayNa
       alive = false;
       clearTimeout(frame);
     };
-  }, [story, route, at, stage, swap, kit, calm, id, firstRow, delivery, clayNail, spring]);
+  }, [
+    story,
+    route,
+    at,
+    stage,
+    swap,
+    kit,
+    calm,
+    id,
+    firstRow,
+    delivery,
+    clayNail,
+    sour,
+    long,
+    spring,
+  ]);
   return (
     <div className="mr-art ep-art">
       <canvas
         width={320}
         height={192}
         ref={surface}
+        data-loaf={
+          id === 'STO-MTN-3' ? (long ? 'long' : 'short') + (sour ? '-sour' : '-sweet') : undefined
+        }
         data-plots={
           id === 'MAS-FRM'
             ? state.closed
