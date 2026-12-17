@@ -54,6 +54,16 @@ export async function countDrafts(root) {
       }
     }
   }
+  if (present('hands/questions')) {
+    const { questions } = await get('hands/questions');
+    const { lessons } = await get('hands/lessons');
+    const { read } = group('Handwriting');
+    assert.equal(questions.length, lessons.length);
+    for (const [i, lesson] of lessons.entries()) {
+      read(questions[i][0]);
+      read(lesson.answer);
+    }
+  }
   {
     const { books } = await get('reading/catalogue');
     const { mainCount } = await get('reading/storage');

@@ -293,6 +293,33 @@ it('resumes the bound page in the writing room without retaining any personal pr
   }
 });
 
+it('carries only the pupils’ desk and stamps on the exercise sheets', async () => {
+  const { o, storage, f } = fixture();
+  const k = key('hands-v1');
+  const before = snapshot(o, storage);
+  const valid = { v: 1, id: 'HAN-29', desk: 1, work: { 'HAN-01': 63, 'HAN-29': 7 } };
+  storage.setItem(k, JSON.stringify(valid));
+  const saved = await decode(await encode(snapshot(o, storage)));
+  restore(before, saved, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(saved, before, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(valid);
+  wipeSave(vi.fn(), storage);
+  expect(f.has(k)).toBe(false);
+  for (const bad of [
+    { ...valid, id: 'HAN-37' },
+    { ...valid, desk: 4 },
+    { ...valid, writing: 'personal words' },
+    { ...valid, work: { 'HAN-30': 'private' } },
+    { ...valid, work: { 'HAN-31': 64 } },
+    { ...valid, work: { 'HAN-32': [] } },
+    { ...valid, work: { 'HAN-37': 5 } },
+  ]) {
+    storage.setItem(k, JSON.stringify(bad));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+});
+
 it('keeps the school slip and first attempts but refuses private notes or impossible positions', async () => {
   const { o, storage, f } = fixture();
   const k = key('inquiry-v1');

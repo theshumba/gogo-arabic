@@ -4368,4 +4368,10 @@ The Marketplace rooms have new counters, a kiln, a kitchen at the inn and a plac
 
 The new circle opens the cupboard with Abeer. In the Library a woman leaves one book to bind, takes her receipt and leaves. By noon the binder has sent his son running after her.
 
-Where the story stands, the local shelf has 82 books and 6 reading circles across 354 sittings with 143,545 draft Arabic story words. 9 books and one circle are shorter editions. The public game is 25ce0a9a. Language review and measured study time are open.
+### 540. The six letters that let go
+
+Visit the slate board in the Library or open Letters by hand. Work round the rug. Find the target in two racks of words, trace or type, try a dictation and send the right label. Ink leaves Salim with a second mark to wash off. Finish a sheet to see it in the slots.
+
+The 36 sheets draw on 188 different written words. They include 144 answers, 36 existing recordings with a quiet route and distinct exchanges at the delivery desk. A trace is for comparison. The game judges the entered word and keeps the strokes off the save. The tracker counts each sheet once and counts only the requests and replies in its estimate of reading.
+
+Where the story stands, 110 of 182 subjects from the first list have playable drafts here. The extra text and vowel signs await human review.

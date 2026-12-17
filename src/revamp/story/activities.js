@@ -13,6 +13,7 @@ export const stops = [
   ['library-court', 'reading stand', 'study', 'Read at the long table'],
   ['courier-desk', 'pen', 'study', 'Practise writing'],
   ['small-council', 'Sadiqa’s table', 'inquiry', 'Sit with Sadiqa', 'court'],
+  ['script-class', 'slate board', 'hands', 'Visit the copying bench'],
   ['script-court', 'lesson board', 'inquiry', 'Sit with Tasnim', 'PAT-001'],
   ['letter-workshop', 'writing table', 'study', 'Practise writing'],
   ['archive-hall', 'registers', 'study', 'Read the records'],

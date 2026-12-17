@@ -8,6 +8,8 @@ Eight areas each contain eight milestones taken from the brief. This is a practi
 
 The second view counts distinct adapted subjects in the nine writing lists. The 1,850 rows with non-zero units count once each. Routes, possible readings and alternate endings never multiply the total. A short adaptation can count as a playable draft before its text reaches the proposed length. The first list is conservative. Existing district trials alone do not stand in for their proposed stories. The three hour figures are writing estimates from the time file. They never change by tracking a player or reading a save.
 
+Open What’s left under the full game estimate to see each remaining milestone. Work in progress stays visible here until it is playable. The overall percentage counts checkpoints and cannot predict a finish date.
+
 Open the harbour log under the latest news to read the last eight checkpoints. Each line compares its tally with the one below. The oldest shows its totals. None of this needs a visitor or a save to stay open.
 
 ## Updating the record
@@ -21,6 +23,6 @@ Run `node scripts/revamp/roadbook/check.mjs` with the server open to exercise bo
 
 Run `node scripts/revamp/roadbook/pages.mjs path/to/frozen-source` for the exact release used on Pages. Keep `inventory` in progress.json as an array starting with the eight-character release, then rows with room name, reading words and model words. Keep these figures unchanged between releases.
 
-The count uses the shared text of Mum’s evenings and the four readings and signed notes in each witness file, the main case letters and reports, single evenings and serial nights, long letters following the first reply, shelf readings, the first path through each work request, both visits of a conversation, witness lines and the first phrasing of the writing pieces, patterns, hearings and field investigations. It excludes optional bonuses, free writing, unrelated story paths, opening scenes and drills. Model replies include lines built from word tiles. They are available to players and say nothing about what any individual has written.
+The count uses the shared text of Mum’s evenings and the four readings and signed notes in each witness file, handwriting requests and replies, the main case letters and reports, single evenings and serial nights, long letters following the first reply, shelf readings, the first path through each work request, both visits of a conversation, witness lines and the first phrasing of the writing pieces, patterns, hearings and field investigations. It excludes optional bonuses, free writing, unrelated story paths, opening scenes and drills. Model replies include lines built from word tiles. They are available to players and say nothing about what any individual has written.
 
 We split on sentence endings, strip marks, spacing differences and punctuation, keep Arabic, then count words in only the first occurrence of a sentence across the selection. Two lines that differ only by vowel marks count once here even where the distinction has an important use in the story. This is a measure of text volume. No reading speed or seconds per word are assumed.
