@@ -4490,4 +4490,8 @@ Plot a route for Shafi on one side of the river. Turn the map and guide Hanan on
 
 The two shorter Farmland books each keep a separate place for the extra activity and the story. The river offers three legs of a route per night. At the farm try asking for a favour, then take the other speaker’s place.
 
-Where the story stands, the local shelf has 216 evenings and 20 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.
+### 565. Forty different corrections
+
+Put each pupil’s correction back on the right sheet. If you leave the desk, your place in the pile is safe. At the gate, take either side of a conversation that began back in the Oasis.
+
+Where the story stands, the trader and the teacher each have six visits after the book is bound. The two remaining teaching chapters are on this Mac with the forty corrections. The public game carries the first ten chapters.

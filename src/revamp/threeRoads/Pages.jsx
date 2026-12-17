@@ -3,6 +3,7 @@ import { textTiming, useSettings } from '../shell/settings.js';
 import { guide } from '../mumsRoad/guide.js';
 import { Action, Pair } from '../mumsRoad/Line.jsx';
 import { words } from '../mumsRoad/script.js';
+import { Amend } from './Amend.jsx';
 import { Choices, Compose, HandsOn } from './Activities.jsx';
 
 function Line({ story, text, meaning, help, toggle }) {
@@ -117,7 +118,7 @@ function Line({ story, text, meaning, help, toggle }) {
 }
 export function Moment({ p, go, help, toggle, review, next, back }) {
   const { story, part, n, kind, talk, job, order, prompt, k, r } = p;
-  const [playing, start] = useState(false);
+  const [playing, start] = useState(Boolean(r.fixed));
   const [hint, setHint] = useState(false);
   const alone = kind === 'final' && order.quiet;
   function read([text, meaning]) {
@@ -169,12 +170,18 @@ export function Moment({ p, go, help, toggle, review, next, back }) {
       {kind === 'read' && (
         <>
           {(!playing || review) && read(part.document[n])}
-          {review && job && <p>{job.ok}</p>}
+          {review &&
+            job &&
+            (job.kind === 'amend' ? <Amend {...{ p, help, review }} /> : <p>{job.ok}</p>)}
           {!review &&
             (job ? (
               playing ? (
                 <>
-                  <HandsOn {...{ job, help, toggle }} finish={(q) => go('read', q)} />
+                  {job.kind === 'amend' ? (
+                    <Amend {...{ p, go, help, toggle }} />
+                  ) : (
+                    <HandsOn {...{ job, help, toggle }} finish={(q) => go('read', q)} />
+                  )}
                   <Action onClick={() => start(false)}>Check the evidence</Action>
                 </>
               ) : (

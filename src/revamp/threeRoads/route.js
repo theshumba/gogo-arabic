@@ -1,7 +1,7 @@
 import { witnesses, isRoads, key, done, canOpen, blank, empty, lastStep } from './archive.js';
 import { byId } from './stories/index.js';
 import { orderFor } from './versions.js';
-import { errands } from './errands.js';
+import { sceneJob } from './errands.js';
 import { comparison } from '../mumsRoad/script.js';
 
 export function read(entry, storage) {
@@ -42,6 +42,7 @@ export function match(job, items) {
         items.length === job.target.length &&
         job.target.every((i) => items.includes(i))
       );
+    case 'amend':
     case 'relay':
     case 'order':
       return (
@@ -65,15 +66,24 @@ export function page(s, step = null) {
   const kind =
     at === lastStep ? (done(s, id) ? 'end' : 'final') : n < 3 ? 'read' : n === 7 ? 'write' : 'talk';
   const talk = kind === 'talk' ? part.talk[n - 3] : null;
-  const job = kind === 'read' && n === 2 ? errands[id]?.[k] : null;
+  const job = kind === 'read' && n === 2 ? sceneJob(id, k, r) : null;
   const prompt = kind === 'final' ? order.rounds[r.trail.length] : null;
   return { id, r, story, k, part, n, at, kind, order, prompt, talk, job };
 }
 export function step(s, op, value, witness = -1) {
   if (op === 'go') return canOpen(s, value) ? { ...s, active: value } : s;
   const { id, kind, r, job, talk, prompt, part } = page(s);
+  if (job?.kind === 'amend') {
+    const fixed = r.fixed ?? 0;
+    if (op === 'amend') {
+      if (!Number.isInteger(value) || job.target[fixed] !== value) return s;
+      return { ...s, records: { ...s.records, [id]: { ...r, fixed: fixed + 1 } } };
+    }
+    if (fixed !== job.target.length) return s;
+  }
   if (kind !== op || kind === 'end') return s;
   const next = { ...r, at: Math.min(lastStep, r.at + 1) };
+  if (job?.kind === 'amend') delete next.fixed;
   if (witnesses[id] && r.witness == null) {
     if (!Number.isInteger(witness) || witness < -1 || witness >= witnesses[id]) return s;
     next.witness = witness;

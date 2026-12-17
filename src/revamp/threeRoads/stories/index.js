@@ -8,5 +8,20 @@ import upside from './upside.js';
 import screen from './screen.js';
 import halves from './halves.js';
 import tea from './tea.js';
-export const stories = [price, usual, mark, salt, harbour, hearing, upside, screen, halves, tea];
+import forty from './forty.js';
+import bench from './bench.js';
+export const stories = [
+  price,
+  usual,
+  mark,
+  salt,
+  harbour,
+  hearing,
+  upside,
+  screen,
+  halves,
+  tea,
+  forty,
+  bench,
+];
 export const byId = Object.fromEntries(stories.map((s) => [s.id, s]));

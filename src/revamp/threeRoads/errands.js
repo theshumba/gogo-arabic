@@ -1,6 +1,126 @@
 // A job on the third leaf only opens when the player has its evidence.
 // Groups use a set, pairs ask for the next recipient, counters keep a quantity.
+import { corrections } from './corrections.js';
+// Play the role that the reader chose on the previous page.
+export function sceneJob(id, k, r) {
+  const job = errands[id]?.[k];
+  return job?.instead && r.picks[job.test] === '1' ? job.instead : job;
+}
 export const errands = {
+  'ROA-TEA-6': {
+    0: {
+      kind: 'count',
+      title: 'The shared market',
+      ask: 'Set out one pebble per village, except the two who share a market. They get one between them.',
+      total: 8,
+      goal: 7,
+      left: ['عَدَدُ الْأَسْوَاقِ', 'Markets'],
+      right: ['مَا زَادَ', 'Spare'],
+      miss: 'Six villages have a market apiece. The remaining two share one.',
+      ok: 'Eight villages, seven market benches.',
+    },
+    1: {
+      kind: 'order',
+      title: 'A fair sheet',
+      ask: 'Choose the four agreed conditions in the order the reader will meet them.',
+      options: [
+        ['الْقِرَاءَةُ بِدِقَّةٍ', 'Read accurately'],
+        ['طَلَبُ الْإِذْنِ', 'Ask permission'],
+        ['رَدُّ الرِّسَالَةِ وَحِفْظُ السِّرِّ', 'Give it back and keep confidence'],
+        ['بَيَانُ طَرِيقَةِ الْحِسَابِ', 'Explain the arithmetic'],
+        ['السُّرْعَةُ', 'Speed'],
+      ],
+      target: [1, 0, 3, 2],
+      miss: 'Start by asking. Explain after you read and return it at the end.',
+      ok: 'Sadiq copies the terms for both readers.',
+    },
+    2: {
+      kind: 'relay',
+      title: 'The brother’s handwriting',
+      ask: 'Separate the brother’s instructions from the sister’s reader working things out.',
+      steps: [
+        ['مَقْعَدَانِ مِنْ خَمْسَةٍ.', 'Two of five.'],
+        ['بَقِيَتْ ثَلَاثَةُ مَقَاعِدَ.', 'Three benches left.'],
+        ['خَمْسَةٌ نَاقِصُ اثْنَيْنِ.', 'Five less two.'],
+        ['صَبَاحَ السَّبْتِ.', 'Saturday morning.'],
+      ],
+      options: [
+        ['فِي الرِّسَالَةِ', 'In the letter'],
+        ['مِنْ حِسَابِ حَنَانَ', 'Hanan’s calculation'],
+      ],
+      target: [0, 1, 1, 0],
+      miss: 'The brother gave the quantities and the date. The operation, and its result, are Hanan’s.',
+      ok: 'She lets the sister check the working with five stones.',
+    },
+    3: {
+      kind: 'set',
+      title: 'Outside the gate',
+      ask: 'Pick exactly what Zubayr told the stranger about the arrangements.',
+      options: [
+        ['اِسْمُ الْأَخِ', 'Brother’s name'],
+        ['صَبَاحُ السَّبْتِ', 'Saturday morning'],
+        ['عُنْوَانُهَا', 'Home address'],
+        ['بَابُ الْمَدْرَسَةِ', 'School gate'],
+        ['حَمْلُ مَقْعَدٍ مَعًا', 'Carry a bench together'],
+      ],
+      target: [1, 3, 4],
+      miss: 'Neither a home address nor a name passed his lips.',
+      ok: 'Even the most useful details can belong to someone else.',
+    },
+    4: {
+      kind: 'relay',
+      title: 'Zubayr asks. You answer.',
+      ask: 'You took the reader’s part. Refer private matters back to the owner. Share public news.',
+      steps: [
+        ['كَمْ مَقْعَدًا بَقِيَ لَهَا؟', 'How many of her benches are left?'],
+        ['مَتَى تُفْتَحُ الْوَرْشَةُ؟', 'When does the workshop open?'],
+        ['مِنْ أَيْنَ أَدْخُلُ الْوَرْشَةَ؟', 'Where do I enter the workshop?'],
+        ['مَتَى تَصِلُ بِالْمَقَاعِدِ؟', 'When does she arrive with the benches?'],
+      ],
+      options: [
+        ['سَأَدُلُّكَ عَلَى الْإِعْلَانِ.', 'I’ll show you the notice.'],
+        ['سَلْ صَاحِبَةَ الرِّسَالَةِ.', 'Ask the owner.'],
+      ],
+      target: [1, 0, 0, 1],
+      miss: 'The notice mentioned only the workshop and its door.',
+      ok: 'He asks for the benches twice and gets nowhere.',
+      test: 15,
+      instead: {
+        kind: 'relay',
+        title: 'You ask. Zubayr answers.',
+        ask: 'Zubayr kept the reader’s place. Challenge replies that give away the sister’s business.',
+        steps: [
+          ['تُفْتَحُ الْوَرْشَةُ عِنْدَ الظُّهْرِ.', 'The workshop opens at noon.'],
+          ['هِيَ قَادِمَةٌ صَبَاحَ السَّبْتِ.', 'She’s arriving on Saturday morning.'],
+          ['لَهَا ثَلَاثَةُ مَقَاعِدَ.', 'Three benches for her.'],
+          ['تَدْخُلُ مِنْ جِهَةِ الْبُسْتَانِ.', 'Enter from the orchard.'],
+        ],
+        options: [
+          ['هٰذَا خَبَرٌ مُعْلَنٌ.', 'Public news.'],
+          ['تَوَقَّفْ وَاسْتَأْذِنْهَا.', 'Stop and ask her.'],
+        ],
+        target: [0, 1, 1, 0],
+        miss: 'Time of arrival and the number of benches belong to the sister.',
+        ok: 'You catch both slips before the news travels.',
+      },
+    },
+    5: {
+      kind: 'order',
+      title: 'An invitation to tea',
+      ask: 'Keep your promise. Leave his news for him to tell, then follow his lead through to Sunday.',
+      options: [
+        ['أَشْرَحُ مَا حَدَثَ عِنْدَ الْبَابِ.', 'I explain the gate.'],
+        ['يُخْبِرُهَا بِنَتِيجَتِهِ.', 'He tells her his result.'],
+        ['أَقْرَأُ وَرَقَةَ حَنَانَ.', 'I read Hanan’s paper.'],
+        ['نَذْكُرُ فُرْصَةَ الْأَحَدِ.', 'We mention Sunday.'],
+        ['يَقْرَأُ لَهَا مَا أَحْسَنَهُ.', 'He reads out what he did well.'],
+      ],
+      target: [1, 4, 0, 3],
+      miss: 'Zubayr speaks first, with his own paper. His classmate has no part in the conversation.',
+      ok: 'Nobody at tea hears another pupil’s result.',
+    },
+  },
+  'ROA-TEA-5': corrections,
   'ROA-TRD-1': {
     0: {
       kind: 'count',

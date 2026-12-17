@@ -54,6 +54,53 @@ const grateful = [
   'Three free loaves lie on the travellers’ platter. Each bears a circle. Someone has tied Rida’s little spoon beside them.',
 ];
 export const versions = {
+  'ROA-TEA-6': {
+    0: {
+      replace: {
+        3: {
+          ...orders['ROA-TEA-6'].rounds[3],
+          who: 'Yahya',
+          ar: 'قَرَأْنَا مَعًا عِنْدَ الْمَاءِ سَطْرًا. وَالْيَوْمَ سَأَقْرَأُ مَعَ حَنَانَ. أَتَبْقَيْنَ لِتَسْمَعِي مَا فِي رِسَالَتِي؟',
+          en: 'We read a line together by the water. Today I’ll read with Hanan. Are you staying to hear what’s in my letter?',
+        },
+      },
+      ending: [
+        'جَلَسَ يَحْيَى إِلَى جَانِبِ حَنَانَ. بَلَغَ إِصْبَعُهُ آخِرَ السَّطْرِ قَبْلَ إِصْبَعِهَا. عَرَفْتُ هٰذِهِ الْحَرَكَةَ مِنْ قَبْلُ.',
+        'Yahya sat down beside Hanan. His finger beat hers to the end of the line. I’d seen that happen before.',
+      ],
+    },
+    1: {
+      replace: {
+        2: {
+          ...orders['ROA-TEA-6'].rounds[2],
+          who: 'Yahya',
+          ar: 'طَلَبْتُ مِنْكِ أَنْ تَرْسُمِيَ الشَّعِيرَ مَرَّتَيْنِ. أُرِيدُ الْيَوْمَ أَنْ أَرْسُمَ لِحَنَانَ عَلَامَةً يَفْهَمُهَا مَنْ لَا يَقْرَأُ. مَاذَا أَرْسُمُ؟',
+          en: 'I made you draw the barley twice. Today I’d like to make a sign for Hanan that someone who doesn’t read could follow. What shall I draw?',
+          choices: [
+            [
+              'اُنْشُرْ أَسْمَاءَ مَنْ يَحْتَاجُ إِلَيْهَا.',
+              'Publish their names.',
+              'People should choose for themselves.',
+            ],
+            [
+              'اِرْسُمْ رِسَالَةً وَمَقْعَدًا خَالِيًا.',
+              'Draw a letter and an empty seat.',
+              'The sign is ready in a single attempt.',
+            ],
+            [
+              'اُكْتُبِ الشُّرُوطَ بِخَطٍّ دَقِيقٍ.',
+              'Write the conditions in small letters.',
+              'Someone unable to read the letter might not be able to read this.',
+            ],
+          ],
+        },
+      },
+      ending: [
+        'وَضَعَ يَحْيَى عَلَامَتَهُ عَلَى الْمَقْعَدِ وَمَضَى مَعِي. سَأَلْتُهُ كَمْ مَرَّةً رَسَمَ الرِّسَالَةَ فَأَرَانِي إِصْبَعًا وَاحِدًا.',
+        'Yahya stood his sign on the bench and walked away with me. I asked how many tries he needed to draw the letter. He held up just one finger.',
+      ],
+    },
+  },
   'ROA-TEA-4': {
     0: {
       replace: {

@@ -274,5 +274,47 @@ export function afterword(s, id) {
         ? 'Two yellow copies travel to the market in your sleeve.'
         : 'The square of paper in your sleeve still holds Farah’s first question.',
     ];
+  if (id === 'ROA-TEA-5')
+    return [
+      picks[3] === '1'
+        ? 'Nawal still rules straight lines with a pen case.'
+        : 'The right margin of Nawal’s copy is full now.',
+      picks[7] === '1'
+        ? 'The pen seller recognises his fine point on the original.'
+        : 'The broad example is clear from the last chair.',
+      picks[11] === '1'
+        ? 'Firas’s friend finds his name in a sentence of his own.'
+        : 'The line on Firas’s page runs from one letter to a whole name.',
+      picks[15] === '1'
+        ? 'A slate from the paper stall leans against the oven.'
+        : 'Tomorrow’s regulars will meet Samra in the last letter of a verb.',
+      picks[19] === '1'
+        ? 'A small finger found the doctor at the far end of the line.'
+        : 'A boy whispered his answer. It crossed the whole market.',
+      picks[23] === '1'
+        ? 'The boy tried the new example before anybody made a copy.'
+        : 'The boy wrote the next exercise with two of his teachers.',
+    ];
+  if (id === 'ROA-TEA-6')
+    return [
+      picks[3] === '1'
+        ? 'Two baskets fit neatly in Zubayr’s box.'
+        : 'Each time you pass, another bag hangs on Zubayr’s stand.',
+      picks[7] === '1'
+        ? 'Sunday’s room still smells of the wood shed.'
+        : 'Sadiq keeps a broom by the orchard wall for the petals.',
+      picks[11] === '1'
+        ? 'A farmer takes three pebbles from Hanan’s dish.'
+        : 'Hanan’s pocket holds just enough stones for the sum.',
+      picks[15] === '1'
+        ? 'Zubayr remembers you stopping him twice at the gate.'
+        : 'The hardest question was the one Zubayr asked himself.',
+      picks[19] === '1'
+        ? 'Sumayya leaves a key under the wooden bench.'
+        : 'Breakfast in the orchard before the first visitor.',
+      picks[23] === '1'
+        ? 'You can hear them deciding which aunt it ought to be.'
+        : 'By sunset the practice sheet has quite a new fold in it.',
+    ];
   return [];
 }

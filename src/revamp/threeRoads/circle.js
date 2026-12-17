@@ -223,7 +223,7 @@ function printer(t) {
       r(x + 2, v + 2, 8, 10, glint);
       r(x + 5, y - 2, 2, 4, ochre);
       for (let i = 0; i < 3; i++) r(x + 2 + i, v + i * 3 + 4, 8 - i, 1, i === 1 ? red : oak);
-      if (n * 20 + j < Math.min(40, t.kit * 7)) {
+      if (n * 20 + j < t.corrected) {
         dot(x + 9, v + 8, jade);
         r(x + 10, v + 6, 1, 3, leaf);
       }
@@ -431,6 +431,7 @@ function crossings(t, k) {
 export function secondCircle(g, people, s = {}, frame = 0) {
   const { index: k = 0, done = 0, current = 0, look = 0, actor = spots[current], fit } = s;
   const t = studio(g, people, frame, done);
+  t.corrected = s.corrected ?? [0, 6, 12, 20, 28, 34, 40][done];
   paving(
     t,
     k === 2 || k === 3 ? 'board' : 'stone',

@@ -1,3 +1,29 @@
+.tr-panel .tr-paper,
+.tr-panel .tr-paper [aria-live],
+.tr-panel .tr-paper article,
+.tr-panel .tr-paper button[data-tool] {
+  display: grid;
+  gap: 5px;
+}
+.tr-panel .tr-paper .tr-pair button[data-tool] {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.tr-panel .tr-paper article {
+  padding: 7px;
+  border-top: 1px solid var(--surface-frame);
+}
+.tr-panel .tr-paper article bdi:last-of-type {
+  color: var(--accent);
+}
+.tr-panel .tr-paper .mr-meaning {
+  display: block;
+}
+.tr-panel .tr-paper summary {
+  padding: 9px 2px;
+  cursor: pointer;
+}
 .tr-panel .tr-chips {
   display: flex;
   margin-block: 10px 8px;
@@ -105,6 +131,32 @@
   }
   .tr-panel .tr-label {
     display: block;
+  }
+  .tr-panel .tr-paper,
+  .tr-panel .tr-paper [aria-live],
+  .tr-panel .tr-paper article,
+  .tr-panel .tr-paper button[data-tool] {
+    display: grid;
+    gap: 5px;
+  }
+  .tr-panel .tr-paper .tr-pair button[data-tool] {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+  .tr-panel .tr-paper article {
+    padding: 7px;
+    border-top: 1px solid var(--surface-frame);
+  }
+  .tr-panel .tr-paper article bdi:last-of-type {
+    color: var(--accent);
+  }
+  .tr-panel .tr-paper .mr-meaning {
+    display: block;
+  }
+  .tr-panel .tr-paper summary {
+    padding: 9px 2px;
+    cursor: pointer;
   }
   .tr-panel .tr-chips {
     margin: 2px 0 4px;

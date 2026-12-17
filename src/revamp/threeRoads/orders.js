@@ -956,4 +956,200 @@ export const orders = {
       'At the top of her second page Farah wrote a question. What do you read for work, Amal?',
     ],
   },
+  'ROA-TEA-5': {
+    name: 'The forty-first page',
+    goal: 'Everyone has a correction. Now see what Nawal is about to copy for tomorrow’s market.',
+    rounds: [
+      {
+        who: 'Nawal',
+        ar: 'قَرَأْنَا سِتًّا ثُمَّ سِتًّا ثُمَّ ثَمَانِيًا مَرَّتَيْنِ ثُمَّ سِتًّا ثُمَّ سِتًّا. كَمْ نُسْخَةً مَعَنَا؟',
+        en: 'Six, six, eight twice, six and six. How many copies in our hands?',
+        task: 'Count only the copies that went out.',
+        choices: [
+          [
+            'إِحْدَى وَأَرْبَعُونَ مَعَ الْأَصْلِ.',
+            'Forty-one with the original.',
+            'She’s asking about copies.',
+          ],
+          [
+            'أَرْبَعُونَ نُسْخَةً.',
+            'Forty copies.',
+            'The last child and the last stall are both accounted for.',
+          ],
+          ['اِثْنَتَانِ وَثَلَاثُونَ نُسْخَةً.', 'Thirty-two.', 'Count the group of eight twice.'],
+        ],
+        right: 1,
+      },
+      {
+        who: 'The copyist',
+        ar: 'أَبْدَأُ نَسْخَ الْأَصْلِ لِقَرْيَةٍ أُخْرَى؟',
+        en: 'Shall I copy the original for another village?',
+        task: 'One line still needs your pen.',
+        choices: [
+          [
+            'نَعَمْ، لَقَدْ صَوَّبْنَا كُلَّ نُسْخَةٍ.',
+            'Yes, we corrected every copy.',
+            'The source page still carries your rule.',
+          ],
+          [
+            'اِمْحُوهُ مِنْ كُلِّ وَرَقَةٍ.',
+            'Erase it from every sheet.',
+            'Readers asked to keep the old line visible.',
+          ],
+          [
+            'اِنْتَظِرْ حَتَّى أَكْتُبَ التَّصْوِيبَ فِي الْأَصْلِ.',
+            'Wait while I correct the original.',
+            'Nawal puts the original next to your pen.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Abeer',
+        ar: 'فَمَاذَا نَكْتُبُ إِلَى جَانِبِ السَّطْرِ الْأَحْمَرِ؟',
+        en: 'What goes beside the red line?',
+        task: 'Make it work for Muna’s example too.',
+        choices: [
+          [
+            'لَا يَكْفِي الْمَكَانُ وَحْدَهُ. اُنْظُرْ فِي الْعَلَامَاتِ وَالْمَعْنَى.',
+            'Position alone isn’t enough. Look at signs and meaning.',
+            'Muna adds her example with the wāw.',
+          ],
+          [
+            'اِبْحَثْ عَنِ الضَّمَّةِ وَحْدَهَا.',
+            'Look only for a final ḍamma.',
+            'No final ḍamma on brother in that example.',
+          ],
+          [
+            'اِخْتَرِ الِاسْمَ الْأَخِيرَ.',
+            'Pick the last noun.',
+            'That won’t work in every sentence either.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Hassan’s son',
+        ar: 'إِذَا طَرَقَ الْبَابَ عِنْدَ الْفَجْرِ جَارُنَا فَمَنْ طَرَقَهُ؟',
+        en: 'If our neighbour knocked on the door at dawn, who did the knocking?',
+        task: 'Let the boy test you on the new rule.',
+        choices: [
+          ['الْفَجْرُ.', 'Dawn.', 'He’s too clever for that now.'],
+          ['الْبَابُ.', 'The door.', 'It received the knock.'],
+          [
+            'جَارُكُمْ.',
+            'Your neighbour.',
+            'The child solemnly draws a circle around your answer.',
+          ],
+        ],
+        right: 2,
+      },
+    ],
+    ending: [
+      'فِي الصَّبَاحِ جَاءَتْ وَرَقَةٌ مِنَ الْقَرْيَةِ عَلَيْهَا خَطُّ صَبِيٍّ. فِيهَا سُؤَالٌ عَنِ الْفَجْرِ وَسَطْرٌ فَارِغٌ لِجَوَابِي.',
+      'Morning brought a page from the village in a child’s hand. A question about dawn, and a blank line for my answer.',
+    ],
+  },
+  'ROA-TEA-6': {
+    name: 'Before the bell',
+    goal: 'The villages are waiting. Send out one reader, give another a fair chance and make a sign for the bench.',
+    rounds: [
+      {
+        who: 'Sadiq',
+        ar: 'أَمَامِي مَقْعَدَانِ فَارِغَانِ فِي سُوقَيْنِ. مَنْ يَذْهَبُ غَدًا؟',
+        en: 'Two empty seats in two markets. Who goes tomorrow?',
+        task: 'Appoint from the evidence, even with so many benches to fill.',
+        choices: [
+          [
+            'زُبَيْرٌ وَحَنَانُ مَعًا.',
+            'Both readers.',
+            'The gate was one of the agreed conditions.',
+          ],
+          ['زُبَيْرٌ وَحْدَهُ لِسُرْعَتِهِ.', 'Only Zubayr for his speed.', 'No bonus for speed.'],
+          [
+            'حَنَانُ لِلسُّوقِ الْمُشْتَرَكَةِ.',
+            'Hanan to the shared market.',
+            'Two villages will have a reader in the morning.',
+          ],
+        ],
+        right: 2,
+      },
+      {
+        who: 'Sumayya',
+        ar: 'يَأْتِي زُبَيْرٌ يَوْمَ الْأَحَدِ. مَاذَا أُحَضِّرُ لَهُ؟',
+        en: 'Zubayr is coming on Sunday. What shall I prepare?',
+        task: 'Give a fresh chance with an equivalent test.',
+        choices: [
+          [
+            'رِسَالَةً جَدِيدَةً بِالشُّرُوطِ الْأَرْبَعَةِ.',
+            'A new letter with all four conditions.',
+            'Sumayya writes a letter about the loan of a plough.',
+          ],
+          [
+            'رِسَالَةَ الْمَقَاعِدِ مَرَّةً أُخْرَى.',
+            'The same letter about benches.',
+            'He knows this one by heart now.',
+          ],
+          [
+            'رِسَالَةً مِنْ جَارِكِ بِغَيْرِ إِذْنِهِ.',
+            'A neighbour’s letter without his permission.',
+            'The test itself would give a confidence away.',
+          ],
+        ],
+        right: 0,
+      },
+      {
+        who: 'Hanan',
+        ar: 'كَيْفَ أَدْعُو مَنْ يَحْتَاجُ إِلَى قَارِئٍ دُونَ أَنْ أَسْأَلَ كُلَّ وَاحِدٍ إِنْ كَانَ يَقْرَأُ؟',
+        en: 'How do I invite someone needing a reader without asking each person whether they can read?',
+        task: 'Offer privacy without requiring a public answer or the ability to read.',
+        choices: [
+          [
+            'اُنْشُرِي أَسْمَاءَ مَنْ يَحْتَاجُ إِلَيْكِ.',
+            'Publish the names.',
+            'People should choose for themselves.',
+          ],
+          [
+            'ضَعِي رَسْمَ رِسَالَةٍ وَمَقْعَدٍ خَالٍ.',
+            'Draw a letter and an empty seat.',
+            'Sadiq brings a board and the reader starts her sign.',
+          ],
+          [
+            'اُكْتُبِي الشُّرُوطَ كُلَّهَا بِخَطٍّ دَقِيقٍ.',
+            'Write every condition in fine script.',
+            'The people Hanan hopes to reach may not read the sign.',
+          ],
+        ],
+        right: 1,
+      },
+      {
+        who: 'The first visitor',
+        ar: 'شُكْرًا لَكِ. سَأَجْلِسُ مَعَ حَنَانَ. أَتَبْقَيْنَ أَنْتِ لِتَسْمَعِيَ الرِّسَالَةَ؟',
+        en: 'Thank you. I’ll sit with Hanan. Will you be staying to listen?',
+        task: 'Leave the lesson in the new reader’s hands.',
+        choices: [
+          [
+            'لَا، سَأَتْرُكُكُمَا وَحْدَكُمَا.',
+            'No. I’ll leave you two alone.',
+            'Hanan asks which parts of the letter to read.',
+          ],
+          [
+            'سَأَبْقَى لِأَكْتُبَ مَا أَسْمَعُهُ.',
+            'I’ll stay to write down what I hear.',
+            'No copy was requested.',
+          ],
+          [
+            'سَأَدْعُو الصَّفَّ لِيَتَعَلَّمَ.',
+            'I’ll bring the class to learn.',
+            'This is a real letter. The class can practise on made-up ones.',
+          ],
+        ],
+        right: 0,
+      },
+    ],
+    ending: [
+      'رَأَيْتُ حَنَانَ تُسَوِّي طَيَّ الْوَرَقَةِ بِإِصْبَعِهَا. وَمَضَيْتُ فِي طَرِيقِي قَبْلَ أَنْ تَقْرَأَ الْكَلِمَةَ الْأُولَى.',
+      'I saw Hanan smoothing the fold with a fingertip. I was on my way before she read the first word.',
+    ],
+  },
 };

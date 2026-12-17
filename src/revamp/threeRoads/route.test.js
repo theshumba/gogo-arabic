@@ -103,7 +103,7 @@ for (const story of stories)
         const { kind, at, r, talk, part, n: row, job, prompt } = page(s);
         expect(r.picks.length).toBe(expected(at));
         expect(step(s, 'write', 'private words')).toBe(s);
-        if (kind === 'read') {
+        if (kind === 'read' && !r.fixed) {
           totals.read += words(part.document[row][0]);
           if (row === 2) {
             totals.jobs++;
@@ -141,7 +141,7 @@ for (const story of stories)
         expect(storage.getItem(key)).not.toMatch(/\p{Script=Arabic}/u);
         s = read(id, storage).s;
         expect(s).toEqual(t);
-        expect(n++).toBeLessThan(72);
+        expect(n++).toBeLessThan(120);
       }
       expect(totals.jobs).toBe(6);
       expect(totals.notes).toBe(6);

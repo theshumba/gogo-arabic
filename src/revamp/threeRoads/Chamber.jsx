@@ -31,6 +31,10 @@ export function Chamber({ p, visit }) {
   const { story, k, r } = p,
     finished = Math.floor(r.at / 8),
     witnesses = r.witness,
+    corrected =
+      story.id === 'ROA-TEA-5'
+        ? [0, 6, 12, 20, 28, 34, 40][finished + (r.at % 8 > 2 ? 1 : 0)] + (r.fixed || 0)
+        : undefined,
     finale = p.at === 48 ? r.trail.length : 0;
   useEffect(() => {
     const g = ref.current?.getContext('2d');
@@ -59,6 +63,7 @@ export function Chamber({ p, visit }) {
               index: story.index,
               current: k,
               done: finished,
+              corrected,
               witnesses,
               finale,
             },
@@ -73,7 +78,7 @@ export function Chamber({ p, visit }) {
       alive = false;
       if (frame) cancelAnimationFrame(frame);
     };
-  }, [story, k, finished, calm, wardrobe, witnesses, finale]);
+  }, [story, k, finished, calm, wardrobe, witnesses, finale, corrected]);
   return (
     <div className="mr-art tr-place">
       <canvas

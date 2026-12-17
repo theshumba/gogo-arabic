@@ -128,7 +128,8 @@ function Route({ opening, entry, onSection, onClose }) {
     if (op === 'go') {
       hold(null);
       recall(echoes(value, undefined, next.records[value]));
-    } else if (op !== 'read' || p.job) hold({ p, op, value: op === 'write' ? null : value });
+    } else if (op !== 'amend' && (op !== 'read' || p.job))
+      hold({ p, op, value: op === 'write' ? null : value });
   }
   function go(id) {
     enter('go', id);

@@ -64,7 +64,14 @@ for (const s of stories) {
     }
     wrote += count(...part.line);
   }
-  for (const job of Object.values(errands[s.id])) {
+  for (const job of Object.values(errands[s.id]).flatMap((job) =>
+    job.instead ? [job, job.instead] : [job]
+  )) {
+    if (job.kind === 'amend') {
+      for (const pair of job.steps) register(...pair);
+      for (const pair of job.sides.flat()) register(...pair);
+      continue;
+    }
     for (const pair of job.options || [job.left, job.right]) register(...pair);
     if (job.kind === 'relay') {
       assert.equal(job.steps.length, job.target.length);

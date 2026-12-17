@@ -8,7 +8,7 @@ import { WORLDS, OASIS_AND_LIBRARY } from '../worlds.mjs';
 import { firefox } from '../silent-firefox.mjs';
 import { key, ids, isRoads, done } from '../../../src/revamp/threeRoads/archive.js';
 import { byId } from '../../../src/revamp/threeRoads/stories/index.js';
-import { errands } from '../../../src/revamp/threeRoads/errands.js';
+import { sceneJob } from '../../../src/revamp/threeRoads/errands.js';
 import { orders } from '../../../src/revamp/threeRoads/orders.js';
 import { plainWords } from '../../../src/revamp/mumsRoad/script.js';
 import { walkTo } from './playbook.mjs';
@@ -193,7 +193,7 @@ try {
         await tap('read');
         await tap('read');
       }
-      const job = errands[id][k];
+      const job = sceneJob(id, k, (await save()).records[id]);
       await tap('job');
       if (first && k === 0) await tap('proof');
       if (job.kind === 'dispatch' || job.kind === 'relay') {
@@ -207,7 +207,19 @@ try {
         await pick('relay', 0).waitFor();
       }
       if (job.kind === 'count') for (let n = 0; n < job.goal; n++) await tap('more');
-      else for (const i of job.target) await tap('tool', i);
+      else if (job.kind === 'amend') {
+        await tap('tool', 1 - job.target[0]);
+        await pick('slip', job.previous).waitFor();
+        for (const [j, i] of job.target.entries()) {
+          await tap('tool', i);
+          if (k === 0 && j === 2) {
+            await enter(id);
+            await pick('slip', 3).waitFor();
+          }
+          if (j === 0 && k % 2 === 0) await shot(id + '-slip-' + k);
+        }
+        assert.equal((await save()).records[id].fixed, job.target.length);
+      } else for (const i of job.target) await tap('tool', i);
       if (job.perspective) {
         await tap('swap');
         const shown = await pick('picked').innerText();
@@ -223,7 +235,7 @@ try {
           if (!talk.options[1].good) await tap('option', 1);
           await shot(id + '-speaking');
         }
-        await tap('option', talk.options[1].good ? 1 : 0);
+        await tap('option', !process.env.GOGO_THREE_FIRST && talk.options[1].good ? 1 : 0);
         await tap('continue');
       }
       if (k === 0 || k === 2) {
@@ -275,6 +287,10 @@ try {
     if (id === 'ROA-TEA-1' && /^[01]{2}$/u.test(process.env.GOGO_THREE_OASIS || '')) {
       const [a, b] = [...process.env.GOGO_THREE_OASIS].map(Number);
       assert.equal(saved.records[id].witness, (a + 1) * 3 + b);
+    }
+    if (id === 'ROA-TEA-6' && process.env.GOGO_THREE_OASIS) {
+      assert.equal(saved.records[id].witness, Number(process.env.GOGO_THREE_OASIS[0]));
+      assert.equal(saved.records[id].picks[15], process.env.GOGO_THREE_FIRST ? '0' : '1');
     }
     if (school && /^ROA-TEA-[234]$/u.test(id)) {
       const [a, b, c, d] = [...school].map(Number);
