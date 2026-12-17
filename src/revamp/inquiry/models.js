@@ -3,6 +3,134 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'INQ-02': [
+    {
+      title: 'A shadow for every strip',
+      clue: both(
+        'رَسَمْتُ فِي دَفْتَرِي ظِلًّا عَنْ يَمِينِ كُلِّ شَرِيطٍ.',
+        'I drew a shadow on the right of each strip.'
+      ),
+      action: 'Where did the lamp stand when you made the drawing?',
+      moves: ['Left', 'Above', 'Right'],
+      captions: [
+        'A thin line of light runs along the left edge. Dark bands fall to the right.',
+        'With the lamp overhead there is no clear shadow to either side.',
+        'The dark bands fall to the left. The right sides catch the light.',
+      ],
+      start: 1,
+      answer: 0,
+      retry: 'Find the drawing where the left edge of the clay catches the light.',
+      found: both(
+        'يَتَغَيَّرُ مَوْضِعُ الظِّلِّ وَيَبْقَى الشَّرِيطُ فِي مَكَانِهِ.',
+        'Move the light and the shadow changes sides. The strip stays still.'
+      ),
+    },
+    {
+      title: 'A corner of red cloth',
+      clue: both(
+        'فِي يَدِي تَمْرَتَانِ صَحِيحَتَانِ. أَيْنَ أَتْرُكُ طَرَفَ الْقُمَاشِ؟',
+        'I have two whole dates in my hand. Where do I leave the corner of the cloth?'
+      ),
+      action: 'Move the red corner to the right group for the fruit.',
+      moves: ['By the handle', 'Middle', 'By the chip'],
+      captions: [
+        'The corner points to one strip beside the left handle.',
+        'The red tip rests below two narrow strips side by side.',
+        'There are three strips immediately above the red tip.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Maryam’s sister held up two dates. Put one under each strip.',
+      found: both(
+        'دَلَّ الشَّرِيطَانِ عَلَى التَّمْرِ الَّذِي يُبَاعُ بِنَوَاهُ.',
+        'The two strips meant dates sold with their stones still in.'
+      ),
+    },
+    {
+      title: 'Across the clay',
+      clue: both(
+        'اِجْعَلْ عَيْنَكَ فِي مُسْتَوَى الْمَائِدَةِ. أَيُّ الْقِطَعِ تُشْبِهُ الْحَافَّةَ؟',
+        'Look from the height of the table. Which sample looks like the rim?'
+      ),
+      action: 'On the left is the edge of the old jar. Try each way of making the strips.',
+      moves: ['Cord', 'Wood', 'Rolled clay'],
+      captions: [
+        'On the left are three raised strips. Twisted cord leaves fine cuts in the clay on the right.',
+        'Three strips stand up on the left. The wooden teeth make three square hollows on the right.',
+        'On the left three strips stand up. On the right the added clay rises to the same height.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'Look at which way the clay goes. Pressing down makes a hollow.',
+      found: both(
+        'اِتَّفَقَ الْعَدَدُ فِي الْقِطَعِ الثَّلَاثِ وَاخْتَلَفَ شَكْلُ الْأَثَرِ.',
+        'The counts all match. The shapes tell the samples apart.'
+      ),
+    },
+    {
+      title: 'Ibrahim’s delivery',
+      clue: both(
+        'دَعِ الثَّالِثَةَ إِلَى جَانِبِ لَوْحِ الْكِتَابَةِ. وَلَا تَعُدْ بِهَا إِلَى السُّوقِ.',
+        'Leave the third beside the writing slate. Don’t take it back to market.'
+      ),
+      action: 'Where does the jar with the blue stripe belong in the order?',
+      moves: ['On the cart', 'By the slate', 'With the pair'],
+      captions: [
+        'The blue jar is on the cart ready to go back.',
+        'The blue jar stands on the shelf next to a child’s slate.',
+        'The blue jar stands between the two sealed jars for sale.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'The sealed pair must be paid for. Find the place set aside for the children.',
+      found: both(
+        'تَصِفُ الْوَرَقَةُ جَرَّةً لِلتَّعْلِيمِ وَلَا تَذْكُرُ لَوْنَ خَطِّهَا.',
+        'The order describes a teaching jar. It leaves out the colour of the stripe.'
+      ),
+    },
+    {
+      title: 'The early cart',
+      clue: both(
+        'لِلنَّوَى ثَلَاثَةُ أَشْرِطَةٍ وَلِلدِّبْسِ وَاحِدٌ وَلِلتَّمْرِ شَرِيطَانِ.',
+        'Three strips for stones, one for syrup and two for dates.'
+      ),
+      action: 'The bowls stay still. Turn the jars round until each stands above its bowl.',
+      moves: ['First order', 'Second order', 'Third order'],
+      captions: [
+        'Two above the broken stones. Three above the syrup. One above the whole dates.',
+        'Three above the broken stones. One above the syrup. Two above the dates.',
+        'One above the broken stones. Two above the syrup. Three above the whole dates.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Start with the syrup. Look for one strip above the spoon.',
+      found: both(
+        'اِسْتَطَاعَ الْغُلَامُ أَنْ يَقْرَأَهَا وَأَنْ يُعَلِّمَهَا لِغَيْرِهِ.',
+        'The pupil read them and then taught somebody else.'
+      ),
+    },
+    {
+      title: 'Make room for two hands',
+      clue: both(
+        'دَعِ الْعُرْوَتَيْنِ لِلْيَدَيْنِ وَالْحَافَّةَ لِلْأَصَابِعِ.',
+        'Leave both handles free for hands and the rim clear for fingers.'
+      ),
+      action: 'Where can Salim’s brother read the note and feel the strips at the same time?',
+      moves: ['On the rim', 'On cords', 'On the mat'],
+      captions: [
+        'The card lies across the strips between the handles.',
+        'The strips show but the two cords cross the handles.',
+        'The card is on the mat to the right of the jar. Both handles and all three groups are free.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'There must be room to grasp either handle without catching a finger on a cord.',
+      found: both(
+        'يَقْرَأُ أَخُو سَلِيمٍ مَا كَتَبْنَا وَيُجَرِّبُ بِيَدِهِ مَا نَصِفُهُ.',
+        'Salim’s brother can read our words and try what we describe for himself.'
+      ),
+    },
+  ],
   'HRG-48': [
     {
       title: 'Two squares',

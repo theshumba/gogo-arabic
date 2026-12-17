@@ -1,0 +1,20 @@
+// Short labels used at the actual object, on the workbench and in the notes.
+// Keep the road free of the desk's art and its long reading files.
+export const stations = {
+  'INQ-01': {
+    world: 'Oasis',
+    scene: 'grove',
+    title: 'At the fifth palm',
+    host: 'Omar',
+    take: 'Take this to the map',
+    invite: 'Follow the crooked row',
+  },
+  'INQ-02': {
+    world: 'Oasis',
+    scene: 'rim',
+    title: 'At the date counter',
+    host: 'Husna',
+    take: 'Take this to the store',
+    invite: 'Read the old rim',
+  },
+};

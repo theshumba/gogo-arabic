@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'date-store|storage jars',
+    [
+      'INQ-02',
+      'Three clay tablets lie on the mat beside the blue jar. A boy has put the two with sunken marks face down. His little sister turns them over for the next reader.',
+      'A slip with the name still blank lies beside the blue jar. The customer has brought a second dish. On the back a faint half-circle has a fourth little line.',
+      'In the Oasis, look at the storage jars in Husna’s date store.',
+    ],
+  ],
+  [
     'consultation-court|the small council room',
     [
       'HRG-48',

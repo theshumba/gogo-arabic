@@ -217,3 +217,7 @@ The final pair of Palace hearings add 2,538 draft Arabic words in the accounts a
 Keep **The council against itself** to get a place on the bench. Open **Letters in the shade** on that file, or use **Return to the bench** at the top of the small court. The first letter is Sadiqa’s. Each other finished hearing supplies one more letter. Read one word at a time or open the meaning, then match it to a hearing. Use the place on the envelope if you need a clue. Each match points to an object in the world.
 
 The post uses the last choice in each finished file. Keep hearings in any order. There are 96 original draft letters in 48 pairs. You can receive up to 48 on a save. The reading inventory counts one compatible path. There is no grade or extra time credit, and it writes no personal data or new progress. Use `node scripts/revamp/inquiry/bench.mjs` against local development for the two complete bundles in disposable profiles.
+
+## The language on the old jar
+
+The second of the 24 long questions gives Husna six visits. Its 90 pages and 18 replies in the margin have 4,445 draft Arabic reading words. There are 54 written notes with 448 words in the model lines. The six little models work by touch or by reading their captions. Leave clay samples on the counter or a blank line for a name. Each changes what you find back at the jars.

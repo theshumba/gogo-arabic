@@ -1,6 +1,7 @@
 import { useLayoutEffect, useState, useRef } from 'react';
 import { Button } from '../reading/Message.jsx';
 import { Line } from '../thread/Reading.jsx';
+import { stations } from './fields/stations.js';
 import { stillEvidence, size } from './tableArt.js';
 
 function SmallScene({ id, part, position }) {
@@ -21,7 +22,8 @@ function SmallScene({ id, part, position }) {
   return <canvas width={size[0]} height={size[1]} aria-hidden="true" ref={ref} />;
 }
 export function Model({ id, part, item, finish, replayLabel }) {
-  const field = id === 'INQ-01';
+  const field = stations[id];
+  const host = field?.host || 'Sadiqa';
   const [pos, move] = useState(item.start);
   const [meaning, meaningShown] = useState(false);
   const [last, asked] = useState(-1);
@@ -37,7 +39,7 @@ export function Model({ id, part, item, finish, replayLabel }) {
   return (
     <div className="iq-bench" data-workbench={id}>
       <div className="iq-setting">
-        <span className="rr-by">{field ? 'At the fifth palm' : 'On Sadiqa’s mat'}</span>
+        <span className="rr-by">{field?.title || 'On Sadiqa’s mat'}</span>
         <h3>{item.title}</h3>
         <button
           type="button"
@@ -69,12 +71,12 @@ export function Model({ id, part, item, finish, replayLabel }) {
         {solved ? (
           <>
             <div className="rr-quote">
-              <span className="rr-by">{field ? 'Omar’s note' : 'Sadiqa’s note'}</span>
+              <span className="rr-by">{host + '’s note'}</span>
               <Line ar={item.found.ar} />
               <p>{item.found.en}</p>
             </div>
             <button type="button" data-nav className="pbtn primary" ref={message} onClick={finish}>
-              {replayLabel || (field ? 'Take this to the map' : 'Take this to the sitting')}
+              {replayLabel || field?.take || 'Take this to the sitting'}
             </button>
             <Button flat onClick={() => go(item.start)}>
               Try another position
@@ -97,7 +99,7 @@ export function Model({ id, part, item, finish, replayLabel }) {
             )}
             <div className="rr-row">
               <Button main onClick={() => asked(pos)}>
-                {field ? 'Show Omar' : 'Show Sadiqa'}
+                {'Show ' + host}
               </Button>
               <Button flat onClick={finish}>
                 {replayLabel || 'Use the written accounts'}

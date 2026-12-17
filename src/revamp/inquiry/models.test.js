@@ -5,6 +5,8 @@ import { turns, longLimits, isHearing } from './progress.js';
 import { deskLooks, fieldNote, trailFor, fieldStops } from './table.js';
 import { readFileSync } from 'node:fs';
 import { WORLDS } from '../atlas.js';
+import { stations } from './fields/stations.js';
+import { choicesAt } from '../story/offers.js';
 import { exhibit } from './models.js';
 it('lets the player distinguish the evidence by its description and its painted state', () => {
   const prints = new Set();
@@ -67,25 +69,40 @@ it('leaves a clue on an existing object only once the last reply is kept', () =>
   }
   const notes = new Set();
   expect(fieldStops.map(([id]) => id).sort()).toEqual(docket.map(({ id }) => id).sort());
-  for (const [id, place, name] of fieldStops.filter(([id]) => isHearing(id))) {
+  for (const [id, place, name] of fieldStops) {
     const obj = JSON.parse(
       readFileSync('public/revamp/places/' + place + '/place.json')
     ).looks.find((l) => l.name === name);
     expect(obj.squares.length).toBeGreaterThan(0);
     expect(trailFor(id)).toContain(name);
-    const note = (choices, length = 56) =>
+    const size = longLimits[id];
+    const past = '1'.repeat(size / turns(id) - 1);
+    const note = (choices, length = size) =>
       fieldNote(place, name, {
         getItem: () =>
           JSON.stringify({ v: 1, files: { [id]: { marks: '0'.repeat(length), choices, now: 0 } } }),
       });
-    expect(note('1', 55)).toBeUndefined();
-    expect(note('2', 55)).toBeUndefined();
+    expect(note(past, size - 1)).toBeUndefined();
+    expect(note(past + '2')).toBeUndefined();
     for (const pick of ['0', '1']) {
-      const clue = note('0' + pick);
+      const clue = note('0'.repeat(past.length) + pick);
       expect(clue.length).toBeGreaterThan(30);
-      expect(note('1' + pick)).toBe(clue);
+      expect(note(past + pick)).toBe(clue);
       expect(notes.has(clue)).toBe(false);
       notes.add(clue);
     }
+  }
+});
+it('puts each field file on its own object without taking a case away', () => {
+  const opening = { facts: { boundManuscript: true, heardMumRoad: true, errand: true } };
+  const panels = () => ({ unlocked: () => true });
+  for (const [id, place, name] of fieldStops.filter(([id]) => !isHearing(id))) {
+    const station = stations[id];
+    expect(docket.find((card) => card.id === id).world, id).toBe(station.world);
+    const options = choicesAt(place, name, opening, panels);
+    expect(options, id).toContainEqual({ id: 'inquiry', entry: id, label: station.invite });
+    expect(choicesAt(place, name, { ...opening, trial: { status: 'active' } }, panels)).toEqual([]);
+    if (place === 'date-store')
+      expect(options[0]).toMatchObject({ id: 'reading', entry: 'ladder' });
   }
 });

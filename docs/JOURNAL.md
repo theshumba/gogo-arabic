@@ -5018,4 +5018,10 @@ Ferry 29 brings 31 more subjects into the solo game. There are six more shorter 
 
 The public release 52f3e409 comes from 2a647de9. In the isolated copy, 1,486 checks across 247 files passed. The opening, return and offline pack ran in quiet Firefox with new saves. The pack contains 1,925 assets and 543 registered V4 recordings. Current content includes the shorter editions of 20 books, one circle and all 48 serials.
 
-Where the story stands, 1,776 of the 1,850 subjects have a public draft. The first route through 24 collections contains 735,914 Arabic reading words and 41,635 words of example replies. These counts cover different material. Neither measures time with a learner. Teacher review, recording gaps, the twelve classical selections and the three 2,200-hour journeys remain open.
+### 668. The language on the old jar
+
+Go to the storage jars at Husna’s date store. You can still ask about the ladder. Read the old rim opens a second invitation. Try moving the lamp and then read with your hands.
+
+One chip in a rim, a bent corner of a paper and a toy boat with two good ends. They help you decide what you can tell a customer about a jar. The new invitation leaves the earlier investigation on the first button and saves the new one separately.
+
+Where the story stands, the second of the 24 long questions gives Husna six visits. Its 90 pages and 18 replies in the margin have 4,445 draft Arabic reading words. There are 54 written notes with 448 words in the model lines. The six little models work by touch or by reading their captions. Leave clay samples on the counter or a blank line for a name. Each changes what you find back at the jars.

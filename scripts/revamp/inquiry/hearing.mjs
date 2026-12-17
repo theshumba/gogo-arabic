@@ -5,7 +5,8 @@ import { passTrials } from '../trial-fixture.mjs';
 import { OASIS_AND_LIBRARY, WORLDS } from '../worlds.mjs';
 import { docket, readMatter } from '../../../src/revamp/inquiry/docket.js';
 import { currentTurn } from '../../../src/revamp/inquiry/testimony.js';
-import { fieldNote } from '../../../src/revamp/inquiry/table.js';
+import { stations } from '../../../src/revamp/inquiry/fields/stations.js';
+import { fieldNote, fieldStops } from '../../../src/revamp/inquiry/table.js';
 import { exhibit } from '../../../src/revamp/inquiry/models.js';
 import { canonical } from '../../../src/revamp/study/text.js';
 import { deskKey, isInquiry } from '../../../src/revamp/inquiry/progress.js';
@@ -14,9 +15,11 @@ import assert from 'node:assert/strict';
 const args = process.argv.slice(2);
 const selected = docket.filter((l) => !args.length || args.includes(l.id));
 assert(selected.length);
-const grove = selected.length === 1 && selected[0].id === 'INQ-01';
-const room = grove ? 'palm-groves' : 'small-council';
-const clue = grove ? 'date palm' : 'Sadiqa’s table';
+const station = selected.length === 1 && stations[selected[0].id];
+const early = station?.world === 'Oasis';
+const [, room, clue] = station
+  ? fieldStops.find(([id]) => id === selected[0].id)
+  : ['', 'small-council', 'Sadiqa’s table'];
 const root = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
 assert(['localhost', '127.0.0.1'].includes(new URL(root).hostname));
 const dir = process.env.GOGO_SHOTS || '/tmp/gogo-inquiry/hearing';
@@ -72,7 +75,7 @@ try {
     assert.deepEqual(
       await passTrials(
         p,
-        grove ? [] : [...OASIS_AND_LIBRARY, ...Object.values(WORLDS).flatMap((w) => w.trials)]
+        early ? [] : [...OASIS_AND_LIBRARY, ...Object.values(WORLDS).flatMap((w) => w.trials)]
       ),
       []
     );
@@ -107,20 +110,20 @@ try {
       }
     };
     await findClue();
-    const invite = p.locator('.tb-trip');
+    const invite = p.locator('.tb-trip').filter({ hasText: station?.invite || 'Sadiqa' });
     await invite.waitFor();
-    await shot(grove ? 'grove-invitation' : 'invitation');
-    assert.match(await invite.innerText(), grove ? /crooked row/ : /Sadiqa/);
+    await shot(station ? station.scene + '-invitation' : 'invitation');
+    assert((await invite.innerText()).includes(station?.invite || 'Sadiqa'));
     await invite.tap();
     const panel = p.locator('.iq-desk');
     const fits = async () =>
       assert(await panel.evaluate((el) => el.scrollWidth <= el.clientWidth + 1));
     await panel.waitFor();
-    if (grove) {
+    if (station) {
       await btn('All files').tap();
       await btn('Long questions').waitFor();
-      assert(await btn('Patterns').isDisabled());
-      assert(await btn('The small court').isDisabled());
+      assert.equal(await btn('Patterns').isDisabled(), early);
+      assert.equal(await btn('The small court').isDisabled(), early);
     } else await btn('The small court').waitFor();
     for (const [index, card] of selected.entries()) {
       const id = card.id,
@@ -155,7 +158,7 @@ try {
             await board.waitFor();
             const view = () => board.locator('canvas').evaluate((c) => c.toDataURL());
             const before = await view();
-            await btn(book.court ? 'Show Sadiqa' : 'Show Omar').tap();
+            await btn('Show ' + (stations[id]?.host || 'Sadiqa')).tap();
             await board.locator('.rr-mistake').waitFor();
             await board.locator('.iq-diagram').tap();
             assert.notEqual(before, await view());
@@ -163,8 +166,8 @@ try {
             await btn('See the meaning').tap();
             await fits();
             await shot(id + '-mat-' + n);
-            await btn(book.court ? 'Show Sadiqa' : 'Show Omar').tap();
-            await btn(book.court ? 'Take this to the sitting' : 'Take this to the map').tap();
+            await btn('Show ' + (stations[id]?.host || 'Sadiqa')).tap();
+            await btn(stations[id]?.take || 'Take this to the sitting').tap();
             await btn('Back to the model').waitFor();
           }
           assert(await task.locator('button.primary').isDisabled());
@@ -243,7 +246,7 @@ try {
           }
           assert((await board.innerText()).includes(mat.title));
           await btn(mat.moves[mat.answer]).tap();
-          await btn(book.court ? 'Show Sadiqa' : 'Show Omar').tap();
+          await btn('Show ' + (stations[id]?.host || 'Sadiqa')).tap();
           await btn('What you chose').tap();
           assert((await panel.textContent()).includes(part.ways[choices[n]].after));
           await fits();
@@ -258,14 +261,14 @@ try {
     }
     const kept = await p.evaluate((k) => JSON.parse(localStorage.getItem(k)), deskKey);
     assert(isInquiry(kept));
-    if (grove) {
+    if (station) {
       await btn('Close').tap();
       await idle();
       await findClue();
       await invite.waitFor();
       const note = fieldNote(room, clue, { getItem: () => JSON.stringify(kept) });
       assert(note && (await p.locator('.tb').textContent()).includes(note));
-      await shot('grove-return');
+      await shot(station.scene + '-return');
     }
     assert.deepEqual(errors, []);
     console.log('Done', selected.length);

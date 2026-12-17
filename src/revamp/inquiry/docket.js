@@ -346,6 +346,13 @@ export const docket = [
     'It has broken its own rule. Somebody has to say so, and it is you.',
     () => import('./matters/HRG-48.js'),
   ],
+  [
+    'INQ-02',
+    'Oasis',
+    'The language on the old jar',
+    "It has been in Husna's store for ever. Nobody can read the rim.",
+    () => import('./matters/INQ-02.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

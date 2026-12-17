@@ -11,10 +11,12 @@ import { response } from './catalogue.js';
 import { Scene } from './Scene.jsx';
 import { Model } from './Model.jsx';
 import { exhibit } from './models.js';
+import { stations } from './fields/stations.js';
 import { trailFor } from './table.js';
 import ThreadPost from './ThreadPost.jsx';
 
-const roomFor = (court, id) => (id === 'HRG-48' ? 'chairs' : court ? 'court' : 'grove');
+const roomFor = (court, id) =>
+  id === 'HRG-48' ? 'chairs' : court ? 'court' : stations[id]?.scene || 'grove';
 const recordName = (court) => (court ? 'Both sittings' : 'All six steps');
 
 function Focus({ node, children, rev }) {
@@ -98,7 +100,7 @@ export function Docket({ court, opening, placeId, log, open }) {
           {cards.filter((c) => c.n === c.size).length} / {cards.length} kept
         </span>
       </div>
-      <Scene room={roomFor(court)} />
+      <Scene room={roomFor(court, candidates[page * 5]?.id)} />
       {court && cards.some((c) => c.id === 'HRG-48' && c.n === c.size) && (
         <div className="rr-row">
           <Button flat onClick={() => open('HRG-48')}>
@@ -302,7 +304,7 @@ function KeptFile({ book, file, practise, open, log }) {
       {book.id === 'HRG-48' ? (
         <Scene phase={Number(file.choices[1])} room="shade" />
       ) : (
-        <Scene phase={3} room={roomFor(book.court, book.id)} />
+        <Scene phase={book.court ? 3 : book.parts.length} room={roomFor(book.court, book.id)} />
       )}
       <Quotation row={last} translate />
       <p>{last.after}</p>
@@ -392,7 +394,7 @@ function HearingTurn({ book, turn, file, at, send, review, style, swap }) {
             {title} {n + 1} / {book.parts.length}
           </span>
           <h3>{part.name}</h3>
-          <Scene room={roomFor(book.court, book.id)} phase={slot} />
+          <Scene room={roomFor(book.court, book.id)} phase={book.court ? slot : n} />
           {carry && slot === 0 && i === 0 && (
             <div className="rr-quote">
               <span className="rr-by">From your last visit</span>
