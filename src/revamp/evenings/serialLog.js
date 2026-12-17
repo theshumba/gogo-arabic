@@ -1,5 +1,34 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const VILLAGE = 'SER-LIB-3';
+export const TASNIM_BOOK = 'EVE-LIB-22';
+export const villageLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskTasnim(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[VILLAGE] ||
+    log.files?.[TASNIM_BOOK] ||
+    f?.metTasnim ||
+    f?.scriptPassed ||
+    f?.archivesPassed ||
+    f?.libraryMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const DAY = 'SER-LIB-2';
+export const FARAH_BOOK = 'EVE-LIB-11';
+export const dayLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskFarah(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[DAY] ||
+    log.files?.[FARAH_BOOK] ||
+    f?.dateRestored ||
+    f?.archivesPassed ||
+    f?.libraryMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const CARTS = 'SER-LIB-1';
 export const DIMA_BOOK = 'EVE-LIB-09';
 export const cartLimit = (file) =>
@@ -40,6 +69,8 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === VILLAGE && ['senses', 'filed'].includes(k)) &&
+        !(id === DAY && k === 'lined') &&
         !(id === CARTS && ['cart', 'sent'].includes(k)) &&
         !(id === DOORSTEP && ['guesses', 'sorted'].includes(k)) &&
         !(id === HOURS && ['hand', 'jobs'].includes(k)) &&
@@ -60,6 +91,20 @@ function validEpisodeState(file, id) {
     Object.hasOwn(file, 'packed') &&
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
+    return false;
+  if (id === VILLAGE) {
+    const expected = marks.length + Number(step >= 2);
+    if (
+      Object.hasOwn(file, 'senses')
+        ? typeof file.senses !== 'string' ||
+          file.senses.length !== expected ||
+          !/^[01]{0,24}$/.test(file.senses)
+        : expected !== 0
+    )
+      return false;
+    if (Object.hasOwn(file, 'filed') && !indexed(file.filed, villageLimit(file))) return false;
+  }
+  if (id === DAY && Object.hasOwn(file, 'lined') && !indexed(file.lined, dayLimit(file)))
     return false;
   if (id === CARTS) {
     if (Object.hasOwn(file, 'cart') && (step !== 1 || !indexed(file.cart, 40) || file.cart === 0))
@@ -116,7 +161,7 @@ export function validSeries(series) {
   if (!series || typeof series !== 'object' || Array.isArray(series)) return false;
   return Object.entries(series).every(
     ([id, file]) =>
-      [WELL, CARAVAN, SLATE, DOORS, HOURS, DOORSTEP, CARTS].includes(id) &&
+      [WELL, CARAVAN, SLATE, DOORS, HOURS, DOORSTEP, CARTS, DAY, VILLAGE].includes(id) &&
       validEpisodeState(file, id)
   );
 }

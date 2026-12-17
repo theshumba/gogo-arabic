@@ -11,12 +11,19 @@ import {
   HOURS,
   DOORSTEP,
   SAFIYA_TENT,
+  DAY,
+  VILLAGE,
+  TASNIM_BOOK,
+  FARAH_BOOK,
   CARTS,
   DIMA_BOOK,
 } from './serialLog.js';
 import { well, pilot } from './tales/well/index.js';
 import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
+import { village } from './tales/village/index.js';
+import { missingDay } from './tales/missingDay/index.js';
+import { nextLine as nextDayLine } from './tales/missingDay/timeline.js';
 import { carts } from './tales/carts/index.js';
 import { plates } from './tales/carts/road.js';
 import { doorstep } from './tales/doorstep/index.js';
@@ -35,6 +42,14 @@ vi.mock('./art/twilight.js', async (importOriginal) => ({
   castArt: async () => null,
 }));
 vi.mock('./art/caravan.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
+vi.mock('./art/village.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Village' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/missingDay.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'The archive steps' }] }),
+  scene: () => null,
+}));
 vi.mock('./art/carts.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/doorstep.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/hours.js', () => ({
@@ -477,5 +492,104 @@ describe('the library on the road', () => {
     click(/^Oasis ·/);
     expect(screen.queryByText(/The library that moved house/)).toBeNull();
     expect(get(/^The well with two owners/)).toBeTruthy();
+  });
+});
+describe('the first Library record', () => {
+  it('returns to Farah’s stairs and preserves the learner’s progress through side work', async () => {
+    fixture({ long: 19 });
+    const section = vi.fn();
+    const initial = show({ entry: DAY });
+    expect(screen.queryByText(/The missing day/)).toBeNull();
+    initial.unmount();
+    const application = show({ entry: FARAH_BOOK, placeId: 'archive-gate', onSection: section });
+    click('Next line');
+    click('Ask Farah · The missing day');
+    expect(section).toHaveBeenLastCalledWith(DAY);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click(/^Day 13 /);
+    expect(screen.getByRole('status').textContent).toContain('too early');
+    click('Show the time phrase');
+    expect(screen.getByText(/Tomorrow means day 14/)).toBeTruthy();
+    click('Your nights');
+    click('Why Farah counts the stairs');
+    expect(section).toHaveBeenLastCalledWith(FARAH_BOOK);
+    expect(loadLog().files[FARAH_BOOK].page).toBe(1);
+    click('Stories');
+    click(/^The missing day/);
+    click(/^Continue night 1/);
+    click(/^Day 14 /);
+    click('Where were we?');
+    const b = missingDay[0];
+    for (const q of b.questions) click(q.answer);
+    click(b.keepsakes[0].ar);
+    expect(loadLog().series[DAY]).toMatchObject({ marks: '0', corrections: 1 });
+    application.unmount();
+    const old = loadLog();
+    localStorage.setItem(
+      logKey,
+      JSON.stringify({
+        ...old,
+        series: { ...old.series, [DAY]: { ...old.series[DAY], marks: '0101', lined: 3 } },
+      })
+    );
+    show({ entry: DAY });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Order Huda/);
+    const { events } = nextDayLine(loadLog().series[DAY]);
+    click(events[4].ar);
+    expect(screen.getByRole('status').textContent).toContain('Leave it out');
+    click('Check that line');
+    expect(screen.getByText(events[4].source.ar)).toBeTruthy();
+    click(events[3].ar);
+    expect(loadLog().series[DAY].lined).toBe(4);
+    click(/^Huda’s pages/);
+    click('Back to Farah');
+    expect(status().long).toBe(19);
+  });
+});
+describe('the Script School dictionary', () => {
+  it('keeps both meanings, the preferred one first, from a visit to the board', async () => {
+    fixture({ long: 35 });
+    const section = vi.fn();
+    const app = show({ entry: TASNIM_BOOK, placeId: 'vowel-room', onSection: section });
+    click('Next line');
+    click('Ask Tasnim · A dictionary of my village');
+    expect(section).toHaveBeenLastCalledWith(VILLAGE);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const [a, b] = village[0].senses;
+    click(b.ar);
+    expect(loadLog().series[VILLAGE]).toMatchObject({ step: 2, senses: '1' });
+    expect(screen.getByText(a.example.ar)).toBeTruthy();
+    click('Your nights');
+    click('What one dot cost');
+    expect(section).toHaveBeenLastCalledWith(TASNIM_BOOK);
+    expect(loadLog().files[TASNIM_BOOK].page).toBe(1);
+    app.unmount();
+    const old = loadLog();
+    localStorage.setItem(
+      logKey,
+      JSON.stringify({
+        ...old,
+        series: { ...old.series, [VILLAGE]: { ...firstEpisode(), marks: '0110', senses: '1010' } },
+      })
+    );
+    show({ entry: VILLAGE });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^My dictionary/);
+    click(village[0].word.ar);
+    expect(screen.getByText(b.example.ar)).toBeTruthy();
+    click('Close dictionary');
+    click(/^File your words/);
+    click(/Gap 2/);
+    expect(screen.getByRole('status').textContent).toContain('too late');
+    click('Letter numbers');
+    click(/Gap 1/);
+    expect(loadLog().series[VILLAGE].filed).toBe(1);
+    click('Back to Tasnim');
+    expect(status().long).toBe(35);
   });
 });

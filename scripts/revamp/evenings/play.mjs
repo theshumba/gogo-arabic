@@ -18,12 +18,19 @@ import { doors, household } from '../../../src/revamp/evenings/tales/doors/index
 import { entry as houseEntry } from '../../../src/revamp/evenings/tales/doors/ledger.js';
 import { doorstep } from '../../../src/revamp/evenings/tales/doorstep/index.js';
 import { nextSlip } from '../../../src/revamp/evenings/tales/doorstep/notes.js';
+import { village } from '../../../src/revamp/evenings/tales/village/index.js';
+import { nextEntry } from '../../../src/revamp/evenings/tales/village/filing.js';
+import { missingDay } from '../../../src/revamp/evenings/tales/missingDay/index.js';
+import { nextLine as nextDayLine } from '../../../src/revamp/evenings/tales/missingDay/timeline.js';
 import { carts } from '../../../src/revamp/evenings/tales/carts/index.js';
 import { pickup } from '../../../src/revamp/evenings/tales/carts/post.js';
 import { hours } from '../../../src/revamp/evenings/tales/hours/index.js';
 import { times } from '../../../src/revamp/evenings/tales/hours/clock.js';
 import { nextDuty } from '../../../src/revamp/evenings/tales/hours/timetable.js';
 import {
+  DAY,
+  VILLAGE,
+  TASNIM_BOOK,
   CARTS,
   CARAVAN,
   WELL,
@@ -42,6 +49,8 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
 const out = '/tmp/gogo-evenings/';
 await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
+const inVillage = mode.includes('village') || mode.includes('all');
+const inDay = mode.includes('missingDay') || mode.includes('all');
 const inCarts = mode.includes('carts') || mode.includes('all');
 const inDoorstep = mode.includes('doorstep') || mode.includes('all');
 const inHours = mode.includes('hours') || mode.includes('all');
@@ -101,7 +110,7 @@ try {
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
           : inMarket
             ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
-            : inLibrary || inCarts
+            : inLibrary || inCarts || inDay || inVillage
               ? OASIS_AND_LIBRARY
               : OASIS_AND_LIBRARY.slice(0, 7)
     ),
@@ -1757,6 +1766,262 @@ try {
     await tap('Close');
     console.log(
       'Completed Dima’s 24 nights, 24 cart deliveries, 216 replies and four summaries, sorted 24 requests and 24 addresses.'
+    );
+  }
+  if (inDay) {
+    await page.setViewportSize(wide);
+    const state = async () => (await log()).series[DAY];
+    const cards = room.locator('.ev-cards button');
+    const shelf = async () => {
+      await open();
+      if (await button('Stories').count()) await tap('Stories');
+      await tap('Choose a story');
+      await tap(/^Library ·/);
+    };
+    const visit = async () => {
+      await shelf();
+      await tap(/^The missing day/);
+    };
+    await shelf();
+    await room
+      .locator('.ev-grid button')
+      .filter({ hasText: 'Why Farah counts the stairs' })
+      .first()
+      .tap();
+    await tap('Next line');
+    await tap('Ask Farah · The missing day');
+    await tap('Start night 1');
+    await tap('Your nights');
+    await tap('Why Farah counts the stairs');
+    assert.equal((await log()).files['EVE-LIB-11'].page, 1);
+    await tap('Stories');
+    await tap(/^The missing day/);
+    await tap('Time words');
+    await snap('day-words');
+    await tap('Time words');
+    await tap('Start night 1');
+    for (const b of missingDay) {
+      const n = b.number;
+      if ([1, 5, 9, 13, 17, 24].includes(n)) await snap('day-night-' + n);
+      if (n === 2) await page.setViewportSize(small);
+      if (n === 11) await page.setViewportSize({ width: 960, height: 540 });
+      if (n === 3 || n === 12) await page.setViewportSize(wide);
+      await tap('Next page');
+      if (n === 1) {
+        await cards.first().tap();
+        await tap('Meaning');
+        await tap('Show the time phrase');
+        await snap('day-clue');
+        await tap('Meaning');
+      }
+      if (n === 2) {
+        await cards.first().scrollIntoViewIfNeeded();
+        await snap('day-picker-small');
+      }
+      await cards.nth(b.target - 13).tap();
+      assert.equal((await state()).step, 2);
+      if (n === 6) {
+        await tap('Close');
+        await visit();
+        await tap(/^Continue night 6/);
+        assert.equal((await state()).step, 2);
+        await snap('day-resumed');
+      }
+      await tap('Where were we?');
+      for (const [i, q] of b.questions.entries()) {
+        const pick = q.choices.findIndex((c) => c.ar === q.answer);
+        if (n === 10 && i === 2) {
+          await cards.nth((pick + 1) % 2).tap();
+          await tap('Farah’s words');
+          await tap('Read the example');
+          await snap('day-question');
+          await tap('Type instead');
+          await room.getByRole('textbox').fill(canonical(q.answer, false));
+          await press('Enter');
+          continue;
+        }
+        if (n === 10 && i === 3) await tap('Choose instead');
+        if (n === 4 && i === 5) {
+          await tap(/^Farah’s dates/);
+          await tap('Previous example');
+          await tap('Farah’s words');
+          await tap('Two dates');
+          await snap('day-change');
+          await tap(/^Farah’s dates/);
+        }
+        await cards.nth(pick).tap();
+      }
+      if (b.recap) for (const row of b.recap) await cards.filter({ hasText: row.ar }).tap();
+      await cards.nth(n % 2).tap();
+      assert.equal((await state()).marks.length, n);
+      if (n === 24) await tap('All 24 nights');
+      if (n % 4 === 0) {
+        await tap(/^Order Huda’s record/);
+        for (let p = nextDayLine(await state()); p; p = nextDayLine(await state())) {
+          const idx = p.choices.findIndex((c) => c.id === p.next.id);
+          if (p.cursor === 1) {
+            await cards.nth(p.choices.findIndex((c) => c.id === p.events[4].id)).tap();
+            await tap('Check that line');
+            await snap('day-slip');
+            await tap('Close');
+            await visit();
+            await tap(/^Order Huda’s record/);
+            assert.equal((await state()).lined, 1);
+          }
+          if (p.cursor === 9) {
+            await page.setViewportSize(phone);
+            await tap('Meaning');
+            await tap('Read a clue');
+            await snap('day-notes-phone');
+            await tap('Meaning');
+            await page.setViewportSize(wide);
+          }
+          if (p.cursor === 16) {
+            await tap('Show next line');
+            await snap('day-next');
+          }
+          await cards.nth(idx).tap();
+          assert.equal((await state()).lined, p.cursor + 1);
+        }
+        await tap(/^Huda’s pages/);
+        if (n === 24) {
+          await snap('day-complete');
+          await tap('Previous note');
+          await tap('Next note');
+        }
+        await tap('Back to Farah');
+        console.log('Retold ' + n + ' nights, placed ' + (await state()).lined + ' lines.');
+      }
+      if (n < 24) await tap('Start night ' + (n + 1));
+    }
+    assert.equal((await state()).lined, 24);
+    assert.equal((await state()).corrections, 2);
+    assert.equal((await log()).files['EVE-LIB-11'].page, 1);
+    await snap('day-end');
+    await tap('Return to the last night');
+    await tap('Summary');
+    await tap('Close');
+    console.log(
+      'Completed Farah’s 24 nights, 24 calendar challenges, 216 replies and four summaries, restored 24 lines with six changes excluded.'
+    );
+  }
+  if (inVillage) {
+    await page.setViewportSize(wide);
+    const state = async () => (await log()).series[VILLAGE];
+    const cards = room.locator('.ev-cards button');
+    const visit = async () => {
+      await open();
+      if (await button('Stories').count()) await tap('Stories');
+      await tap('Choose a story');
+      await tap(/^Library ·/);
+      await tap(/^A dictionary of my village/);
+    };
+    await street(TASNIM_BOOK, true);
+    await tap('Next line');
+    await tap('Ask Tasnim · A dictionary of my village');
+    await tap('Start night 1');
+    await tap('Your nights');
+    await tap('What one dot cost');
+    assert.equal((await log()).files[TASNIM_BOOK].page, 1);
+    await tap('Stories');
+    await tap(/^A dictionary of my village/);
+    await tap('Start night 1');
+    for (const b of village) {
+      const n = b.number;
+      if ([1, 5, 9, 13, 17, 24].includes(n)) await snap('village-night-' + n);
+      if (n === 2) await page.setViewportSize(small);
+      if (n === 3 || n === 12) await page.setViewportSize(wide);
+      if (n === 11) await page.setViewportSize({ width: 960, height: 540 });
+      await tap('Next page');
+      if (n === 2) {
+        await tap('Meaning');
+        await cards.first().scrollIntoViewIfNeeded();
+        await snap('village-choose-small');
+        await tap('Meaning');
+      }
+      await cards.nth(n % 2).tap();
+      assert.equal((await state()).senses.length, n);
+      if (n === 3) {
+        await tap('Close');
+        await visit();
+        await tap(/^Continue night 3/);
+        assert.equal((await state()).senses, '101');
+        await tap('Meaning');
+        await room.getByText(b.senses[1].example.en).scrollIntoViewIfNeeded();
+        await snap('village-restored');
+        await tap('Meaning');
+      }
+      await tap('Where were we?');
+      for (const [i, q] of b.questions.entries()) {
+        const pick = q.choices.findIndex((c) => c.ar === q.answer);
+        if (n === 5 && i === 2) {
+          await cards.nth(1 - pick).tap();
+          await tap(/^My dictionary/);
+          await tap('Tasnim’s words');
+          await snap('village-example');
+          await tap('Tasnim’s words');
+          await tap('Close dictionary');
+        }
+        await cards.nth(pick).tap();
+      }
+      if (b.recap) for (const line of b.recap) await cards.filter({ hasText: line.ar }).tap();
+      await cards.nth((n + 1) % 2).tap();
+      assert.equal((await state()).marks.length, n);
+      if (n === 24) await tap('All 24 nights');
+      if (n % 4 === 0) {
+        await tap(/^File your words/);
+        for (let w = nextEntry(await state()); w; w = nextEntry(await state())) {
+          const i = w.choices.findIndex((c) => c.n === w.answer);
+          if (w.cursor === 2) {
+            await cards.nth((i + 1) % w.choices.length).tap();
+            await tap('Show the gap');
+            await snap('village-clue');
+            await tap('Close');
+            await visit();
+            assert.equal((await state()).filed, 2);
+            await tap(/^File your words/);
+          }
+          if (w.cursor === 10) {
+            await page.setViewportSize(phone);
+            await tap('Letter numbers');
+            await cards.nth(i).scrollIntoViewIfNeeded();
+            await snap('village-gaps-phone');
+            await tap('Letter names');
+            await snap('village-alphabet-phone');
+            await tap('Letter names');
+            await page.setViewportSize(wide);
+          }
+          if (w.cursor === 18) {
+            await tap('Letter numbers');
+            await snap('village-second');
+          }
+          await cards.nth(i).tap();
+          assert.equal((await state()).filed, w.cursor + 1);
+        }
+        if (n === 24) {
+          await tap(/^My dictionary/);
+          await tap('Meaning');
+          await tap(new RegExp(village[0].word.ar));
+          await room.getByText(village[0].senses[1].example.ar).scrollIntoViewIfNeeded();
+          await snap('village-end');
+          await page.setViewportSize(small);
+          await room.getByText(village[0].senses[0].example.ar).scrollIntoViewIfNeeded();
+          await snap('village-last-small');
+          await page.setViewportSize(wide);
+        }
+        await tap('Back to Tasnim');
+        console.log('Retold ' + n + ' nights, filed ' + (await state()).filed + ' words.');
+      }
+      if (n < 24) await tap('Start night ' + (n + 1));
+    }
+    assert.equal((await state()).corrections, 1);
+    assert.equal((await state()).filed, 24);
+    assert.equal((await state()).senses, '10'.repeat(12));
+    await tap('Return to the last night');
+    await tap('Summary');
+    await tap('Close');
+    console.log(
+      'Completed 24 village quarrels with 48 meanings, 216 replies, four summaries and 24 alphabetic insertions.'
     );
   }
   assert(isEvenings(await log()));

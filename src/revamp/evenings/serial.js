@@ -10,6 +10,8 @@ import {
   HOURS,
   DOORSTEP,
   CARTS,
+  DAY,
+  VILLAGE,
   guessNights,
 } from './serialLog.js';
 // A stable order across restores. Give both sides four or five right answers
@@ -119,6 +121,14 @@ export function seriesEvent(log, event, series, id = WELL) {
   if (id === DOORSTEP && file.step === 1 && guessNights.includes(episode.number)) {
     if (type !== 'guess' || !Number.isInteger(value) || value < 0 || value > 4) return log;
     return amend({ step: 2, guesses: (file.guesses ?? '') + value });
+  }
+  if (id === VILLAGE && file.step === 1) {
+    if (type !== 'head' || (value !== 0 && value !== 1)) return log;
+    return amend({ step: 2, senses: (file.senses ?? '') + value });
+  }
+  if (id === DAY && file.step === 1) {
+    if (type !== 'date' || !Number.isInteger(value) || value < 13 || value > 15) return log;
+    return value === episode.target ? right() : retry();
   }
   if (id === CARTS && file.step === 1) {
     const { cart = episode.start, ...position } = file;

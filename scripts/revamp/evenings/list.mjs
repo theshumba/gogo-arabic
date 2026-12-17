@@ -10,6 +10,8 @@ import {
   DOORS,
   HOURS,
   DOORSTEP,
+  DAY,
+  VILLAGE,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
 import { serials } from '../../../src/revamp/evenings/tales/serials.js';
@@ -57,6 +59,8 @@ console.log(books.length + ' of ' + planned + ' single-evening drafts present.')
 const plannedSerials = entries.filter((row) => row[0].startsWith('SER-')).length;
 const length = (rows) => rows.reduce((n, row) => n + row.ar.trim().split(/\s+/u).length, 0);
 const titles = {
+  [DAY]: 'The missing day',
+  [VILLAGE]: 'A dictionary of my village',
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',
   [HOURS]: 'The man who was always on time',

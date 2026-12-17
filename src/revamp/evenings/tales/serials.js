@@ -1,9 +1,11 @@
 // The offline catalogue is for content counts and the harbour tracker.
 // In the game, load the selected tale directly so one trip only opens one book.
-import { WELL, CARAVAN, SLATE, DOORS, HOURS, DOORSTEP, CARTS } from '../serialLog.js';
+import { WELL, CARAVAN, SLATE, DOORS, HOURS, DOORSTEP, CARTS, DAY, VILLAGE } from '../serialLog.js';
 import { caravan } from './caravan/index.js';
 import { well } from './well/index.js';
 
+import { village } from './village/index.js';
+import { missingDay } from './missingDay/index.js';
 import { carts } from './carts/index.js';
 import { doorstep } from './doorstep/index.js';
 import { hours } from './hours/index.js';
@@ -17,4 +19,6 @@ export const serials = Object.freeze({
   [HOURS]: hours,
   [DOORSTEP]: doorstep,
   [CARTS]: carts,
+  [DAY]: missingDay,
+  [VILLAGE]: village,
 });

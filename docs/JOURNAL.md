@@ -4256,4 +4256,8 @@ A right turn takes Adil to a different blue gate when he comes back from buying 
 
 The jasmine had reached the bakery window thanks to Salwa. The first blossom went into a school notebook with the name of the boy who had given her time to water it.
 
-Where the story stands, the twelfth hearing has 1,237 words of draft reading and 240 to reconstruct. Both decisions leave a different trace at the young beds in the Palace gardens.
+### 519. Two green books in the Library
+
+A rainy day is missing from a set of accounts. Farah wants the pupils to find the date and say what happened from another day’s point of view. Tasnim’s mother has taken every page of a dictionary away with her. The children make another one. An eye and a spring share a word and a drop of ink can send it to the wrong shelf.
+
+Where the story stands, the Library has two more serials. The nine serials run for twenty-four nights each in shorter editions with a long first night. The 216 separate evenings remain available. All new Arabic awaits review.
