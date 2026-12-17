@@ -178,6 +178,22 @@ try {
           await tap('Back to the text');
           assert.equal((await status()).marks[t.id][0], i);
         }
+        if (t.id === 'CIR-02' && h.index === 3 && row.within === 12) {
+          const notes = panel.locator('.ls-clips');
+          await tap('Case notes');
+          await tap('Pin this page');
+          await notes.getByRole('combobox', { name: 'Chapter to compare' }).selectOption('0');
+          await notes.getByRole('combobox', { name: 'Page to compare' }).selectOption('9');
+          await tap('Pin this page');
+          await notes.getByRole('button', { name: 'Show meaning' }).tap();
+          await notes.getByText(/We have enough of your writing/).waitFor();
+          await shot('notes-' + t.id, false);
+          await tap('1 · Ch 4, p 13');
+          await notes.getByRole('button', { name: 'Show meaning' }).tap();
+          await notes.getByText(/I want to go to see their handwriting/).waitFor();
+          await tap('Fold notes · 2/3');
+          assert.equal((await status()).marks[t.id][0], i);
+        }
         if (t.id === 'SHE-4-04' && h.index === 5 && row.within === 10) {
           await tap('Case notes · 1/3');
           const notes = panel.locator('.ls-clips');

@@ -1,29 +1,29 @@
 {
-  "stamp": "2026-12-17T00:31:31Z",
+  "stamp": "2026-12-17T00:42:51Z",
   "release": "d71c8b89",
   "next": ["2026-12-17T02:00:00Z", "2026-12-17T03:00:00Z"],
-  "note": "Layla’s grandmother has a week to find a sound she can put into a sentence. Follow her from the top stair to the bottom in eight Mountain readings.",
+  "note": "Four people are arguing over a letter. In the new Palace reading circle you can pin three earlier pages and read the handwriting teacher’s account beside theirs.",
   "recent": "After Mum’s first errand, visit a date palm and follow the crooked row. The small court has five cases, all 192 writing projects are open to earn and Husna has a key for seven doors.",
-  "headline": "Above the last house",
+  "headline": "A fifth chair at the Palace",
   "writing": [
     ["Story scenes", 8, 14, 182, "Sentences, Faris’s account and Mum’s twelve evenings in Oasis and Library. Existing trials only count when their story is adapted."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 220, 220, 264, "One evening or one complete serial counts as a title."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 72, 73, 176, "72 books, including six short editions, and one short circle. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 72, 74, 176, "72 books, including six short editions. Two reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 126, 127, 192, "120 language patterns, 6 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T00:31:31Z", "d71c8b89", "Above the last house", "Layla’s grandmother has a week to find a sound she can put into a sentence. Follow her from the top stair to the bottom in eight Mountain readings.", 36, 1470, 1462],
     ["2026-12-17T00:29:36Z", "d71c8b89", "A description with edges", "Amina bought a quiet mare. The seller pictured books in a saddlebag. Amina was thinking of her whole travelling library. Find both coins and open the little door.", 36, 1469, 1462],
     ["2026-12-17T00:25:51Z", "d71c8b89", "Mum’s table is open", "The first six evenings with Mum have reached the public game. Back in the local kitchen, use three crumbs of bread to change a word in her Library story.", 36, 1468, 1462],
     ["2026-12-17T00:21:08Z", "b7854f2f", "Three crumbs change a word", "Six more evenings are ready at Mum’s table in the local game. Rearrange three crumbs in her Library story to turn ink into bread or news.", 36, 1468, 1431],
     ["2026-12-17T00:17:03Z", "b7854f2f", "The key to Friday lunch", "Follow Husna through seven doors in 24 nights. Brass studs help you recognise the room. Finish her house book to try all the leads you left behind.", 36, 1462, 1431],
     ["2026-12-17T00:15:44Z", "b7854f2f", "Forty questions, one last word", "At Camp, Nasiba puts forty questions to her mother. As she learns the work, the replies get shorter. Can you find the rule?", 36, 1461, 1431],
-    ["2026-12-17T00:15:31Z", "b7854f2f", "A paw print at the well", "Open a finished case to play with its models. A clue in the report points to a place where somebody remembers what you decided.", 36, 1460, 1431],
-    ["2026-12-17T00:09:54Z", "b7854f2f", "After which lesson?", "Try The handshake in the small court. Set the hour between the school and Bashir’s workshop, then steer Rafi’s paper boat to the first village.", 36, 1460, 1431]
+    ["2026-12-17T00:15:31Z", "b7854f2f", "A paw print at the well", "Open a finished case to play with its models. A clue in the report points to a place where somebody remembers what you decided.", 36, 1460, 1431]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["d71c8b89",["Mum’s road",3957,293],["Cases",13024,6219],["Evenings",32619,0],["Long letters",6047,2578],["Long shelf",71045,0],["At work",5203,1187],["Conversations",13019,2373],["Writing room",3388,6827],["Patterns",15293,5177],["Inquiries",10584,1508]],

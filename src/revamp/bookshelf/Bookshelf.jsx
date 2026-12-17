@@ -461,7 +461,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                     <button data-nav aria-expanded={show} onClick={() => expand(!show)}>
                       Ribbon
                     </button>
-                    {t.grade >= 4 && !session.recall && (
+                    {(t.grade >= 4 || t.isCircle) && !session.recall && (
                       <Casebook
                         key={t.id}
                         t={t}

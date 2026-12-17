@@ -4142,4 +4142,8 @@ The first approach stopped before the note. Two later runs opened both outcomes 
 
 Up in Mountain, a bookbinder wants to send a sound to her granddaughter Layla. Read the sentence she finally chooses. Whose help does she need to make that sound? Three people can hear the same flight of stairs from very different places.
 
-Where the story stands, the new book has eight full sittings with 4,870 words. The shelf now has 73 titles, including a circle, and 75,946 words across 241 sittings.
+### 497. A fifth chair at the Palace
+
+In A letter with two meanings four readers try to decide who should have been pleased to receive an invitation. Pull up a chair. A handwriting teacher is willing to read out a signature. Pin three pages while you listen to the different accounts. The earlier circle has room for those pages too.
+
+Where the story stands, the new circle has five full evenings and 3,504 words. The two circles and 72 books give 246 sittings and 79,450 draft Arabic words. Six books and the first circle use shorter editions.

@@ -43,3 +43,5 @@ At Camp, Five wells is a shorter edition with 1,433 words across eight sittings.
 The weaver’s daughter asks gives forty exchanges across eight shorter sittings, 1,225 Arabic words. Every line of the story is a question and reply. As the daughter takes up the work, her mother’s replies get shorter by exactly one written word each time, from forty down to one. The last vowel matters. The shelf test counts all forty turns.
 
 Above the last house gives eight full Mountain sittings and 4,870 words. A bookbinder spends a week looking for a sound she can send her granddaughter. Compare what three people hear at the top and foot of a flight of stairs.
+
+A letter with two meanings is the first full-length reading in the Palace circle. Each of its five evenings contains at least 700 Arabic words, 3,504 across the story. Match an answer to the question that prompted it, trace an invitation and listen in on a handwriting teacher reading signatures. Readers may now pin earlier pages of both circle stories for discussion. These are written scenes. No listening time has been claimed.

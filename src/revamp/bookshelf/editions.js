@@ -74,4 +74,10 @@ export const editions = [
     false,
     () => import('./stories/high.js'),
   ],
+  [
+    'CIR-02|Palace|A letter with two meanings|رِسَالَةٌ لَهَا مَعْنَيَانِ|Abeer|Pen|There are four readers at our table. Two of us would be very happy to get this letter. Take the fifth chair and read it before we tell you why.',
+    3504,
+    false,
+    () => import('./stories/two.js'),
+  ],
 ];

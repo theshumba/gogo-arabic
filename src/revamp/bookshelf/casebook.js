@@ -1,6 +1,10 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
 const opening = {
+  'CIR-01':
+    'Who put the title on the story? Compare the child’s story with the picture and the letter.',
+  'CIR-02':
+    'Keep the letter’s closing lines. Which words sound different as you hear from the people who were at the market?',
   'SHE-4-12':
     'Which part of a familiar sound tells you who is there? Keep the descriptions from above and below the stairs.',
   'SHE-4-11':
