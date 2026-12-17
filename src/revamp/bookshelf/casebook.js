@@ -1,5 +1,7 @@
 // All references point back to existing pages. The pins are intentionally local
 // to the reader and have no bearing on marks, the ribbon or manuscript progress.
+import { opening as sixth } from './sixth/index.js';
+import { opening as seventh } from './seventh/index.js';
 const opening = {
   'CIR-14': 'Find three places Hanan could have stopped. Who is best placed to choose one?',
   'SHE-5-10':
@@ -86,7 +88,10 @@ const opening = {
 };
 
 export const promptFor = (t) =>
-  opening[t.id] || 'Pick a detail from an earlier page to compare with what you’re reading.';
+  opening[t.id] ||
+  sixth[t.id] ||
+  seventh[t.id] ||
+  'Pick a detail from an earlier page to compare with what you’re reading.';
 export function flipPin(t, pins, at, furthest) {
   if (pins.includes(at)) return pins.filter((i) => i !== at);
   if (pins.length >= 3 || !Number.isInteger(at) || at > furthest || !t.pages[at]?.pair) return pins;

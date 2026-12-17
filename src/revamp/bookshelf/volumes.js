@@ -1,4 +1,6 @@
 import { editions } from './editions.js';
+import { editions as sixth } from './sixth/index.js';
+import { editions as seventh } from './seventh/index.js';
 import { books, parseBooks, places, sittingCounts } from './catalogue.js';
 import { validBook } from './progress.js';
 
@@ -27,7 +29,7 @@ export function cardFor([heading, wordCount, shortEdition, load]) {
     heading,
   };
 }
-export const titles = [...books, ...editions.map(cardFor)];
+export const titles = [...books, ...[...editions, ...sixth, ...seventh].map(cardFor)];
 export const titleById = new Map(titles.map((t) => [t.id, t]));
 const cache = new WeakMap();
 export async function openVolume(t) {

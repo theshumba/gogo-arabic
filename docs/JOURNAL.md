@@ -4746,4 +4746,8 @@ All 56 district stories are now here. In the Palace, compare two children’s ac
 
 These seven add six new subjects. The story of Faris was also told from the window at home. All told the 56 visits have 15,781 draft Arabic words in captions, 2,941 on paper, 606 replies and 360 words to write at a minimum. A practice run tried to change a delivery that was already over and timed out at [data-miss]. With the choice at the right time, 24 complete journeys and 140 focused checks passed. None of these figures is a count of study hours. These seven Palace visits are for the ferry after the one now packed.
 
-Where the story stands, 56 of the 56 district scenes have their own playable stories. The first writing list has 182 distinct draft adaptations on this Mac. Each visit keeps decisions and the place to resume. The player’s own prose stays out of the save.
+### 612. Keeping the upper shelves separate
+
+The last two grades have room for books of twenty and twenty-eight sittings. Each writer can now supply a separate catalogue with named evidence clues. One reader still opens every volume. A card on its own cannot be read or added to the harbour count. New checks pair each clue with its story and catch a duplicate name before it can move a ribbon.
+
+Where the story stands, there are still 90 numbered books and fourteen reading circles in this copy. All sixteen shelf checks pass. These changes add no book, word or hour to the count.
