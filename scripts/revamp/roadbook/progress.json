@@ -1,33 +1,32 @@
 {
-  "stamp": "2026-12-17T10:11:29Z",
-  "release": "b673b17d",
-  "next": ["2026-12-17T10:30:00Z", "2026-12-17T12:30:00Z"],
-  "note": "Choose Expeditions, Quarter, then Year market. A different seasonal puzzle awaits in each of 12 workshops. Complete all four jobs to widen the bridges. Each of the 300 towns also has a hidden word and a stamp.",
-  "recent": "Look at the pool at Khadija’s Spring or choose Glasshouse in Cisterns. Read the keeper’s message to ring the bells. At Headworks, repair the Last fault. Three roads now reaches all eighteen stops.",
-  "headline": "Spring at Pear Steps",
+  "stamp": "2026-12-17T10:35:39Z",
+  "release": "c0fd1439",
+  "next": ["2026-12-17T12:30:00Z", "2026-12-17T14:30:00Z"],
+  "note": "You can step into the market in the public game now. I’m making a reading guide that follows the line in front of you, from individual letters to rebuilding a sentence from memory.",
+  "recent": "Choose Expeditions, Quarter and Year market to step out into Pear Steps. Join the Harbour Watch at Lantern Coast or meet eight captains in The borrowed sash. District stories now reaches the Marketplace.",
+  "headline": "A winter crossing",
   "writing": [
-    ["Story scenes", 128, 148, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 21 district scenes. Sentences also has a district retelling and counts once."],
+    ["Story scenes", 148, 148, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 21 district scenes. Sentences also has a district retelling and counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 238, 242, 264, "216 single evenings and 26 shorter serials of 24 nights. Each complete serial counts once."],
+    ["Evenings", 242, 242, 264, "216 single evenings and 26 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 96, 98, 176, "87 books, including 9 shorter editions. 11 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 98, 98, 176, "87 books, including 9 shorter editions. 11 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 139, 139, 192, "120 language patterns, 18 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T10:11:29Z", "b673b17d", "Spring at Pear Steps", "Choose Expeditions, Quarter, then Year market. A different seasonal puzzle awaits in each of 12 workshops. Complete all four jobs to widen the bridges. Each of the 300 towns also has a hidden word and a stamp.", 50, 1663, 1637],
     ["2026-12-17T10:01:41Z", "b673b17d", "A light on every bridge", "All 300 clues are drafted. I’m connecting the bridges to each town wall and giving the 48 seasonal errands their own workshop puzzles. Seven more District stories are already playable in the Marketplace.", 49, 1663, 1637],
     ["2026-12-17T10:00:38Z", "b673b17d", "Which Kamal wanted the seat?", "Seven Marketplace stories have joined District stories. Find the right Kamal in the lamplight, carry three words across thirty footsteps or decide what to do when the bill at the shared counter comes up short. Adil brings a reply from the Library.", 49, 1663, 1637],
     ["2026-12-17T10:00:18Z", "b673b17d", "Who brought the basket back?", "A little clue for each expedition town. The marks on the bridges point to three different words. Find the one that fits the keeper’s memory. Each lamp is another region of 25 clues. I’m still writing these.", 49, 1656, 1637],
     ["2026-12-17T09:44:08Z", "b673b17d", "One orchard in four seasons", "The twelve new market buildings are drawn. I’m fitting them into the expeditions. Each town borrows its own wall picture, and the three crossing plates use the marks you saw at Lantern Coast.", 49, 1656, 1637],
     ["2026-12-17T09:30:44Z", "b673b17d", "All six crews home", "In Beacon trials, choose Lantern Coast and Watch. All six routes now run from the high pass to the ferry and the fields. Return to a district for a second request. The seven Library stories are also playable here.", 49, 1656, 1637],
-    ["2026-12-17T09:27:45Z", "b673b17d", "A blank in the night watch", "All seven Library stories are now in the local game. Hand back a catalogue card with the wrong dot, leave a gap in the night watch or trace the height of a flood across a box of papers.", 48, 1656, 1637],
-    ["2026-12-17T09:25:00Z", "b673b17d", "Where did the seventh cake go?", "Abeer wraps seven cakes in blue cloth. By evening the last cake is back in her own hand. Find out why in the Palace reading circle. At Camp, two strangers need directions while carrying a bed.", 48, 1650, 1637]
+    ["2026-12-17T09:27:45Z", "b673b17d", "A blank in the night watch", "All seven Library stories are now in the local game. Hand back a catalogue card with the wrong dot, leave a gap in the night watch or trace the height of a flood across a box of papers.", 48, 1656, 1637]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
-  "batch": ["Hidden town clues playable here",300,300,25],
-  "inventory": ["b673b17d",["Mum’s road",38216,3142],["Three roads",27204,1275],["Handwriting",348,0],["Cases",13024,6219],["Evenings",73069,0],["Long letters",6039,2577],["Long shelf",201184,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3383,6823],["Patterns",15292,5177],["Inquiries",26552,4457],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0]],
+  "inventory": ["c0fd1439",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",7275,133],["Handwriting",348,0],["Cases",13024,6219],["Evenings",82410,0],["Long letters",6037,2577],["Long shelf",215579,0],["At work",5201,1187],["Conversations",13017,2370],["Writing room",3383,6821],["Patterns",15289,5177],["Inquiries",26552,4457],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0]],
   "steps": [
     ["The eight worlds", [
       "P Begin at home, skip the film or continue a save",
@@ -87,7 +86,7 @@
       "P Choose 42 trades with three specialities and 40 skills each",
       "P Finish custom appearance, poses, gestures and personal histories",
       "P Make equipment, heat, mastery and career choices change every region",
-      "B Expand handmade towns, local discoveries and seasonal changes"
+      "P Expand handmade towns, local discoveries and seasonal changes"
     ]],
     ["Solo trials", [
       "P Play a team match and draft from 200 captains",
@@ -96,8 +95,8 @@
       "P Direct crews of 10, 20 or 40 local teammates",
       "P Build 150 distinct mechanical boss encounters beyond shared variants",
       "P Finish action controls, tactical play and environmental puzzles",
-      "B Finish small squads, season play and solo rival campaigns",
-      "B Link territories, rescues, sea and air challenges"
+      "P Finish small squads, season play and solo rival campaigns",
+      "P Link territories, rescues, sea and air challenges"
     ]],
     ["Ready to ship", [
       "P Publish a standalone solo build with offline play",

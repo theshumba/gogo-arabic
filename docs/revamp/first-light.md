@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=b673b17d). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=b673b17d&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=c0fd1439). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=c0fd1439&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -73,6 +73,14 @@ Mum now has six evenings for each of the eight worlds. Choose **What the others 
 Choose **Expeditions**, then **Basket line**. Salma wants apples before honey. Find each parcel and aim for the high window. Try the hand crank first. The lost letter is worth a detour. [Cross the valley](expedition/basket-line.md).
 
 In **Town square**, find **Brass scales** in the market. Read the clue, choose the word for the packet and place weights on the other pan. Work out the change. If the pantry is bare, use the customer’s own stock. Return to that lane in the evening. [Work in the market](household/brass-scales.md).
+
+## A word under the bridge
+
+Open **Expeditions**, **Quarter**, **Year market**. At Pear Steps take a basket to the orchard before you call at the press. In **Hidden word**, choose the crossing marked with the word the keeper remembers. [Four seasons at the market](expedition/year-market.md).
+
+Choose **Beacon trials** for two new journeys. Join a club in **Lantern Coast**, then take the **Watch** to look for a late ferry or a stranded pilot. Go to **Team arena** and choose **The borrowed sash** to agree a rule with a rival before the first whistle.
+
+Visit **District stories** in the Oasis, Library or Marketplace. If you sent Mazin a note in the Library, ask Adil at the great scale what came back.
 
 ## A morning on the water
 

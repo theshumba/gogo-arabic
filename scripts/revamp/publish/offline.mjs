@@ -73,6 +73,16 @@ function watch(p) {
   page = p;
   p.setDefaultTimeout(22000);
   p.on('pageerror', (e) => errors.push(e.message));
+  if (live) {
+    p.on('requestfailed', (r) => {
+      const name = new URL(r.url()).pathname;
+      if(name.includes('/packs/'))console.error(name, r.failure()?.errorText);
+    });
+    p.on('response', (r) => {
+      const name = new URL(r.url()).pathname;
+      if(name.includes('/packs/') && !r.ok())console.error(name, r.status());
+    });
+  }
   p.on('console', (e) => {
     if (e.type() === 'error') console.error(e.text().slice(0, 170));
   });
@@ -82,7 +92,11 @@ const btn = (name) =>
     .getByRole('button', { name, exact: typeof name === 'string' })
     .first()
     .tap();
-const ready = () => page.getByText(/Ready\. You can open/).waitFor({ timeout: 150000 });
+const ready = async () => {
+  const status = page.getByText(/Ready\. You can open|Download interrupted|Reload the game|A game file is incomplete/).first();
+  await status.waitFor({ timeout: 150000 });
+  assert.match(await status.innerText(), /Ready\. You can open/);
+};
 try {
   watch(await context.newPage());
   await page.goto(base + 'play/?v=' + catalogue.stamp);

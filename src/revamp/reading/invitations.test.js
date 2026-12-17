@@ -4,6 +4,9 @@ import { activeIn } from '../PlaceScene.js';
 import { caseAt } from './kept.js';
 import { books } from './catalogue.js';
 import { stopAt } from '../story/activities.js';
+import { episodes as roads } from '../threeRoads/sites.js';
+import { ids as episodes } from '../episodes/archive.js';
+import { site as district } from '../episodes/locations.js';
 import { choicesAt } from '../story/offers.js';
 import { panelFor } from '../shell/panels/index.js';
 import { storyFor } from '../story/opening.js';
@@ -56,9 +59,21 @@ test('a paper can be found at the object in the street, after the opening and be
     expect(invites({ ...live, trial: { status: 'active' } })).toEqual([]);
     if (side?.entry && side.entry !== id) {
       expect(after[1]).toEqual(side);
-      expect(side.id).toBe('threeRoads');
-      const earlier = { facts: { ...live.facts, boundManuscript: false } };
-      if (offer(earlier, null)) expect(invites(earlier)).toEqual([after[0]]);
+      const home = place === 'downstairs' && object === 'lamp';
+      const story = home
+        ? 'home'
+        : episodes.find((k) => district[k].place === place && district[k].object === object);
+      const road = roads.find((row) => row.place === place && row.object === object);
+      // The lamp and district objects have an earlier invitation than
+      // the roads. Assert the actual second destination and its two gates.
+      expect(side).toMatchObject(
+        road ? { id: 'threeRoads', entry: road.id } : { id: 'episodes', entry: story }
+      );
+      const early = { facts: { ...live.facts, boundManuscript: false, delivered: false } };
+      if (offer(early, null)) expect(invites(early)).toEqual([after[0]]);
+      const homeAgain = { facts: { ...early.facts, delivered: true } };
+      if (offer(homeAgain, null))
+        expect(invites(homeAgain)).toEqual(road ? [after[0]] : [after[0], side]);
     }
     for (const l of b.letters) {
       for (const alt of l.forms || []) {

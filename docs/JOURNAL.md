@@ -4606,4 +4606,10 @@ Each of the twelve buildings has a working device. The first press sorts pears, 
 
 The nine market tests covered paths to the 21,600 combinations of doorway, town, season and repairs, all reachable machine states, all discoveries on one save and recovery after bad commands. Silent disposable Firefox ran all four seasons at the press, the eleven other workshops, a wrong stall, an incorrect bridge, a reload at the bench and both a touch walk and a simulated controller step. The narrowest screen was 320 pixels. See docs/revamp/expedition/year-market.md.
 
-Where the story stands, 50 of 64 milestones work here. The public release is still b673b17d. The game has 1,663 distinct adaptations on this Mac with seven new Marketplace scenes awaiting publication.
+### 587. Winter on the public road
+
+The published solo build c0fd1439 comes from local e402804e. The public index matches and the 21 screens and cold return worked on both the packaged copy and Pages. The 1,842 offline files include 543 registered V4 recordings. The first public download stopped before installation. The next attempt completed, reopened in a new offline tab, resumed a journey and reached the Palace. Removing the copy left the saved game untouched.
+
+The downstairs lamp and nine other case objects have a District story alongside the case. The old street check assumed that every second offer belonged to Three roads. It failed on the lamp. The revised check names the actual shared objects, ensures that the case stays first and requires the right milestone before each second offer appears. Of 1,281 checks, 1,280 passed on the first run and the corrected check passed with all 47 in the affected group on the same source. There was no game code change for that correction.
+
+Where the story stands, all 50 completed milestones and 1,663 of the proposed 1,850 writing subjects are public. The frozen release contains 462,096 reading words and 33,540 model words in 21 selected sources after sentence deduplication. A working copy counted during writing was ahead. This is an inventory of drafts, separate from time, listening coverage and teaching review.
