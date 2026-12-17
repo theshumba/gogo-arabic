@@ -1,14 +1,14 @@
 {
-  "stamp": "2026-12-17T03:12:00Z",
+  "stamp": "2026-12-17T03:16:54Z",
   "release": "daf5cec4",
   "next": ["2026-12-17T03:30:00Z", "2026-12-17T04:30:00Z"],
-  "note": "A father wants a month’s fees back. All the pages are blank. Lower the lamp until its light catches the wax tablet and take a coil of rope to the boat after the one with the red sail.",
+  "note": "Twenty-four people left a page in Basim’s rope book. One writer lied. Keep a sheet for your own evidence, or visit Lamis and piece her notes to Hani together.",
   "recent": "Take a rod to six shores, tend four fields, move Dima’s library and follow twenty-four evenings with Mum. Ten Palace hearings and the crooked row leave traces in eleven places.",
-  "headline": "The unused book",
+  "headline": "Who read copy forty-one?",
   "writing": [
     ["Story scenes", 26, 44, 182, "Sentences, Faris’s account and forty-two evenings with Mum, through the Coast."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
-    ["Evenings", 223, 225, 264, "One evening or one complete serial counts as a title."],
+    ["Evenings", 223, 227, 264, "216 single evenings and 11 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
     ["Books and circles", 76, 83, 176, "81 books, including 9 shorter editions. 2 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
@@ -17,13 +17,13 @@
     ["Inquiries", 131, 134, 192, "120 language patterns, 13 Palace hearings and a six-visit investigation in the grove."]
   ],
   "trail": [
+    ["2026-12-17T03:12:00Z", "daf5cec4", "The unused book", "A father wants a month’s fees back. All the pages are blank. Lower the lamp until its light catches the wax tablet and take a coil of rope to the boat after the one with the red sail.", 40, 1522, 1492],
     ["2026-12-17T03:11:15Z", "daf5cec4", "The miller’s cat", "Six witnesses and a sleeping basket. Is the cat the miller’s or is it the other way round? Dima opens her third drawer in the Library and Sanaa sets seven places for a council of six.", 40, 1521, 1492],
     ["2026-12-17T03:02:28Z", "daf5cec4", "Five cases for Salma’s class", "Follow two tracks through the sand to the stone tray. Fill the museum with rubbings, fish, insects, plant prints and compost. When the miller comes from the right, his class will need a different order.", 40, 1518, 1492],
     ["2026-12-17T02:56:11Z", "daf5cec4", "What Mum said on the quay", "Follow Mum to the Coast. At low tide, look on either side of the arch. Choose how to ask her about the sea, then read a letter and sort the words she said from the ones she kept back.", 39, 1518, 1492],
     ["2026-12-17T02:46:46Z", "daf5cec4", "A missing day and a missing dictionary", "Farah wants a line that will get Huda back to class. Tasnim needs to put her mother’s dictionary back together. Two more serials on the Library shelf, twenty-four nights each.", 39, 1512, 1492],
     ["2026-12-17T02:38:47Z", "daf5cec4", "A year of roses", "A right turn takes Adil to a different blue gate when he comes back from buying bread. The school’s water has been going to Yasir’s garden for a year. Carry the jug across a white bridge and make room for the shutters when the girls try twelve little pots at their windows.", 39, 1510, 1492],
-    ["2026-12-17T02:31:09Z", "daf5cec4", "The parcel on the step", "Both women are called Hana. One opens a box and gives three little cakes to her pupils before the name under the string comes to light. Count the steps in Pomegranate Lane, then use the end of a pen to open a fold stuck down with honey.", 39, 1509, 1492],
-    ["2026-12-17T02:26:15Z", "daf5cec4", "The charcoal on Mum’s board", "Trace the first letter, then wipe the board and change it. At the Mountain shelter a little gap can turn work into hope. Six more evenings with Mum are on this Mac.", 39, 1508, 1492]
+    ["2026-12-17T02:31:09Z", "daf5cec4", "The parcel on the step", "Both women are called Hana. One opens a box and gives three little cakes to her pupils before the name under the string comes to light. Count the steps in Pomegranate Lane, then use the end of a pen to open a fold stuck down with honey.", 39, 1509, 1492]
   ],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["daf5cec4",["Mum’s road",15957,1203],["Cases",13024,6219],["Evenings",39116,0],["Long letters",6047,2578],["Long shelf",91622,0],["At work",5201,1187],["Conversations",13019,2373],["Writing room",3388,6827],["Patterns",15292,5177],["Inquiries",16897,2611]],

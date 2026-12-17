@@ -4282,4 +4282,10 @@ A father wants a month’s fees back. All the pages are blank. Lower the lamp un
 
 The boy has been asked to read aloud in front of strangers. Only he has seen what the writer asked of his father in the first line. The distinction between here and anywhere changes what Mansur is willing to tell the court.
 
-Where the story stands, the thirteenth hearing adds 1,192 words of draft reading and 228 to reconstruct. Keep the boy’s name off the notice, then look at the work board in the Coast boatyard.
+### 524. Who read copy forty-one?
+
+Twenty-four people left a page in Basim’s rope book. One writer lied. Keep a sheet for your own evidence, or visit Lamis and piece her notes to Hani together.
+
+Warda’s yellow pages can be marked for closer inspection. Their references make an index. The last line on the white sheet belongs to the player. Lamis has six timetables to solve. Both stories keep a place on return.
+
+Where the story stands, the local shelf has 216 evenings and 11 shorter serials, each with 24 nights. The first nights and summaries are longer readings. The proposed length of the other nights remains open.

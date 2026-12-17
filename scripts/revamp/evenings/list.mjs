@@ -12,6 +12,8 @@ import {
   DOORSTEP,
   DAY,
   VILLAGE,
+  READERS,
+  LETTERS,
   CARTS,
 } from '../../../src/revamp/evenings/serialLog.js';
 import { serials } from '../../../src/revamp/evenings/tales/serials.js';
@@ -61,6 +63,8 @@ const length = (rows) => rows.reduce((n, row) => n + row.ar.trim().split(/\s+/u)
 const titles = {
   [DAY]: 'The missing day',
   [VILLAGE]: 'A dictionary of my village',
+  [READERS]: 'The book that its readers wrote',
+  [LETTERS]: "The astronomer's neighbour",
   [CARTS]: 'The library that moved house',
   [DOORSTEP]: 'Dates on the doorstep',
   [HOURS]: 'The man who was always on time',

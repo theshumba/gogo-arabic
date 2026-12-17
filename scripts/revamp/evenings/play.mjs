@@ -18,6 +18,9 @@ import { doors, household } from '../../../src/revamp/evenings/tales/doors/index
 import { entry as houseEntry } from '../../../src/revamp/evenings/tales/doors/ledger.js';
 import { doorstep } from '../../../src/revamp/evenings/tales/doorstep/index.js';
 import { nextSlip } from '../../../src/revamp/evenings/tales/doorstep/notes.js';
+import { letters as skyLetters } from '../../../src/revamp/evenings/tales/letters/index.js';
+import { nextJob as nextRoofJob } from '../../../src/revamp/evenings/tales/letters/days.js';
+import { readers, nextLeaf } from '../../../src/revamp/evenings/tales/readers/index.js';
 import { village } from '../../../src/revamp/evenings/tales/village/index.js';
 import { nextEntry } from '../../../src/revamp/evenings/tales/village/filing.js';
 import { missingDay } from '../../../src/revamp/evenings/tales/missingDay/index.js';
@@ -30,6 +33,10 @@ import { nextDuty } from '../../../src/revamp/evenings/tales/hours/timetable.js'
 import {
   DAY,
   VILLAGE,
+  READERS,
+  BASIM_BOOK,
+  LETTERS,
+  HANI_BOOK,
   TASNIM_BOOK,
   CARTS,
   CARAVAN,
@@ -49,6 +56,8 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(new URL(host).hostname));
 const out = '/tmp/gogo-evenings/';
 await mkdir(out, { recursive: true });
 const mode = process.argv.slice(2);
+const inLetters = mode.includes('letters') || mode.includes('all');
+const inReaders = mode.includes('readers') || mode.includes('all');
 const inVillage = mode.includes('village') || mode.includes('all');
 const inDay = mode.includes('missingDay') || mode.includes('all');
 const inCarts = mode.includes('carts') || mode.includes('all');
@@ -110,7 +119,7 @@ try {
           ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials, ...WORLDS.farm.trials]
           : inMarket
             ? [...OASIS_AND_LIBRARY, ...WORLDS.market.trials]
-            : inLibrary || inCarts || inDay || inVillage
+            : inLibrary || inCarts || inDay || inReaders || inLetters || inVillage
               ? OASIS_AND_LIBRARY
               : OASIS_AND_LIBRARY.slice(0, 7)
     ),
@@ -2024,6 +2033,241 @@ try {
       'Completed 24 village quarrels with 48 meanings, 216 replies, four summaries and 24 alphabetic insertions.'
     );
   }
+  // Shared walk for the letter, reader and gate books. Each keeps its own
+  // visit, exercise, return after a closed panel and side activity below.
+  async function playLibraryBook({
+    id,
+    bookId,
+    title,
+    teller,
+    first,
+    returnTo,
+    streetEntry = false,
+    journey,
+    exercise,
+    afterExercise,
+    onReply,
+    atDesk,
+    afterStory,
+  }) {
+    await page.setViewportSize(wide);
+    const state = async () => (await log()).series[id];
+    const cards = room.locator('.ev-cards button');
+    const shelf = async () => {
+      await open();
+      if (await button('Stories').count()) await tap('Stories');
+      await tap('Choose a story');
+      await tap(/^Library ·/);
+    };
+    const visit = async () => {
+      await shelf();
+      await tap(new RegExp('^' + title));
+    };
+    if (streetEntry) await street(bookId, true);
+    else {
+      await shelf();
+      await room.locator('.ev-grid button').filter({ hasText: returnTo }).first().tap();
+    }
+    await tap('Next line');
+    await tap('Ask ' + teller + ' · ' + title);
+    await tap('Start night 1');
+    await tap('Your nights');
+    await tap(returnTo);
+    assert.equal((await log()).files[bookId].page, 1);
+    await tap('Stories');
+    await tap(new RegExp('^' + title));
+    await tap('Start night 1');
+    for (const b of journey) {
+      const n = b.number,
+        ctx = { b, n, state, cards, visit };
+      if ([1, 5, 9, 13, 17, 24].includes(n)) await snap(first + '-night-' + n);
+      if (n === 2) await page.setViewportSize(small);
+      if (n === 11) await page.setViewportSize({ width: 960, height: 540 });
+      if (n === 3 || n === 12) await page.setViewportSize(wide);
+      await tap('Next page');
+      await exercise(ctx);
+      assert.equal((await state()).step, 2);
+      await afterExercise?.(ctx);
+      await tap('Where were we?');
+      for (const [i, q] of b.questions.entries()) {
+        const pick = q.choices.findIndex((c) => c.ar === q.answer);
+        await onReply?.({ ...ctx, q, pick, i });
+        await cards.nth(pick).tap();
+      }
+      if (b.recap) for (const row of b.recap) await cards.filter({ hasText: row.ar }).tap();
+      await cards.nth(n % 2).tap();
+      assert.equal((await state()).marks.length, n);
+      if (n === 24) await tap('All 24 nights');
+      if (n % 4 === 0) {
+        await atDesk(ctx);
+        console.log(first + ' · ' + n + ' nights retold');
+      }
+      if (n < 24) await tap('Start night ' + (n + 1));
+    }
+    assert.equal((await log()).files[bookId].page, 1);
+    await afterStory({ state, visit });
+    await snap(first + '-complete');
+    await tap('Return to the last night');
+    await tap('Summary');
+    await tap('Close');
+    console.log(title + ' · reached the last night, 216 replies and four recaps.');
+  }
+  if (inLetters)
+    await playLibraryBook({
+      id: LETTERS,
+      bookId: HANI_BOOK,
+      title: "The astronomer's neighbour",
+      teller: 'Hani',
+      first: 'letters',
+      returnTo: 'The mistake that became a road',
+      journey: skyLetters,
+      exercise: async ({ n, b, cards, state, visit }) => {
+        if (n === 1) {
+          await tap(b.strips[2]);
+          await tap('Whole note');
+          await snap('letters-fold');
+        }
+        if (n === 2) {
+          await tap('Meaning');
+          await cards.first().scrollIntoViewIfNeeded();
+          await snap('letters-pieces-small');
+          await tap('Meaning');
+        }
+        await tap(b.strips[0]);
+        if (n === 4) {
+          await tap('Close');
+          await visit();
+          await tap(/^Continue night 4/);
+          assert.equal((await state()).joined, true);
+          await snap('letters-resume');
+        }
+        await tap(b.strips[1]);
+      },
+      onReply: async ({ n, i, cards, pick }) => {
+        if (n === 5 && i === 2) {
+          await cards.nth((pick + 1) % 3).tap();
+          await tap('Meaning');
+          await snap('letters-intent');
+          await tap('Meaning');
+        }
+      },
+      atDesk: async ({ n, cards, state, visit }) => {
+        await tap(/^Plan a day on the roof/);
+        for (let w = nextRoofJob(await state()); w; w = nextRoofJob(await state())) {
+          const i = w.choices.indexOf(w.next);
+          if (w.cursor === 0) {
+            await cards.nth((i + 1) % 4).tap();
+            await tap('Meaning');
+            await snap('letters-jobs');
+            await tap('Meaning');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Plan a day on the roof/);
+            assert.equal((await state()).scheduled, 1);
+          }
+          if (w.cursor === 8) {
+            await page.setViewportSize(phone);
+            await tap('Show one day');
+            await cards.first().scrollIntoViewIfNeeded();
+            await snap('letters-jobs-phone');
+            await tap('Show one day');
+            await page.setViewportSize(wide);
+          }
+          await cards.nth(i).tap();
+          assert.equal((await state()).scheduled, w.cursor + 1);
+        }
+        if (n === 24) {
+          await tap(/^Finished days/);
+          await tap('Earlier day');
+          await snap('letters-days');
+        }
+        await tap('Back to Hani');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).scheduled, 24);
+        assert.equal((await state()).corrections, 2);
+        await tap(/^Correspondence/);
+        await tap('Meaning');
+        await tap('Previous note');
+        await page.setViewportSize(small);
+        await button('Next note').scrollIntoViewIfNeeded();
+        await snap('letters-post-small');
+        await tap('Next note');
+        await page.setViewportSize(wide);
+      },
+    });
+  if (inReaders)
+    await playLibraryBook({
+      id: READERS,
+      bookId: BASIM_BOOK,
+      title: 'The book that its readers wrote',
+      teller: 'Basim',
+      first: 'readers',
+      returnTo: "The bookseller's confession",
+      journey: readers,
+      streetEntry: true,
+      exercise: async ({ n, state }) => {
+        if (n === 2) {
+          await tap('Meaning');
+          await button('Leave clear').scrollIntoViewIfNeeded();
+          await snap('readers-mark-small');
+          await tap('Meaning');
+        }
+        await tap(n % 3 === 0 ? 'Mark for another look' : 'Leave clear');
+        assert.equal((await state()).dots.length, n);
+      },
+      onReply: async ({ n, i, cards, pick }) => {
+        if (n === 8 && i === 5) {
+          await cards.nth((pick + 1) % 3).tap();
+          await tap('Meaning');
+          await snap('readers-claim');
+          await tap('Meaning');
+        }
+      },
+      atDesk: async ({ state, visit }) => {
+        await tap(/^Find a missing reference/);
+        for (let w = nextLeaf(await state()); w; w = nextLeaf(await state())) {
+          const index = (b) => new RegExp('^' + b.number + ' · ');
+          if (w.cursor === 0) {
+            const wrong = w.volume.find((b) => b !== w.next);
+            await tap(index(wrong));
+            await tap('File page ' + wrong.number);
+            await tap('Meaning');
+            await snap('readers-miss');
+            await tap('Meaning');
+          }
+          if (w.cursor === 1) {
+            await tap('Close');
+            await visit();
+            await tap(/^Find a missing reference/);
+            assert.equal((await state()).located, 1);
+          }
+          await tap(index(w.next));
+          if (w.cursor === 7) {
+            await page.setViewportSize(phone);
+            await button('File page ' + w.next.number).scrollIntoViewIfNeeded();
+            await snap('readers-index-phone');
+            await page.setViewportSize(wide);
+          }
+          await tap('File page ' + w.next.number);
+          assert.equal((await state()).located, w.cursor + 1);
+        }
+        await tap('Back to Basim');
+      },
+      afterStory: async ({ state }) => {
+        assert.equal((await state()).located, 24);
+        assert.equal((await state()).corrections, 1);
+        await tap(/^Warda’s sheet/);
+        await tap('Meaning');
+        await tap('3 · Marked');
+        await page.setViewportSize(small);
+        await button('Close the sheet').scrollIntoViewIfNeeded();
+        await snap('readers-marked-small');
+        await page.setViewportSize(wide);
+      },
+    });
   assert(isEvenings(await log()));
   assert.deepEqual(errors, []);
 } catch (e) {

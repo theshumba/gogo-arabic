@@ -1,5 +1,32 @@
 // Only compact public choices and position counters are portable. No prose,
 // translated hand, typed passages or imported React modules on archive startup.
+export const READERS = 'SER-LIB-5';
+export const BASIM_BOOK = 'EVE-LIB-21';
+export const readerLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskBasim(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[READERS] ||
+    log.files?.[BASIM_BOOK] ||
+    f?.cataloguePassed ||
+    f?.libraryMasterPassed ||
+    f?.boundManuscript
+  );
+}
+export const LETTERS = 'SER-LIB-4';
+export const HANI_BOOK = 'EVE-LIB-06';
+export const letterLimit = (file) => Math.floor(file.marks.length / 4) * 4;
+export function canAskHani(opening, log) {
+  const f = opening?.facts;
+  return Boolean(
+    log.series?.[LETTERS] ||
+    log.files?.[HANI_BOOK] ||
+    f?.metHani ||
+    f?.observatoryPassed ||
+    f?.libraryMasterPassed ||
+    f?.boundManuscript
+  );
+}
 export const VILLAGE = 'SER-LIB-3';
 export const TASNIM_BOOK = 'EVE-LIB-22';
 export const villageLimit = (file) => Math.floor(file.marks.length / 4) * 4;
@@ -69,6 +96,8 @@ function validEpisodeState(file, id) {
     Object.keys(file).some(
       (k) =>
         !Object.hasOwn(firstEpisode(), k) &&
+        !(id === READERS && ['dots', 'located'].includes(k)) &&
+        !(id === LETTERS && ['scheduled', 'joined'].includes(k)) &&
         !(id === VILLAGE && ['senses', 'filed'].includes(k)) &&
         !(id === DAY && k === 'lined') &&
         !(id === CARTS && ['cart', 'sent'].includes(k)) &&
@@ -92,6 +121,23 @@ function validEpisodeState(file, id) {
     (id !== CARAVAN || !indexed(file.packed, Math.floor(marks.length / 6) * 12))
   )
     return false;
+  if (id === READERS) {
+    if (Object.hasOwn(file, 'located') && !indexed(file.located, readerLimit(file))) return false;
+    const expected = marks.length + Number(step >= 2);
+    if (
+      Object.hasOwn(file, 'dots')
+        ? typeof file.dots !== 'string' ||
+          file.dots.length !== expected ||
+          !/^[01]{0,24}$/.test(file.dots)
+        : expected !== 0
+    )
+      return false;
+  }
+  if (id === LETTERS) {
+    if (Object.hasOwn(file, 'scheduled') && !indexed(file.scheduled, letterLimit(file)))
+      return false;
+    if (Object.hasOwn(file, 'joined') && (file.step !== 1 || file.joined !== true)) return false;
+  }
   if (id === VILLAGE) {
     const expected = marks.length + Number(step >= 2);
     if (
@@ -161,8 +207,19 @@ export function validSeries(series) {
   if (!series || typeof series !== 'object' || Array.isArray(series)) return false;
   return Object.entries(series).every(
     ([id, file]) =>
-      [WELL, CARAVAN, SLATE, DOORS, HOURS, DOORSTEP, CARTS, DAY, VILLAGE].includes(id) &&
-      validEpisodeState(file, id)
+      [
+        WELL,
+        CARAVAN,
+        SLATE,
+        DOORS,
+        HOURS,
+        DOORSTEP,
+        CARTS,
+        DAY,
+        VILLAGE,
+        LETTERS,
+        READERS,
+      ].includes(id) && validEpisodeState(file, id)
   );
 }
 export function canAskJaddah(opening, log) {

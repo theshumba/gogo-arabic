@@ -12,6 +12,10 @@ import {
   DOORSTEP,
   SAFIYA_TENT,
   DAY,
+  READERS,
+  BASIM_BOOK,
+  LETTERS,
+  HANI_BOOK,
   VILLAGE,
   TASNIM_BOOK,
   FARAH_BOOK,
@@ -22,6 +26,8 @@ import { well, pilot } from './tales/well/index.js';
 import { caravan } from './tales/caravan/index.js';
 import { nextMatch, letters } from './tales/caravan/matching.js';
 import { village } from './tales/village/index.js';
+import { letters as skyLetters } from './tales/letters/index.js';
+import { readers } from './tales/readers/index.js';
 import { missingDay } from './tales/missingDay/index.js';
 import { nextLine as nextDayLine } from './tales/missingDay/timeline.js';
 import { carts } from './tales/carts/index.js';
@@ -44,6 +50,14 @@ vi.mock('./art/twilight.js', async (importOriginal) => ({
 vi.mock('./art/caravan.js', () => ({ composition: () => ({ seats: [] }), scene: () => null }));
 vi.mock('./art/village.js', () => ({
   composition: () => ({ seats: [], landmarks: [{ name: 'Village' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/letters.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Observatory' }] }),
+  scene: () => null,
+}));
+vi.mock('./art/readers.js', () => ({
+  composition: () => ({ seats: [], landmarks: [{ name: 'Bookshop' }] }),
   scene: () => null,
 }));
 vi.mock('./art/missingDay.js', () => ({
@@ -591,5 +605,74 @@ describe('the Script School dictionary', () => {
     expect(loadLog().series[VILLAGE].filed).toBe(1);
     click('Back to Tasnim');
     expect(status().long).toBe(35);
+  });
+});
+describe('an observatory letter', () => {
+  it('lets the first piece of a note travel through the map invitation and back', async () => {
+    fixture({ long: 23 });
+    const section = vi.fn();
+    const app = show({ entry: HANI_BOOK, placeId: 'observatory-roof', onSection: section });
+    click('Next line');
+    click("Ask Hani · The astronomer's neighbour");
+    expect(section).toHaveBeenLastCalledWith(LETTERS);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    const b = skyLetters[0];
+    click(b.strips[1]);
+    expect(screen.getByRole('status').textContent).toContain('later');
+    click('Whole note');
+    expect(screen.getByText(b.note.ar)).toBeTruthy();
+    click(b.strips[0]);
+    expect(loadLog().series[LETTERS].joined).toBe(true);
+    click('Your nights');
+    click('The mistake that became a road');
+    expect(section).toHaveBeenLastCalledWith(HANI_BOOK);
+    expect(loadLog().files[HANI_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: LETTERS });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click(b.strips[1]);
+    expect(loadLog().series[LETTERS].joined).toBeUndefined();
+    click('Where were we?');
+    for (const q of b.questions) click(q.answer);
+    click(b.keepsakes[1].ar);
+    click('Your nights');
+    click(/^Correspondence/);
+    expect(screen.getByText(b.heading.ar)).toBeTruthy();
+    expect(status().long).toBe(23);
+  });
+});
+describe('the bookkeeper’s private index', () => {
+  it('preserves a marked page through a return to the bookstall', async () => {
+    fixture({ long: 18 });
+    const section = vi.fn();
+    const app = show({ entry: BASIM_BOOK, placeId: 'bookstall', onSection: section });
+    click('Next line');
+    click('Ask Basim · The book that its readers wrote');
+    expect(section).toHaveBeenLastCalledWith(READERS);
+    await act(async () => vi.dynamicImportSettled());
+    click('Start night 1');
+    click('Next page');
+    click('Mark for another look');
+    expect(loadLog().series[READERS].dots).toBe('1');
+    click('Your nights');
+    click("The bookseller's confession");
+    expect(section).toHaveBeenLastCalledWith(BASIM_BOOK);
+    expect(loadLog().files[BASIM_BOOK].page).toBe(1);
+    app.unmount();
+    show({ entry: READERS });
+    await act(async () => vi.dynamicImportSettled());
+    click(/^Continue night 1/);
+    click('Where were we?');
+    const b = readers[0];
+    for (const q of b.questions) click(q.answer);
+    click(b.keepsakes[1].ar);
+    click('Your nights');
+    click(/^Warda’s sheet/);
+    expect(screen.getByText(b.rating.ar)).toBeTruthy();
+    expect(screen.queryByText(readers[1].topic.ar)).toBeNull();
+    expect(status().long).toBe(18);
   });
 });
