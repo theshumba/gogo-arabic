@@ -374,4 +374,10 @@ export const editions = [
     false,
     () => import('./stories/addressee.js'),
   ],
+  [
+    'CIR-24|Palace|The first line again|السَّطْرُ الْأَوَّلُ مَرَّةً أُخْرَى|Abeer|Plate|We lent the first story we ever read to a roomful of strangers. They’ve brought it back with an invitation for one member of the circle. There’s no name on it.',
+    3518,
+    false,
+    () => import('./stories/secondHelp.js'),
+  ],
 ];

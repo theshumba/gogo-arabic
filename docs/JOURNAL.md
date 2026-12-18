@@ -5230,4 +5230,8 @@ The index now has longer chapters up to fifteen. Badr’s register, a misfiled b
 
 What happened follows a report back to the people who were there. The other shore follows two cousins over thirty years. The two short editions have 56 sittings, 10,336 words and 112 word guides. In quiet Firefox the last of 218 and 228 pages led to the next recommendations.
 
-Where the story stands, the local shelf holds 132 books and 23 circles in 1,391 sittings. The base editions have 560,468 Arabic reading words. Longer chapters keep their own tally. 41 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 714. The first line again
+
+The last circle follows a borrowed story back to the first evening. One verb leads to a reader whose name was left off the roll. The circle brings 3,518 Arabic words and 73 passages in five sittings. Silent Firefox reached the last of its 78 pages and all 233 pages of The envelope writers.
+
+Where the story stands, the local shelf holds 132 books and 24 circles in 1,396 sittings. The base editions have 563,986 Arabic reading words. Longer chapters keep their own tally. 41 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

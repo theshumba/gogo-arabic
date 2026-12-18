@@ -3,6 +3,7 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'CIR-24': 'What else could the guest have done with the same Arabic verb?',
   'SHE-5-20': 'Can the same envelope have two recipients on two different Thursdays?',
   'CIR-23': 'Whose reason for stopping is missing from the notice on the wall?',
   'SHE-5-19':

@@ -139,3 +139,5 @@ SHE-5-19, The stargazer’s sister, adds one hidden book, 12 sittings, 12,146 Ar
 CIR-23, The unfinished stair, adds 5 sittings, 3,561 Arabic words, 65 passages, 55 sets of loose pages and 2 restorations. Umar brings four accounts of a fifth step to the circle, where a witness has a handkerchief tied round a load of clothes. Draft for review.
 
 SHE-5-20, The envelope writers, adds one hidden book, 12 sittings, 10,876 Arabic words, 221 passages, 197 sets of loose pages and 4 restorations. On his apprentice’s last day Raif revisits the first envelope he ever wrote, with two hands over the shop, a repeated school exercise and two very different ways to read the last person out. Draft for review.
+
+CIR-24, The first line again, adds 5 sittings, 3,518 Arabic words, 73 passages, 63 sets of loose pages and 2 restorations. Umar’s return to the original supper turns on the two meanings of a single Arabic verb and a reader left off the roll. Draft for review.
