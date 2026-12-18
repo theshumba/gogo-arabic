@@ -51,3 +51,15 @@ Camp · 5,160 Arabic words · 56 glossary entries
 Seven points on one desert crossing, each retold by a guide, a child, a hat merchant and a man fleeing a debt. An extra head and a duck’s footprint lead back to a promise about a hundred baskets or, for the merchant, two lost hours.
 
 Camp · 5,151 Arabic words · 56 glossary entries
+
+## If · SHE-7-09
+
+An uncertain week at a mountain print shop. Fourteen paired decisions in a fundraiser for school windows. Choose what to do with the evidence available, then read Zahra’s account of what she tried and whose news changed the outcome.
+
+Mountain · 5,124 Arabic words · 56 glossary entries
+
+## The winter road · SHE-7-10
+
+Siham remembers four winters across thirty years, a long woollen road in a watchman’s house and the lessons on the other side of a cut. Latifa’s reasons for returning to the book stay hers. This short edition retains the four winter arcs.
+
+Mountain · 5,120 Arabic words · 56 glossary entries

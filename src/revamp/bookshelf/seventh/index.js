@@ -48,6 +48,18 @@ export const editions = [
     true,
     () => import('./crossing.js'),
   ],
+  [
+    'SHE-7-09|Mountain|If|لَوْ|Zahra|Mark|You have the little mountain print shop for one week. Before turning each pair of pages choose what you would print in my place. I’ll tell you what I did and who came knocking afterwards.',
+    5124,
+    true,
+    () => import('./ifs.js'),
+  ],
+  [
+    'SHE-7-10|Mountain|The winter road|طَرِيقُ الشِّتَاءِ|Latifa|Sky|Four times through this book and the first snowfall still takes me by surprise. Don’t ask why I keep going back. Walk the length of the carpet before you turn the lamp down.',
+    5120,
+    true,
+    () => import('./winter.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -65,4 +77,8 @@ export const opening = {
     'Keep Hind’s question about the price of a wash beside the guest’s story of the inn. Which hours count in each?',
   'SHE-7-08':
     'Lay Maha’s drawing of the walker beside Salim’s two underlined words. Which way was the flag moving?',
+  'SHE-7-09':
+    'Choose whether to print Najwa’s name before you read why she missed the meeting. Keep your answer for Saturday.',
+  'SHE-7-10':
+    'Keep the button at the mulberry and the plate that grows cold at the door. Who has a place on the road as the snow begins?',
 };
