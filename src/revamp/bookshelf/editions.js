@@ -356,4 +356,10 @@ export const editions = [
     false,
     () => import('./stories/twoLeaves.js'),
   ],
+  [
+    "SHE-5-19|Camp|The stargazer's sister|أُخْتُ رَاصِدِ النُّجُومِ|Khawla|Sky|Brother, if you’ve finished counting stars for the night count the things already done in this house before you open your eyes. I’ll lend you a pencil.",
+    12146,
+    false,
+    () => import('./stories/blueHour.js'),
+  ],
 ];

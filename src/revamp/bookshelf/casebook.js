@@ -3,6 +3,8 @@
 import { opening as sixth } from './sixth/index.js';
 import { opening as seventh } from './seventh/index.js';
 const opening = {
+  'SHE-5-19':
+    'Keep both versions of tomorrow and both views across the water. Which marks are evidence of somebody else’s work?',
   'CIR-22':
     'Mark the shortest silence and both uses of leaves. Can you fit two speakers to what Badr heard?',
   'SHE-5-18':

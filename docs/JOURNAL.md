@@ -5162,4 +5162,8 @@ There is a different box in Mum’s account of Marketplace. Iman remembers her f
 
 Two more Grade Seven stories have reached their last pages. In If, fourteen decisions change a week at the print shop. In The winter road, Siham returns to six brass buttons over thirty years. These shorter editions add 10,244 words and 56 sittings. After a pause in the build, the board has a new departure window.
 
-Where the story stands, the local shelf holds 127 books and 22 circles in 1,286 sittings. It has 518,257 Arabic reading words. 38 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 699. The stargazer’s sister
+
+The stargazer’s sister has twelve sittings and 12,146 draft Arabic words across 211 passages. Khawla and her brother trade jobs before they can put their accounts together. A visit to the wool market leaves two different mornings on the same page.
+
+Where the story stands, the local shelf holds 128 books and 22 circles in 1,298 sittings. It has 530,403 Arabic reading words. 38 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

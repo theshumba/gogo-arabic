@@ -133,3 +133,5 @@ CIR-21, The second brother, adds five evenings, 3,576 Arabic words, 71 passages,
 SHE-5-18, The auction, adds one hidden book, 12 sittings, 11,291 Arabic words, 207 passages, 183 sets of loose pages and 4 restorations. At Karim’s last sale Dalal keeps the book while eleven secrets come out among the buyers. Changing the endings of two words at the foot of her page makes a sale into an invitation. Draft for review.
 
 CIR-22, A conversation overheard, adds 5 sittings, 3,562 Arabic words, 67 passages, 57 sets of loose pages and 1 restoration. Badr hears six lines in a public rehearsal. A cook and a printer try to fit an entirely different conversation into the same five silent gaps. The shortest one leaves room for a single word. Draft for review.
+
+SHE-5-19, The stargazer’s sister, adds one hidden book, 12 sittings, 12,146 Arabic words, 211 passages, 187 sets of loose pages and 5 restorations. Before sunrise Khawla sees a star from the bread round. Her brother sees it somewhere else. Keep both their accounts across an exchange of jobs and two mornings by the wool market. The ninth sitting follows those two mornings together. Draft for review.
