@@ -3,6 +3,134 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'INQ-05': [
+    {
+      title: 'Salim’s line',
+      clue: both(
+        'أُرِيدُ أَوَّلَ حَرْفٍ مِنِ اسْمِ مُعَلِّمَتِي تَسْنِيمَ وَحْدَهُ.',
+        'I want the first letter of my teacher Tasnim’s name, on its own.'
+      ),
+      action: 'Move the glass. Leave his chalk line in place.',
+      moves: ['Three above', 'One below', 'Two above'],
+      captions: [
+        'Three dots sit above the line. None are left in the tray.',
+        'One dot sits under the line and two are in the tray.',
+        'Two dots sit above the line. One remains in the tray.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'Wafa has given both brothers a seat. Their sister is still on the shore.',
+      found: both(
+        'نُقْطَتَانِ فَوْقَ الْخَطِّ. هٰذِهِ تَاءٌ.',
+        'Two dots above the line. That is a tā.'
+      ),
+    },
+    {
+      title: 'In the cupboard',
+      clue: both(
+        'فِي أَعْلَى الصَّحْنِ ثُلْمَةٌ عَنِ الْيَمِينِ وَفِي أَسْفَلِهِ مِشْبَكَانِ.',
+        'The dish has a notch at the top right and two staples near the bottom.'
+      ),
+      action: 'Which dish could Ghaliya pick out with her eyes closed?',
+      moves: ['Bottom right', 'Top left', 'Top right'],
+      captions: [
+        'The notch is on the lower right and there is one repair on the lower left.',
+        'Two staples at the bottom. A piece is missing from the upper left.',
+        'A piece is missing from the upper right. There are two staples below.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Both repairs and the chip must match the drawing on the left.',
+      found: both(
+        'أَجِدُ الثُّلْمَةَ بِإِبْهَامِي قَبْلَ أَنْ أَرَى الصَّحْنَ.',
+        'My thumb finds the notch before I see the dish.'
+      ),
+    },
+    {
+      title: 'The little hill',
+      clue: both(
+        'يَنْبَغِي أَنْ تَبْقَى النُّقْطَةُ حَيْثُ أَضَعُهَا حَتَّى أُحَرِّكَهَا بِيَدِي.',
+        'I want my dot to stay where I put it until I move it by hand.'
+      ),
+      action: 'Use the same sloping board for all three. Choose the piece that stayed at the top.',
+      moves: ['Glass button', 'Date stone', 'Bead'],
+      captions: [
+        'The flat back rests against the wood at the high end on the left.',
+        'The tip of the date stone catches in a scratch midway down.',
+        'A trail in the dust leads to the round bead at the low end.',
+      ],
+      start: 2,
+      answer: 0,
+      retry: 'Look at the underside. What touches the wood along its whole length?',
+      found: both(
+        'لِلْقِطْعَةِ الزَّرْقَاءِ ظَهْرٌ مُسَطَّحٌ يُثَبِّتُهَا عَلَى الْخَشَبِ.',
+        'The blue piece has a flat back to hold it steady on the wood.'
+      ),
+    },
+    {
+      title: 'An order from Naila',
+      clue: both(
+        'سِتُّ قِطَعٍ عَلَى قَدْرِ هٰذِهِ الدَّوَائِرِ مِنْ غَيْرِ ثُقُوبٍ.',
+        'Six pieces the size of these circles. No holes.'
+      ),
+      action: 'Which order belongs to the school?',
+      moves: ['First box', 'Second box', 'Third box'],
+      captions: [
+        'Five smooth pieces and one empty hollow.',
+        'Six smooth pieces. The glass is solid all the way across.',
+        'Six blue pieces pierced for thread.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Naila had no intention of sewing these on a shirt.',
+      found: both(
+        'كُلُّ دَائِرَةٍ فِي الرِّسَالَةِ تَقَابِلُهَا قِطْعَةٌ فِي الصُّنْدُوقِ.',
+        'Each circle in the letter has a piece to match it in the box.'
+      ),
+    },
+    {
+      title: 'A cupboard without a door',
+      clue: both(
+        'أُرِيدُ أَنْ أَرَى الْحُفَرَ السِّتَّ مِنْ غَيْرِ أَنْ أُحَرِّكَ الْحَجَرَ.',
+        'I want to see all six hollows without moving the stone.'
+      ),
+      action: 'Slide the little board underneath the stone. Leave every hollow within reach.',
+      moves: ['Right leg', 'Between', 'Left leg'],
+      captions: [
+        'The right leg hides the middle pair.',
+        'The board clears both legs. Two rows of three show.',
+        'Two hollows are behind the left leg.',
+      ],
+      start: 0,
+      answer: 1,
+      retry: 'The board is narrow enough to slide into the gap between the supports.',
+      found: both(
+        'يَتَّسِعُ مَا بَيْنَ الرِّجْلَيْنِ لِلَّوْحِ كُلِّهِ.',
+        'The gap between the supports takes the whole board.'
+      ),
+    },
+    {
+      title: 'A name we don’t know',
+      clue: both(
+        'نَبْدَأُ مِنَ الْيَمِينِ بِحَلْقَةٍ فَارِغَةٍ ثُمَّ نُعَلِّقُ الْأَشْرِطَةَ الثَّلَاثَةَ.',
+        'Start on the right with an empty ring and hang the three ribbons after it.'
+      ),
+      action: 'Which display leaves room for an earlier name?',
+      moves: ['Four ribbons', 'Leave the right', 'Leave the left'],
+      captions: [
+        'A ribbon on each of the four rings.',
+        'Three occupied rings. The one on the far right is empty.',
+        'Three occupied rings. The empty ring is on the far left.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Where would you begin to read a line of Arabic?',
+      found: both(
+        'يَبْقَى مَكَانٌ لِاسْمٍ آخَرَ إِنْ عَرَفْنَاهُ يَوْمًا.',
+        'There is room for another name if we ever find it.'
+      ),
+    },
+  ],
   'INQ-04': [
     {
       title: 'Two sides to one leaf',

@@ -229,3 +229,7 @@ The third investigation has 4,661 draft Arabic reading words and 461 in 54 sampl
 ## The book with no first page
 
 The fourth investigation has 4,735 Arabic reading words and 452 in the 54 model answers. The reader solves six physical puzzles including the choice of which work belongs to the original author. Firefox completed the 150 turns and the two return visits to the small blue book. The draft needs teacher review.
+
+## Who taught the teacher?
+
+The fifth field investigation adds 4,598 Arabic reading words and 464 in its 54 model answers. All six visits, the four questions from Salim’s sister, six models and both changes on the return walk have been played in silent Firefox. The writing is a draft for a teacher to review.

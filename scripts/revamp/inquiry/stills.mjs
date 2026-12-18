@@ -45,6 +45,7 @@ import { paintLastNod } from '../../../src/revamp/inquiry/lastNod.js';
 import { paintRim, paintRimRoom } from '../../../src/revamp/inquiry/fields/rim.js';
 import { paintMarkers, paintMarkersRoom } from '../../../src/revamp/inquiry/fields/markers.js';
 import { paintLeaf, paintLeafRoom } from '../../../src/revamp/inquiry/fields/leaf.js';
+import { paintTeacher, paintTeacherRoom } from '../../../src/revamp/inquiry/fields/teacher.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -475,5 +476,17 @@ for (let j = 0; j < 4; j++)
   sheet('leaf-room' + j, 'Basim’s bookstall', ...size, (plot, _paste, actor, take) =>
     paintLeafRoom(plot, j, actor, take)
   );
+for (let j = 0; j < 8; j++)
+  sheet('teacher-room' + j, 'The teacher’s teacher', ...size, (plot, _paste, actor, take) =>
+    paintTeacherRoom(plot, j, actor, take)
+  );
+for (let j = 0; j < 6; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'teacher-' + j + '-' + pos,
+      'The teacher’s glass counters',
+      ...size,
+      (plot, _paste, _actor, take) => paintTeacher(plot, j, pos, take)
+    );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

@@ -367,6 +367,13 @@ export const docket = [
     'Everybody who has read it has imagined one. Is the real one anywhere?',
     () => import('./matters/INQ-04.js'),
   ],
+  [
+    'INQ-05',
+    'Library',
+    'Who taught the teacher?',
+    'Ask Tasnim. Then ask whoever taught Tasnim. How far back can you go?',
+    () => import('./matters/INQ-05.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

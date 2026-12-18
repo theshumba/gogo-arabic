@@ -271,6 +271,37 @@ try {
           await shot(id + '-turn');
           await p.setViewportSize({ width: 390, height: 828 });
         }
+        if (id === 'INQ-05') {
+          await btn('Play with Salim’s sister').tap();
+          const stone = panel.locator('.iq-sister');
+          await stone.locator('h3').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+          await shot(id + '-sister-start');
+          await btn('Read it to her').tap();
+          await stone.locator('.rr-mistake').waitFor();
+          for (const [i, up] of [true, false, false, true].entries()) {
+            if (i !== 2) await btn(up ? 'One above' : 'Two below').tap();
+            assert.equal(
+              (await stone.locator('.iq-stone').textContent()).trim(),
+              up ? 'بِنْتٌ' : 'بَيْتٌ'
+            );
+            await btn('See the meaning').tap();
+            await btn('Read it to her').tap();
+            await fits();
+            if (i === 1) {
+              await stone.locator('h3').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+              await shot(id + '-sister');
+              await p.setViewportSize({ width: 1220, height: 860 });
+            }
+            if (i === 3) {
+              await stone.locator('h3').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+              await shot(id + '-sister-desk');
+              await btn('Play again').tap();
+              await p.setViewportSize({ width: 390, height: 828 });
+            } else await btn('Her next question').tap();
+          }
+          await btn('Leave the stone').tap();
+          assert.equal(await save(), original);
+        }
         await btn('Play with the models').tap();
         for (const [n, part] of book.parts.entries()) {
           const mat = exhibit(id, n);

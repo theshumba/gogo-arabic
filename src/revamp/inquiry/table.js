@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'script-court|chalk',
+    [
+      'INQ-05',
+      'Three ribbons hang on the cord where the caretaker dries his handkerchiefs. A fourth ring has no name. Salim has a question for anyone who tries to fill it.',
+      'There is a shallow tray on the low bench. Somebody has moved the upper thread down a little, just within reach of a very small hand.',
+      'In the Library, find the chalk on the flat stone in the west garden of the Script School.',
+    ],
+  ],
+  [
     'bookstall|small book',
     [
       'INQ-04',

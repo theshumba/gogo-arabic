@@ -46,6 +46,7 @@ import { paintLastNod } from './lastNod.js';
 import { paintRim } from './fields/rim.js';
 import { paintMarkers } from './fields/markers.js';
 import { paintLeaf } from './fields/leaf.js';
+import { paintTeacher } from './fields/teacher.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -358,6 +359,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'INQ-02') return paintRim(plot, part, position, take);
   if (id === 'INQ-03') return paintMarkers(plot, part, position, take);
   if (id === 'INQ-04') return paintLeaf(plot, part, position, take);
+  if (id === 'INQ-05') return paintTeacher(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

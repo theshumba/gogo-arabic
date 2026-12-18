@@ -36,4 +36,12 @@ export const stations = {
     take: 'Take this to Basim',
     invite: 'Open at page three',
   },
+  'INQ-05': {
+    world: 'Library',
+    scene: 'teacher',
+    title: 'Tasnim’s west garden',
+    host: 'Tasnim',
+    take: 'Bring it to Tasnim',
+    invite: 'Ask who taught Tasnim',
+  },
 };

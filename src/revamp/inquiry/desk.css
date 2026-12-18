@@ -357,3 +357,25 @@
 .iq-first .iq-task .rr-quote .kt-ar {
   display: block;
 }
+
+.iq-stone {
+  text-align: center;
+  background: var(--surface-panel-shade);
+  color: var(--ink);
+  padding-block: 0.45rem;
+  margin-block: 0 0.5rem;
+  border-bottom: 3px solid var(--p-parch-shade);
+}
+.iq-desk .iq-stone .kt-ar {
+  font-size: clamp(2.8rem, 7vw, 4rem);
+  line-height: 1.8;
+}
+.iq-sister .iq-task > button {
+  margin-top: 0.5rem;
+}
+.iq-sister h3 span {
+  white-space: nowrap;
+}
+.iq-sister h3 {
+  text-wrap: balance;
+}

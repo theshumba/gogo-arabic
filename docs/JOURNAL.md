@@ -5096,4 +5096,10 @@ The fifth book in Grade Seven takes Riham to three settlements. When she gets ho
 
 The twenty-first reading circle brings 71 passages and 3,576 draft Arabic words. Return to the back of a curtain, measure the same wall twice and put your name on the hem.
 
-Where the story stands, the local shelf holds 117 books and 21 circles in 1,049 sittings. It has 458,420 Arabic reading words. 29 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 685. Who taught the teacher?
+
+Look at the chalk in the west garden of the Script School. Move a glass dot without rubbing out Salim’s chalk line. Ask the woman who taught his teacher.
+
+A house turns into a girl when the middle letter changes. After the last visit, sit with Salim’s sister to try the same two words four ways. Nobody has to get a mark or give up the ending they kept.
+
+Where the story stands, the fifth field investigation adds 4,598 Arabic reading words and 464 in its 54 model answers. All six visits, the four questions from Salim’s sister, six models and both changes on the return walk have been played in silent Firefox. The writing is a draft for a teacher to review.

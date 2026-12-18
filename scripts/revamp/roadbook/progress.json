@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-18T00:00:34Z",
+  "stamp": "2026-12-18T00:10:18Z",
   "release": "52f3e409",
   "next": ["2026-12-18T00:30:00Z", "2026-12-18T01:15:00Z"],
-  "note": "Afaf sees a brother mentioned once in a story. Five evenings in the Palace take you from that single line to twenty years of names on the back of a red curtain.",
+  "note": "Look at the chalk in the west garden of the Script School. Move a glass dot without rubbing out Salim’s chalk line. Ask the woman who taught his teacher.",
   "recent": "All 48 serials have playable shorter editions. Sit in Sadiqa’s chair and collect letters after the last of the 48 hearings. Huda is waiting on the Grade Seven shelf.",
-  "headline": "The second brother",
+  "headline": "Who taught the teacher?",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -14,18 +14,18 @@
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
-    ["Inquiries", 169, 172, 192, "120 language patterns, 48 Palace hearings and 4 six-visit investigations."]
+    ["Inquiries", 169, 173, 192, "120 language patterns, 48 Palace hearings and 5 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-18T00:00:34Z", "52f3e409", "The second brother", "Afaf sees a brother mentioned once in a story. Five evenings in the Palace take you from that single line to twenty years of names on the back of a red curtain.", 55, 1792, 1776],
     ["2026-12-17T23:48:38Z", "52f3e409", "Water and neighbours", "Three villages lend Riham their rules for sharing water. A moving shadow, a cracked pot and a borrowed roof all have something to say about the next dry summer.", 55, 1791, 1776],
     ["2026-12-17T23:42:04Z", "52f3e409", "The first page is yours", "Write a beginning for Basim. Choose the way the story opens and the clue the boy recognises. Add a line of your own and keep the Arabic page.", 55, 1790, 1776],
     ["2026-12-17T23:38:46Z", "52f3e409", "The third opinion", "Rana says Sabiq keeps every appointment. Bishr says Sabiq left his sister waiting for forty years. Both writers invented him. Which parts of his life can you keep?", 55, 1790, 1776],
     ["2026-12-17T23:36:10Z", "52f3e409", "The book with no first page", "Open the small book at Basim’s bookstall in the Library. A letter in the first line, a stain from Rima’s tea and the spacing of three knocks lead you to a story with more beginnings than endings.", 55, 1789, 1776],
     ["2026-12-17T23:27:46Z", "52f3e409", "The seal and The spring", "Two new Grade Six stories. Follow forty school tables from the Palace and a rumour about pear water across the rooftops of the Oasis.", 55, 1788, 1776],
-    ["2026-12-17T23:22:54Z", "52f3e409", "Why keep an empty seat?", "In Four generations of scales, the weigh house is crowded. Dunya has to explain why a bench should stay where nobody has sat for ten years.", 55, 1786, 1776],
-    ["2026-12-17T23:16:28Z", "52f3e409", "The value of shade", "A nursery buys a patched awning. Seven market stalls find out what the shade was worth.", 55, 1785, 1776]
+    ["2026-12-17T23:22:54Z", "52f3e409", "Why keep an empty seat?", "In Four generations of scales, the weigh house is crowded. Dunya has to explain why a bench should stay where nobody has sat for ten years.", 55, 1786, 1776]
   ],
-  "work": [17,15,5,21,48,4],
+  "work": [17,15,5,21,48,5],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["52f3e409",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",132717,0],["Long letters",6027,2572],["Long shelf",383801,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",64927,11805],["The green thread",773,0],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [
