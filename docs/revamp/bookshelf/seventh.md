@@ -63,3 +63,15 @@ Mountain · 5,124 Arabic words · 56 glossary entries
 Siham remembers four winters across thirty years, a long woollen road in a watchman’s house and the lessons on the other side of a cut. Latifa’s reasons for returning to the book stay hers. This short edition retains the four winter arcs.
 
 Mountain · 5,120 Arabic words · 56 glossary entries
+
+## What happened · SHE-7-11
+
+Hanan goes back over her first line for the harbour paper with the girl about to take her chair. Follow a travelling shoe, a missing quarter hour and the changing object of a verb through the harbour registers.
+
+Coast · 5,136 Arabic words · 56 glossary entries
+
+## The other shore · SHE-7-12
+
+Rana waves a map stitched inside her sleeve. Salma has lost a sandal on the quay. Thirty years of letters between two visits follow an orchard, a school and a grandmother who wants to wake when she likes.
+
+Coast · 5,200 Arabic words · 56 glossary entries

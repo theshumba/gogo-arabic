@@ -5226,4 +5226,8 @@ In the kitchen, count plates on five trays, measure the spoons of dressing and l
 
 The index now has longer chapters up to fifteen. Badr’s register, a misfiled book on pears and a six-toed foot are among the additions. Three chapters add 3,015 Arabic reading words, 100 bilingual passages and 37 word guides. Both bookmarks are kept separately.
 
-Where the story stands, 595 of 1,620 sittings meet the planned length. The 17 longer chapters have added 15,931 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,136,203. Language review and observed time are still open.
+### 713. The other shore
+
+What happened follows a report back to the people who were there. The other shore follows two cousins over thirty years. The two short editions have 56 sittings, 10,336 words and 112 word guides. In quiet Firefox the last of 218 and 228 pages led to the next recommendations.
+
+Where the story stands, the local shelf holds 132 books and 23 circles in 1,391 sittings. The base editions have 560,468 Arabic reading words. Longer chapters keep their own tally. 41 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

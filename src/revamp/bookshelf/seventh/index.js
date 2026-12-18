@@ -60,6 +60,18 @@ export const editions = [
     true,
     () => import('./winter.js'),
   ],
+  [
+    'SHE-7-11|Coast|What happened|مَاذَا حَدَثَ؟|Hanan|Wave|I’ve kept two reports of one evening at the harbour. Both are true. Only one will help you decide whether to go down to the pier.',
+    5136,
+    true,
+    () => import('./report.js'),
+  ],
+  [
+    'SHE-7-12|Coast|The other shore|الضِّفَّةُ الْأُخْرَى|Rana|Wave|My cousin and I shared a room for seven nights. By the eighth we had a plan for the next thirty years. We kept exactly one part of it.',
+    5200,
+    true,
+    () => import('./shore.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -81,4 +93,8 @@ export const opening = {
     'Choose whether to print Najwa’s name before you read why she missed the meeting. Keep your answer for Saturday.',
   'SHE-7-10':
     'Keep the button at the mulberry and the plate that grows cold at the door. Who has a place on the road as the snow begins?',
+  'SHE-7-11':
+    'Draw the harbour from Hanan’s chair. What must she lose to keep the whole clock in view?',
+  'SHE-7-12':
+    'Keep Salma’s first sum. Which of the girls’ assumptions will keep a family from travelling?',
 };
