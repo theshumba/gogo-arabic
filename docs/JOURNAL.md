@@ -5200,4 +5200,8 @@ A short book can answer to its name on the shelf long before its chapters reach 
 
 The apprentice studied a table before any of the adults thought to look underneath. A hand reached down into damp plaster. Najwa’s father had a basin waiting for him. The fourth through sixth longer readings of The index add 107 passages and 44 word guides. All six can be left and resumed without moving the old ribbon.
 
-Where the story stands, 574 of 1,620 sittings meet the planned length. The 8 longer chapters have added 6,906 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,155,965. Language review and observed time are still open.
+### 707. An extra span of sea blue
+
+The seventh through ninth chapters of The index have 102 extra bilingual passages. A missing boat and a seamstress’s way of checking an estimate need a second look. The longer readings add 3,003 Arabic words and 41 word guides. Both questions in each of the nine chapters are reachable from the same ribbon.
+
+Where the story stands, 577 of 1,620 sittings meet the planned length. The 11 longer chapters have added 9,909 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,152,976. Language review and observed time are still open.
