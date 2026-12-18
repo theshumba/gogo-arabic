@@ -30,7 +30,10 @@ export default function FirstPage({ sheet, change }) {
   const move = (patch) => change({ ...sheet, ...patch });
   const switchSide = (other) => {
     move({ turned: other });
-    head.current?.focus({ preventScroll: true });
+    head.current
+      ?.closest('.iq-first')
+      ?.querySelector('.iq-task button.primary')
+      ?.focus({ preventScroll: true });
     head.current?.scrollIntoView({ block: 'start' });
   };
   return (

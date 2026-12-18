@@ -5148,4 +5148,8 @@ In A school for forgers, one cup hides a surprising amount. In The teacher of ec
 
 The guest had slipped behind The guest’s diary and The guest who paid. The new search takes a whole title in either language first, even without the Arabic vowel marks. A search for a word still brings in the other guests and respects the chosen grade and place. The shorter title now opens and plays through all 242 passages.
 
-Where the story stands, the changes to search work locally alongside the 125 books and 22 circles.
+### 696. A hand stays on the page
+
+Turning the page at Basim’s stall used to leave the keyboard on a heading. Now the control that turns it back stays under the player’s hand. In the game with Salim’s sister the next row opens on the chosen stone. Both stories went from the desk to the street again with each of the two endings.
+
+Where the story stands, both Library games have the new controls locally and keep their existing saves.

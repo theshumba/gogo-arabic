@@ -53,7 +53,10 @@ export default function Sister() {
   };
   useLayoutEffect(() => {
     if (open) {
-      heading.current?.focus({ preventScroll: true });
+      heading.current
+        ?.closest('.iq-sister')
+        ?.querySelector('.rr-switch button[aria-pressed="true"]')
+        ?.focus({ preventScroll: true });
       heading.current?.scrollIntoView({ block: 'nearest' });
     }
   }, [step, open]);
