@@ -7,6 +7,10 @@ import { chapterKey, maxLine } from './longMarks.js';
 // Extra word counts keep the catalogue small. Each is compared with its
 // text in long.test.js, before any reader chooses a length.
 const inserts = [
+  ['SHE-4-02/4', 368, () => import('./long/SHE-4-02/04.js')],
+  ['SHE-4-02/3', 376, () => import('./long/SHE-4-02/03.js')],
+  ['SHE-4-02/2', 382, () => import('./long/SHE-4-02/02.js')],
+  ['SHE-4-02/1', 368, () => import('./long/SHE-4-02/01.js')],
   ['CIR-01/5', 532, () => import('./long/CIR-01/05.js')],
   ['CIR-01/4', 517, () => import('./long/CIR-01/04.js')],
   ['CIR-01/3', 527, () => import('./long/CIR-01/03.js')],

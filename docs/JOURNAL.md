@@ -5246,4 +5246,8 @@ The first circle returns to the spare plate. Its five longer visits add 2,568 Ar
 
 The long shelf reports the exact available word counts before opening a title. Filter for longer chapters in progress or two complete lengths. A reader can stay with the longer path through subsequent chapters, switch back by closing that copy, or read a single chapter. The illustration and the place follow the filter and keyboard focus.
 
-Where the story stands, The index has 4,088 or 24,162 Arabic words and The guest who paid has 972 or 3,540. All 27 longer chapters, including the two in The case of the light loaf, have a second question. Quiet Firefox reached the original and new questions, kept separate positions and returned from reload. The longer choice stays on for the open book. Counts do not certify time or language.
+### 718. How to get lost
+
+Rafa’s instructions now have 47 new bilingual passages, 16 more word guides and a second question after each of the first four readings. Those readings gain 1,494 Arabic words. The lengths and both kinds of clue work on the shelf.
+
+Where the story stands, 614 of 1,620 sittings meet the planned length. The 31 longer chapters have added 25,004 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,113,372. Language review and observed time are still open.
