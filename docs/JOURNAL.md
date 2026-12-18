@@ -5152,4 +5152,10 @@ The guest had slipped behind The guest’s diary and The guest who paid. The new
 
 Turning the page at Basim’s stall used to leave the keyboard on a heading. Now the control that turns it back stays under the player’s hand. In the game with Salim’s sister the next row opens on the chosen stone. Both stories went from the desk to the street again with each of the two endings.
 
-Where the story stands, both Library games have the new controls locally and keep their existing saves.
+### 697. The other half of the seal
+
+At Salma’s jars, follow a sliver of clay to the scale. Find out how the two witnesses could both be right, then decide where the story belongs.
+
+There is a different box in Mum’s account of Marketplace. Iman remembers her father’s set of three. The one beneath the scale has four. A girl who needs two drawings for her little brother helps keep the tests apart. The drawing of wheat can end up on a public notice or under glass by the little door.
+
+Where the story stands, the seventh investigation has 4,290 draft Arabic reading words and 460 in 54 model replies. All 150 steps, six models, an interrupted return and the two visits back to the jars work locally. Timing and teacher review remain open.

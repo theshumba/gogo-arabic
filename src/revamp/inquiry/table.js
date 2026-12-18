@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'makers-court|jars',
+    [
+      'INQ-07',
+      'Salma has left a pad of sand among the jars. Iman took the two halves of the seal to the little door. In the clay beside them somebody has pressed two small, very floury thumbs.',
+      'A flour sack is stretched between two jars. The baker is teaching her girls to draw a single ear of wheat. All three have given it much longer whiskers than yours.',
+      'In the Marketplace, look at the jars drying outside Salma’s pottery in the Makers’ Court.',
+    ],
+  ],
+  [
     'catalogue-hall|index cabinet',
     [
       'INQ-06',

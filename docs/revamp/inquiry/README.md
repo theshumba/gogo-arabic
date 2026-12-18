@@ -237,3 +237,7 @@ The fifth field investigation adds 4,598 Arabic reading words and 464 in its 54 
 ## The reader who signed with a fish
 
 The sixth investigation adds 4,876 Arabic reading words and 471 words in the model replies. The six separate delivery rounds remain outside this count. All 29 inquiry checks passed. On the phone and the desktop, Firefox completed 150 turns, both returns, the six routes and the six earlier puzzles. Keyboard input continued the third river round. The text still needs a teacher.
+
+## The other half of the seal
+
+The seventh investigation has 4,290 draft Arabic reading words and 460 in 54 model replies. All 150 steps, six models, an interrupted return and the two visits back to the jars work locally. Timing and teacher review remain open.

@@ -47,6 +47,7 @@ import { paintMarkers, paintMarkersRoom } from '../../../src/revamp/inquiry/fiel
 import { paintLeaf, paintLeafRoom } from '../../../src/revamp/inquiry/fields/leaf.js';
 import { paintTeacher, paintTeacherRoom } from '../../../src/revamp/inquiry/fields/teacher.js';
 import { paintFish, paintFishRoom } from '../../../src/revamp/inquiry/fields/fish.js';
+import { paintSeal, paintSealRoom } from '../../../src/revamp/inquiry/fields/seal.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -500,6 +501,18 @@ for (let j = 0; j < 6; j++)
   for (let pos = 0; pos < 3; pos++)
     sheet('fish-' + j + '-' + pos, 'The fish in the index', ...size, (plot, _paste, _actor, take) =>
       paintFish(plot, j, pos, take)
+    );
+for (let j = 0; j < 8; j++)
+  sheet('seal-room' + j, 'Half a seal', ...size, (plot, _paste, actor, take) =>
+    paintSealRoom(plot, j, actor, take)
+  );
+for (let j = 0; j < 6; j++)
+  for (let pos = 0; pos < 3; pos++)
+    sheet(
+      'seal-' + j + '-' + pos,
+      'The other half of the seal',
+      ...size,
+      (plot, _paste, _actor, take) => paintSeal(plot, j, pos, take)
     );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

@@ -3,6 +3,135 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'INQ-07': [
+    {
+      title: 'The back of the disc',
+      clue: both(
+        'خُطُوطٌ مَائِلَةٌ تَقْطَعُ الْمَجْرَى مِنْ حَافَةٍ إِلَى أُخْرَى.',
+        'Slanting lines cross the groove from one edge to the other.'
+      ),
+      action: 'Press something into fresh clay. Which mark looks like Salma’s?',
+      moves: ['A reed mat', 'A thumb', 'Twisted wool'],
+      captions: [
+        'Four long grooves run side by side.',
+        'A round hollow with curved lines.',
+        'Short diagonal lines cross a deep groove.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'The lines cross one long groove. Look at the direction of the twist in the cord.',
+      found: both(
+        'تَرَكَ الْخَيْطُ أَثَرَ فَتْلِهِ فِي الطِّينِ.',
+        'The cord has left its twist in the clay.'
+      ),
+    },
+    {
+      title: 'In front of the upright',
+      clue: both(
+        'تَرَكْنَا مِنَ الْخَيْطِ قَدْرَ إِصْبَعٍ أَمَامَ عَمُودِ الْمِيزَانِ.',
+        'We left a finger’s length of cord in front of the upright of the scale.'
+      ),
+      action: 'Slide one of the loose stones towards you. Find the end the sweeper left.',
+      moves: ['One mark', 'Two marks', 'Three marks'],
+      captions: [
+        'A few lengths of straw under the left stone.',
+        'A bit of blue and white wool below the middle stone.',
+        'A brass ring beside the right foot of the scale.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'The upright is the single post with two bands. Which stone is at its foot?',
+      found: both(
+        'هٰذَا طَرَفُ الْخَيْطِ الْأَزْرَقِ وَالْأَبْيَضِ.',
+        'Here is the blue and white end.'
+      ),
+    },
+    {
+      title: 'The second weighing',
+      clue: both(
+        'ارْتَفَعَتْ ذَاتُ النُّقْطَةِ وَهَبَطَتِ الْمَرْبُوطَةُ.',
+        'The dotted one went up and the one with the band went down.'
+      ),
+      action: 'Set the beam as Iman saw it after the sweeper went out.',
+      moves: ['Level', 'Right down', 'Left down'],
+      captions: [
+        'The dotted weight on the left and the banded one on the right sit level.',
+        'The dotted weight is higher than the one in the blue band.',
+        'The dotted weight hangs below the banded one.',
+      ],
+      start: 0,
+      answer: 1,
+      retry:
+        'Look for the band around the neck. The loose blue cloth in the other pan balances the cloth in that band.',
+      found: both(
+        'فِي الْمَرَّةِ الثَّانِيَةِ كَانَتْ إِحْدَى الصَّنْجَتَيْنِ مِنَ الدُّرْجِ.',
+        'The second time, one weight came from the drawer.'
+      ),
+    },
+    {
+      title: 'A place in the lid',
+      clue: both(
+        'مَرَّ كُلُّ مِسْمَارٍ فِي ثَقْبٍ، وَبَقِيَتِ السُّنْبُلَةُ إِلَى الْيَسَارِ.',
+        'Each tack went through a hole. The ear of wheat stayed on the left.'
+      ),
+      action: 'Slide the paper under the two tacks.',
+      moves: ['Centre', 'To the right', 'To the left'],
+      captions: [
+        'Both holes disappear under the tacks.',
+        'A dark hole shows to the right of each tack.',
+        'A dark hole shows to the left of each tack.',
+      ],
+      start: 1,
+      answer: 0,
+      retry: 'Neither of the dark holes should show beside a tack.',
+      found: both(
+        'تَطَابَقَ الْمَوْضِعَانِ وَلَا نَعْرِفُ مَنْ ثَبَّتَ الْوَرَقَةَ.',
+        'Both positions fit. We still do not know who fixed it there.'
+      ),
+    },
+    {
+      title: 'The fourth leaf',
+      clue: both(
+        'سَاقٌ وَاحِدَةٌ وَحَبَّتَانِ مُتَقَابِلَتَانِ عِنْدَ الطَّرَفِ.',
+        'One stalk and two grains opposite each other at the tip.'
+      ),
+      action: 'Bring the half from the cord to Salma’s half. Let the tooth find its hollow.',
+      moves: ['A little high', 'A little low', 'Edge to edge'],
+      captions: [
+        'The piece from the cord stands above the piece on the left.',
+        'The tip of the ear on the right is one grain too low.',
+        'A continuous stalk runs down the middle of the disc.',
+      ],
+      start: 0,
+      answer: 2,
+      retry: 'Line up the very top of the two halves and follow the broken edge all the way down.',
+      found: both(
+        'صَارَتِ الْوَرَقَةُ الرَّابِعَةُ حَبَّةَ قَمْحٍ.',
+        'The fourth leaf has turned into a grain of wheat.'
+      ),
+    },
+    {
+      title: 'The keeper’s cord',
+      clue: both(
+        'تُحْفَظُ ذَوَاتُ النُّقَطِ جَمِيعًا وَتَعُودُ الْمَرْبُوطَةُ إِلَى الدُّرْجِ.',
+        'All the ones with dots go into safekeeping. The banded one goes back in the drawer.'
+      ),
+      action: 'Loop the cord round the pieces the keeper must set aside.',
+      moves: ['Upper row', 'Lower row', 'Both rows'],
+      captions: [
+        'Two marked weights above the others are tied together.',
+        'The cord encloses the two lower weights.',
+        'The cord encloses all four dotted weights. The banded one sits apart.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'The girl filled all four rows on her page. Each stands for one weight.',
+      found: both(
+        'خَرَجَتِ الْأَرْبَعُ مِنَ الْبَيْعِ وَبَقِيَتْ وَاحِدَةٌ لِلْوَزْنِ.',
+        'Four are out of use. One can go back to work.'
+      ),
+    },
+  ],
   'INQ-06': [
     {
       title: 'How many winters?',

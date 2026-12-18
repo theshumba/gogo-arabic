@@ -381,6 +381,13 @@ export const docket = [
     'Forty years of slips and never a name.',
     () => import('./matters/INQ-06.js'),
   ],
+  [
+    'INQ-07',
+    'Marketplace',
+    'The other half of the seal',
+    'Salma has dug up one half. It sealed something, once.',
+    () => import('./matters/INQ-07.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

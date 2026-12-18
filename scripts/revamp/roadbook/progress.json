@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-18T00:58:15Z",
+  "stamp": "2026-12-18T01:13:59Z",
   "release": "9f48ff1d",
   "next": ["2026-12-18T02:30:00Z", "2026-12-18T03:15:00Z"],
-  "note": "Badra takes just one pupil. Someone brings an extra stool. Two more books have reached the local shelf.",
+  "note": "At Salma’s jars, follow a sliver of clay to the scale. Find out how the two witnesses could both be right, then decide where the story belongs.",
   "recent": "Four new investigations. Recover the first leaf in Basim’s book and try to change a house into a girl in the Script School garden. The long shelf has 118 books and 21 circles.",
-  "headline": "An extra stool for the mountain",
+  "headline": "The other half of the seal",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -14,18 +14,18 @@
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
-    ["Inquiries", 173, 174, 192, "120 language patterns, 48 Palace hearings and 6 six-visit investigations."]
+    ["Inquiries", 173, 175, 192, "120 language patterns, 48 Palace hearings and 7 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-18T00:58:15Z", "9f48ff1d", "An extra stool for the mountain", "Badra takes just one pupil. Someone brings an extra stool. Two more books have reached the local shelf.", 55, 1803, 1794],
     ["2026-12-18T00:46:48Z", "9f48ff1d", "The guest and the crossing", "Two tents, four days of a play, and four accounts of a single crossing. In Grade Seven, keep track of which parts of the story you could actually see from your place.", 55, 1801, 1794],
     ["2026-12-18T00:44:18Z", "9f48ff1d", "The reader who signed with a fish", "Forty years of slips, one tiny fish. Visit Dima’s index cabinet at the Library. Discover what the gap in its tail means, then take a basket of books across the river.", 55, 1799, 1794],
     ["2026-12-18T00:42:00Z", "9f48ff1d", "A conversation overheard", "Badr hears a complaint about yesterday’s leaves. The reply never reaches the balcony. Sit with him for five evenings and try to work out what was said.", 55, 1798, 1794],
     ["2026-12-18T00:37:56Z", "9f48ff1d", "The ferry has landed", "1,794 writing subjects are public. The new copies of Nine days, The voice behind the shelves and The auction are local, waiting to join the next crossing.", 55, 1797, 1794],
     ["2026-12-18T00:33:43Z", "52f3e409", "The ferry has left the pier", "Eighteen new drafts are on their way to the public game. The three added since loading will travel on the next ferry.", 55, 1797, 1776],
-    ["2026-12-18T00:29:29Z", "52f3e409", "The auction", "Dalal has one afternoon to find out what eleven people in a room are keeping quiet. Look out for a chipped teapot, a wooden measure and a small book bound in green.", 55, 1797, 1776],
-    ["2026-12-18T00:25:50Z", "52f3e409", "A winter behind the desk", "At home, Sakina tells you about nine days on the mountain with Mum. In the Library, start with a line someone overheard behind the shelves.", 55, 1796, 1776]
+    ["2026-12-18T00:29:29Z", "52f3e409", "The auction", "Dalal has one afternoon to find out what eleven people in a room are keeping quiet. Look out for a chipped teapot, a wooden measure and a small book bound in green.", 55, 1797, 1776]
   ],
-  "work": [18,19,8,22,48,6],
+  "work": [18,19,8,22,48,7],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["9f48ff1d",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",132717,0],["Long letters",6027,2572],["Long shelf",463036,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",83374,13630],["The green thread",773,0],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [

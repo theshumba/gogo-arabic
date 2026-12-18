@@ -52,4 +52,12 @@ export const stations = {
     take: 'Bring the slip to Dima',
     invite: 'Follow the little fish',
   },
+  'INQ-07': {
+    world: 'Marketplace',
+    scene: 'seal',
+    title: 'Outside Salma’s pottery',
+    host: 'Salma',
+    take: 'Show it to Salma',
+    invite: 'Join the broken seal',
+  },
 };
