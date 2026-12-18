@@ -5126,4 +5126,8 @@ A red card was still on the carpenter’s bench when the ferry left. The public 
 
 The public version is 9f48ff1d from the local work at d27f5952. All 1,501 checks in 248 files passed on the saved source. The full film, skipping, a dropped game file, the return after a restart and the local and published journeys worked in silent Firefox. The offline copy opened without the network, reached the Palace and left the save intact when removed. Its 24 packs contain 1,943 assets, 40,844,282 bytes in total, with the same 543 registered V4 recordings.
 
-Where the story stands, 1,794 subjects have public draft versions. The reading sample has 833,596 words plus 43,460 words of model answers across 24 groups. The 118 books and 21 circles have 1,077 sittings. Thirty books and one circle use shorter editions. No learner time or teaching approval is inferred. Three more drafts are on the local machine.
+### 691. A conversation overheard
+
+The twenty-second reading circle takes one side of a conversation and lets the reader fill the gaps. The five Palace sittings add 67 passages and 3,562 draft Arabic words.
+
+Where the story stands, the local shelf holds 121 books and 22 circles in 1,134 sittings. It has 488,075 Arabic reading words. 32 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

@@ -131,3 +131,5 @@ SHE-5-17, A life of somebody who never existed, adds a Library drawer find, 12 s
 CIR-21, The second brother, adds five evenings, 3,576 Arabic words, 71 passages, 61 sets of loose pages and one restoration. Afaf and Abeer test a family account by measuring the same hall twice, folding a line of Arabic and asking two of the children who once played at the palace gate. Draft for review.
 
 SHE-5-18, The auction, adds one hidden book, 12 sittings, 11,291 Arabic words, 207 passages, 183 sets of loose pages and 4 restorations. At Karim’s last sale Dalal keeps the book while eleven secrets come out among the buyers. Changing the endings of two words at the foot of her page makes a sale into an invitation. Draft for review.
+
+CIR-22, A conversation overheard, adds 5 sittings, 3,562 Arabic words, 67 passages, 57 sets of loose pages and 1 restoration. Badr hears six lines in a public rehearsal. A cook and a printer try to fit an entirely different conversation into the same five silent gaps. The shortest one leaves room for a single word. Draft for review.

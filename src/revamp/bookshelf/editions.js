@@ -350,4 +350,10 @@ export const editions = [
     false,
     () => import('./stories/eleven.js'),
   ],
+  [
+    'CIR-22|Palace|A conversation overheard|حَدِيثٌ وَقَعَ فِي سَمْعِي|Badr|Quiet|The man on the balcony has a complaint about yesterday’s leaves. The other voice never reaches us. Sit next to me. Tonight we give him somebody worth talking to.',
+    3562,
+    false,
+    () => import('./stories/twoLeaves.js'),
+  ],
 ];

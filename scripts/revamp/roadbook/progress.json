@@ -1,31 +1,31 @@
 {
-  "stamp": "2026-12-18T00:37:56Z",
+  "stamp": "2026-12-18T00:42:00Z",
   "release": "9f48ff1d",
   "next": ["2026-12-18T02:30:00Z", "2026-12-18T03:15:00Z"],
-  "note": "1,794 writing subjects are public. The new copies of Nine days, The voice behind the shelves and The auction are local, waiting to join the next crossing.",
+  "note": "Badr hears a complaint about yesterday’s leaves. The reply never reaches the balcony. Sit with him for five evenings and try to work out what was said.",
   "recent": "Four new investigations. Recover the first leaf in Basim’s book and try to change a house into a girl in the Script School garden. The long shelf has 118 books and 21 circles.",
-  "headline": "The ferry has landed",
+  "headline": "A conversation overheard",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 264, 264, 264, "216 single evenings and 48 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 139, 142, 176, "121 books, including 32 shorter editions. 21 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 139, 143, 176, "121 books, including 32 shorter editions. 22 reading circles, one short. Twelve classical works await suitable texts outside this count."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 173, 173, 192, "120 language patterns, 48 Palace hearings and 5 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-18T00:37:56Z", "9f48ff1d", "The ferry has landed", "1,794 writing subjects are public. The new copies of Nine days, The voice behind the shelves and The auction are local, waiting to join the next crossing.", 55, 1797, 1794],
     ["2026-12-18T00:33:43Z", "52f3e409", "The ferry has left the pier", "Eighteen new drafts are on their way to the public game. The three added since loading will travel on the next ferry.", 55, 1797, 1776],
     ["2026-12-18T00:29:29Z", "52f3e409", "The auction", "Dalal has one afternoon to find out what eleven people in a room are keeping quiet. Look out for a chipped teapot, a wooden measure and a small book bound in green.", 55, 1797, 1776],
     ["2026-12-18T00:25:50Z", "52f3e409", "A winter behind the desk", "At home, Sakina tells you about nine days on the mountain with Mum. In the Library, start with a line someone overheard behind the shelves.", 55, 1796, 1776],
     ["2026-12-18T00:16:27Z", "52f3e409", "The next ferry is packed", "Eighteen new drafts are on board, including four investigations. Look for Basim’s loose page, Salim’s sister and the tray that used to click in the post office.", 55, 1794, 1776],
     ["2026-12-18T00:16:16Z", "52f3e409", "A book of ordinary work", "A storm moves the market into an old post office. Nisrin follows a square of grey cloth through four trades and learns why a tray used to click every time somebody lifted a glass.", 55, 1794, 1776],
-    ["2026-12-18T00:10:18Z", "52f3e409", "Who taught the teacher?", "Look at the chalk in the west garden of the Script School. Move a glass dot without rubbing out Salim’s chalk line. Ask the woman who taught his teacher.", 55, 1793, 1776],
-    ["2026-12-18T00:00:34Z", "52f3e409", "The second brother", "Afaf sees a brother mentioned once in a story. Five evenings in the Palace take you from that single line to twenty years of names on the back of a red curtain.", 55, 1792, 1776]
+    ["2026-12-18T00:10:18Z", "52f3e409", "Who taught the teacher?", "Look at the chalk in the west garden of the Script School. Move a glass dot without rubbing out Salim’s chalk line. Ask the woman who taught his teacher.", 55, 1793, 1776]
   ],
-  "work": [18,17,6,21,48,5],
+  "work": [18,17,6,22,48,5],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["9f48ff1d",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",132717,0],["Long letters",6027,2572],["Long shelf",463036,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15289,5177],["Inquiries",83374,13630],["The green thread",773,0],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
   "steps": [
