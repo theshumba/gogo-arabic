@@ -368,4 +368,10 @@ export const editions = [
     false,
     () => import('./stories/turning.js'),
   ],
+  [
+    'SHE-5-20|Palace|The envelope writers|كُتَّابُ الْأَظْرِفَةِ|Raif|Pen|If my boy can get this last envelope into the right hands, he can have one of the hands over my shop for his own. I mean the wooden ones.',
+    10876,
+    false,
+    () => import('./stories/addressee.js'),
+  ],
 ];

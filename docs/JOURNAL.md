@@ -5214,4 +5214,8 @@ Look at the salt in the shared kitchen. Five guests have five names for the same
 
 Othman heard two cooks talking from under a cart. One of them asked the other to show her the last fold again. The boy could see their sandals. To find which cook was learning, he has to wait until the grocer opens an old account.
 
-Where the story stands, the eighth investigation has 4,390 Arabic reading words and 461 words in 54 draft model replies. The six models, 150 steps and both visits back to the salt bowl work locally. Teacher review and observed time are open.
+### 710. The envelope writers
+
+Raif has a choice of two hands to give his apprentice. Both are wooden. Twelve sittings, 10,876 draft Arabic words, 221 passages and four restorations follow an envelope to the last possible reader.
+
+Where the story stands, the local shelf holds 130 books and 23 circles in 1,335 sittings. The base editions have 550,132 Arabic reading words. Longer chapters keep their own tally. 39 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
