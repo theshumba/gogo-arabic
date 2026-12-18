@@ -39,3 +39,15 @@ Farmland · 5,177 Arabic words · 56 glossary entries
 A storm moves the weekly market into a former post office. Twenty-eight workers tell Nisrin what their hands know. Follow a grey square across the sorting hall and find out why a tea tray used to click when someone lifted a glass.
 
 Farmland · 5,135 Arabic words · 56 glossary entries
+
+## The guest · SHE-7-07
+
+Four days of a play in two tents. When a washed-out crossing delays a stranger, the family must reckon with their daughter’s secret morning school. A missing zero, a letter with a fold and an invitation to breakfast keep changing the terms of the stay.
+
+Camp · 5,160 Arabic words · 56 glossary entries
+
+## One desert, four voices · SHE-7-08
+
+Seven points on one desert crossing, each retold by a guide, a child, a hat merchant and a man fleeing a debt. An extra head and a duck’s footprint lead back to a promise about a hundred baskets or, for the merchant, two lost hours.
+
+Camp · 5,151 Arabic words · 56 glossary entries

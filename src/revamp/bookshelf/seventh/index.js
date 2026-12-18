@@ -36,6 +36,18 @@ export const editions = [
     true,
     () => import('./hands.js'),
   ],
+  [
+    'SHE-7-07|Camp|The guest|الضَّيْفَةُ|Amina|Cup|My father said our door was open as long as anyone needed it. He forgot there was a school on the other side of the door. Listen at the partition.',
+    5160,
+    true,
+    () => import('./guest.js'),
+  ],
+  [
+    'SHE-7-08|Camp|One desert, four voices|صَحْرَاءُ وَاحِدَةٌ وَأَرْبَعَةُ أَصْوَاتٍ|Maha|Sky|At the far edge of the salt flats each of us was asked who turned the caravan round. Put our four accounts beside one another before you answer.',
+    5151,
+    true,
+    () => import('./crossing.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -49,4 +61,8 @@ export const opening = {
     'Keep the passage about the empty fourth basket. You will need it at the hearing on the mill steps.',
   'SHE-7-06':
     'Pin the passage where Ahlam measures the table with her hands. Someone at closing time will need that measure.',
+  'SHE-7-07':
+    'Keep Hind’s question about the price of a wash beside the guest’s story of the inn. Which hours count in each?',
+  'SHE-7-08':
+    'Lay Maha’s drawing of the walker beside Salim’s two underlined words. Which way was the flag moving?',
 };
