@@ -114,6 +114,12 @@ export const editions = [
     true,
     () => import('./theSecondChair.js'),
   ],
+  [
+    'SHE-6-20|Palace|The court of small complaints|مَحْكَمَةُ الشَّكَاوَى الصَّغِيرَةِ|Mufid|Pen|Every week after work we put a wrong small enough to fit on a cushion in the middle of the room. Our first complainant brings a jar of air. I’m the accused.',
+    5292,
+    true,
+    () => import('./andOthers.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -154,4 +160,6 @@ export const opening = {
     'Keep a place at the end of each statement for whoever heard it made. On the day the awning arrives, stand still in the lane and count how many questions one person can answer at once.',
   'SHE-6-19':
     'Read each call with one eye on the words that come back. If the hill ever changes one letter, take the first seat at the kitchen table and ask who was listening.',
+  'SHE-6-20':
+    'Put a pin by the first person you see standing. Keep a count of the cushions and look for the little spindle whenever someone agrees to put a wrong right.',
 };

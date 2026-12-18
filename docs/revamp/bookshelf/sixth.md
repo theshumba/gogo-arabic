@@ -1,8 +1,8 @@
 # Grade 6 on the long shelf
 
-The first Grade 6 draft follows the existing shelf route. Visit the Library, open The long shelf in Pause and choose All books. Search for The index. All twenty sittings are available in order. Use Case notes to keep the numbered entry beside later evidence. After a sitting, put back the missing word, pick out a passage, choose an interpretation and rebuild the answer. The book ends with a recommendation for the next reader.
+Visit the Library, open The long shelf in Pause and choose All books. Search for The index. Use Case notes to keep the numbered entry beside later evidence. After a sitting, put back the missing word, pick out a passage, choose an interpretation and rebuild the answer. The book ends with a recommendation for the next reader.
 
-These are short editions. RETURN proposes 1,200 reading words per sitting for Grade 6. The chapters here begin at 200. Only Arabic in the story counts. Prompts, answers, English, glossary entries, notes and rereading are excluded. The language is a draft for review. There are no new recordings or measured hours.
+All twenty Grade 6 titles have a short edition with twenty sittings each. The final four books open with an Arabic drawer clue. Across the short editions there are 96,873 Arabic story words in 3,232 captioned passages and 752 word guide entries. Each sitting contains 200 to 286 words. RETURN proposes 1,200 reading words per sitting. Only Arabic in the story counts. Prompts, answers, English, glossary entries, notes and rereading are excluded. The language is a draft for review. There are no new recordings or measured hours.
 
 ## The index · SHE-6-01
 
@@ -117,3 +117,9 @@ Marketplace · 4,814 Arabic story words in 171 captioned passages · 20 sittings
 Badra will take one pupil at a time. Then a boy turns up with an extra stool. Catch a neglected letter, watch the shadow on a shirt and see how many ways one household can speak without a sound. Somewhere high above a village, a thirty-year-old question is waiting.
 
 Mountain · 4,813 Arabic story words in 177 captioned passages · 20 sittings of 240 to 244 words · 36 glossary entries · 20 restorations · 20 evidence questions · two recommendations. Find the correct drawer from its Arabic clue.
+
+## The court of small complaints · SHE-6-20
+
+A girl brings a sigh in a jar to Ghaydaa’s circle of cushions. Mufid, newly entrusted with the register, would rather hear about the exhibits than find himself among the accused. Follow twenty small wrongs from a wet sleeve to a missing name. In this voluntary after-work court you must make your opponent nod before you can answer.
+
+Palace · 5,292 Arabic story words in 190 captioned passages · 20 sittings of 254 to 285 words · 62 glossary entries · 20 restorations · 20 evidence questions · two recommendations. Find the correct drawer from its Arabic clue.

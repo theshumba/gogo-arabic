@@ -5166,4 +5166,8 @@ Two more Grade Seven stories have reached their last pages. In If, fourteen deci
 
 The stargazer’s sister has twelve sittings and 12,146 draft Arabic words across 211 passages. Khawla and her brother trade jobs before they can put their accounts together. A visit to the wool market leaves two different mornings on the same page.
 
-Where the story stands, the local shelf holds 128 books and 22 circles in 1,298 sittings. It has 530,403 Arabic reading words. 38 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 700. The twentieth Grade Six book
+
+The Grade Six shelf has 400 sittings, 3,232 passages, 752 word guides and 96,873 draft Arabic story words. Its last book has twenty weeks of small complaints. The Grade Six sittings are still 200 to 286 words long against the proposed 1,200.
+
+Where the story stands, the local shelf holds 129 books and 22 circles in 1,318 sittings. It has 535,695 Arabic reading words. 39 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
