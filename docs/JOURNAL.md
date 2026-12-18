@@ -5234,4 +5234,8 @@ What happened follows a report back to the people who were there. The other shor
 
 The last circle follows a borrowed story back to the first evening. One verb leads to a reader whose name was left off the roll. The circle brings 3,518 Arabic words and 73 passages in five sittings. Silent Firefox reached the last of its 78 pages and all 233 pages of The envelope writers.
 
-Where the story stands, the local shelf holds 132 books and 24 circles in 1,396 sittings. The base editions have 563,986 Arabic reading words. Longer chapters keep their own tally. 41 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 715. A paper door for the baker
+
+The carpenter’s pay, Hind’s turn on pay day and a street with two possible bakeries add 3,007 Arabic words in 95 new passages. There are 36 more word guides.
+
+Where the story stands, 603 of 1,620 sittings meet the planned length. The 20 longer chapters have added 18,938 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,119,379. Language review and observed time are still open.

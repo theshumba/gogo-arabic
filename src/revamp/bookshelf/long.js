@@ -5,6 +5,9 @@ import { targetWords } from './catalogue.js';
 import { chapterKey, maxLine } from './longMarks.js';
 
 export const readings = new Map([
+  ['SHE-6-01/18', () => import('./sixth/long/SHE-6-01/18.js')],
+  ['SHE-6-01/17', () => import('./sixth/long/SHE-6-01/17.js')],
+  ['SHE-6-01/16', () => import('./sixth/long/SHE-6-01/16.js')],
   ['SHE-6-01/15', () => import('./sixth/long/SHE-6-01/15.js')],
   ['SHE-6-01/14', () => import('./sixth/long/SHE-6-01/14.js')],
   ['SHE-6-01/13', () => import('./sixth/long/SHE-6-01/13.js')],
