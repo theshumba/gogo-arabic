@@ -5174,4 +5174,10 @@ The Grade Six shelf has 400 sittings, 3,232 passages, 752 word guides and 96,873
 
 Umar brings four accounts of one step. A witness has tied a handkerchief around a bundle of clothes. The twenty-third reading circle adds five sittings, 3,561 draft Arabic words and two passages for the reader to repair.
 
-Where the story stands, the local shelf holds 129 books and 23 circles in 1,323 sittings. It has 539,256 Arabic reading words. 39 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 702. A fish in the drawer and a seal in the clay
+
+The new crossing waited through the early hours. When it went out, Dima still needed someone to hold the bottom drawer shut. The player could work out who had signed for a book with a fish and then take a basket of books across the river. In the Makers’ Court, Salma’s half of a clay seal led to a second weighing and a new door. The search drew short titles out from behind longer ones and the keyboard stayed with Salim’s sister.
+
+The public version is ec5facd7 from the local work at 143de690. All 1,512 checks in 250 files passed on the frozen copy. The film, skip, failed start, recovery and 22 sets of controls worked in silent Firefox. Both local and public copies went from a cold start through Continue to the Palace with the network off. A damaged pack was kept out. Removing the download left the save in place. The 24 packs contain 1,955 assets and 41,342,235 bytes, with 543 registered V4 recordings.
+
+Where the story stands, 1,806 subjects have public draft versions. The first path across 24 collections includes 897,409 reading words and 44,391 words of model answers. Nine new books and one circle have taken the public shelf to 127 books and 22 circles. Of those, 38 books and one circle have shorter editions. The longer editions, teacher review and observed time remain open.
