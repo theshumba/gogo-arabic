@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=52f3e409). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=52f3e409&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=9f48ff1d). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=9f48ff1d&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -47,6 +47,14 @@ After meeting Tasnim in the Script court, inspect the lesson board. Sit with Tas
 In Evening stories, visit Jaddah’s well over twenty-four nights. Try the longer reading on the first night. Find the ribbon, leave the room, then come back to that page. On the sixth night put the story back together from your choices.
 
 After you bind the manuscript and hear Mum’s account at home, look for The door she came home to in Writing room. Find a memory from one of the eight places and use a few of Mum’s words in your own paragraph. Keep a copy before you leave. The journey file remembers choices and leaves private writing behind.
+
+## One line, two words
+
+At the Library’s Script School, look at the chalk on the stone in the west garden. Choose **Ask who taught Tasnim**. Read Salim’s question, find the chip in the rim and slide a board under the stone. When you finish, choose **Play with Salim’s sister**. Can you change a house into a girl and back again?
+
+Near the entrance to the Library, look at the small book in Basim’s bookstall and **Open at page three**. After six visits, choose **Write Basim a beginning**. Pick two strips of paper and try a line of your own. Turn to page three. Download your Arabic copy before leaving the file. The game forgets your writing when you leave.
+
+In the Oasis, look at the storage jars in Husna’s date store or at Nabil’s desk on the Caravan Road. Return to the same object after six visits. The work you left will look different according to your last decision.
 
 ## The tree and the two classrooms
 

@@ -5120,4 +5120,10 @@ Grade Six gains Nine days and The voice behind the shelves. Sakina’s old joke 
 
 The auction is a Grade Five find in the Marketplace. Across 12 sittings Dalal has to describe what is being offered in her own words. Her story adds 207 passages and 11,291 draft Arabic reading words.
 
-Where the story stands, the local shelf holds 121 books and 21 circles in 1,129 sittings. It has 484,513 Arabic reading words. 32 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 690. A reader’s own first page goes to the public game
+
+A red card was still on the carpenter’s bench when the ferry left. The public copy ends with Salim’s sister in the garden. The old jar, the road, the missing first page and the teacher’s teacher have six visits apiece. Four new pictures in the December album show where to begin or what is still there after the ending. Another twelve books and two circles travelled with them.
+
+The public version is 9f48ff1d from the local work at d27f5952. All 1,501 checks in 248 files passed on the saved source. The full film, skipping, a dropped game file, the return after a restart and the local and published journeys worked in silent Firefox. The offline copy opened without the network, reached the Palace and left the save intact when removed. Its 24 packs contain 1,943 assets, 40,844,282 bytes in total, with the same 543 registered V4 recordings.
+
+Where the story stands, 1,794 subjects have public draft versions. The reading sample has 833,596 words plus 43,460 words of model answers across 24 groups. The 118 books and 21 circles have 1,077 sittings. Thirty books and one circle use shorter editions. No learner time or teaching approval is inferred. Three more drafts are on the local machine.
