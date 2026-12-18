@@ -5238,4 +5238,8 @@ The last circle follows a borrowed story back to the first evening. One verb lea
 
 The carpenter’s pay, Hind’s turn on pay day and a street with two possible bakeries add 3,007 Arabic words in 95 new passages. There are 36 more word guides.
 
-Where the story stands, 603 of 1,620 sittings meet the planned length. The 20 longer chapters have added 18,938 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,119,379. Language review and observed time are still open.
+### 716. The guest who paid and The index
+
+The first circle returns to the spare plate. Its five longer visits add 2,568 Arabic words in 76 passages. The index closes with two more chapters adding 2,004 words. Its complete longer edition has 24,162 words including the shorter route, counted once. Quiet Firefox reached both clue questions in every chapter of these two works and kept the two ribbons through reloads.
+
+Where the story stands, 610 of 1,620 sittings meet the planned length. The 27 longer chapters have added 23,510 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,114,857. Language review and observed time are still open.
