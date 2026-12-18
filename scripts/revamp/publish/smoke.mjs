@@ -86,6 +86,13 @@ try {
         bread: true,
       };
       localStorage.setItem(key, JSON.stringify(o));
+      // These two trips have their own full playthrough. Check that a finished
+      // file on an older device can still open its extra game in the release.
+      const complete = (choices) => ({ choices, marks: '0'.repeat(150), now: 0 });
+      localStorage.setItem(
+        'gogo-revamp:inquiry-v1',
+        JSON.stringify({ v: 1, files: { 'INQ-04': complete('010101'), 'INQ-05': complete('101010') } })
+      );
     });
     await page.reload();
     await btn('Skip');
@@ -331,6 +338,57 @@ try {
         await shot('school-board');
         await btn('The next consonant');
         await page.getByText('Slip 1 / 14').waitFor();
+        await btn(/^All patterns$/);
+        await btn(/^Long questions$/);
+        const field = async (id) => {
+          const search = page.locator('.iq-desk input[type=search]');
+          if (await search.count()) await search.fill(id);
+          await page.locator('[data-matter="' + id + '"] button').first().click();
+        };
+        const kept = () => page.evaluate(() => localStorage.getItem('gogo-revamp:inquiry-v1'));
+        const original = await kept();
+        const finishLines = async () => {
+          await page.locator('.iq-desk .kt-ar').first().waitFor();
+          await page.locator('.iq-desk').evaluate(async (el) => {
+            const words = el.getAnimations({ subtree: true }).filter(
+              (a) => a.effect?.target?.classList.contains('reply-word')
+            );
+            await Promise.allSettled(words.map(a => a.finished));
+          });
+        };
+        await page.setViewportSize({ width: 1280, height: 940 });
+        await field('INQ-02');
+        await btn(/^Read the page/);
+        await finishLines();
+        await shot('date-jar');
+        await btn(/^All files$/);
+        await field('INQ-03');
+        await btn(/^Read the page/);
+        await finishLines();
+        await shot('old-road');
+        await btn(/^All files$/);
+        await field('INQ-04');
+        await btn(/^Write Basim a beginning$/);
+        await btn(/^A shadow$/);
+        await btn(/^Show the meanings$/);
+        await btn(/^Turn to page three$/);
+        await page.locator('.iq-first h3').evaluate(el => el.scrollIntoView({block:'start'}));
+        await finishLines();
+        await shot('basim-page');
+        await btn(/^All files$/);
+        await field('INQ-05');
+        await btn(/^Play with Salim’s sister$/);
+        await btn(/^One above$/);
+        await btn(/^Read it to her$/);
+        await btn(/^Her next question$/);
+        await btn(/^Two below$/);
+        await btn(/^See the meaning$/);
+        await btn(/^Read it to her$/);
+        await page.locator('.iq-sister h3').evaluate(el => el.scrollIntoView({block:'start'}));
+        await finishLines();
+        await shot('sister-lesson');
+        await page.setViewportSize({ width: 1280, height: 780 });
+        assert.equal(await kept(), original);
       }
       if (label === 'The long shelf') {
         await page.locator('.ls-frame .ls-next').first().click();

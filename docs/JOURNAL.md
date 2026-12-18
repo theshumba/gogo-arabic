@@ -5102,4 +5102,10 @@ Look at the chalk in the west garden of the Script School. Move a glass dot with
 
 A house turns into a girl when the middle letter changes. After the last visit, sit with Salim’s sister to try the same two words four ways. Nobody has to get a mark or give up the ending they kept.
 
-Where the story stands, the fifth field investigation adds 4,598 Arabic reading words and 464 in its 54 model answers. All six visits, the four questions from Salim’s sister, six models and both changes on the return walk have been played in silent Firefox. The writing is a draft for a teacher to review.
+### 686. Four questions to take home
+
+The December album now has separate places for Husna, Nabil, Basim and Salim’s sister. The first two show a story a reader can begin. The last two give away no answers to the investigation, but show what to play afterwards.
+
+The practice save has kept two decisions in the Library. The gallery opens both files, lets the Arabic lines finish appearing and plays the new games. It leaves the original answers as they were. On the development version the first rehearsal opened the locked desk because that version keeps the main story separately. Coming through the school on the local route opened the desk and all four pages.
+
+Where the story stands, the four pictures are ready for the next crossing.
