@@ -5222,4 +5222,8 @@ Raif has a choice of two hands to give his apprentice. Both are wooden. Twelve s
 
 In the kitchen, count plates on five trays, measure the spoons of dressing and leave an opening in the bread for oil. The last guest goes down to the quay. You can take home any of 27 orders in Arabic and English. A mixed-up ticket leaves the other parts in place.
 
-Where the story stands, each request has one answer. All six orders, three kinds of mistake, the private download and both endings ran in silent Firefox. Practice does not write into the saved case or the learner clock.
+### 712. The register in Badr’s pocket
+
+The index now has longer chapters up to fifteen. Badr’s register, a misfiled book on pears and a six-toed foot are among the additions. Three chapters add 3,015 Arabic reading words, 100 bilingual passages and 37 word guides. Both bookmarks are kept separately.
+
+Where the story stands, 595 of 1,620 sittings meet the planned length. The 17 longer chapters have added 15,931 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,136,203. Language review and observed time are still open.
