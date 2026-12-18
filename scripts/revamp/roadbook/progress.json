@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-18T09:09:03Z",
+  "stamp": "2026-12-18T09:12:19Z",
   "release": "ec5facd7",
   "next": ["2026-12-18T11:00:00Z", "2026-12-18T11:45:00Z"],
-  "note": "Finish Salma’s investigation and choose Weigh bags with Iman. Begin with an extra date. By the last order the cook has nine bags of rice and doesn’t know whether one weighs too much or too little.",
+  "note": "Choose Writing, then See by grade. Each spine stands for one book or circle. A stripe shows a shorter edition. Choose a row to see how much writing it still needs.",
   "recent": "A clay seal and a tiny fish. Join Salma in the Makers’ Court or help Dima close a drawer in the Catalogue Hall. The public shelf has 127 books and 22 circles.",
-  "headline": "Eight customers at the little door",
+  "headline": "A little shelf for every grade",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -17,17 +17,18 @@
     ["Inquiries", 175, 175, 192, "120 language patterns, 48 Palace hearings and 7 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-18T09:09:03Z", "ec5facd7", "Eight customers at the little door", "Finish Salma’s investigation and choose Weigh bags with Iman. Begin with an extra date. By the last order the cook has nine bags of rice and doesn’t know whether one weighs too much or too little.", 55, 1809, 1806],
     ["2026-12-18T09:08:20Z", "ec5facd7", "A separate ribbon for the longer reading", "In The index or The case of the light loaf, choose Read the longer chapter. Five chapters have gained 3,886 Arabic words and a second question each. Your original ribbon stays on the short edition.", 55, 1809, 1806],
     ["2026-12-18T09:06:04Z", "ec5facd7", "The little fish is ashore", "The public game has 1,806 writing subjects. The stargazer’s sister and The court of small complaints are among the ones travelling next.", 55, 1809, 1806],
     ["2026-12-18T09:04:30Z", "9f48ff1d", "The unfinished stair", "Spend five evenings reading four accounts of a fifth step. Umar’s new reading circle is on the local shelf.", 55, 1809, 1794],
     ["2026-12-18T09:02:27Z", "9f48ff1d", "Twelve stories are crossing", "Salma has packed her clay seal for the crossing. Khawla and the small court will take the following boat.", 55, 1808, 1794],
     ["2026-12-18T08:55:49Z", "9f48ff1d", "The twentieth Grade Six book", "Ghaydaa sets out the cushions for The court of small complaints. All twenty Grade Six stories now have shorter playable editions.", 55, 1808, 1794],
-    ["2026-12-18T08:51:35Z", "9f48ff1d", "The stargazer’s sister", "A bread round and a star give Khawla and her brother different accounts of the same morning. Their story is hidden in a Camp drawer.", 55, 1807, 1794],
-    ["2026-12-18T08:46:11Z", "9f48ff1d", "Salma is on the next ferry", "The next public game has twelve more writing subjects. Two investigations lead to Dima’s index and Salma’s pottery. The other ten are on the shelf.", 55, 1806, 1794]
+    ["2026-12-18T08:51:35Z", "9f48ff1d", "The stargazer’s sister", "A bread round and a star give Khawla and her brother different accounts of the same morning. Their story is hidden in a Camp drawer.", 55, 1807, 1794]
   ],
   "work": [19,20,10,23,48,7],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["ec5facd7",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",132717,0],["Long letters",6027,2572],["Long shelf",517686,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15288,5177],["Inquiries",92538,14561],["The green thread",773,0],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
+  "lengths": [{"grade":1,"per":1,"target":60,"ready":20,"sizes":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"gap":0,"added":0,"extended":0},{"grade":2,"per":2,"target":150,"ready":40,"sizes":[2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2],"gap":0,"added":0,"extended":0},{"grade":3,"per":4,"target":350,"ready":80,"sizes":[4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],"gap":0,"added":0,"extended":0},{"grade":4,"per":8,"target":600,"ready":90,"sizes":[8,0,0,8,2,8,0,8,0,8,0,8,0,8,0,8,0,8,8,8],"gap":29815,"added":868,"extended":2},{"grade":5,"per":12,"target":900,"ready":228,"sizes":[12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,-1],"gap":10800,"added":0,"extended":0},{"grade":6,"per":20,"target":1200,"ready":3,"sizes":[3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"gap":380147,"added":3018,"extended":3},{"grade":7,"per":28,"target":1400,"ready":0,"sizes":[0,0,0,0,0,0,0,0,0,0,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],"gap":732163,"added":0,"extended":0},{"grade":0,"per":5,"target":700,"ready":110,"sizes":[0,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,-1],"gap":6028,"added":0,"extended":0}],
   "steps": [
     ["The eight worlds", [
       "P Begin at home, skip the film or continue a save",

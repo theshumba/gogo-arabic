@@ -24,6 +24,12 @@ Choose **Departure board** to see what changed since the public release. The fer
 
 Open the harbour log under the latest news to read the last eight checkpoints. Each line compares its tally with the one below. The oldest shows its totals. None of this needs a visitor or a save to stay open.
 
+## Longer readings
+
+Choose Writing, then See by grade. Each of the 140 books and 24 circles has one spine. The 1,620 planned sittings come from the seven proposed grades plus five evenings for each circle. An extended and a short copy share a sitting. In each row the number on the right counts sittings at the planned length. The amount still to write adds each sitting’s individual shortfall. A very long chapter does not erase a short one. This describes the writing here, before teacher review and observation.
+
+Use `node scripts/revamp/roadbook/ribbons.mjs` to calculate the `lengths` field for the checkpoint. It reads the books included in `work` and their registered longer pages. Refresh it whenever a chapter changes, even when the number of available books is unchanged. The board builder checks it against the game.
+
 ## Updating the record
 
 Keep up to seven preceding checkpoints in the trail array, newest first. Each entry contains time, release, title, report, milestone count, playable draft count and published draft count. Update the UTC date, next release window, details and confirmed counts in progress.json at a checkpoint. Choose a future window only when a release is in preparation. Use null between releases. Writing rows hold published, playable including published, then proposed counts. Keep the published counts at the exact snapshot used to build the Pages copy.

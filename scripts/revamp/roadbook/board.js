@@ -151,6 +151,132 @@
       '</tbody></table><p>This counts selected Arabic passages and model answers in the released copy. We follow one choice at a fork, skip bonus pages and count a repeated sentence once. A zero means that kind of text was left out of the count. Your own writing stays private.</p></details></section>'
     );
   }
+  let openCabinet = false,
+    selectedShelf = 5;
+  const shelfName = (r) => (r.grade ? 'Grade ' + r.grade : 'Circles');
+  const totalSpines = (rows, k) => rows.reduce((sum, r) => sum + k(r), 0);
+  function library(rows) {
+    if (!Array.isArray(rows) || rows.length !== 8) return '';
+    const total = totalSpines(rows, (r) => r.per * r.sizes.length);
+    const complete = totalSpines(rows, (r) => r.ready);
+    const extra = totalSpines(rows, (r) => r.extended);
+    const gap = totalSpines(rows, (r) => r.gap);
+    return (
+      '<section class="cupboard" aria-labelledby="lengthTitle"><div class="cabinet-top">' +
+      '<div><span class="eyebrow" id="lengthTitle">The long shelf · On this Mac</span><div class="fullCount"><b>' +
+      fmt(complete) +
+      '</b> of ' +
+      fmt(total) +
+      ' sittings at planned length</div></div>' +
+      '<button id="seeShelves" type="button" aria-controls="insideShelf" aria-expanded="' +
+      openCabinet +
+      '">' +
+      (openCabinet ? 'Fold shelves' : 'See by grade') +
+      '</button></div>' +
+      '<div class="book-strip" role="progressbar" aria-label="Sittings at the proposed length" aria-valuemin="0" aria-valuemax="' +
+      total +
+      '" aria-valuenow="' +
+      complete +
+      '"><i style="width:' +
+      (complete / total) * 100 +
+      '%"></i></div>' +
+      '<div id="insideShelf"' +
+      (openCabinet ? '' : ' hidden') +
+      '><div class="cabinet-grid"><div class="bindings" role="group" aria-label="Choose a shelf">' +
+      rows
+        .map((r, i) => {
+          const book = (n, j) => {
+            const height = 14 + ((j * 11 + i * 7) % 8);
+            const state = n < 0 ? 'empty' : n >= r.per ? 'complete' : n === 0 ? 'short' : 'part';
+            return (
+              '<i class="spine ' +
+              state +
+              '" style="--book-height:' +
+              height +
+              'px;--progress:' +
+              Math.max(0, Math.min(100, (n / r.per) * 100)) +
+              '%"></i>'
+            );
+          };
+          return (
+            '<button type="button" data-level="' +
+            i +
+            '" aria-pressed="' +
+            (selectedShelf === i) +
+            '" aria-controls="ribbonReading">' +
+            '<span>' +
+            shelfName(r) +
+            '</span><span class="miniShelf" aria-hidden="true">' +
+            r.sizes.map(book).join('') +
+            '</span><span class="ribbon-count">' +
+            fmt(r.ready) +
+            ' / ' +
+            fmt(r.per * r.sizes.length) +
+            '</span></button>'
+          );
+        })
+        .join('') +
+      '</div><div class="ribbonNotes"><div id="ribbonReading" aria-live="polite"></div>' +
+      '<p>Each spine is a book or circle. Mint means every sitting reaches its target. The gold stripe marks a shorter edition. Empty outlines are still to come.</p></div></div>' +
+      '<p class="paper-note">' +
+      fmt(extra) +
+      ' longer chapters so far. Shared pages count once. The remaining sittings need ' +
+      fmt(gap) +
+      ' more Arabic words to reach their planned lengths. The twelve classical works and teacher review are separate.</p></div></section>'
+    );
+  }
+  function openShelves(rows) {
+    const button = $('seeShelves');
+    if (!button) return;
+    const details = () => {
+      const r = rows[selectedShelf],
+        target = r.sizes.length * r.per,
+        many = r.sizes.filter((n) => n >= 0).length;
+      $('ribbonReading').innerHTML =
+        '<span class="eyebrow">' +
+        shelfName(r) +
+        ' · ' +
+        fmt(r.target) +
+        ' words per sitting</span><b>' +
+        fmt(r.ready) +
+        ' of ' +
+        fmt(target) +
+        '</b>' +
+        '<p>' +
+        many +
+        ' of ' +
+        r.sizes.length +
+        ' ' +
+        (r.grade ? 'books' : 'circles') +
+        ' have a playable edition. ' +
+        (r.ready === target
+          ? 'Every sitting reaches the proposed length.'
+          : fmt(target - r.ready) + ' sittings still need writing or expansion.') +
+        '</p>' +
+        (r.added
+          ? '<p>Longer readings add ' +
+            fmt(r.added) +
+            ' words across ' +
+            fmt(r.extended) +
+            ' chapters.</p>'
+          : '') +
+        (r.gap ? '<p class="ribbon-gap">' + fmt(r.gap) + ' words to reach this plan.</p>' : '');
+      for (const b of $('insideShelf').querySelectorAll('[data-level]'))
+        b.setAttribute('aria-pressed', Number(b.dataset.level) === selectedShelf);
+    };
+    button.addEventListener('click', () => {
+      openCabinet = !openCabinet;
+      button.setAttribute('aria-expanded', openCabinet);
+      button.textContent = openCabinet ? 'Fold shelves' : 'See by grade';
+      $('insideShelf').hidden = !openCabinet;
+    });
+    for (const b of $('insideShelf').querySelectorAll('[data-level]'))
+      b.addEventListener('click', () => {
+        selectedShelf = Number(b.dataset.level);
+        details();
+      });
+    details();
+  }
   function refresh() {
     if (!current) return;
     const { steps, writing, estimates } = current;
@@ -273,9 +399,12 @@
       fmt(n - live) +
       ' ready here · ' +
       fmt(total - n) +
-      ' still open</p></div><div class="groups">' +
+      ' still open</p></div>' +
+      (mode === 'stories' ? library(current.lengths) : '') +
+      '<div class="groups">' +
       inner +
       '</div>';
+    if (mode === 'stories') openShelves(current.lengths);
     content.querySelectorAll('details').forEach((d, i) => {
       d.open = !!open[i];
     });

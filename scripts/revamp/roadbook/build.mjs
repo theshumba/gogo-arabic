@@ -18,6 +18,7 @@ import { ids as handwriting } from '../../../src/revamp/hands/archive.js';
 import { limits } from '../../../src/revamp/inquiry/progress.js';
 import { docket, readMatter } from '../../../src/revamp/inquiry/docket.js';
 import './forecast.js';
+import { measureShelf } from './ribbons.mjs';
 const dir = dirname(fileURLToPath(import.meta.url));
 const text = (f) => readFileSync(resolve(dir, f), 'utf8');
 const b64 = (f) => readFileSync(resolve(dir, '../../../public/assets', f)).toString('base64');
@@ -130,6 +131,12 @@ if (state.inventory) {
   for (const [name, r, m] of rows)
     assert(name && r > 0 && m >= 0 && [r, m].every(Number.isSafeInteger));
 }
+if (state.lengths)
+  assert.deepEqual(
+    state.lengths,
+    await measureShelf(state),
+    'Refresh the shelf lengths with the current chapters'
+  );
 const all = state.steps.flatMap(([, s]) => s);
 const pieces = state.writing.map((r) => r[2]).reduce((s, n) => s + n);
 console.log(

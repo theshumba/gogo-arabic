@@ -5192,4 +5192,8 @@ The sweeper has brought his spoon back. In the game after Salma’s last visit, 
 
 There are eight orders with 69 possible arrangements. All can be solved in at most three weighings. There is no price and the player’s original decision stays in the file. Across Produce Square, Sanaa’s empty shared kitchen has a new study in morning light, with five plates and five names for a single dish.
 
-Where the story stands, the game at the little door works on the local copy, including replay, both returns to the street and a smaller phone. Sanaa’s room is still an illustration.
+### 705. One spine for every book
+
+A short book can answer to its name on the shelf long before its chapters reach their intended length. Melusi’s progress bar now has a second way of seeing the work. In Writing, choose See by grade. There is a spine for every one of the 140 proposed original books and 24 reading circles. Select a row to see the word target and the number of sittings that reach it. Any chapter longer than the plan keeps its extra words without making its neighbours look finished.
+
+Where the story stands, 571 of 1,620 proposed sittings meet their word targets. The rest need a further 1,158,953 Arabic words for the stated lengths, counting each sitting separately. Twelve classical selections and observed active time are outside this measure. The board works at pocket, phone and desktop sizes.

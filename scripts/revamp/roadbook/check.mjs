@@ -122,6 +122,28 @@ try {
     await p.locator('details').last().locator('summary').tap();
     await p.evaluate(() => window.scrollTo(0, 0));
     await shot('writing-' + target);
+    if (state.lengths) {
+      const overall = state.lengths.reduce((n, r) => n + r.ready, 0);
+      assert.equal(await p.locator('.book-strip').getAttribute('aria-valuenow'), String(overall));
+      await p.locator('#seeShelves').tap();
+      assert.equal(await p.locator('i.spine').count(), 164);
+      for (const [j, r] of state.lengths.entries()) {
+        await p.locator('[data-level="' + j + '"]').tap();
+        const value = await p.locator('#ribbonReading b').textContent();
+        assert.equal(value, r.ready + ' of ' + r.per * r.sizes.length);
+      }
+      await p.locator('[data-level="5"]').tap();
+      for (const [wide, width, height] of [
+        ['phone', 320, 720],
+        ['wide', 1200, 850],
+      ]) {
+        await p.setViewportSize({ width, height });
+        await p.locator('.cupboard').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+        await shot('cabinet-' + wide + '-' + target);
+      }
+      await p.locator('#seeShelves').tap();
+      await p.setViewportSize({ width: 390, height: 844 });
+    }
     await p.locator('[data-mode=time]').tap();
     assert.equal(await p.locator('#hours-table tbody tr').count(), 3);
     if (state.inventory) {
