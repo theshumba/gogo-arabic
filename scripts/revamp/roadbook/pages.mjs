@@ -147,10 +147,17 @@ export async function countDrafts(root, onText) {
   }
   {
     const { titles, openVolume } = await get('bookshelf/volumes');
+    const extended = present('bookshelf/long') ? await get('bookshelf/long') : null;
     const { read } = group('Long shelf');
     for (const title of titles) {
       const b = await openVolume(title);
       for (const page of b.pages) if (page.pair) read(page.pair);
+      // The longer path interleaves new paragraphs with the short book.
+      // Include only new prose, never its overlapping pages or a second subject.
+      for (const ch of b.chapters)
+        if (extended?.hasReading(b, ch.index)) {
+          for (const addition of (await extended.unfold(b, ch.index)).extras) read(addition);
+        }
     }
   }
   {

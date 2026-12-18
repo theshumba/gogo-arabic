@@ -124,7 +124,7 @@ export function Recall({ line, t, leave }) {
     </div>
   );
 }
-export function CloseRead({ t, chapter, finish }) {
+export function CloseRead({ t, chapter, finish, finishLabel }) {
   const [stage, turn] = useState(chapter.variant ? 'variant' : 'proof'),
     [slip, warn] = useState(false),
     [help, show] = useState(false);
@@ -250,11 +250,12 @@ export function CloseRead({ t, chapter, finish }) {
             seed={seed}
             done={finish}
             label={
-              chapter.index < t.chapters.length - 1
+              finishLabel ||
+              (chapter.index < t.chapters.length - 1
                 ? t.isCircle
                   ? 'Next evening'
                   : 'Next chapter'
-                : 'Meet the next reader'
+                : 'Meet the next reader')
             }
           />
         </>

@@ -225,6 +225,30 @@ it('keeps the sides of a conversation but never an argument in the player’s ow
   expect(() => snapshot(o, storage)).toThrow();
 });
 
+it('carries only longer reading ribbons and preserves copies made before the new chapters', async () => {
+  const { o, storage, f } = fixture();
+  const before = snapshot(o, storage);
+  const k = key('long-readings-v1'),
+    mark = { v: 1, latest: 'SHE-6-01/1', pages: { 'SHE-6-01/1': 34, 'SHE-4-05/1': 8 } };
+  storage.setItem(k, JSON.stringify(mark));
+  const copy = await decode(await encode(snapshot(o, storage)));
+  restore(before, copy, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(copy, before, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(mark);
+  wipeSave(vi.fn(), storage);
+  expect(f.has(k)).toBe(false);
+  for (const bad of [
+    { ...mark, answer: 'my note' },
+    { ...mark, pages: { 'SHE-6-01/1': 'text' } },
+    { ...mark, latest: 'SHE-7-01/1' },
+    { v: 1, pages: { 'SHE-6-01/21': 1 }, latest: 'SHE-6-01/21' },
+  ]) {
+    storage.setItem(k, JSON.stringify(bad));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+});
+
 it('can move the full shelf and the circle between devices without private notes', async () => {
   const { o, storage, f } = fixture();
   const before = snapshot(o, storage);

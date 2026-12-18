@@ -11,6 +11,7 @@ import { isHands } from '../hands/archive.js';
 import { isMumsRoad } from '../mumsRoad/archive.js';
 import { isInquiry } from '../inquiry/progress.js';
 import { isWriters } from '../writers/archive.js';
+import { isLongMarks } from '../bookshelf/longMarks.js';
 import { isBookshelf } from '../bookshelf/progress.js';
 import { isConversations } from '../conversations/progress.js';
 import { isEvenings } from '../evenings/log.js';
@@ -33,6 +34,7 @@ export const portable = [
   'evenings-v1',
   'conversations-v1',
   'bookshelf-v1',
+  'long-readings-v1',
   'writers-v1',
   'inquiry-v1',
   'hands-v1',
@@ -128,6 +130,7 @@ function checkField(key, value) {
   if (key === 'mums-road-v1') valid(value.length <= 16 * 1024 && isMumsRoad(data));
   if (key === 'inquiry-v1') valid(value.length <= 128 * 1024 && isInquiry(data));
   if (key === 'writers-v1') valid(value.length <= 128 * 1024 && isWriters(data));
+  if (key === 'long-readings-v1') valid(value.length <= 65536 && isLongMarks(data));
   if (key === 'bookshelf-v1') valid(value.length <= 8192 && isBookshelf(data));
   if (key === 'conversations-v1') valid(value.length <= 8192 && isConversations(data));
   if (key === 'correspondence-v1') valid(value.length <= 8192 && isCorrespondence(data));

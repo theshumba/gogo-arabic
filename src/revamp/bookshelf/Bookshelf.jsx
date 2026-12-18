@@ -9,6 +9,9 @@ import { findOnShelf } from './find.js';
 import { stall, width, height } from './stall.js';
 import { folio, plateWidth, plateHeight } from './folio.js';
 import Continuous from './Continuous.jsx';
+import LongRead from './LongRead.jsx';
+import { hasReading, unfold } from './long.js';
+import { chapterKey, keepLong, readLongMarks } from './longMarks.js';
 import { titles as books, openVolume } from './volumes.js';
 import { available, arrange, stops, nearby } from './catalogue.js';
 import { readBookshelf, changeMark } from './progress.js';
@@ -281,6 +284,7 @@ function Bound({ t, yes, typed, reopen, another, practice, bind }) {
   );
 }
 export default function Bookshelf({ opening, placeId, onClose }) {
+  const [ribbons, updateRibbons] = useState(readLongMarks);
   const [book, write] = useState(readBookshelf),
     [journal] = useState(loadJournal);
   const [session, enter] = useState(null),
@@ -299,6 +303,16 @@ export default function Bookshelf({ opening, placeId, onClose }) {
   const t = session?.t || picked;
   const page = session?.reading ? t.pages[session.at] : null;
   const m = book.marks[t?.id] || [0, 0, 0, 0];
+  const extra = session?.extra;
+  const canUnfold = page && !session.recall && hasReading(t, page.chapter.index);
+  const mark = canUnfold ? ribbons.pages[chapterKey(t.id, page.chapter.index)] : undefined;
+  const plate = extra?.edition
+    ? {
+        chapter: extra.edition.chapter,
+        within: extra.at,
+        test: extra.at >= extra.edition.chapter.lines.length,
+      }
+    : page;
   const drawer = session?.drawer;
   const count = t?.pages?.length;
   const recent = m[1];
@@ -313,7 +327,8 @@ export default function Bookshelf({ opening, placeId, onClose }) {
   );
   function back() {
     pending.current += 1;
-    if (session) enter(null);
+    if (session?.extra) enter({ ...session, extra: null });
+    else if (session) enter(null);
     else if (section !== 'Invitation') choose('Invitation');
     else onClose();
   }
@@ -359,10 +374,44 @@ export default function Bookshelf({ opening, placeId, onClose }) {
     }
     enter({ t, reading: !values[1], at: Math.min(values[0], t.pages.length), practice: false });
   }
+  function longer() {
+    const request = ++pending.current;
+    const current = { ...session, long: false };
+    enter({ ...current, extra: { loading: true } });
+    unfold(t, page.chapter.index).then(
+      (edition) => {
+        if (request !== pending.current) return;
+        const at = mark <= edition.chapter.lines.length ? mark : 0;
+        enter({ ...current, extra: { edition, at } });
+      },
+      () => {
+        if (request === pending.current) enter({ ...current, extra: { failed: true } });
+      }
+    );
+  }
+  function keepPage(at) {
+    if (at <= (mark ?? -1)) return true;
+    const saved = keepLong(ribbons, t.id, page.chapter.index, at);
+    if (!saved) {
+      failed(true);
+      return false;
+    }
+    failed(false);
+    updateRibbons(saved);
+    return true;
+  }
+  function turnLong(at) {
+    if (at > extra.at && !keepPage(at)) return;
+    enter({ ...session, extra: { ...extra, at } });
+  }
+  function finishLong() {
+    if (!keepPage(extra.edition.chapter.lines.length + 1)) return;
+    seek(page.chapter.start + page.chapter.lines.length, false);
+  }
   function seek(at, long = session.long) {
     if (at < 0 || at > count) return;
     if (!session.practice && at > m[0] && !save(t.id, [at, 0, 0, m[3]])) return;
-    enter({ ...session, at, long });
+    enter({ ...session, at, long, extra: null });
   }
   function finish(choice, typed) {
     const values = [count, choice, Number(typed), m[3]];
@@ -382,7 +431,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
   return (
     <div className={'ls-dim' + (largeText ? ' ls-large' : '')}>
       <div
-        className="ls-frame"
+        className={'ls-frame' + (extra ? ' ls-reading-long' : '')}
         ref={ref}
         role="dialog"
         aria-modal="true"
@@ -393,7 +442,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
           <small>Draft · Silent reading</small>
           {!!session && (
             <button data-nav onClick={back}>
-              My shelf
+              {extra ? 'Short copy' : 'My shelf'}
             </button>
           )}
           <button data-nav onClick={onClose}>
@@ -426,7 +475,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
         ) : (
           <div className={'ls-spread' + (reading || session?.binding ? ' ls-open' : '')}>
             <aside>
-              <Illustration {...{ t, finished, page, open, stage: active }} />
+              <Illustration {...{ t, finished, page: plate, open, stage: active }} />
               {(!session || drawer || !reading) && (
                 <p>{t.isCircle ? 'The second reading circle' : stops[t.region]}</p>
               )}
@@ -435,7 +484,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                   <div className="ls-booklabel">
                     <small>
                       {t.place} · {t.isCircle ? 'Circle' : 'Grade ' + t.grade}
-                      {t.shortEdition ? ' · Short edition' : ''}
+                      {extra ? ' · Longer reading' : t.shortEdition ? ' · Short edition' : ''}
                     </small>
                     <h3>{t.title}</h3>
                   </div>
@@ -447,13 +496,17 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                     >
                       {m[3] ? 'Favourite' : 'Mark favourite'}
                     </button>
-                    <button data-nav aria-expanded={terms} onClick={() => study(!terms)}>
-                      Word help
-                    </button>
-                    <button data-nav aria-expanded={show} onClick={() => expand(!show)}>
-                      Ribbon
-                    </button>
-                    {(t.grade >= 4 || t.isCircle) && !session.recall && (
+                    {!extra && (
+                      <button data-nav aria-expanded={terms} onClick={() => study(!terms)}>
+                        Word help
+                      </button>
+                    )}
+                    {!extra && (
+                      <button data-nav aria-expanded={show} onClick={() => expand(!show)}>
+                        Ribbon
+                      </button>
+                    )}
+                    {(t.grade >= 4 || t.isCircle) && !session.recall && !extra && (
                       <Casebook
                         key={t.id}
                         t={t}
@@ -584,6 +637,26 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                     turn(0);
                   }}
                 />
+              ) : extra ? (
+                extra.edition ? (
+                  <LongRead
+                    edition={extra.edition}
+                    at={extra.at}
+                    furthest={mark ?? 0}
+                    turn={turnLong}
+                    fold={back}
+                    finish={finishLong}
+                  />
+                ) : extra.failed ? (
+                  <>
+                    <p role="alert">The longer chapter couldn’t open. Your two ribbons are safe.</p>
+                    <button data-nav data-nav-first onClick={longer}>
+                      Try the longer chapter again
+                    </button>
+                  </>
+                ) : (
+                  <p role="status">Opening the longer chapter…</p>
+                )
               ) : page ? (
                 <section key={t.id + session.at + (session.long ? 'long' : '')}>
                   <small>
@@ -594,6 +667,14 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                         : 'Reading'}{' '}
                     · {page.chapter.name}
                   </small>
+                  {canUnfold && (
+                    <div className="ls-row ls-length">
+                      <button data-nav onClick={longer}>
+                        {mark === undefined ? 'Read the longer chapter' : 'Open longer ribbon'}
+                      </button>
+                      <small>Keep a separate place.</small>
+                    </div>
+                  )}
                   {page.test ? (
                     <CloseRead t={t} chapter={page.chapter} finish={() => seek(session.at + 1)} />
                   ) : session.long && !session.recall ? (

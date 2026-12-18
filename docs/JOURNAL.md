@@ -5180,4 +5180,10 @@ The new crossing waited through the early hours. When it went out, Dima still ne
 
 The public version is ec5facd7 from the local work at 143de690. All 1,512 checks in 250 files passed on the frozen copy. The film, skip, failed start, recovery and 22 sets of controls worked in silent Firefox. Both local and public copies went from a cold start through Continue to the Palace with the network off. A damaged pack was kept out. Removing the download left the save in place. The 24 packs contain 1,955 assets and 41,342,235 bytes, with 543 registered V4 recordings.
 
-Where the story stands, 1,806 subjects have public draft versions. The first path across 24 collections includes 897,409 reading words and 44,391 words of model answers. Nine new books and one circle have taken the public shelf to 127 books and 22 circles. Of those, 38 books and one circle have shorter editions. The longer editions, teacher review and observed time remain open.
+### 703. The other ribbon
+
+In The case of the light loaf, a bridge over the soup carried a single ant. The brother who built it thought the smallest share of the bread would do for such a small visitor until she had first choice. Two chapters at Iman’s table grew around the shorter text. Three chapters of The index did the same for the man Salma found in her catalogue.
+
+Readers can choose either length, close a book at page three, reopen it, look up a word or read continuously. Each new chapter has its own question before the original reader asks theirs. The longer ribbon has a separate place in a journey copy. The small screen now keeps the picture to one side so a paragraph fits above the controls.
+
+Where the story stands, five longer chapters add 3,886 Arabic words in 133 passages. The two original books still count once. The grade targets apply to the individual chapters. The remaining chapters need more writing and teacher review. The local game has 1,809 of the 1,850 subjects and the public one has 1,806.

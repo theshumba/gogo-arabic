@@ -4,6 +4,8 @@ import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { firefox } from '../silent-firefox.mjs';
+import { unfold, hasReading } from '../../../src/revamp/bookshelf/long.js';
+import { longKey, chapterKey } from '../../../src/revamp/bookshelf/longMarks.js';
 import { bookshelfKey } from '../../../src/revamp/bookshelf/progress.js';
 import { cardLabel, loosePages } from '../../../src/revamp/bookshelf/binding.js';
 import { titleById as byId, openVolume } from '../../../src/revamp/bookshelf/volumes.js';
@@ -236,11 +238,86 @@ try {
       }
     }
   }
+  async function readExtended(id) {
+    const t = await openVolume(byId.get(id));
+    const choice = async () => {
+      await tap(t.isCircle ? 'Evening circle' : 'All books');
+      await paper.getByRole('searchbox').fill(t.title);
+      await find(t.title);
+    };
+    await choice();
+    const at = () => p.evaluate((k) => JSON.parse(localStorage.getItem(k)), longKey);
+    for (const h of t.chapters) {
+      if (!hasReading(t, h.index)) break;
+      const ext = await unfold(t, h.index);
+      const s = ext.chapter;
+      const k = chapterKey(t.id, h.index);
+      await tap('Read the longer chapter');
+      await paper.getByText(s.name, { exact: true }).waitFor();
+      await tap('Show meaning');
+      await shot('expanded-' + t.id + '-' + h.index);
+      if (!h.index) {
+        await p.setViewportSize(small);
+        await tap('Read continuously');
+        await tap('Show all captions');
+        await tap('Page 3 · Read here');
+        await shot('long-break-' + t.id);
+        assert.equal((await at()).pages[k], 2);
+        assert.equal((await status()).marks[t.id][0], 0);
+        await tap('Word help');
+        await paper.locator('.ls-bank').waitFor();
+        await tap('Short edition');
+        await tap('My shelf');
+        await boot(true);
+        await choice();
+        await tap('Open longer ribbon');
+        await paper.getByText('Page 3 of ' + s.lines.length, { exact: true }).waitFor();
+        await tap('Back a page');
+        assert.equal((await at()).pages[k], 2);
+        await tap('Back to my longer ribbon');
+        await tap('Read from the start');
+        await p.setViewportSize(phone);
+      }
+      await paper.getByText('Page 1 of ' + s.lines.length, { exact: true }).waitFor();
+      for (const [j, line] of s.lines.entries()) {
+        await paper.locator('.ls-reading .ls-line').first().waitFor();
+        assert.equal(
+          (await paper.locator('.ls-reading .ls-line').first().textContent()).trim(),
+          line.ar
+        );
+        if (j === 1) await shot('extended-phone-' + t.id + '-' + h.index);
+        await next();
+      }
+      await stack(s.lines[s.check.at].ar);
+      await stack(s.check.miss.ar);
+      await tap('Read the page again');
+      await shot('extended-evidence-' + t.id + '-' + h.index);
+      await stack(s.check.answer.ar);
+      await build(s.check.answer);
+      await paper.locator('.ls-proof').waitFor();
+      assert.equal((await at()).pages[k], s.lines.length + 1);
+      assert.equal((await status()).marks[t.id][0], h.start + h.lines.length);
+      if (h.variant) {
+        await tap(h.variant.answer);
+        await tap('Find the evidence');
+      }
+      await stack(h.lines[h.check.at].ar);
+      await stack(h.check.answer.ar);
+      await build(h.check.answer);
+      assert.equal((await status()).marks[t.id][0], h.start + h.lines.length + 1);
+      await p.setViewportSize(laptop);
+      console.log('Both ribbons', k, s.lines.length, ext.added);
+    }
+    await tap('My shelf');
+  }
   const hen = byId.get('SHE-1-01'),
     drawer = byId.get('SHE-1-17'),
     circle = byId.get('CIR-01');
   try {
-    if (process.env.GOGO_BOOK) {
+    if (process.env.GOGO_LONG) {
+      await boot(true);
+      for (const id of process.env.GOGO_LONG.split(',')) await readExtended(id);
+    } else if (process.env.GOGO_BOOK) {
       const selected = await openVolume(byId.get(process.env.GOGO_BOOK));
       await boot(true);
       await tap(selected.isCircle ? 'Evening circle' : 'All books');
