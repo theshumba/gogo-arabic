@@ -5140,4 +5140,8 @@ The paper under the wooden stamp changes its impression. A second experiment wit
 
 The guest takes place in two tents. In One desert, four voices, seven events on a crossing appear in four accounts. The two shorter drafts bring 56 sittings and 10,311 Arabic words. Both reached their recommendations. The first search for The guest picked up The guest’s diary. Opening the full title found the right book.
 
-Where the story stands, the local shelf holds 123 books and 22 circles in 1,190 sittings. It has 498,386 Arabic reading words. 34 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 694. An extra stool for the mountain
+
+In A school for forgers, one cup hides a surprising amount. In The teacher of echoes, a single pupil brings an extra stool. Both stories now lead from the drawer to a recommendation in twenty sittings, with 9,627 draft Arabic words between them.
+
+Where the story stands, the local shelf holds 125 books and 22 circles in 1,230 sittings. It has 508,013 Arabic reading words. 36 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

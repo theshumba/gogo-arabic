@@ -105,3 +105,15 @@ Home · 4,830 Arabic story words in 178 captioned passages · 20 sittings of 240
 Count the knocks at the guest room wall. Maryam has seven nights to find a story and the person who can give her leave to tell it. A child with one hand in a chest, a grandfather going deaf and five boys in four sets of shirts all have a say. Follow the difference between hearing a speaker and knowing whose words you heard.
 
 Library · 4,837 Arabic story words in 178 captioned passages · 20 sittings of 240 to 255 words · 46 glossary entries · 20 restorations · 20 evidence questions · two recommendations. Find the correct drawer from its Arabic clue.
+
+## A school for forgers · SHE-6-18
+
+A pupil takes a clay fig to find a witness to a private conversation. Six men under one piece of cloth are about to set a bigger question for the whole school. See how much a single cup can hide, work out what Rim can fit into her drawer and decide who has the right to put a yellow flower on a sign.
+
+Marketplace · 4,814 Arabic story words in 171 captioned passages · 20 sittings of 240 to 243 words · 41 glossary entries · 20 restorations · 20 evidence questions · two recommendations. Find the correct drawer from its Arabic clue.
+
+## The teacher of echoes · SHE-6-19
+
+Badra will take one pupil at a time. Then a boy turns up with an extra stool. Catch a neglected letter, watch the shadow on a shirt and see how many ways one household can speak without a sound. Somewhere high above a village, a thirty-year-old question is waiting.
+
+Mountain · 4,813 Arabic story words in 177 captioned passages · 20 sittings of 240 to 244 words · 36 glossary entries · 20 restorations · 20 evidence questions · two recommendations. Find the correct drawer from its Arabic clue.

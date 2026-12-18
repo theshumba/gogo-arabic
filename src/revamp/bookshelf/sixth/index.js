@@ -102,6 +102,18 @@ export const editions = [
     true,
     () => import('./almondLane.js'),
   ],
+  [
+    'SHE-6-18|Marketplace|A school for forgers|مَدْرَسَةُ الْمُزَوِّرِينَ|Anas|Cloth|The first lesson is honesty. The second starts halfway down the street, under an awning nobody ordered. Twelve names say otherwise.',
+    4814,
+    true,
+    () => import('./twelveNames.js'),
+  ],
+  [
+    'SHE-6-19|Mountain|The teacher of echoes|مُعَلِّمَةُ الصَّدَى|Badra|Sky|One stool. One pupil. Time enough for a boy to answer before the hill does. I hadn’t counted on the hill getting there first with an answer of its own.',
+    4813,
+    true,
+    () => import('./theSecondChair.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -138,4 +150,8 @@ export const opening = {
     'Save two lines for a joke. Further down, leave room for the part that was only ever told to a wall. How many times does Sakina have to stop speaking before the other girl can begin?',
   'SHE-6-17':
     'Listen at the wall for a click or a scrape that could belong on either side. How can you tell when the man across the lane is speaking?',
+  'SHE-6-18':
+    'Keep a place at the end of each statement for whoever heard it made. On the day the awning arrives, stand still in the lane and count how many questions one person can answer at once.',
+  'SHE-6-19':
+    'Read each call with one eye on the words that come back. If the hill ever changes one letter, take the first seat at the kitchen table and ask who was listening.',
 };
