@@ -16,6 +16,7 @@ import { trailFor } from './table.js';
 import ThreadPost from './ThreadPost.jsx';
 import FirstPage from './FirstPage.jsx';
 import Sister from './Sister.jsx';
+import River from './River.jsx';
 
 const roomFor = (court, id) =>
   id === 'HRG-48' ? 'chairs' : court ? 'court' : stations[id]?.scene || 'grove';
@@ -316,6 +317,7 @@ function KeptFile({ book, file, practise, open, log, sheet, change }) {
       {book.id === 'HRG-48' && <ThreadPost log={log} />}
       {book.id === 'INQ-04' && <FirstPage sheet={sheet} change={change} />}
       {book.id === 'INQ-05' && <Sister />}
+      {book.id === 'INQ-06' && <River />}
       {trailFor(book.id) && (
         <p className="rr-quote">
           <strong>On your way back</strong> · {trailFor(book.id)}

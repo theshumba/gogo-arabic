@@ -379,3 +379,90 @@
 .iq-sister h3 {
   text-wrap: balance;
 }
+
+.iq-river h3 {
+  text-wrap: balance;
+}
+.iq-river h3 span {
+  white-space: nowrap;
+}
+.iq-stops,
+.iq-sack {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  text-align: center;
+  margin: 0.4rem auto;
+}
+.iq-stops > div,
+.iq-sack button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-width: 0;
+}
+.iq-stops > div {
+  background: var(--surface-panel-light);
+  border-bottom: 3px solid var(--p-parch-shade);
+  padding: 0.3rem 0;
+}
+.iq-sack .pbtn {
+  padding: 0.4rem 0.1rem;
+}
+.iq-sack .pbtn[aria-pressed='true'] {
+  background: var(--surface-panel-shade);
+  color: var(--ink);
+}
+.iq-sack .pbtn .kt-ar,
+.iq-stops .kt-ar,
+.iq-stops .iq-empty {
+  display: block;
+  font-size: clamp(1.35rem, 4vw, 1.8rem);
+  line-height: 1.8;
+  min-height: 1.8em;
+}
+.iq-sack button > span,
+.iq-stops > div > span:first-child {
+  font-size: 0.84em;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 540px) {
+  .iq-river .iq-stops,
+  .iq-river .iq-sack {
+    gap: 4px;
+  }
+  .iq-sack .pbtn .kt-ar,
+  .iq-stops .kt-ar {
+    font-size: clamp(1.1rem, 6vw, 1.7rem);
+  }
+  .iq-river p {
+    margin-block: 0.45em;
+  }
+  .iq-sack button > span {
+    font-size: 0.75em;
+  }
+}
+
+@media (max-width: 540px) {
+  .iq-river :is(h3, .rr-quote) {
+    margin-block: 0.25rem;
+  }
+  .iq-river .iq-task .rr-quote {
+    padding: 0.32em 0.45em;
+  }
+  .iq-river :is(.iq-sack, .iq-stops) {
+    margin-block: 0.22rem;
+  }
+  .iq-river .iq-sack .pbtn {
+    gap: 0;
+    padding-block: 0.22rem;
+  }
+  .iq-river .iq-setting canvas {
+    margin: 0;
+  }
+  .iq-river .iq-task > .rr-flat {
+    padding: 0.14em 0.33em;
+  }
+}

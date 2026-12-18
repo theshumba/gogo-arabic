@@ -44,4 +44,12 @@ export const stations = {
     take: 'Bring it to Tasnim',
     invite: 'Ask who taught Tasnim',
   },
+  'INQ-06': {
+    world: 'Library',
+    scene: 'fish',
+    title: 'Dima’s index cabinet',
+    host: 'Dima',
+    take: 'Bring the slip to Dima',
+    invite: 'Follow the little fish',
+  },
 };

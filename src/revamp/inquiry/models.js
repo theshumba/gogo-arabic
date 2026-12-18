@@ -3,6 +3,137 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'INQ-06': [
+    {
+      title: 'How many winters?',
+      clue: both(
+        'بَيْنَ أَوَّلِ شِتَاءٍ وَآخِرِ شِتَاءٍ أَرْبَعُونَ سَنَةً. نَحْتَاجُ إِلَى بِطَاقَةٍ لِكُلِّ شِتَاءٍ.',
+        'Forty years separate the first winter from the last. We need one card for every winter.'
+      ),
+      action: 'Dima has four bundles of ten. How many loose cards go beside them?',
+      moves: ['None', 'One more', 'Two more'],
+      captions: [
+        'Forty cards. The tray on the right is empty.',
+        'Forty cards in bundles and one red card on its own.',
+        'Forty cards in bundles and two loose cards.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'Try a shorter span. If one year separates last winter from this one you still need two cards.',
+      found: both(
+        'إِحْدَى وَأَرْبَعُونَ بِطَاقَةً وَبَيْنَ الْأُولَى وَالْأَخِيرَةِ أَرْبَعُونَ سَنَةً.',
+        'Forty-one cards with forty years between the first and the last.'
+      ),
+    },
+    {
+      title: 'The tail Basil remembers',
+      clue: both(
+        'طَرَفَا الذَّنَبِ لَا يَلْتَقِيَانِ فِي الْبِطَاقَةِ الَّتِي أَرَتْنِي مَيْمُونَةُ.',
+        'On the card Maymuna showed me the two tips of the tail do not meet.'
+      ),
+      action: 'Find the blue impression that matches the red one on the left.',
+      moves: ['First card', 'Second card', 'Third card'],
+      captions: [
+        'An open tail with no line between the two tips.',
+        'A closed tail. A small fin rises from the back.',
+        'A closed triangular tail with a plain back.',
+      ],
+      start: 2,
+      answer: 0,
+      retry: 'Ignore the colour. Look at the far right of each mark.',
+      found: both(
+        'ذَنَبٌ مَفْتُوحٌ فِي الْحَمْرَاءِ وَمِثْلُهُ فِي الزَّرْقَاءِ.',
+        'Both the red and blue marks have open tails.'
+      ),
+    },
+    {
+      title: 'Before sunrise',
+      clue: both(
+        'أَنْتَظِرُكَ عِنْدَ الدَّرَجَاتِ الثَّلَاثِ تَحْتَ الْمِصْبَاحَيْنِ.',
+        'I’ll wait by the three steps under the pair of lamps.'
+      ),
+      action: 'Bring the ferry to Suhayl. Read the lights as well as the steps.',
+      moves: ['Left landing', 'Middle landing', 'Right landing'],
+      captions: [
+        'Two steps and two lamps.',
+        'Three steps and one lamp.',
+        'Three steps and two lamps.',
+      ],
+      start: 0,
+      answer: 2,
+      retry:
+        'One landing has the right lights and another the right steps. You need both together.',
+      found: both(
+        'هُنَا يَنْزِلُ سُهَيْلٌ بِالْكُتُبِ عِنْدَ الْفُرْنِ.',
+        'Here Suhayl takes the books ashore by the oven.'
+      ),
+    },
+    {
+      title: 'Two inks',
+      clue: both(
+        'أَرَى الْخَطَّ الْأَحْمَرَ يَنْقَطِعُ مَرَّتَيْنِ حَيْثُ يَمُرُّ بِالسَّمَكَةِ.',
+        'I see the red stroke break off twice as it passes through the fish.'
+      ),
+      action: 'Lay the two marks over one another the way Dima saw them under the lens.',
+      moves: ['Blue on top', 'Red on top', 'Apart'],
+      captions: [
+        'The blue outline runs unbroken through the red stroke.',
+        'The red stroke runs unbroken through the blue outline.',
+        'The two red strokes stop well short of the fish.',
+      ],
+      start: 1,
+      answer: 0,
+      retry: 'At each crossing can you follow the blue line without lifting a finger?',
+      found: both(
+        'هٰذَا مَا نَرَاهُ. فَأَمَّا تَارِيخُ الطَّبْعِ فَلَا نَعْرِفُهُ بَعْدُ.',
+        'That is what we can see. We still don’t know the date it was stamped.'
+      ),
+    },
+    {
+      title: 'Under the impression',
+      clue: both(
+        'يَقَعُ آخِرُ الذَّنَبِ فَوْقَ الْحُفْرَةِ الْيُمْنَى. ضَعُوا الْوَرَقَةَ الْمَطْوِيَّةَ تَحْتَهُ.',
+        'The end of the tail lies over the right hollow. Put the folded paper underneath it.'
+      ),
+      action: 'Slide Basil’s paper along the underside of the stamp to print a closed tail.',
+      moves: ['Left hollow', 'Middle hollow', 'Right hollow'],
+      captions: [
+        'The paper sits under the left end. An open tail on the slip.',
+        'The middle hollow is filled. The tail is still open.',
+        'The paper supports the end of the tail. A line now joins its two tips.',
+      ],
+      start: 0,
+      answer: 2,
+      retry:
+        'The little blue block at the right edge of the stamp leaves the last line on the card.',
+      found: both(
+        'خَاتَمٌ وَاحِدٌ يُعْطِينَا صُورَتَيْنِ مُخْتَلِفَتَيْنِ.',
+        'A single stamp gives us two different impressions.'
+      ),
+    },
+    {
+      title: 'The outward round',
+      clue: both(
+        'نَبْدَأُ بِالْفُرْنِ ثُمَّ نَمُرُّ بِدَارِ الصَّبَّاغِ ثُمَّ نَنْتَهِي إِلَى الْقَوَارِبِ.',
+        'Start at the oven, pass the dyer’s house and finish at the boats.'
+      ),
+      action: 'Follow the arrows from right to left. Which of these is Suhayl’s outward route?',
+      moves: ['First route', 'Second route', 'Third route'],
+      captions: [
+        'From the boats to the oven, then to the dye pot.',
+        'From the oven to the dye pot, then to the boats.',
+        'From the dye pot to the oven, then to the boats.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'Find the bread first. The dye pot should come between bread and a white sail.',
+      found: both(
+        'لِلسَّلَّةِ رِحْلَةٌ أُخْرَى تَعُودُ فِيهَا إِلَى الْفُرْنِ.',
+        'The basket has a second journey back to the oven.'
+      ),
+    },
+  ],
   'INQ-05': [
     {
       title: 'Salim’s line',

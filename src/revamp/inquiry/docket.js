@@ -374,6 +374,13 @@ export const docket = [
     'Ask Tasnim. Then ask whoever taught Tasnim. How far back can you go?',
     () => import('./matters/INQ-05.js'),
   ],
+  [
+    'INQ-06',
+    'Library',
+    'The reader who signed with a fish',
+    'Forty years of slips and never a name.',
+    () => import('./matters/INQ-06.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

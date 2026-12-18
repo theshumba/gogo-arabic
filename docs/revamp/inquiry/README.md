@@ -233,3 +233,7 @@ The fourth investigation has 4,735 Arabic reading words and 452 in the 54 model 
 ## Who taught the teacher?
 
 The fifth field investigation adds 4,598 Arabic reading words and 464 in its 54 model answers. All six visits, the four questions from Salim’s sister, six models and both changes on the return walk have been played in silent Firefox. The writing is a draft for a teacher to review.
+
+## The reader who signed with a fish
+
+The sixth investigation adds 4,876 Arabic reading words and 471 words in the model replies. The six separate delivery rounds remain outside this count. All 29 inquiry checks passed. On the phone and the desktop, Firefox completed 150 turns, both returns, the six routes and the six earlier puzzles. Keyboard input continued the third river round. The text still needs a teacher.

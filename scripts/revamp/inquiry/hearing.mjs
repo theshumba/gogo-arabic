@@ -274,6 +274,11 @@ try {
         if (id === 'INQ-05') {
           await btn('Play with Salim’s sister').tap();
           const stone = panel.locator('.iq-sister');
+          assert(
+            await stone
+              .locator('.rr-switch button[aria-pressed="true"]')
+              .evaluate((el) => document.activeElement === el)
+          );
           await stone.locator('h3').evaluate((el) => el.scrollIntoView({ block: 'start' }));
           await shot(id + '-sister-start');
           await btn('Read it to her').tap();
@@ -300,6 +305,43 @@ try {
             } else await btn('Her next question').tap();
           }
           await btn('Leave the stone').tap();
+          assert.equal(await save(), original);
+        }
+        if (id === 'INQ-06') {
+          await btn('Carry the river books').tap();
+          const wrap = panel.locator('.iq-river');
+          const pick = (d) => wrap.locator('[data-volume="' + d + '"]').tap();
+          assert(await btn('Take the basket').isDisabled());
+          await pick(0);
+          await pick(1);
+          await pick(2);
+          await btn('Take the basket').tap();
+          await wrap.locator('.rr-mistake').waitFor();
+          assert(
+            await wrap.locator('[data-volume="0"]').evaluate((el) => document.activeElement === el)
+          );
+          await pick(1);
+          assert(await btn('Take the basket').isDisabled());
+          await btn('Unpack').tap();
+          for (const [i, arr] of ['120', '021', '012', '210', '102', '201'].entries()) {
+            await btn('Show the meanings').tap();
+            for (const digit of arr) await pick(digit);
+            await fits();
+            if (i < 2) {
+              await wrap.locator('h3').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+              await shot(id + '-basket' + i);
+            }
+            await btn('Take the basket').tap();
+            const advance = btn(i === 5 ? 'Another six rounds' : 'Next crossing');
+            await advance.waitFor();
+            assert(await advance.evaluate((el) => document.activeElement === el));
+            if (i === 2) await p.keyboard.press('Enter');
+            else await advance.tap();
+            if (i === 0) await p.setViewportSize({ width: 1220, height: 860 });
+          }
+          assert(await btn('Take the basket').isDisabled());
+          await btn('Put down the basket').tap();
+          await p.setViewportSize({ width: 390, height: 828 });
           assert.equal(await save(), original);
         }
         await btn('Play with the models').tap();

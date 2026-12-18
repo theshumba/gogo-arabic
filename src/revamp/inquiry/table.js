@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'catalogue-hall|index cabinet',
+    [
+      'INQ-06',
+      'One drawer has a little fish cut into the wood. The map inside has a new stop where the old carpenter waits with a pencil and a fresh pot of tea.',
+      'Three fish on a folded page. The girl at Basil’s stand wants to know whether the ferry takes grandchildren. Her grandmother has promised to show her a real sail.',
+      'In the Library, look at the index cabinet in the Catalogue Hall where Dima keeps her files.',
+    ],
+  ],
+  [
     'script-court|chalk',
     [
       'INQ-05',
