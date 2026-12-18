@@ -5116,4 +5116,8 @@ The reader can carry a measure between 28 interviews in Grade Seven. The shorter
 
 Grade Six gains Nine days and The voice behind the shelves. Sakina’s old joke can be read in another light after Mum’s version. At Dima’s desk a visitor has the right to keep quiet. The two drafts add 9,667 Arabic words across 356 passages in 40 sittings. Both books reached the recommendation on a new save.
 
-Where the story stands, the local shelf holds 120 books and 21 circles in 1,117 sittings. It has 473,222 Arabic reading words. 32 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 689. The auction
+
+The auction is a Grade Five find in the Marketplace. Across 12 sittings Dalal has to describe what is being offered in her own words. Her story adds 207 passages and 11,291 draft Arabic reading words.
+
+Where the story stands, the local shelf holds 121 books and 21 circles in 1,129 sittings. It has 484,513 Arabic reading words. 32 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

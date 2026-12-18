@@ -344,4 +344,10 @@ export const editions = [
     false,
     () => import('./stories/armful.js'),
   ],
+  [
+    'SHE-5-18|Marketplace|The auction|الْمَزَادُ|Dalal|House|Grandfather says it takes a lifetime to learn to give a thing its true name. All I have is this afternoon. And eleven people trying to keep something quiet.',
+    11291,
+    false,
+    () => import('./stories/eleven.js'),
+  ],
 ];
