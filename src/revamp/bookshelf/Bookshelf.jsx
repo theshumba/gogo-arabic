@@ -4,7 +4,8 @@ import { useNavKeys } from '../shell/keys.js';
 import { buttonEdges } from '../expedition/fieldPad.js';
 import { readCharacter } from '../character/profile.js';
 import { loadJournal } from '../thread/journal.js';
-import { hash, canonical } from '../study/text.js';
+import { hash } from '../study/text.js';
+import { findOnShelf } from './find.js';
 import { stall, width, height } from './stall.js';
 import { folio, plateWidth, plateHeight } from './folio.js';
 import Continuous from './Continuous.jsx';
@@ -126,16 +127,7 @@ function Catalogue({ list, book, enter, group }) {
     [index, go] = useState(0);
   const worldSet = new Set(list.map((t) => t.place));
   const grades = Array.from(new Set(list.filter((t) => !t.isCircle).map((t) => t.grade))).sort();
-  const results = list
-    .filter((t) => !region || region === t.place)
-    .filter((t) => !grade || t.grade === grade)
-    .filter(
-      (t) =>
-        !query.trim() ||
-        canonical([t.title, t.ar, t.reader, t.place].join(' ').toLowerCase(), false).includes(
-          canonical(query.trim().toLowerCase(), false)
-        )
-    );
+  const results = findOnShelf(list, query, region, grade);
   const pages = Math.max(1, Math.ceil(results.length / 6));
   const page = Math.min(index, pages - 1);
   return (

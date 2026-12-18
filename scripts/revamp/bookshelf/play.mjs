@@ -112,7 +112,12 @@ try {
     await next();
   }
 
-  const find = (text) => paper.locator('.ls-grid button').filter({ hasText: text }).first().tap();
+  const find = (text) =>
+    paper
+      .locator('.ls-grid button')
+      .filter({ has: p.getByText(text, { exact: true }) })
+      .first()
+      .tap();
   async function read(t, start = 0) {
     for (const [i, row] of t.pages.entries()) {
       if (i < start) continue;
@@ -240,7 +245,13 @@ try {
       await boot(true);
       await tap(selected.isCircle ? 'Evening circle' : 'All books');
       await paper.getByRole('searchbox').fill(selected.title);
-      await find(selected.find ? 'An unmarked drawer' : selected.title);
+      const title = selected.find ? 'An unmarked drawer' : selected.title;
+      await paper
+        .locator('.ls-grid strong')
+        .first()
+        .and(p.getByText(title, { exact: true }))
+        .waitFor();
+      await find(title);
       if (selected.find) {
         await tap(['Left drawer', 'Middle drawer', 'Right drawer'][selected.find.drawer]);
         await tap('Open this copy');

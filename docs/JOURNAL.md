@@ -5144,4 +5144,8 @@ The guest takes place in two tents. In One desert, four voices, seven events on 
 
 In A school for forgers, one cup hides a surprising amount. In The teacher of echoes, a single pupil brings an extra stool. Both stories now lead from the drawer to a recommendation in twenty sittings, with 9,627 draft Arabic words between them.
 
-Where the story stands, the local shelf holds 125 books and 22 circles in 1,230 sittings. It has 508,013 Arabic reading words. 36 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 695. Three guests on one shelf
+
+The guest had slipped behind The guest’s diary and The guest who paid. The new search takes a whole title in either language first, even without the Arabic vowel marks. A search for a word still brings in the other guests and respects the chosen grade and place. The shorter title now opens and plays through all 242 passages.
+
+Where the story stands, the changes to search work locally alongside the 125 books and 22 circles.
