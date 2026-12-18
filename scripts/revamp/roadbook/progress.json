@@ -1,34 +1,34 @@
 {
-  "stamp": "2026-12-18T10:10:55Z",
+  "stamp": "2026-12-18T10:11:44Z",
   "release": "ec5facd7",
   "next": ["2026-12-18T11:00:00Z", "2026-12-18T11:45:00Z"],
-  "note": "In Rim’s contract room, look at the contracts. A driver is waiting to go home. Two children are certain the agreement says different things.",
+  "note": "Manal recalls the marks in an interpreter’s notebook. In the first three longer chapters even getting down takes a little thought.",
   "recent": "A clay seal and a tiny fish. Join Salma in the Makers’ Court or help Dima close a drawer in the Catalogue Hall. The public shelf has 127 books and 22 circles.",
-  "headline": "The missing line in the agreement",
+  "headline": "Seven ways to get down",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 264, 264, 264, "216 single evenings and 48 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 149, 156, 176, "132 books and 24 reading circles. 41 books and one circle offer shorter editions. All circles and 92 books have a full-length path. Twelve classical selections still need suitable texts."],
+    ["Books and circles", 149, 156, 176, "92 of 132 books and 24 of 24 circles have a full-length path. Short copies are still available. Twelve classical works need suitable texts."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 175, 177, 192, "120 language patterns, 48 Palace hearings and 9 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-18T10:10:55Z", "ec5facd7", "The missing line in the agreement", "In Rim’s contract room, look at the contracts. A driver is waiting to go home. Two children are certain the agreement says different things.", 55, 1815, 1806],
     ["2026-12-18T10:09:15Z", "ec5facd7", "How to get lost", "A guide to the blue house, a courtyard lesson and two sets of directions. Four longer chapters are on the Grade Four shelf.", 55, 1814, 1806],
     ["2026-12-18T10:08:02Z", "ec5facd7", "Two lengths, two ribbons", "Select Two complete lengths on the shelf. The guest who paid and The index have two full routes, each with a separate ribbon.", 55, 1814, 1806],
     ["2026-12-18T10:03:49Z", "ec5facd7", "The guest who paid and The index", "All reading circles now have a full-length path. The first Grade Six book has all twenty of its longer chapters too.", 55, 1814, 1806],
     ["2026-12-18T09:55:47Z", "ec5facd7", "A paper door for the baker", "In The index, the baker’s paper door fits in two places on a street plan. Read through chapter eighteen to see which house has room for it.", 55, 1814, 1806],
     ["2026-12-18T09:53:33Z", "ec5facd7", "The first line again", "All 24 reading circles are playable locally. The last one brings back the first supper and an invitation with no name on it.", 55, 1814, 1806],
-    ["2026-12-18T09:46:45Z", "ec5facd7", "The other shore", "Two more Grade Seven books are here. On the ferry, nine people and an empty seat are missing from a perfectly true report.", 55, 1813, 1806],
-    ["2026-12-18T09:45:04Z", "ec5facd7", "The register in Badr’s pocket", "One reader can tell you exactly where to find the book. There’s still a good reason the pupils have never read it.", 55, 1811, 1806]
+    ["2026-12-18T09:46:45Z", "ec5facd7", "The other shore", "Two more Grade Seven books are here. On the ferry, nine people and an empty seat are missing from a perfectly true report.", 55, 1813, 1806]
   ],
   "work": [20,20,12,24,48,9],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["ec5facd7",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",132717,0],["Long letters",6027,2572],["Long shelf",517686,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15288,5177],["Inquiries",92538,14561],["The green thread",773,0],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],
-  "lengths": [{"grade":1,"per":1,"target":60,"ready":20,"sizes":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"gap":0,"added":0,"extended":0},{"grade":2,"per":2,"target":150,"ready":40,"sizes":[2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2],"gap":0,"added":0,"extended":0},{"grade":3,"per":4,"target":350,"ready":80,"sizes":[4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],"gap":0,"added":0,"extended":0},{"grade":4,"per":8,"target":600,"ready":94,"sizes":[8,4,0,8,2,8,0,8,0,8,0,8,0,8,0,8,0,8,8,8],"gap":28330,"added":2362,"extended":6},{"grade":5,"per":12,"target":900,"ready":240,"sizes":[12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12],"gap":0,"added":0,"extended":0},{"grade":6,"per":20,"target":1200,"ready":20,"sizes":[20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"gap":363215,"added":20074,"extended":20},{"grade":7,"per":28,"target":1400,"ready":0,"sizes":[0,0,0,0,0,0,0,0,0,0,0,0,-1,-1,-1,-1,-1,-1,-1,-1],"gap":721827,"added":0,"extended":0},{"grade":0,"per":5,"target":700,"ready":120,"sizes":[5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5],"gap":0,"added":2568,"extended":5}],
+  "lengths": [{"grade":1,"per":1,"target":60,"ready":20,"sizes":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"gap":0,"added":0,"extended":0},{"grade":2,"per":2,"target":150,"ready":40,"sizes":[2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2],"gap":0,"added":0,"extended":0},{"grade":3,"per":4,"target":350,"ready":80,"sizes":[4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],"gap":0,"added":0,"extended":0},{"grade":4,"per":8,"target":600,"ready":94,"sizes":[8,4,0,8,2,8,0,8,0,8,0,8,0,8,0,8,0,8,8,8],"gap":28330,"added":2362,"extended":6},{"grade":5,"per":12,"target":900,"ready":240,"sizes":[12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12],"gap":0,"added":0,"extended":0},{"grade":6,"per":20,"target":1200,"ready":23,"sizes":[20,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"gap":360349,"added":22966,"extended":23},{"grade":7,"per":28,"target":1400,"ready":0,"sizes":[0,0,0,0,0,0,0,0,0,0,0,0,-1,-1,-1,-1,-1,-1,-1,-1],"gap":721827,"added":0,"extended":0},{"grade":0,"per":5,"target":700,"ready":120,"sizes":[5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5],"gap":0,"added":2568,"extended":5}],
   "steps": [
     ["The eight worlds", [
       "P Begin at home, skip the film or continue a save",
