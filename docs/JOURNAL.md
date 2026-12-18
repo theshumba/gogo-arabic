@@ -5170,4 +5170,8 @@ The stargazer’s sister has twelve sittings and 12,146 draft Arabic words acros
 
 The Grade Six shelf has 400 sittings, 3,232 passages, 752 word guides and 96,873 draft Arabic story words. Its last book has twenty weeks of small complaints. The Grade Six sittings are still 200 to 286 words long against the proposed 1,200.
 
-Where the story stands, the local shelf holds 129 books and 22 circles in 1,318 sittings. It has 535,695 Arabic reading words. 39 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 701. The unfinished stair
+
+Umar brings four accounts of one step. A witness has tied a handkerchief around a bundle of clothes. The twenty-third reading circle adds five sittings, 3,561 draft Arabic words and two passages for the reader to repair.
+
+Where the story stands, the local shelf holds 129 books and 23 circles in 1,323 sittings. It has 539,256 Arabic reading words. 39 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

@@ -135,3 +135,5 @@ SHE-5-18, The auction, adds one hidden book, 12 sittings, 11,291 Arabic words, 2
 CIR-22, A conversation overheard, adds 5 sittings, 3,562 Arabic words, 67 passages, 57 sets of loose pages and 1 restoration. Badr hears six lines in a public rehearsal. A cook and a printer try to fit an entirely different conversation into the same five silent gaps. The shortest one leaves room for a single word. Draft for review.
 
 SHE-5-19, The stargazer’s sister, adds one hidden book, 12 sittings, 12,146 Arabic words, 211 passages, 187 sets of loose pages and 5 restorations. Before sunrise Khawla sees a star from the bread round. Her brother sees it somewhere else. Keep both their accounts across an exchange of jobs and two mornings by the wool market. The ninth sitting follows those two mornings together. Draft for review.
+
+CIR-23, The unfinished stair, adds 5 sittings, 3,561 Arabic words, 65 passages, 55 sets of loose pages and 2 restorations. Umar brings four accounts of a fifth step to the circle, where a witness has a handkerchief tied round a load of clothes. Draft for review.
