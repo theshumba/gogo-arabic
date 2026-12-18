@@ -5196,4 +5196,8 @@ There are eight orders with 69 possible arrangements. All can be solved in at mo
 
 A short book can answer to its name on the shelf long before its chapters reach their intended length. Melusi’s progress bar now has a second way of seeing the work. In Writing, choose See by grade. There is a spine for every one of the 140 proposed original books and 24 reading circles. Select a row to see the word target and the number of sittings that reach it. Any chapter longer than the plan keeps its extra words without making its neighbours look finished.
 
-Where the story stands, 571 of 1,620 proposed sittings meet their word targets. The rest need a further 1,158,953 Arabic words for the stated lengths, counting each sitting separately. Twelve classical selections and observed active time are outside this measure. The board works at pocket, phone and desktop sizes.
+### 706. An extra leg for the table
+
+The apprentice studied a table before any of the adults thought to look underneath. A hand reached down into damp plaster. Najwa’s father had a basin waiting for him. The fourth through sixth longer readings of The index add 107 passages and 44 word guides. All six can be left and resumed without moving the old ribbon.
+
+Where the story stands, 574 of 1,620 sittings meet the planned length. The 8 longer chapters have added 6,906 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,155,965. Language review and observed time are still open.
