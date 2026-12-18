@@ -127,3 +127,5 @@ SHE-5-16, *The stone-setter's road*, adds 10,859 Arabic words, 210 passages, twe
 CIR-20, *An honest advertisement*, adds 3,532 Arabic words in 65 passages, five sittings, one restoration and 55 runs of loose pages. The shop door holds an invitation for a summer by the river on one side and an admission about the keys on the other. Forty visitors arrive. One wants a look at the roof.
 
 SHE-5-17, A life of somebody who never existed, adds a Library drawer find, 12 sittings, 11,154 Arabic words, 218 passages, 194 sets of loose pages and four restorations. Rana and Bishr try to join two school biographies with one sentence. Track the words of a promise, find out whose hands made a book and judge whether the disagreement between the margins survives the last page. All people and events in their account are invented. Draft for review.
+
+CIR-21, The second brother, adds five evenings, 3,576 Arabic words, 71 passages, 61 sets of loose pages and one restoration. Afaf and Abeer test a family account by measuring the same hall twice, folding a line of Arabic and asking two of the children who once played at the palace gate. Draft for review.

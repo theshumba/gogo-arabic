@@ -338,4 +338,10 @@ export const editions = [
     false,
     () => import('./stories/sixLines.js'),
   ],
+  [
+    'CIR-21|Palace|The second brother|الْأَخُ الثَّانِي|Afaf|Thread|Twenty years of names on the back of a red curtain. One line in a story. Who stood still long enough to have a hall measured against him?',
+    3576,
+    false,
+    () => import('./stories/armful.js'),
+  ],
 ];
