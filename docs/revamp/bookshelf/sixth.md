@@ -93,3 +93,15 @@ Palace · 4,825 Arabic story words in 177 captioned passages · 20 sittings of 2
 A Wednesday visitor has come two hours out of her way looking for pear water. Another wants snow. Go to the roofs with Sumayya and her brother to hear how far the story travels and count what a tin, two right sandals and the last jug in the line can tell you about the seven flavours. The inn has seventy guests due on Saturday.
 
 Oasis · 4,817 Arabic story words in 163 captioned passages · 20 sittings of 240 to 244 words · 43 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## Nine days · SHE-6-16
+
+Sakina can stretch both arms across her desk at the Palace. To write about the winter she shared with your mother she has to get down on her knees behind it. Put the shoe on, try measuring the room and see if you can make a second telling of a joke funnier than the first. Keep a space for the steam.
+
+Home · 4,830 Arabic story words in 178 captioned passages · 20 sittings of 240 to 251 words · 39 glossary entries · 20 restorations · 20 evidence questions · two recommendations.
+
+## The voice behind the shelves · SHE-6-17
+
+Count the knocks at the guest room wall. Maryam has seven nights to find a story and the person who can give her leave to tell it. A child with one hand in a chest, a grandfather going deaf and five boys in four sets of shirts all have a say. Follow the difference between hearing a speaker and knowing whose words you heard.
+
+Library · 4,837 Arabic story words in 178 captioned passages · 20 sittings of 240 to 255 words · 46 glossary entries · 20 restorations · 20 evidence questions · two recommendations. Find the correct drawer from its Arabic clue.

@@ -5112,4 +5112,8 @@ The practice save has kept two decisions in the Library. The gallery opens both 
 
 The reader can carry a measure between 28 interviews in Grade Seven. The shorter draft has 5,135 Arabic words and 56 glossary entries. It played through all 222 pages to the recommendation.
 
-Where the story stands, the local shelf holds 118 books and 21 circles in 1,077 sittings. It has 463,555 Arabic reading words. 30 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 688. A winter behind the desk
+
+Grade Six gains Nine days and The voice behind the shelves. Sakina’s old joke can be read in another light after Mum’s version. At Dima’s desk a visitor has the right to keep quiet. The two drafts add 9,667 Arabic words across 356 passages in 40 sittings. Both books reached the recommendation on a new save.
+
+Where the story stands, the local shelf holds 120 books and 21 circles in 1,117 sittings. It has 473,222 Arabic reading words. 32 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

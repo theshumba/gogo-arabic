@@ -90,6 +90,18 @@ export const editions = [
     true,
     () => import('./theHourOfPears.js'),
   ],
+  [
+    'SHE-6-16|Home|Nine days|تِسْعَةُ أَيَّامٍ|Sakina|Loaf|Two girls, a plank and no soup. Sakina has written her own account of the winter on the mountain. Your mother doesn’t know this book exists.',
+    4830,
+    true,
+    () => import('./aPlaceForTheSteam.js'),
+  ],
+  [
+    'SHE-6-17|Library|The voice behind the shelves|الصَّوْتُ مِنْ وَرَاءِ الرُّفُوفِ|Maryam|Quiet|Something you heard at night through a wall has found its way into a drawer. You’ll know it by the window. I’ll tell you how to listen for the rest.',
+    4837,
+    true,
+    () => import('./almondLane.js'),
+  ],
 ];
 export const opening = {
   'SHE-6-01':
@@ -122,4 +134,8 @@ export const opening = {
     'For every object that changes hands, look for two names and a witness. Which part of a loan can nobody see when they stand in front of a table?',
   'SHE-6-15':
     'Keep a list of flavours and the order in which people ask for them. Listen for the word that changes between the roofs and the street.',
+  'SHE-6-16':
+    'Save two lines for a joke. Further down, leave room for the part that was only ever told to a wall. How many times does Sakina have to stop speaking before the other girl can begin?',
+  'SHE-6-17':
+    'Listen at the wall for a click or a scrape that could belong on either side. How can you tell when the man across the lane is speaking?',
 };
