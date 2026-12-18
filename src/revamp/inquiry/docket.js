@@ -395,6 +395,13 @@ export const docket = [
     'The same dish in five places. Which way did it travel?',
     () => import('./matters/INQ-08.js'),
   ],
+  [
+    'INQ-09',
+    'Marketplace',
+    'The missing line in the agreement',
+    'Rim’s contract has every line it began with. One child lets the driver go home. The other sends him straight back for more salt.',
+    () => import('./matters/INQ-09.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

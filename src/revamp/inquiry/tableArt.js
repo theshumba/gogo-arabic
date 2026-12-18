@@ -50,6 +50,7 @@ import { paintTeacher } from './fields/teacher.js';
 import { paintFish } from './fields/fish.js';
 import { paintSeal } from './fields/seal.js';
 import { paintRecipe } from './fields/recipe.js';
+import { paintContract } from './fields/contract.js';
 import { paintFigs } from './figs.js';
 import { paintPalms } from './palms.js';
 import { studio, size } from '../art/folio/paper.js';
@@ -366,6 +367,7 @@ export function stillEvidence(plot, id, part, position, take) {
   if (id === 'INQ-06') return paintFish(plot, part, position, take);
   if (id === 'INQ-07') return paintSeal(plot, part, position, take);
   if (id === 'INQ-08') return paintRecipe(plot, part, position, take);
+  if (id === 'INQ-09') return paintContract(plot, part, position, take);
   if (id === 'HRG-04') return paintFigs(plot, part, position, take);
   if (id === 'INQ-01') return paintPalms(plot, part, position, take);
   const g = chisels(studio(plot, id === 'HRG-02' ? 'oasis' : 'market', take));

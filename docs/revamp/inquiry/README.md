@@ -255,3 +255,7 @@ The eighth investigation has 4,390 Arabic reading words and 461 words in 54 draf
 ## Sanaa’s bread hatch
 
 After the sixth visit, run the hatch. Each of six Arabic tickets asks for a different combination of five trays, filling and folds. The three paintings change with the choice. An error shows the first mismatch and retains the rest. Write any of 27 bilingual orders to keep on the device. Leaving this file clears the practice kitchen. It does not alter the ending, money or time.
+
+## The missing line in the agreement
+
+The ninth investigation has 4,467 draft Arabic reading words and 466 in its 54 model replies. All 150 steps, six pictures with three arrangements each and both returns at the contracts are playable locally. Language review and observed time are still open.

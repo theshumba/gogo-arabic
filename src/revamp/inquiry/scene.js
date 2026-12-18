@@ -8,6 +8,7 @@ import { paintTeacherRoom } from './fields/teacher.js';
 import { paintFishRoom } from './fields/fish.js';
 import { paintSealRoom } from './fields/seal.js';
 import { paintRecipeRoom } from './fields/recipe.js';
+import { paintContractRoom } from './fields/contract.js';
 import { paintRimRoom } from './fields/rim.js';
 import { shadedCourt } from './lastNod.js';
 export { size };
@@ -531,6 +532,7 @@ export function drawRoom(plot, kind, progress, actor, take, player = 0) {
   if (kind === 'fish') return paintFishRoom(plot, progress, actor, take, player);
   if (kind === 'seal') return paintSealRoom(plot, progress, actor, take, player);
   if (kind === 'recipe') return paintRecipeRoom(plot, progress, actor, take, player);
+  if (kind === 'contract') return paintContractRoom(plot, progress, actor, take, player);
   if (kind === 'rim') return paintRimRoom(plot, progress, actor, take, player);
   const palace = ['court', 'chairs', 'shade'].includes(kind);
   const g = chisels(studio(plot, palace ? 'palace' : kind === 'grove' ? 'oasis' : 'library', take));

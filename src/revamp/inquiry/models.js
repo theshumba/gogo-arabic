@@ -3,6 +3,140 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'INQ-09': [
+    {
+      title: 'Nobody has asked yet',
+      clue: both(
+        'عَرَبَتَانِ لِلْقَمْحِ عَنِ الْيَسَارِ وَأَرْبَعُ حَصَيَاتٍ لِلْمِلْحِ عَنِ الْيَمِينِ.',
+        'Two carts for wheat on the left. Four pebbles for salt on the right.'
+      ),
+      action:
+        'How did Zaynab set out the two halves of the bargain before anyone had chosen a measure?',
+      moves: ['Empty carts', 'Counting stones', 'Tied sacks'],
+      captions: [
+        'Two wheat carts face four empty carts.',
+        'Two wheat carts face four smooth pebbles.',
+        'Two wheat carts face four tied sacks of salt.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'The children still disagree about what to load. Give them something that could mean either a sack or a cart.',
+      found: both(
+        'تُبَيِّنُ الْحَصَيَاتُ الْعَدَدَ وَلَا نَعْرِفُ بَعْدُ مَا تَعْنِي كُلُّ حَصَاةٍ.',
+        'We know the number from the stones. We still don’t know what one stone stands for.'
+      ),
+    },
+    {
+      title: 'The mark in the wax',
+      clue: both(
+        'رُفِعَ الْخَاتَمُ وَبَقِيَ فِي شَمْعِ الْوَرَقَةِ أَثَرُهُ وَفِي وَسَطِهِ نُقْطَةٌ.',
+        'The stamp was lifted. In the wax on the sheet it left a mark with a dot in its centre.'
+      ),
+      action: 'Show the moment when the chair could point out the dot on the paper.',
+      moves: ['Lifted', 'Pressing', 'Before the stamp'],
+      captions: [
+        'The stamp is beside the sheet. Its diamond and dot are in the wax on the paper.',
+        'The stamp is on the wax. You cannot see the mark underneath.',
+        'A piece of smooth wax and the stamp both lie on the board.',
+      ],
+      start: 1,
+      answer: 0,
+      retry:
+        'Look for the impression left behind. The mark on the stamp itself could have been there for years.',
+      found: both(
+        'هٰذِهِ عَلَامَةُ الْمَجْلِسِ. أَمَّا السَّائِقُ فَكَانَ يَرْسُمُ عَجَلَةً.',
+        'This is the council’s mark. The driver drew a wheel.'
+      ),
+    },
+    {
+      title: 'An hour before the market',
+      clue: both(
+        'أَخَذَ سُهَيْلٌ أَرْبَعَةَ أَكْيَاسٍ فِي عَرَبَةٍ وَاحِدَةٍ وَتَرَكَ ثَلَاثَ عَرَبَاتٍ فَارِغَةً.',
+        'Suhayl took four sacks in one cart, leaving three empty carts.'
+      ),
+      action: 'Arrange the loads as he saw them immediately before leaving.',
+      moves: ['Spread out', 'All full', 'Side by side'],
+      captions: [
+        'One sack in each of four carts.',
+        'Every cart has four sacks.',
+        'The first cart has four sacks. The other three are empty.',
+      ],
+      start: 0,
+      answer: 2,
+      retry:
+        'There are two different arrangements of four sacks. Which one can a single driver take away in his own cart?',
+      found: both(
+        'عَرَفْنَا مَا خَرَجَ مَعَ سُهَيْلٍ. وَلَمْ نَعْرِفْ مَا خَرَجَ بَعْدَهُ.',
+        'We know what went out with Suhayl. We don’t know what went out after him.'
+      ),
+    },
+    {
+      title: 'Two halves or two receipts?',
+      clue: both(
+        'وَضَعَتِ الْكَاتِبَةُ النِّصْفَيْنِ مَعًا وَمَدَّتْ كُلَّ خَطٍّ مِنْ وَرَقَةٍ إِلَى أُخْتِهَا.',
+        'The clerk brought the two halves together and drew each line across from one paper to the other.'
+      ),
+      action: 'Match the carrier’s slip on the right to the page on the left.',
+      moves: ['Three above', 'Two above', 'One above'],
+      captions: [
+        'Book from top to bottom, one, two, three. Slip, three, two, one.',
+        'Book, one, two, three. Slip, two, three, one.',
+        'Book, one, two, three. Slip, one, two, three.',
+      ],
+      start: 1,
+      answer: 2,
+      retry:
+        'All three edges have steps. Count the short marks beside the top step and check the bottom too.',
+      found: both(
+        'نِصْفَانِ لِوَرَقَةٍ وَاحِدَةٍ وَخَبَرٌ وَاحِدٌ عَنْ رِحْلَةٍ وَاحِدَةٍ.',
+        'Two halves of a single slip, one report of one trip.'
+      ),
+    },
+    {
+      title: 'The knot in the string',
+      clue: both(
+        'فِي عَرَبَةِ السُّوقِ أَرْبَعَةُ مَوَاضِعَ. وَتَزِيدُ عَلَيْهَا عَرَبَةُ السَّهْلِ بِمَوْضِعَيْنِ.',
+        'The market cart has four spaces. The cart from the plain has two more.'
+      ),
+      action: 'Place the market cart on the left, the farm cart on the right.',
+      moves: ['Two short beds', 'Longer on right', 'Longer on left'],
+      captions: [
+        'Four sacks on the left, four on the right.',
+        'Four on the left, six on the right.',
+        'Six on the left, four on the right.',
+      ],
+      start: 2,
+      answer: 1,
+      retry:
+        'The two carts take the same size of sack. Only the one from the plain can take the extra pair.',
+      found: both(
+        'عَرَفْنَا مَا تَسَعُهُ كُلُّ عَرَبَةٍ وَلَمْ نَسْأَلْ بَعْدُ أَيَّتَهُمَا أَرَادَا.',
+        'We know the capacity of each cart. We haven’t yet asked which one the two meant.'
+      ),
+    },
+    {
+      title: 'The pockets in the book',
+      clue: both(
+        'أَثْبَتْنَا وُصُولَ أَرْبَعَةِ أَكْيَاسٍ مِنْ سِتَّةَ عَشَرَ. لِكُلِّ حُمُولَةٍ جَيْبٌ.',
+        'We have evidence of the arrival of four sacks out of sixteen. One pocket per load.'
+      ),
+      action: 'Put a ribbon and seal on each delivery you can prove.',
+      moves: ['One ribbon', 'Four ribbons', 'Three ribbons'],
+      captions: [
+        'One group of four sacks is sealed. Three are open.',
+        'All four groups have receipts.',
+        'Three groups are sealed. One is open.',
+      ],
+      start: 2,
+      answer: 0,
+      retry: 'The ribbon goes on a confirmed delivery. Which groups still need a receipt?',
+      found: both(
+        'لَا نَعْلَمُ بَعْدُ أَوَصَلَ الْبَاقِي أَمْ لَمْ يَصِلْ.',
+        'We don’t yet know whether the rest arrived.'
+      ),
+    },
+  ],
   'INQ-08': [
     {
       title: 'Leave a window',

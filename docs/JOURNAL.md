@@ -5250,4 +5250,10 @@ The long shelf reports the exact available word counts before opening a title. F
 
 Rafa’s instructions now have 47 new bilingual passages, 16 more word guides and a second question after each of the first four readings. Those readings gain 1,494 Arabic words. The lengths and both kinds of clue work on the shelf.
 
-Where the story stands, 614 of 1,620 sittings meet the planned length. The 31 longer chapters have added 25,004 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,113,372. Language review and observed time are still open.
+### 719. The missing line in the agreement
+
+In Rim’s contract room, look at the contracts. A driver is waiting to go home. Two children are certain the agreement says different things.
+
+This is the children’s teaching copy. It never changes a choice in Four of what? The carrier can prove one load reached the square. The other pockets need receipts. Use the blue strokes to keep two halves of a single trip out of the count.
+
+Where the story stands, the ninth investigation has 4,467 draft Arabic reading words and 466 in its 54 model replies. All 150 steps, six pictures with three arrangements each and both returns at the contracts are playable locally. Language review and observed time are still open.

@@ -68,4 +68,12 @@ export const stations = {
     take: 'Take it to Sanaa',
     invite: 'Follow the salt road',
   },
+  'INQ-09': {
+    world: 'Marketplace',
+    scene: 'contract',
+    title: 'Rim’s counting table',
+    host: 'Rim',
+    take: 'Take the slip to Rim',
+    invite: 'Find the missing line',
+  },
 };

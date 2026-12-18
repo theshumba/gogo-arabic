@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'contract-room|contracts',
+    [
+      'INQ-09',
+      'One of the five stones has a white vein running up to a tiny door in the paper. Beneath the table Tahir is fitting his chair with a second wheel.',
+      'Four pockets hang by the contracts. Only the first has a receipt in it. In the next one somebody has left a pea and a question in an extraordinarily neat hand.',
+      'In the Marketplace, look at the contracts in Rim’s contract room off the Council court.',
+    ],
+  ],
+  [
     'shared-kitchen|salt',
     [
       'INQ-08',
