@@ -388,6 +388,13 @@ export const docket = [
     'Salma has dug up one half. It sealed something, once.',
     () => import('./matters/INQ-07.js'),
   ],
+  [
+    'INQ-08',
+    'Marketplace',
+    'A recipe that crossed the desert',
+    'The same dish in five places. Which way did it travel?',
+    () => import('./matters/INQ-08.js'),
+  ],
 ]
   .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
   .map(([id, world, title, brief, load]) => ({

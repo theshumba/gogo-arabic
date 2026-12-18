@@ -60,4 +60,12 @@ export const stations = {
     take: 'Show it to Salma',
     invite: 'Join the broken seal',
   },
+  'INQ-08': {
+    world: 'Marketplace',
+    scene: 'recipe',
+    title: 'The shared kitchen',
+    host: 'Sanaa',
+    take: 'Take it to Sanaa',
+    invite: 'Follow the salt road',
+  },
 };

@@ -31,6 +31,15 @@ export function deskLooks(place, existing = place.looks) {
 }
 const memories = new Map([
   [
+    'shared-kitchen|salt',
+    [
+      'INQ-08',
+      'A little pot of salt has taken the place of Othman’s sixth cup. Around it are five plates. Someone has left the very last corner of each loaf unfolded for you to try.',
+      'A pencil on a string just reaches the salt bowl. Under the tea man’s drawing of a spoon, somebody has put a question in a child’s hand. Does the seventh name come with another loaf?',
+      'In the Marketplace, look at the salt in the shared kitchen off Produce Square.',
+    ],
+  ],
+  [
     'makers-court|jars',
     [
       'INQ-07',

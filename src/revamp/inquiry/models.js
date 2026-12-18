@@ -3,6 +3,136 @@ import { matching } from './tableArt.js';
 // These demonstrations are ungraded. Store no action or time for them.
 const both = (ar, en) => ({ ar, en });
 const items = {
+  'INQ-08': [
+    {
+      title: 'Leave a window',
+      clue: both(
+        'اِطْوِ الزَّوَايَا الْأَرْبَعَ وَدَعْ فِي الْوَسَطِ فَتْحَةً صَغِيرَةً لِلزَّيْتِ.',
+        'Fold all four corners. Leave a small opening in the middle for the oil.'
+      ),
+      action: 'Try the folds on Sanaa’s board. How does the bread look when she is done?',
+      moves: ['Two ends', 'A small square', 'All the way'],
+      captions: [
+        'Two sides are open. A large patch of beans is visible.',
+        'Four folds leave a small square of beans showing.',
+        'All the corners meet. The beans are completely covered.',
+      ],
+      start: 2,
+      answer: 1,
+      retry: 'A few beans need to peep through the bread. Fold both pairs of corners.',
+      found: both(
+        'أَرْبَعُ طَيَّاتٍ وَفَتْحَةٌ كَأَنَّهَا شُبَّاكٌ.',
+        'Four folds and an opening like a window.'
+      ),
+    },
+    {
+      title: 'A lid for Ruqayya',
+      clue: both(
+        'أَرْبَعُونَ ضَيْفًا حَوْلَ خَمْسِ صَوَانٍ مُتَسَاوِيَةٍ. لِكُلِّ ضَيْفٍ طَبَقٌ وَاحِدٌ.',
+        'Forty guests, divided evenly between five trays. One plate for each guest.'
+      ),
+      action: 'Leave Ruqayya’s own plate on the pot. Set out the rest.',
+      moves: ['Three pairs', 'Five pairs', 'Four pairs'],
+      captions: [
+        'Six plates on each of five trays.',
+        'Ten plates on each of five trays.',
+        'Eight plates on each of five trays.',
+      ],
+      start: 0,
+      answer: 2,
+      retry:
+        'The extra plate covers the pot. Count only the forty guests and give each the same place on a tray.',
+      found: both(
+        'لِكُلِّ صِينِيَّةٍ ثَمَانِيَةُ أَطْبَاقٍ. وَطَبَقُ رُقَيَّةَ تَاسِعٌ إِنْ جَلَسَتْ مَعَنَا.',
+        'Each tray holds eight plates. Ruqayya’s makes a ninth at our table if she joins us.'
+      ),
+    },
+    {
+      title: 'Enough for the road',
+      clue: both(
+        'لِكُلِّ مِلْعَقَتَيْنِ مِنَ الْفُولِ مِلْعَقَةٌ مِنْ صَلْصَةِ اللَّيْمُونِ.',
+        'One spoon of lime dressing for every two of beans.'
+      ),
+      action: 'Fill all six spoons as Bashir would for a traveller.',
+      moves: ['Four and two', 'Two and four', 'Three and three'],
+      captions: [
+        'Four spoons of beans and two of dressing.',
+        'Two spoons of beans and four of dressing.',
+        'The same number of spoons for both ingredients.',
+      ],
+      start: 2,
+      answer: 0,
+      retry: 'The grocer fills every third spoon with the dressing. Try saying the order twice.',
+      found: both(
+        'أَرْبَعُ مَلَاعِقَ لِلْفُولِ وَاثْنَتَانِ لِلصَّلْصَةِ.',
+        'Four spoons for the beans and two for the dressing.'
+      ),
+    },
+    {
+      title: 'Where the ink overlaps',
+      clue: both(
+        'وَجَدْنَا تَحْتَ الْمِدَادِ الْأَحْمَرِ أَثَرًا مِنَ الْأَزْرَقِ.',
+        'Under the red ink we found a trace of blue.'
+      ),
+      action: 'Rebuild the marks on the bill. Which was stamped first?',
+      moves: ['Mountains first', 'Sail first', 'Side by side'],
+      captions: [
+        'The blue circle hides the edge of the red square.',
+        'The red square covers the right edge of the blue circle.',
+        'A crease separates the two marks.',
+      ],
+      start: 0,
+      answer: 1,
+      retry:
+        'The mark that covers the other went on last. Find a place where the circle disappears below the square.',
+      found: both(
+        'بَدَأَتْ رِحْلَةُ الْوَرَقَةِ عِنْدَ الْمِينَاءِ.',
+        'This paper started its journey at the harbour.'
+      ),
+    },
+    {
+      title: 'Shade at the well',
+      clue: both(
+        'الْبِئْرُ عَنْ يَسَارِ الدَّكَّةِ وَالْخَيْمَةُ عَنْ يَمِينِهَا. لَا تَسُدَّ الْبَابَ.',
+        'The well is to the left of the stall and the tent to its right. Keep the entrance clear.'
+      ),
+      action: 'Set the bread in its old place at Camp.',
+      moves: ['By the door', 'Beside the water', 'On open sand'],
+      captions: [
+        'The blue awning is directly in front of the tent.',
+        'The bench blocks the way to the well.',
+        'The well is on the left and the tent on the right. Both are clear.',
+      ],
+      start: 1,
+      answer: 2,
+      retry: 'A camel needs the water. A pair of porters need the door. Leave space for both.',
+      found: both(
+        'هُنَا كَانَتْ هِنْدٌ تَبِيعُ الْخُبْزَ تَحْتَ الْمِظَلَّةِ الزَّرْقَاءِ.',
+        'Here Hind sold bread under the blue awning.'
+      ),
+    },
+    {
+      title: 'A route for the fold',
+      clue: both(
+        'مِنَ السَّاحِلِ إِلَى الْجَبَلِ، ثُمَّ لَعَلَّهَا بَلَغَتِ الْمُخَيَّمَ قَبْلَ السُّوقِ. وَمِنَ السُّوقِ إِلَى الْوَاحَةِ.',
+        'Coast to Mountain. Perhaps the fold reached Camp before the market. From market to Oasis.'
+      ),
+      action: 'Read the little arrows from left to right. Which route fits the five accounts?',
+      moves: ['Start with the sail', 'Start with the palm', 'Tent before pass'],
+      captions: [
+        'Coast, Mountain, Camp, Marketplace, Oasis.',
+        'Oasis, Marketplace, Camp, Mountain, Coast.',
+        'Coast, Camp, Mountain, Oasis, Marketplace.',
+      ],
+      start: 1,
+      answer: 0,
+      retry: 'Follow the fold from the harbour oven. The palm for the Oasis comes last.',
+      found: both(
+        'بَيْنَ الْجَبَلِ وَالْمُخَيَّمِ سُؤَالٌ مَا زِلْنَا نَنْتَظِرُ جَوَابَهُ.',
+        'Between Mountain and Camp a question is still waiting for an answer.'
+      ),
+    },
+  ],
   'INQ-07': [
     {
       title: 'The back of the disc',

@@ -5208,4 +5208,10 @@ The seventh through ninth chapters of The index have 102 extra bilingual passage
 
 Najwa’s bell, the red paper sun and Hind’s game on the way home are in the latest three chapters. They add 3,007 draft Arabic words across 100 passages and 45 word guides.
 
-Where the story stands, 580 of 1,620 sittings meet the planned length. The 14 longer chapters have added 12,916 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,149,993. Language review and observed time are still open.
+### 709. A recipe that crossed the desert
+
+Look at the salt in the shared kitchen. Five guests have five names for the same bread. Which way did the last fold travel?
+
+Othman heard two cooks talking from under a cart. One of them asked the other to show her the last fold again. The boy could see their sandals. To find which cook was learning, he has to wait until the grocer opens an old account.
+
+Where the story stands, the eighth investigation has 4,390 Arabic reading words and 461 words in 54 draft model replies. The six models, 150 steps and both visits back to the salt bowl work locally. Teacher review and observed time are open.

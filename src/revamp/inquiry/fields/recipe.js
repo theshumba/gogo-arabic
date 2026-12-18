@@ -382,3 +382,563 @@ export function paintRecipeRoom(plot, phase, actor, take, player = 0) {
   baskets(g, phase);
   stand(player, 3, 108, 63, 'You');
 }
+
+// Sanaa dusts the board with flour between demonstrations.
+function flour(g) {
+  const { r, row, dot, rnd, record } = g;
+  r(0, 0, 240, 88, 'earth');
+  for (let j = 0; j < 6; j++) {
+    const y = j * 15;
+    r(0, y, 240, 14, j % 2 ? 'clay' : 'burnt');
+    row(0, y, 240, 'peach');
+    for (let k = 0; k < 26; k++)
+      row(rnd(240), y + 1 + rnd(12), 3 + rnd(18), k % 2 ? 'peach' : 'burnt');
+  }
+  r(16, 5, 213, 80, 'deep');
+  r(15, 3, 211, 79, 'earth');
+  r(16, 3, 207, 76, 'peach');
+  r(19, 5, 201, 71, 'sand');
+  row(18, 4, 203, 'chalk');
+  row(20, 75, 200, 'peach');
+  for (let i = 0; i < 168; i++)
+    row(21 + rnd(184), 6 + rnd(68), 1 + rnd(13), i % 3 ? 'chalk' : 'peach');
+  for (let i = 0; i < 170; i++) dot(17 + rnd(204), 6 + rnd(70), 'paper');
+  record('The floured board', 15, 3, 213, 82);
+}
+function folded(g, pos) {
+  flour(g);
+  const { oval, r, row, dot, line, polygon, record, rnd } = g;
+  oval(119, 50, 53, 31, 'burnt');
+  oval(118, 45, 53, 31, 'earth');
+  oval(118, 43, 53, 31, 'bank');
+  oval(118, 41, 52, 30, 'pool');
+  for (let i = 0; i < 32; i++) {
+    const a = (i * Math.PI) / 16;
+    oval(
+      Math.round(118 + 48 * Math.sin(a)),
+      Math.round(41 + 27 * Math.cos(a)),
+      2,
+      1,
+      i % 2 ? 'paper' : 'gold'
+    );
+  }
+  oval(118, 41, 44, 24, 'aqua');
+  oval(118, 40, 43, 23, 'paper');
+  const bowl = [
+    [118, 12],
+    [163, 41],
+    [118, 70],
+    [73, 41],
+  ];
+  for (const [k, c] of [
+    [4, 'earth'],
+    [2, 'burnt'],
+    [0, 'peach'],
+    [-1, 'sand'],
+  ])
+    polygon(
+      bowl.map(([x, y]) => [x, y + k]),
+      c
+    );
+  oval(118, 40, 17, 11, 'burnt');
+  for (let i = 0; i < 26; i++) {
+    const x = 106 + rnd(25),
+      y = 34 + rnd(13);
+    oval(x, y, 4, 2, 'earth');
+    oval(x, y - 1, 3, 2, i % 3 ? 'peach' : 'gold');
+    row(x - 1, y - 2, 2, 'chalk');
+    if (i % 4 === 0) r(x - 2, y, 3, 2, 'leaf');
+  }
+  // The first position leaves the two long points out. In the second
+  // the folds approach, leaving a square through which the beans show.
+  for (const d of [-1, 1]) {
+    const across = pos === 0 ? 16 : pos === 1 ? 7 : 0;
+    const length = pos === 0 ? 11 : pos === 1 ? 5 : 0;
+    if (pos !== 0) {
+      const x = 118 + 25 * d;
+      const points = [
+        [x, 26],
+        [x, 55],
+        [118 + across * d, 40 + length],
+        [118 + across * d, 40 - length],
+      ];
+      polygon(
+        points.map(([u, v]) => [u, v + 2]),
+        'burnt'
+      );
+      polygon(points, 'chalk');
+      line(x, 26, 118 + across * d, 40 - length, 'paper');
+      line(x, 26, x, 54, 'peach');
+      line(x, 55, 118 + across * d, 40 + length, 'peach');
+    }
+    const y = 40 + 15 * d;
+    const corners = [
+      [93, y],
+      [143, y],
+      [118 + across, 40 + d * length],
+      [118 - across, 40 + d * length],
+    ];
+    polygon(
+      corners.map(([u, v]) => [u, v + 2]),
+      'burnt'
+    );
+    polygon(corners, 'chalk');
+    line(93, y, 143, y, 'peach');
+    line(94, y, 118 - across, 40 + d * length, 'paper');
+    line(143, y, 118 + across, 40 + d * length, 'peach');
+    for (let j = 0; j < 9; j++) row(102 + 4 * j, y - d * (2 + rnd(3)), 2, 'sand');
+  }
+  if (pos === 2) {
+    oval(118, 40, 6, 4, 'sand');
+    oval(117, 39, 5, 3, 'chalk');
+    row(115, 37, 4, 'paper');
+  }
+  for (const [x, y] of [
+    [42, 26],
+    [51, 46],
+    [36, 52],
+  ]) {
+    oval(x + 2, y + 2, 9, 6, 'earth');
+    oval(x, y, 8, 6, 'red');
+    oval(x - 1, y - 1, 6, 4, 'peach');
+    row(x - 4, y - 4, 6, 'chalk');
+    line(x - 2, y + 1, x + 2, y - 1, 'burnt');
+  }
+  for (const x of [182, 203]) {
+    const y = x === 182 ? 55 : 28;
+    oval(x + 2, y + 1, 13, 12, 'burnt');
+    oval(x, y, 13, 12, 'cedar');
+    oval(x, y - 1, 12, 11, 'lime');
+    oval(x, y - 1, 10, 9, 'paper');
+    oval(x, y - 1, 9, 8, 'pear');
+    for (let j = 0; j < 8; j++) {
+      const a = (j * Math.PI) / 4;
+      line(x, y - 1, Math.round(x + 9 * Math.sin(a)), Math.round(y - 1 + 8 * Math.cos(a)), 'paper');
+    }
+    dot(x + 2, y + 2, 'gold');
+  }
+  record(
+    ['Two open ends', 'Four folds and one well', 'Four points covering the beans'][pos],
+    72,
+    10,
+    92,
+    64
+  );
+}
+function laid(g, pos) {
+  const { r, row, line, oval, record } = g;
+  r(0, 0, 240, 88, 'deep');
+  for (let x = 0; x < 240; x += 20) {
+    r(x, 0, 19, 88, 'earth');
+    r(x + 1, 0, 14, 88, 'burnt');
+    r(x + 2, 0, 2, 88, 'clay');
+  }
+  g.textile(0, 4, 240, 77, 'forest', 'pine', 'pool');
+  for (let k = 0; k < 5; k++) {
+    const x = 30 + k * 45;
+    r(x - 19, 14, 41, 64, 'night');
+    r(x - 20, 12, 41, 63, 'saffron');
+    r(x - 19, 13, 39, 60, 'gold');
+    r(x - 17, 15, 35, 56, 'burnt');
+    r(x - 16, 16, 33, 54, 'earth');
+    row(x - 16, 70, 33, 'peach');
+    for (const d of [-1, 1]) {
+      line(x + 18 * d, 38, x + 18 * d, 49, 'chalk', 2);
+      line(x + 18 * d, 40, x + 18 * d, 47, 'paper', 2);
+    }
+    const rows = [3, 5, 4][pos];
+    for (let j = 0; j < rows; j++)
+      for (const d of [-1, 1]) {
+        const u = x + d * 8,
+          y = 44 + Math.round((j - (rows - 1) / 2) * 10);
+        oval(u, y, 7, 5, 'deep');
+        oval(u, y - 1, 7, 4, 'blue');
+        oval(u, y - 1, 6, 3, 'chalk');
+        oval(u, y - 2, 5, 3, 'sand');
+        oval(u, y - 2, 2, 2, 'warm');
+        row(u - 1, y - 3, 2, 'leaf');
+      }
+    record('Tray ' + (k + 1) + ' with ' + rows * 2 + ' dishes', x - 20, 12, 42, 66);
+  }
+}
+function spoons(g, pos) {
+  flour(g);
+  const { r, row, oval, line, record } = g;
+  for (let i = 0; i < 6; i++) {
+    const x = 43 + i * 31,
+      beans = i < [4, 2, 3][pos];
+    oval(x + 2, 49, 14, 16, 'burnt');
+    r(x - 2, 12, 8, 31, 'earth');
+    r(x - 3, 11, 7, 32, 'burnt');
+    r(x - 3, 11, 2, 29, 'peach');
+    r(x - 3, 15, 7, 4, 'saffron');
+    row(x - 3, 15, 7, 'chalk');
+    oval(x, 47, 13, 16, 'deep');
+    oval(x, 46, 12, 16, 'burnt');
+    oval(x, 45, 11, 15, 'peach');
+    oval(x, 46, 10, 13, 'earth');
+    if (beans) {
+      for (let k = 0; k < 6; k++) {
+        const u = x + (k % 2 ? 4 : -4),
+          v = 38 + 8 * Math.floor(k / 2) + (k % 2 ? 2 : 0);
+        oval(u, v, 4, 4, 'deep');
+        oval(u, v - 1, 4, 3, 'warm');
+        row(u - 2, v - 3, 4, 'sand');
+        line(u - 1, v, u + 1, v - 1, 'burnt');
+      }
+    } else {
+      oval(x, 46, 9, 12, 'cedar');
+      oval(x - 1, 45, 8, 10, 'pear');
+      oval(x - 2, 43, 7, 8, 'lime');
+      line(x - 5, 42, x - 3, 38, 'paper', 2);
+      row(x - 3, 37, 5, 'paper');
+      r(x + 4, 50, 2, 2, 'chalk');
+    }
+    record(beans ? 'A spoonful of beans' : 'A spoonful of lime dressing', x - 13, 11, 27, 54);
+  }
+}
+
+const stops = ['The Coast', 'The Mountain', 'Camp', 'The Marketplace', 'The Oasis'];
+function badge(g, i, x, y) {
+  const { r, row, oval, dot, line, polygon, record } = g;
+  r(x - 17, y - 18, 36, 37, 'deep');
+  r(x - 18, y - 19, 36, 37, 'warm');
+  r(x - 17, y - 18, 34, 35, 'sand');
+  r(x - 16, y - 17, 32, 32, 'bank');
+  r(x - 15, y - 16, 30, 30, 'sky');
+  r(x - 15, y, 30, 14, 'low');
+  oval(x + 8, y - 10, 4, 4, 'gold');
+  oval(x + 8, y - 10, 3, 3, 'paper');
+  if (i === 0) {
+    r(x - 15, y + 3, 30, 11, 'pool');
+    for (const k of [-9, 0, 10]) row(x + k - 3, y + 9 + (k % 4), 5, 'aqua');
+    polygon(
+      [
+        [x - 13, y + 2],
+        [x + 13, y + 2],
+        [x + 8, y + 7],
+        [x - 8, y + 7],
+      ],
+      'earth'
+    );
+    row(x - 12, y + 2, 24, 'gold');
+    r(x - 1, y - 14, 2, 16, 'deep');
+    polygon(
+      [
+        [x - 2, y - 13],
+        [x - 2, y + 1],
+        [x - 12, y + 1],
+      ],
+      'paper'
+    );
+    polygon(
+      [
+        [x + 1, y - 9],
+        [x + 10, y + 1],
+        [x + 1, y + 1],
+      ],
+      'chalk'
+    );
+  } else if (i === 1) {
+    polygon(
+      [
+        [x - 15, y + 2],
+        [x - 7, y - 13],
+        [x - 3, y - 6],
+        [x + 4, y - 11],
+        [x + 14, y + 3],
+        [x + 14, y + 10],
+        [x - 15, y + 10],
+      ],
+      'rock'
+    );
+    polygon(
+      [
+        [x - 7, y - 13],
+        [x + 1, y + 1],
+        [x - 14, y - 1],
+      ],
+      'paper'
+    );
+    polygon(
+      [
+        [x + 4, y - 11],
+        [x + 11, y - 1],
+        [x - 4, y],
+      ],
+      'frost'
+    );
+    for (const [u, v] of [
+      [-10, 10],
+      [-3, 9],
+      [6, 12],
+    ]) {
+      r(x + u, y + v - 6, 2, 7, 'earth');
+      polygon(
+        [
+          [x + u - 5, y + v - 2],
+          [x + u, y + v - 15],
+          [x + u + 5, y + v - 2],
+        ],
+        'pine'
+      );
+      line(x + u - 3, y + v - 6, x + u + 2, y + v - 9, 'spray');
+    }
+    row(x - 13, y + 11, 11, 'paper');
+  } else if (i === 2) {
+    r(x - 15, y + 2, 30, 12, 'sand');
+    row(x - 13, y + 10, 25, 'peach');
+    for (const d of [-1, 1]) line(x, y - 8, x + 14 * d, y + 9, 'earth');
+    polygon(
+      [
+        [x - 12, y - 2],
+        [x, y - 9],
+        [x + 12, y - 2],
+        [x + 11, y + 7],
+        [x - 11, y + 7],
+      ],
+      'deep'
+    );
+    for (const v of [-2, 2]) row(x - 11, y + v, 23, 'red');
+    polygon(
+      [
+        [x, y - 5],
+        [x + 6, y + 8],
+        [x - 5, y + 8],
+      ],
+      'peach'
+    );
+    row(x - 3, y + 7, 7, 'chalk');
+  } else if (i === 3) {
+    r(x - 12, y - 5, 24, 16, 'deep');
+    r(x - 10, y - 4, 20, 15, 'burnt');
+    r(x - 6, y - 2, 12, 12, 'earth');
+    for (let j = 0; j < 7; j++) {
+      const u = x - 14 + j * 4;
+      r(u, y - 10, 4, 9, j % 2 ? 'paper' : 'red');
+      row(u, y - 2, 4, j % 2 ? 'sand' : 'berry');
+    }
+    r(x - 13, y + 5, 26, 6, 'clay');
+    row(x - 13, y + 5, 26, 'sand');
+    for (let j = 0; j < 5; j++) oval(x - 10 + 5 * j, y + 3, 2, 2, j % 2 ? 'gold' : 'leaf');
+  } else {
+    oval(x, y + 8, 13, 4, 'pool');
+    row(x - 6, y + 7, 12, 'aqua');
+    line(x - 6, y + 7, x - 2, y - 7, 'earth', 3);
+    line(x - 6, y + 7, x - 2, y - 7, 'peach');
+    for (const d of [-1, 1])
+      for (let j = 0; j < 3; j++) {
+        line(x, y - 7, x + d * 7, y - 12 + j * 4, 'pine', 3);
+        line(x + d * 7, y - 12 + j * 4, x + d * 11, y - 9 + j * 5, 'leaf', 2);
+      }
+    dot(x + 1, y - 4, 'gold');
+    row(x - 4, y - 4, 3, 'warm');
+  }
+  record(stops[i], x - 18, y - 19, 37, 38);
+}
+function docket(g, pos) {
+  flour(g);
+  const { row, r, line, oval, record } = g;
+  r(30, 12, 177, 63, 'earth');
+  r(28, 10, 177, 63, 'burnt');
+  r(28, 9, 176, 61, 'chalk');
+  r(31, 12, 170, 55, 'paper');
+  for (let j = 0; j < 8; j++) {
+    row(37, 19 + j * 6, 157, 'sand');
+    row(50 + (j % 3) * 10, 17 + j * 6, 30, 'burnt');
+  }
+  // Crossing out a date leaves two stamps, the older blue ink partly
+  // hidden underneath a square stamp. Only the overprint changes.
+  const circle = () => {
+    oval(105, 40, 23, 23, 'bank');
+    oval(105, 40, 20, 20, 'paper');
+    oval(105, 40, 18, 18, 'pool');
+    oval(105, 40, 16, 16, 'paper');
+    for (let j = 0; j < 3; j++)
+      for (let x = 94; x < 115; x++) {
+        const y = 42 + j * 3 + Math.round(Math.sin(x * 0.76));
+        r(x, y, 1, 2, 'bank');
+      }
+    line(104, 28, 104, 40, 'pool', 2);
+    g.polygon(
+      [
+        [102, 29],
+        [102, 40],
+        [93, 40],
+      ],
+      'pool'
+    );
+  };
+  const square = () => {
+    r(106, 21, 45, 39, 'berry');
+    r(108, 23, 41, 35, 'paper');
+    r(110, 25, 37, 31, 'red');
+    r(112, 27, 33, 27, 'paper');
+    g.polygon(
+      [
+        [113, 49],
+        [124, 31],
+        [131, 38],
+        [136, 33],
+        [144, 49],
+      ],
+      'red'
+    );
+    line(121, 40, 124, 35, 'paper', 2);
+    line(124, 35, 127, 40, 'paper', 2);
+  };
+  if (pos === 0) {
+    square();
+    circle();
+  } else if (pos === 1) {
+    circle();
+    square();
+  } else {
+    circle();
+    r(117, 15, 34, 50, 'paper');
+    for (let j = 0; j < 8; j++) row(117, 19 + j * 6, 35, 'sand');
+    r(112, 15, 12, 49, 'paper');
+    r(116, 15, 3, 48, 'chalk');
+    r(119, 14, 2, 51, 'sand');
+    r(125, 21, 40, 39, 'red');
+    r(127, 23, 36, 35, 'paper');
+    g.polygon(
+      [
+        [130, 49],
+        [140, 31],
+        [147, 38],
+        [153, 33],
+        [161, 49],
+      ],
+      'red'
+    );
+    record('The crease', 116, 15, 5, 48);
+  }
+  r(182, 16, 7, 47, 'earth');
+  r(182, 16, 4, 47, 'clay');
+  row(183, 19, 4, 'gold');
+  row(183, 56, 4, 'gold');
+  record('Two seals on a receipt', 82, 17, 84, 47);
+}
+function camp(g, pos) {
+  const { r, row, line, oval, polygon, record, rnd } = g;
+  r(0, 0, 240, 88, 'sky');
+  r(0, 14, 240, 36, 'mid');
+  r(0, 27, 240, 30, 'low');
+  oval(207, 18, 13, 13, 'chalk');
+  oval(207, 18, 10, 10, 'paper');
+  for (let j = 0; j < 10; j++) oval(j * 28, 44, 34, 12 + rnd(13), j % 2 ? 'clay' : 'peach');
+  r(0, 41, 240, 47, 'sand');
+  for (let j = 0; j < 73; j++) row(rnd(240), 41 + rnd(47), 3 + rnd(7), j % 2 ? 'peach' : 'chalk');
+  // At Camp, both the footprints and the open side of the tent face
+  // the well. The old paper calls for a windbreak between them.
+  for (let j = 0; j < 16; j++) {
+    const x = 59 + j * 8,
+      y = 56 + (j % 2) * 6 + Math.round(4 * Math.sin(j * 0.5));
+    oval(x, y, 3, 2, 'peach');
+    row(x - 2, y - 1, 3, 'burnt');
+  }
+  oval(39, 58, 34, 7, 'peach');
+  for (const d of [-1, 1]) {
+    r(37 + 21 * d, 27, 4, 28, 'earth');
+    row(37 + 21 * d, 26, 4, 'chalk');
+  }
+  r(10, 27, 56, 4, 'burnt');
+  row(10, 27, 56, 'chalk');
+  line(38, 30, 38, 53, 'earth', 2);
+  r(14, 45, 49, 13, 'earth');
+  r(15, 46, 45, 10, 'clay');
+  for (let i = 0; i < 4; i++) r(20 + i * 11, 48, 1, 10, 'earth');
+  row(15, 53, 45, 'peach');
+  oval(38, 45, 25, 7, 'burnt');
+  oval(38, 44, 24, 7, 'chalk');
+  oval(38, 44, 20, 5, 'pool');
+  row(24, 43, 16, 'aqua');
+  r(34, 38, 9, 9, 'earth');
+  r(35, 38, 5, 7, 'peach');
+  row(34, 38, 9, 'gold');
+  record('The well', 10, 26, 56, 33);
+  oval(199, 61, 40, 8, 'peach');
+  for (const x of [171, 212]) {
+    line(x, 19, x - 17, 58, 'deep');
+    r(x, 15, 3, 45, 'earth');
+  }
+  polygon(
+    [
+      [162, 21],
+      [172, 18],
+      [198, 21],
+      [216, 17],
+      [235, 22],
+      [232, 59],
+      [167, 59],
+    ],
+    'night'
+  );
+  for (let y = 26; y < 58; y += 9) {
+    row(167, y, 65, 'berry');
+    row(167, y + 1, 65, 'red');
+    row(167, y + 2, 65, 'sand');
+  }
+  polygon(
+    [
+      [172, 24],
+      [189, 30],
+      [194, 60],
+      [167, 60],
+    ],
+    'earth'
+  );
+  polygon(
+    [
+      [172, 30],
+      [185, 34],
+      [191, 60],
+      [169, 60],
+    ],
+    'burnt'
+  );
+  g.textile(169, 58, 26, 9, 'red', 'clay', 'gold');
+  record('The dark tent', 162, 17, 73, 52);
+  const x = [185, 45, 118][pos];
+  oval(x, 79, 25, 5, 'peach');
+  r(x - 24, 62, 48, 13, 'earth');
+  r(x - 24, 61, 47, 11, 'clay');
+  row(x - 23, 61, 44, 'chalk');
+  for (const d of [-1, 1]) {
+    r(x + d * 18, 33, 3, 29, 'deep');
+    r(x + d * 18, 33, 1, 29, 'peach');
+    r(x + d * 14, 74, 4, 6, 'earth');
+  }
+  g.textile(x - 21, 35, 45, 18, 'pool', 'blue', 'paper');
+  tray(g, x, 63, 2);
+  record('The stall with the blue shade', x - 24, 33, 49, 48);
+}
+function way(g, pos) {
+  const { r, row, line, record } = g;
+  r(0, 0, 240, 88, 'deep');
+  for (let y = 0; y < 88; y += 7) {
+    r(0, y, 240, 6, 'earth');
+    row(0, y, 240, 'burnt');
+  }
+  g.textile(0, 1, 240, 84, 'pine', 'pool', 'aqua');
+  const path = [
+    [0, 1, 2, 3, 4],
+    [4, 3, 2, 1, 0],
+    [0, 2, 1, 4, 3],
+  ][pos];
+  for (const [j, i] of path.entries()) {
+    const x = 24 + j * 48;
+    badge(g, i, x, 44);
+    if (j === 4) continue;
+    row(x + 18, 43, 12, 'deep');
+    row(x + 18, 44, 12, 'gold');
+    line(x + 21, 39, x + 26, 44, 'gold', 2);
+    line(x + 21, 49, x + 26, 44, 'gold', 2);
+  }
+  record('The journey across the salt road', 6, 25, 229, 38);
+}
+export function paintRecipe(plot, part, pos, take) {
+  const g = chisels(studio(plot, 'market', take));
+  [folded, laid, spoons, docket, camp, way][part](g, pos);
+}
