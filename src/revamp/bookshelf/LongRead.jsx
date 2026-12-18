@@ -4,7 +4,16 @@ import { Ar, CloseRead, Reading } from './Page.jsx';
 
 // The old evidence and the old invitation keep their place. An added
 // question asks about the new paragraphs before returning to that reader.
-export default function LongRead({ edition, at, furthest, turn, fold, finish }) {
+export default function LongRead({
+  edition,
+  at,
+  furthest,
+  turn,
+  fold,
+  finish,
+  extend,
+  keepLength,
+}) {
   const { volume: t, chapter, total } = edition;
   const [whole, view] = useState(false),
     [glossary, terms] = useState(false);
@@ -26,7 +35,8 @@ export default function LongRead({ edition, at, furthest, turn, fold, finish }) 
   return (
     <section className="ls-extended" ref={ref}>
       <small>
-        Chapter {chapter.index + 1} · {total.toLocaleString('en-GB')} Arabic words · Longer reading
+        {t.isCircle ? 'Evening' : 'Chapter'} {chapter.index + 1} · {total.toLocaleString('en-GB')}{' '}
+        Arabic words · Longer reading
       </small>
       <h3>{chapter.name}</h3>
       {line ? (
@@ -86,6 +96,11 @@ export default function LongRead({ edition, at, furthest, turn, fold, finish }) 
         {!line && (
           <button data-nav onClick={() => open(count - 1)}>
             Last page
+          </button>
+        )}
+        {extend && (
+          <button data-nav aria-pressed={keepLength} onClick={extend}>
+            {keepLength ? 'Longer chapters on · Ask each time' : 'Keep reading longer chapters'}
           </button>
         )}
         <button data-nav onClick={fold}>

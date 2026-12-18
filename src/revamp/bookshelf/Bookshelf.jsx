@@ -10,7 +10,7 @@ import { stall, width, height } from './stall.js';
 import { folio, plateWidth, plateHeight } from './folio.js';
 import Continuous from './Continuous.jsx';
 import LongRead from './LongRead.jsx';
-import { hasReading, unfold } from './long.js';
+import { hasReading, unfold, lengthsFor } from './long.js';
 import { chapterKey, keepLong, readLongMarks } from './longMarks.js';
 import { titles as books, openVolume } from './volumes.js';
 import { available, arrange, stops, nearby } from './catalogue.js';
@@ -96,15 +96,16 @@ function usePad(ref, back) {
     return () => clearInterval(loop);
   }, [ref]);
 }
-function Summary({ t, mark, enter }) {
+function Summary({ t, mark, enter, preview }) {
+  const length = lengthsFor(t);
   const at = mark?.[0] || 0,
     saved = mark?.[1],
     favorite = mark?.[3] === 1;
   return (
-    <button data-nav onClick={() => enter(t)}>
+    <button data-nav onFocus={() => preview(t)} onClick={() => enter(t)}>
       <small>
         {t.place} · {t.isCircle ? 'Circle' : 'Grade ' + t.grade}
-        {t.shortEdition ? ' · Short edition' : ''}
+        {length.label && ' · ' + length.label}
         {favorite ? ' · Favourite' : ''}
       </small>
       <strong>{t.find && !mark ? 'An unmarked drawer' : t.title}</strong>
@@ -118,21 +119,31 @@ function Summary({ t, mark, enter }) {
                 : t.pages[at]?.chapter.name || 'Note for the next reader')
             : t.find
               ? 'Follow the clue'
-              : t.reader + ' · ' + t.wordCount + ' words'}
+              : t.reader + ' · ' + length.words + ' words'}
       </small>
     </button>
   );
 }
-function Catalogue({ list, book, enter, group }) {
+function Catalogue({ list, book, enter, group, preview }) {
   const [region, filter] = useState(null),
     [grade, choose] = useState(0),
+    [length, pickLength] = useState(''),
     [query, search] = useState(''),
     [index, go] = useState(0);
   const worldSet = new Set(list.map((t) => t.place));
   const grades = Array.from(new Set(list.filter((t) => !t.isCircle).map((t) => t.grade))).sort();
-  const results = findOnShelf(list, query, region, grade);
+  const expanded = list.some((t) => lengthsFor(t).count);
+  const results = findOnShelf(list, query, region, grade).filter((t) => {
+    if (!length) return true;
+    const entry = lengthsFor(t);
+    return length === 'both' ? entry.both : entry.count > 0;
+  });
   const pages = Math.max(1, Math.ceil(results.length / 6));
   const page = Math.min(index, pages - 1);
+  const first = results[page * 6] || null;
+  useEffect(() => {
+    preview(first);
+  }, [first, preview, query, region, grade, length]);
   return (
     <>
       <h3>{group}</h3>
@@ -169,6 +180,22 @@ function Catalogue({ list, book, enter, group }) {
             ))}
           </select>
         )}
+        {expanded && (
+          <select
+            aria-label="Reading length"
+            value={length}
+            onChange={(e) => {
+              pickLength(e.target.value);
+              go(0);
+            }}
+          >
+            <option value="">Any length</option>
+            <option value="parts">With longer chapters</option>
+            {list.some((t) => lengthsFor(t).both) && (
+              <option value="both">Two complete lengths</option>
+            )}
+          </select>
+        )}
         <input
           type="search"
           value={query}
@@ -194,7 +221,7 @@ function Catalogue({ list, book, enter, group }) {
       )}
       <div className="ls-grid">
         {results.slice(page * 6, page * 6 + 6).map((t) => (
-          <Summary key={t.id} t={t} mark={book.marks[t.id]} enter={enter} />
+          <Summary key={t.id} t={t} mark={book.marks[t.id]} enter={enter} preview={preview} />
         ))}
       </div>
       {pages > 1 && (
@@ -284,6 +311,7 @@ function Bound({ t, yes, typed, reopen, another, practice, bind }) {
   );
 }
 export default function Bookshelf({ opening, placeId, onClose }) {
+  const [card, preview] = useState(null);
   const [ribbons, updateRibbons] = useState(readLongMarks);
   const [book, write] = useState(readBookshelf),
     [journal] = useState(loadJournal);
@@ -300,10 +328,11 @@ export default function Bookshelf({ opening, placeId, onClose }) {
   const ordered = arrange(unlocked, book, home);
   const finished = Object.values(book.marks).filter((m) => m[1]).length;
   const picked = ordered[offset % ordered.length];
-  const t = session?.t || picked;
+  const t = session?.t || (section !== 'Invitation' && card) || picked;
   const page = session?.reading ? t.pages[session.at] : null;
   const m = book.marks[t?.id] || [0, 0, 0, 0];
   const extra = session?.extra;
+  const lengths = t && lengthsFor(t);
   const canUnfold = page && !session.recall && hasReading(t, page.chapter.index);
   const mark = canUnfold ? ribbons.pages[chapterKey(t.id, page.chapter.index)] : undefined;
   const plate = extra?.edition
@@ -327,7 +356,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
   );
   function back() {
     pending.current += 1;
-    if (session?.extra) enter({ ...session, extra: null });
+    if (session?.extra) enter({ ...session, extra: null, keepLength: false });
     else if (session) enter(null);
     else if (section !== 'Invitation') choose('Invitation');
     else onClose();
@@ -375,13 +404,18 @@ export default function Bookshelf({ opening, placeId, onClose }) {
     enter({ t, reading: !values[1], at: Math.min(values[0], t.pages.length), practice: false });
   }
   function longer() {
+    openLong(session);
+  }
+  function openLong(target) {
     const request = ++pending.current;
-    const current = { ...session, long: false };
+    const current = { ...target, long: false };
+    const index = t.pages[target.at].chapter.index;
+    const atRibbon = ribbons.pages[chapterKey(t.id, index)];
     enter({ ...current, extra: { loading: true } });
-    unfold(t, page.chapter.index).then(
+    unfold(t, index).then(
       (edition) => {
         if (request !== pending.current) return;
-        const at = mark <= edition.chapter.lines.length ? mark : 0;
+        const at = atRibbon <= edition.chapter.lines.length ? atRibbon : 0;
         enter({ ...current, extra: { edition, at } });
       },
       () => {
@@ -411,7 +445,18 @@ export default function Bookshelf({ opening, placeId, onClose }) {
   function seek(at, long = session.long) {
     if (at < 0 || at > count) return;
     if (!session.practice && at > m[0] && !save(t.id, [at, 0, 0, m[3]])) return;
-    enter({ ...session, at, long, extra: null });
+    const target = { ...session, at, long, extra: null };
+    const upcoming = t.pages[at];
+    if (
+      session.keepLength &&
+      !session.recall &&
+      at > session.at &&
+      upcoming?.within === 0 &&
+      !upcoming.test &&
+      hasReading(t, upcoming.chapter.index)
+    )
+      openLong(target);
+    else enter(target);
   }
   function finish(choice, typed) {
     const values = [count, choice, Number(typed), m[3]];
@@ -477,7 +522,13 @@ export default function Bookshelf({ opening, placeId, onClose }) {
             <aside>
               <Illustration {...{ t, finished, page: plate, open, stage: active }} />
               {(!session || drawer || !reading) && (
-                <p>{t.isCircle ? 'The second reading circle' : stops[t.region]}</p>
+                <p>
+                  {!session && !invite && !card
+                    ? 'The long shelf'
+                    : t.isCircle
+                      ? 'The second reading circle'
+                      : stops[t.region]}
+                </p>
               )}
               {reading && (
                 <>
@@ -572,8 +623,9 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                       : t.invitation}
                   </p>
                   <small>
-                    {t.isCircle ? 'Five evenings' : 'Grade ' + t.grade} · {t.wordCount} Arabic words
-                    {t.shortEdition ? ' · Short edition' : ''}
+                    {t.isCircle ? 'Five evenings' : 'Grade ' + t.grade} · {lengths.words} Arabic
+                    words
+                    {lengths.label && ' · ' + lengths.label}
                   </small>
                   <div className="ls-row">
                     <button data-nav data-nav-first className="ls-next" onClick={() => start(t)}>
@@ -598,6 +650,7 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                   key={section}
                   group={section}
                   list={tabs[section]}
+                  preview={preview}
                   book={book}
                   enter={start}
                 />
@@ -646,6 +699,12 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                     turn={turnLong}
                     fold={back}
                     finish={finishLong}
+                    extend={
+                      hasReading(t, page.chapter.index + 1)
+                        ? () => enter({ ...session, keepLength: !session.keepLength })
+                        : null
+                    }
+                    keepLength={!!session.keepLength}
                   />
                 ) : extra.failed ? (
                   <>
@@ -672,7 +731,11 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                       <button data-nav onClick={longer}>
                         {mark === undefined ? 'Read the longer chapter' : 'Open longer ribbon'}
                       </button>
-                      <small>Keep a separate place.</small>
+                      <small>
+                        {lengths.both
+                          ? 'Two complete lengths. Each has its own ribbon.'
+                          : 'Keep a separate place.'}
+                      </small>
                     </div>
                   )}
                   {page.test ? (

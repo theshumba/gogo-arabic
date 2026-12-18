@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { readings, unfold, insertPages, hasReading } from './long.js';
+import { readings, unfold, insertPages, hasReading, lengthsFor } from './long.js';
 import { targetWords, wordGuide, clues } from './catalogue.js';
 import { titleById, openVolume } from './volumes.js';
 import { chapterKey, isLongMarks, keepLong, longKey, readLongMarks, maxLine } from './longMarks.js';
@@ -8,6 +8,7 @@ import { checkHarakat, checkMechanical } from '../../../scripts/revamp/check-ara
 it('places each new page between old pages without moving original ribbons or evidence', async () => {
   expect(readings.size).toBeGreaterThan(0);
   const added = new Set();
+  const totals = new Map();
   for (const key of readings.keys()) {
     const [id, n] = key.split('/'),
       i = Number(n) - 1;
@@ -18,6 +19,7 @@ it('places each new page between old pages without moving original ribbons or ev
       old = base.lines.slice(),
       proof = base.lines[base.check.at];
     const ext = await unfold(t, i);
+    totals.set(id, (totals.get(id) || 0) + ext.added);
     const { chapter, extras, terms, volume } = ext;
     expect(ext.total, key).toBeGreaterThanOrEqual(targetWords[t.grade]);
     expect(ext.added + base.lines.reduce((a, l) => a + l.words.length, 0)).toBe(ext.total);
@@ -44,6 +46,21 @@ it('places each new page between old pages without moving original ribbons or ev
     for (const term of terms)
       expect(wordGuide(volume, term.ar)?.en, key + ' ' + term.ar).toBe(term.en);
   }
+  for (const [id, n] of totals) {
+    const t = titleById.get(id);
+    expect(lengthsFor(t).added, id).toBe(n);
+    expect(lengthsFor(t).words, id).toBe(
+      t.wordCount.toLocaleString('en-GB') + ' or ' + (t.wordCount + n).toLocaleString('en-GB')
+    );
+  }
+});
+it('announces two complete readings only when every chapter is available', () => {
+  for (const id of ['SHE-6-01', 'CIR-01']) {
+    const t = titleById.get(id);
+    expect(lengthsFor(t)).toMatchObject({ both: true, label: 'Two lengths' });
+  }
+  const base = titleById.get('SHE-1-01');
+  expect(lengthsFor(base)).toMatchObject({ both: false, count: 0, added: 0, label: '' });
 });
 it('does not replace a missing passage or a chapter with invalid evidence', async () => {
   const t = await openVolume(titleById.get('SHE-4-05'));

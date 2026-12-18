@@ -1,38 +1,66 @@
 // Load only the longer chapter the reader asks for. Original book keys,
 // paragraph numbers and slips never move as more pages are added.
 import { canonical } from '../study/text.js';
-import { targetWords } from './catalogue.js';
+import { targetWords, sittingCounts } from './catalogue.js';
 import { chapterKey, maxLine } from './longMarks.js';
 
-export const readings = new Map([
-  ['CIR-01/5', () => import('./long/CIR-01/05.js')],
-  ['CIR-01/4', () => import('./long/CIR-01/04.js')],
-  ['CIR-01/3', () => import('./long/CIR-01/03.js')],
-  ['CIR-01/2', () => import('./long/CIR-01/02.js')],
-  ['CIR-01/1', () => import('./long/CIR-01/01.js')],
-  ['SHE-6-01/20', () => import('./sixth/long/SHE-6-01/20.js')],
-  ['SHE-6-01/19', () => import('./sixth/long/SHE-6-01/19.js')],
-  ['SHE-6-01/18', () => import('./sixth/long/SHE-6-01/18.js')],
-  ['SHE-6-01/17', () => import('./sixth/long/SHE-6-01/17.js')],
-  ['SHE-6-01/16', () => import('./sixth/long/SHE-6-01/16.js')],
-  ['SHE-6-01/15', () => import('./sixth/long/SHE-6-01/15.js')],
-  ['SHE-6-01/14', () => import('./sixth/long/SHE-6-01/14.js')],
-  ['SHE-6-01/13', () => import('./sixth/long/SHE-6-01/13.js')],
-  ['SHE-6-01/12', () => import('./sixth/long/SHE-6-01/12.js')],
-  ['SHE-6-01/11', () => import('./sixth/long/SHE-6-01/11.js')],
-  ['SHE-6-01/10', () => import('./sixth/long/SHE-6-01/10.js')],
-  ['SHE-6-01/9', () => import('./sixth/long/SHE-6-01/09.js')],
-  ['SHE-6-01/8', () => import('./sixth/long/SHE-6-01/08.js')],
-  ['SHE-6-01/7', () => import('./sixth/long/SHE-6-01/07.js')],
-  ['SHE-6-01/6', () => import('./sixth/long/SHE-6-01/06.js')],
-  ['SHE-6-01/5', () => import('./sixth/long/SHE-6-01/05.js')],
-  ['SHE-6-01/4', () => import('./sixth/long/SHE-6-01/04.js')],
-  ['SHE-6-01/3', () => import('./sixth/long/SHE-6-01/03.js')],
-  ['SHE-6-01/2', () => import('./sixth/long/SHE-6-01/02.js')],
-  ['SHE-4-05/2', () => import('./long/SHE-4-05/02.js')],
-  ['SHE-6-01/1', () => import('./sixth/long/SHE-6-01/01.js')],
-  ['SHE-4-05/1', () => import('./long/SHE-4-05/01.js')],
-]);
+// Extra word counts keep the catalogue small. Each is compared with its
+// text in long.test.js, before any reader chooses a length.
+const inserts = [
+  ['CIR-01/5', 532, () => import('./long/CIR-01/05.js')],
+  ['CIR-01/4', 517, () => import('./long/CIR-01/04.js')],
+  ['CIR-01/3', 527, () => import('./long/CIR-01/03.js')],
+  ['CIR-01/2', 508, () => import('./long/CIR-01/02.js')],
+  ['CIR-01/1', 484, () => import('./long/CIR-01/01.js')],
+  ['SHE-6-01/20', 1003, () => import('./sixth/long/SHE-6-01/20.js')],
+  ['SHE-6-01/19', 1001, () => import('./sixth/long/SHE-6-01/19.js')],
+  ['SHE-6-01/18', 1002, () => import('./sixth/long/SHE-6-01/18.js')],
+  ['SHE-6-01/17', 1001, () => import('./sixth/long/SHE-6-01/17.js')],
+  ['SHE-6-01/16', 1004, () => import('./sixth/long/SHE-6-01/16.js')],
+  ['SHE-6-01/15', 1013, () => import('./sixth/long/SHE-6-01/15.js')],
+  ['SHE-6-01/14', 1007, () => import('./sixth/long/SHE-6-01/14.js')],
+  ['SHE-6-01/13', 995, () => import('./sixth/long/SHE-6-01/13.js')],
+  ['SHE-6-01/12', 1006, () => import('./sixth/long/SHE-6-01/12.js')],
+  ['SHE-6-01/11', 996, () => import('./sixth/long/SHE-6-01/11.js')],
+  ['SHE-6-01/10', 1005, () => import('./sixth/long/SHE-6-01/10.js')],
+  ['SHE-6-01/9', 1000, () => import('./sixth/long/SHE-6-01/09.js')],
+  ['SHE-6-01/8', 999, () => import('./sixth/long/SHE-6-01/08.js')],
+  ['SHE-6-01/7', 1004, () => import('./sixth/long/SHE-6-01/07.js')],
+  ['SHE-6-01/6', 1014, () => import('./sixth/long/SHE-6-01/06.js')],
+  ['SHE-6-01/5', 1005, () => import('./sixth/long/SHE-6-01/05.js')],
+  ['SHE-6-01/4', 1001, () => import('./sixth/long/SHE-6-01/04.js')],
+  ['SHE-6-01/3', 1008, () => import('./sixth/long/SHE-6-01/03.js')],
+  ['SHE-6-01/2', 1011, () => import('./sixth/long/SHE-6-01/02.js')],
+  ['SHE-4-05/2', 438, () => import('./long/SHE-4-05/02.js')],
+  ['SHE-6-01/1', 999, () => import('./sixth/long/SHE-6-01/01.js')],
+  ['SHE-4-05/1', 430, () => import('./long/SHE-4-05/01.js')],
+];
+export const readings = new Map(inserts.map(([key, , load]) => [key, load]));
+const additions = new Map(inserts.map(([key, n]) => [key, n]));
+export function lengthsFor(t) {
+  const total = sittingCounts[t.grade];
+  let added = 0,
+    count = 0;
+  for (let n = 0; n < total; n++) {
+    const words = additions.get(chapterKey(t.id, n));
+    if (words) {
+      added += words;
+      count++;
+    }
+  }
+  const both = count === total;
+  const label = both
+    ? 'Two lengths'
+    : count
+      ? count + ' of ' + total + (t.isCircle ? ' longer evenings' : ' longer chapters')
+      : t.shortEdition
+        ? 'Short edition'
+        : '';
+  const words =
+    t.wordCount.toLocaleString('en-GB') +
+    (count ? ' or ' + (t.wordCount + added).toLocaleString('en-GB') : '');
+  return { count, both, added, label, words };
+}
 export function hasReading(t, index) {
   return readings.has(chapterKey(t.id, index));
 }

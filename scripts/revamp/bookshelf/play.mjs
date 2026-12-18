@@ -4,7 +4,7 @@ import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { firefox } from '../silent-firefox.mjs';
-import { unfold, hasReading } from '../../../src/revamp/bookshelf/long.js';
+import { unfold, hasReading, lengthsFor } from '../../../src/revamp/bookshelf/long.js';
 import { longKey, chapterKey } from '../../../src/revamp/bookshelf/longMarks.js';
 import { bookshelfKey } from '../../../src/revamp/bookshelf/progress.js';
 import { cardLabel, loosePages } from '../../../src/revamp/bookshelf/binding.js';
@@ -240,9 +240,19 @@ try {
   }
   async function readExtended(id) {
     const t = await openVolume(byId.get(id));
+    const lengths = lengthsFor(t);
+    let firstVisit = true;
     const choice = async () => {
       await tap(t.isCircle ? 'Evening circle' : 'All books');
+      await paper.getByLabel('Reading length').selectOption(lengths.both ? 'both' : 'parts');
       await paper.getByRole('searchbox').fill(t.title);
+      const row = paper.locator('.ls-grid button').first();
+      assert((await row.textContent()).includes(lengths.label));
+      if (firstVisit) {
+        if (!t.find) assert((await row.textContent()).includes(lengths.words));
+        await shot('lengths-' + t.id);
+        firstVisit = false;
+      }
       await find(t.title);
     };
     await choice();
@@ -252,7 +262,7 @@ try {
       const ext = await unfold(t, h.index);
       const s = ext.chapter;
       const k = chapterKey(t.id, h.index);
-      await tap('Read the longer chapter');
+      if (!h.index || !lengths.both) await tap('Read the longer chapter');
       await paper.getByText(s.name, { exact: true }).waitFor();
       await tap('Show meaning');
       await shot('expanded-' + t.id + '-' + h.index);
@@ -276,6 +286,12 @@ try {
         assert.equal((await at()).pages[k], 2);
         await tap('Back to my longer ribbon');
         await tap('Read from the start');
+        if (lengths.both) {
+          await tap('Keep reading longer chapters');
+          await shot('keep-long-' + id);
+          await tap('Longer chapters on · Ask each time');
+          await tap('Keep reading longer chapters');
+        }
         await p.setViewportSize(phone);
       }
       await paper.getByText('Page 1 of ' + s.lines.length, { exact: true }).waitFor();

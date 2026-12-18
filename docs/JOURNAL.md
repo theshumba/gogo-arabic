@@ -5242,4 +5242,8 @@ The carpenter’s pay, Hind’s turn on pay day and a street with two possible b
 
 The first circle returns to the spare plate. Its five longer visits add 2,568 Arabic words in 76 passages. The index closes with two more chapters adding 2,004 words. Its complete longer edition has 24,162 words including the shorter route, counted once. Quiet Firefox reached both clue questions in every chapter of these two works and kept the two ribbons through reloads.
 
-Where the story stands, 610 of 1,620 sittings meet the planned length. The 27 longer chapters have added 23,510 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,114,857. Language review and observed time are still open.
+### 717. A ribbon in each length
+
+The long shelf reports the exact available word counts before opening a title. Filter for longer chapters in progress or two complete lengths. A reader can stay with the longer path through subsequent chapters, switch back by closing that copy, or read a single chapter. The illustration and the place follow the filter and keyboard focus.
+
+Where the story stands, The index has 4,088 or 24,162 Arabic words and The guest who paid has 972 or 3,540. All 27 longer chapters, including the two in The case of the light loaf, have a second question. Quiet Firefox reached the original and new questions, kept separate positions and returned from reload. The longer choice stays on for the open book. Counts do not certify time or language.

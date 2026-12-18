@@ -1,29 +1,29 @@
 {
-  "stamp": "2026-12-18T10:03:49Z",
+  "stamp": "2026-12-18T10:08:02Z",
   "release": "ec5facd7",
   "next": ["2026-12-18T11:00:00Z", "2026-12-18T11:45:00Z"],
-  "note": "All reading circles now have a full-length path. The first Grade Six book has all twenty of its longer chapters too.",
+  "note": "Select Two complete lengths on the shelf. The guest who paid and The index have two full routes, each with a separate ribbon.",
   "recent": "A clay seal and a tiny fish. Join Salma in the Makers’ Court or help Dima close a drawer in the Catalogue Hall. The public shelf has 127 books and 22 circles.",
-  "headline": "The guest who paid and The index",
+  "headline": "Two lengths, two ribbons",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
     ["Evenings", 264, 264, 264, "216 single evenings and 48 shorter serials of 24 nights. Each complete serial counts once."],
     ["Letters", 180, 180, 180, "Twelve people send fifteen letters each. Replies belong to their letter."],
-    ["Books and circles", 149, 156, 176, "132 books, including 41 shorter editions. 24 reading circles, one short. Twelve classical works await suitable texts outside this count."],
+    ["Books and circles", 149, 156, 176, "132 books and 24 reading circles. 41 books and one circle offer shorter editions. All circles and 92 books have a full-length path. Twelve classical selections still need suitable texts."],
     ["Work requests", 256, 256, 256, "Trades, journeys, petitions and correspondence."],
     ["Conversations", 248, 248, 248, "Two visits make one subject. The eight pupil profiles are separate."],
     ["Writing projects", 192, 192, 192, "All 192 subjects and 792 guided steps are playable here. Personal books, visitors, newspaper issues, commissions and plays."],
     ["Inquiries", 175, 176, 192, "120 language patterns, 48 Palace hearings and 8 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-18T10:03:49Z", "ec5facd7", "The guest who paid and The index", "All reading circles now have a full-length path. The first Grade Six book has all twenty of its longer chapters too.", 55, 1814, 1806],
     ["2026-12-18T09:55:47Z", "ec5facd7", "A paper door for the baker", "In The index, the baker’s paper door fits in two places on a street plan. Read through chapter eighteen to see which house has room for it.", 55, 1814, 1806],
     ["2026-12-18T09:53:33Z", "ec5facd7", "The first line again", "All 24 reading circles are playable locally. The last one brings back the first supper and an invitation with no name on it.", 55, 1814, 1806],
     ["2026-12-18T09:46:45Z", "ec5facd7", "The other shore", "Two more Grade Seven books are here. On the ferry, nine people and an empty seat are missing from a perfectly true report.", 55, 1813, 1806],
     ["2026-12-18T09:45:04Z", "ec5facd7", "The register in Badr’s pocket", "One reader can tell you exactly where to find the book. There’s still a good reason the pupils have never read it.", 55, 1811, 1806],
     ["2026-12-18T09:44:02Z", "ec5facd7", "Before the ferry leaves", "Run the bread hatch after Sanaa’s sixth visit. Work out the orders in Arabic, then write one of your own to take home.", 55, 1811, 1806],
-    ["2026-12-18T09:41:58Z", "ec5facd7", "The envelope writers", "All twenty Grade Five books have their full draft readings. Raif’s apprentice has just one letter left to deliver.", 55, 1811, 1806],
-    ["2026-12-18T09:38:50Z", "ec5facd7", "A recipe that crossed the desert", "Look at the salt in the shared kitchen. Five guests have five names for the same bread. Which way did the last fold travel?", 55, 1810, 1806]
+    ["2026-12-18T09:41:58Z", "ec5facd7", "The envelope writers", "All twenty Grade Five books have their full draft readings. Raif’s apprentice has just one letter left to deliver.", 55, 1811, 1806]
   ],
   "work": [20,20,12,24,48,8],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
