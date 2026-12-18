@@ -47,7 +47,9 @@ import { paintMarkers, paintMarkersRoom } from '../../../src/revamp/inquiry/fiel
 import { paintLeaf, paintLeafRoom } from '../../../src/revamp/inquiry/fields/leaf.js';
 import { paintTeacher, paintTeacherRoom } from '../../../src/revamp/inquiry/fields/teacher.js';
 import { paintFish, paintFishRoom } from '../../../src/revamp/inquiry/fields/fish.js';
+import { marketScale, counterSize } from '../../../src/revamp/inquiry/fields/goods.js';
 import { paintSeal, paintSealRoom } from '../../../src/revamp/inquiry/fields/seal.js';
+import { paintRecipeRoom } from '../../../src/revamp/inquiry/fields/recipe.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -514,5 +516,23 @@ for (let j = 0; j < 6; j++)
       ...size,
       (plot, _paste, _actor, take) => paintSeal(plot, j, pos, take)
     );
+for (const [i, [n, group, tip]] of [
+  [3, [], 0],
+  [3, [1, 0], -1],
+  [5, [0, 1, 2, 3], 0],
+  [7, [0, 2, 3, 1], 1],
+  [9, [0, 3, 1, 4, 2, 5], -1],
+  [9, [7, 8], 0],
+].entries())
+  sheet('balance-' + i, 'Iman’s little door', ...counterSize, (plot, _paste, _actor, take) =>
+    marketScale(plot, n, group, tip, take)
+  );
+for (let j = 0; j < 8; j++)
+  sheet(
+    'recipe-room' + j,
+    'A recipe that crossed the desert',
+    ...size,
+    (plot, _paste, actor, take) => paintRecipeRoom(plot, j, actor, take)
+  );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

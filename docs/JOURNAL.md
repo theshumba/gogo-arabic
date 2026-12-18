@@ -5186,4 +5186,10 @@ In The case of the light loaf, a bridge over the soup carried a single ant. The 
 
 Readers can choose either length, close a book at page three, reopen it, look up a word or read continuously. Each new chapter has its own question before the original reader asks theirs. The longer ribbon has a separate place in a journey copy. The small screen now keeps the picture to one side so a paragraph fits above the controls.
 
-Where the story stands, five longer chapters add 3,886 Arabic words in 133 passages. The two original books still count once. The grade targets apply to the individual chapters. The remaining chapters need more writing and teacher review. The local game has 1,809 of the 1,850 subjects and the public one has 1,806.
+### 704. An extra date
+
+The sweeper has brought his spoon back. In the game after Salma’s last visit, Iman asks for an answer that the beam can actually prove. The bags have stitches and numbers. A girl who knows the odd bag is lighter needs a different clue from a cook who only knows that one bag is different. When the pans balance the game can explain what you have just ruled out.
+
+There are eight orders with 69 possible arrangements. All can be solved in at most three weighings. There is no price and the player’s original decision stays in the file. Across Produce Square, Sanaa’s empty shared kitchen has a new study in morning light, with five plates and five names for a single dish.
+
+Where the story stands, the game at the little door works on the local copy, including replay, both returns to the street and a smaller phone. Sanaa’s room is still an illustration.

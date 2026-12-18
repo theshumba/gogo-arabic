@@ -241,3 +241,9 @@ The sixth investigation adds 4,876 Arabic reading words and 471 words in the mod
 ## The other half of the seal
 
 The seventh investigation has 4,290 draft Arabic reading words and 460 in 54 model replies. All 150 steps, six models, an interrupted return and the two visits back to the jars work locally. Timing and teacher review remain open.
+
+## Iman’s little door
+
+After the seal, choose **Weigh bags with Iman**. The first bag goes left, the second right. Up to three pairs fit at once. Weigh them, choose a bag and tell Iman whether it is lighter or heavier. Use Compare again for another weighing. Suggestions consider only the possible explanations of what the player has already seen. A guess can’t finish the order until the observations rule out every other bag and direction.
+
+Eight orders lead from a single extra date to nine sacks of rice. On another market day the bag changes. The last three customers can also be wrong in either direction. Each of the 69 combinations can be demonstrated in three comparisons or fewer. There is no timer, payment or change to the learner record. Closing the file clears the comparisons.

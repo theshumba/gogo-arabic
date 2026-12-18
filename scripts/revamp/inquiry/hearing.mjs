@@ -307,6 +307,85 @@ try {
           await btn('Leave the stone').tap();
           assert.equal(await save(), original);
         }
+        if (id === 'INQ-07') {
+          await btn('Weigh bags with Iman').tap();
+          const scale = panel.locator('.iq-scale');
+          const sack = (n) => scale.locator('[data-bag="' + n + '"]');
+          const word = (n) => scale.locator('[data-weight="' + n + '"]');
+          const at = (sel) => sel.evaluate((el) => el === document.activeElement);
+          const record = async (name) => {
+            await fits();
+            await scale.locator('h3').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+            await shot(id + '-scale-' + name);
+          };
+          const proof = [
+            ['01'],
+            ['01'],
+            ['0213', '02'],
+            ['0213', '45'],
+            ['031425', '01'],
+            ['0213', '04'],
+            ['0213', '01'],
+            ['031425', '67', '06'],
+          ];
+          const right = [
+            [2, 1],
+            [0, 0],
+            [3, 1],
+            [5, 0],
+            [1, 1],
+            [4, 0],
+            [0, 1],
+            [7, 0],
+          ];
+          assert(await at(sack(0)));
+          assert(await btn('Weigh').isDisabled());
+          await p.keyboard.press('Enter');
+          await btn('Undo').tap();
+          assert(await btn('Weigh').isDisabled());
+          for (const [i, batches] of proof.entries()) {
+            if (i === 1) await p.setViewportSize({ width: 1220, height: 860 });
+            if (i === 5) await p.setViewportSize({ width: 360, height: 793 });
+            await btn('Show the meanings').tap();
+            for (const [j, picks] of batches.entries()) {
+              if (i === 2 && j === 0) {
+                await btn('Suggest a comparison').tap();
+                await btn('Place those bags').tap();
+              } else for (const digit of picks) await sack(+digit).tap();
+              await btn('Weigh').tap();
+              assert(await at(sack(0)));
+              assert(await word(0).isDisabled());
+              if (!j) await record(i);
+              if (!i) {
+                await sack(0).tap();
+                await word(1).tap();
+                await scale.getByText(/That bag can’t explain/).waitFor();
+                await sack(2).tap();
+                await word(0).tap();
+                await scale.getByText(/The bag fits/).waitFor();
+              }
+              if (i === 2 && j === 0) {
+                await sack(3).tap();
+                await word(1).tap();
+                await scale.getByText(/More than one answer/).waitFor();
+                assert(await at(btn('Compare again')));
+              }
+              if (j + 1 < batches.length) await btn('Compare again').tap();
+            }
+            const [n, w] = right[i];
+            await sack(n).tap();
+            await word(w).tap();
+            const next = btn(i === 7 ? 'Another market day' : 'Next customer');
+            await next.waitFor();
+            assert(await at(next));
+            await fits();
+            if (i === 7) await record('done');
+            await next.tap();
+          }
+          await btn('Close the little door').tap();
+          await p.setViewportSize({ width: 390, height: 828 });
+          assert.equal(await save(), original);
+        }
         if (id === 'INQ-06') {
           await btn('Carry the river books').tap();
           const wrap = panel.locator('.iq-river');
