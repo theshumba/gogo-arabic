@@ -5218,4 +5218,8 @@ Othman heard two cooks talking from under a cart. One of them asked the other to
 
 Raif has a choice of two hands to give his apprentice. Both are wooden. Twelve sittings, 10,876 draft Arabic words, 221 passages and four restorations follow an envelope to the last possible reader.
 
-Where the story stands, the local shelf holds 130 books and 23 circles in 1,335 sittings. The base editions have 550,132 Arabic reading words. Longer chapters keep their own tally. 39 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 711. Six orders before the ferry
+
+In the kitchen, count plates on five trays, measure the spoons of dressing and leave an opening in the bread for oil. The last guest goes down to the quay. You can take home any of 27 orders in Arabic and English. A mixed-up ticket leaves the other parts in place.
+
+Where the story stands, each request has one answer. All six orders, three kinds of mistake, the private download and both endings ran in silent Firefox. Practice does not write into the saved case or the learner clock.

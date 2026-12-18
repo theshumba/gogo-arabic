@@ -545,3 +545,19 @@
   outline: 3px solid var(--accent-dark);
   outline-offset: 2px;
 }
+
+.iq-hatch .iq-hatch-list button small {
+  display: block;
+  color: inherit;
+  padding-top: 0.22em;
+  font-weight: normal;
+}
+.iq-hatch .iq-hatch-list button {
+  flex: 1 1 0;
+  min-width: 0;
+  padding-inline: 0.2em;
+  overflow-wrap: anywhere;
+}
+.iq-hatch .iq-task > button {
+  margin-top: 0.6rem;
+}

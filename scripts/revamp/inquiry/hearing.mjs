@@ -307,6 +307,63 @@ try {
           await btn('Leave the stone').tap();
           assert.equal(await save(), original);
         }
+        if (id === 'INQ-08') {
+          await btn('Run the bread hatch').tap();
+          const hatch = panel.locator('.iq-hatch');
+          const dish = (n) => hatch.locator('[data-dish="' + n + '"]');
+          const snap = async (name) => {
+            await fits();
+            await hatch.locator('h3').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+            await shot(id + '-hatch-' + name);
+          };
+          const focused = (b) => b.evaluate((el) => el === document.activeElement);
+          for (const [i, request] of ['201', '022', '110', '102', '211', '020', '120'].entries()) {
+            if (i === 1) await p.setViewportSize({ width: 1220, height: 860 });
+            if (i === 4) await p.setViewportSize({ width: 360, height: 793 });
+            if (i === 6) await p.setViewportSize({ width: 1220, height: 860 });
+            assert(await focused(dish(0)));
+            assert(await btn('Fill the bowl').isDisabled());
+            for (let j = 0; j < 3; j++) {
+              const pick = i === j ? (+request[j] + 1) % 3 : +request[j];
+              if (!i && !j) await p.keyboard.press('Enter');
+              else await dish(pick).tap();
+              assert.equal(await dish(pick).getAttribute('aria-pressed'), 'true');
+              if (!j && i !== 4) await btn('Show the meanings').tap();
+              if (i === j || (i === 4 && j === 2) || (i === 3 && j === 1)) await snap(i);
+              await btn(['Fill the bowl', 'Fold the bread', 'Check the ticket'][j]).tap();
+            }
+            if (i === 6) break;
+            assert(await focused(btn('Serve the trays')));
+            await btn('Serve the trays').tap();
+            if (i < 3) {
+              await hatch.locator('.rr-mistake').waitFor();
+              assert(await focused(dish((+request[i] + 1) % 3)));
+              if (i === 1) await snap('retry');
+              await dish(+request[i]).tap();
+              await btn('Check the ticket').tap();
+              await btn('Serve the trays').tap();
+            }
+            const go = btn(i === 5 ? 'Write my own order' : 'Next order');
+            assert(await focused(go));
+            if (i === 5) await snap('ferry');
+            await go.tap();
+          }
+          await snap('ticket');
+          const transfer = p.waitForEvent('download');
+          await btn('Download my order').tap();
+          const copy = await transfer;
+          assert.equal(copy.suggestedFilename(), 'Five-trays.txt');
+          const chunks = [];
+          for await (const chunk of await copy.createReadStream()) chunks.push(chunk);
+          const txt = Buffer.concat(chunks).toString();
+          for (const word of ['مَطْبَخِ', 'Ten plates', 'Three spoons of each.', 'two ends open'])
+            assert(txt.includes(word), word);
+          await btn('Open for breakfast').tap();
+          assert(await focused(dish(0)));
+          await btn('Close the bread hatch').tap();
+          assert.equal(await save(), original);
+          await p.setViewportSize({ width: 390, height: 828 });
+        }
         if (id === 'INQ-07') {
           await btn('Weigh bags with Iman').tap();
           const scale = panel.locator('.iq-scale');

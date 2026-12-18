@@ -251,3 +251,7 @@ Eight orders lead from a single extra date to nine sacks of rice. On another mar
 ## A recipe that crossed the desert
 
 The eighth investigation has 4,390 Arabic reading words and 461 words in 54 draft model replies. The six models, 150 steps and both visits back to the salt bowl work locally. Teacher review and observed time are open.
+
+## Sanaa’s bread hatch
+
+After the sixth visit, run the hatch. Each of six Arabic tickets asks for a different combination of five trays, filling and folds. The three paintings change with the choice. An error shows the first mismatch and retains the rest. Write any of 27 bilingual orders to keep on the device. Leaving this file clears the practice kitchen. It does not alter the ending, money or time.
