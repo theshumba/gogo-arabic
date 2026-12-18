@@ -33,3 +33,9 @@ Marketplace · 5,161 Arabic words · 56 glossary entries
 Riham goes down the valley to borrow a water rule from three neighbouring settlements. Read the evidence of a shadow, a potter and a borrowed roof before her own village faces an unusually dry summer.
 
 Farmland · 5,177 Arabic words · 56 glossary entries
+
+## A book of ordinary work · SHE-7-06
+
+A storm moves the weekly market into a former post office. Twenty-eight workers tell Nisrin what their hands know. Follow a grey square across the sorting hall and find out why a tea tray used to click when someone lifted a glass.
+
+Farmland · 5,135 Arabic words · 56 glossary entries

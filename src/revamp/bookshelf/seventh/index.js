@@ -30,6 +30,12 @@ export const editions = [
     true,
     () => import('./waters.js'),
   ],
+  [
+    'SHE-7-06|Farmland|A book of ordinary work|كِتَابُ الْأَعْمَالِ الْيَوْمِيَّةِ|Nisrin|Thread|Twenty-eight people let me watch their hands for one market day. Keep an eye on a grey piece of cloth that turns up in four different trades.',
+    5135,
+    true,
+    () => import('./hands.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -41,4 +47,6 @@ export const opening = {
     'Watch who sits at the little bench when each generation brings its own goods. Why is the bench facing away from the river?',
   'SHE-7-05':
     'Keep the passage about the empty fourth basket. You will need it at the hearing on the mill steps.',
+  'SHE-7-06':
+    'Pin the passage where Ahlam measures the table with her hands. Someone at closing time will need that measure.',
 };

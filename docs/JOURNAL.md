@@ -5108,4 +5108,8 @@ The December album now has separate places for Husna, Nabil, Basim and Salim’s
 
 The practice save has kept two decisions in the Library. The gallery opens both files, lets the Arabic lines finish appearing and plays the new games. It leaves the original answers as they were. On the development version the first rehearsal opened the locked desk because that version keeps the main story separately. Coming through the school on the local route opened the desk and all four pages.
 
-Where the story stands, the four pictures are ready for the next crossing.
+### 687. A book of ordinary work
+
+The reader can carry a measure between 28 interviews in Grade Seven. The shorter draft has 5,135 Arabic words and 56 glossary entries. It played through all 222 pages to the recommendation.
+
+Where the story stands, the local shelf holds 118 books and 21 circles in 1,077 sittings. It has 463,555 Arabic reading words. 30 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
