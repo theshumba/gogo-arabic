@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=ec5facd7). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=ec5facd7&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=24ff4684). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=24ff4684&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/Projects/Gogo-Arabic/Test Pages December 2026/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -48,9 +48,17 @@ In Evening stories, visit Jaddah’s well over twenty-four nights. Try the longe
 
 After you bind the manuscript and hear Mum’s account at home, look for The door she came home to in Writing room. Find a memory from one of the eight places and use a few of Mum’s words in your own paragraph. Keep a copy before you leave. The journey file remembers choices and leaves private writing behind.
 
+## The kitchen and the counting stones
+
+In Produce Square, enter the shared kitchen. Look at the salt and choose **Follow the salt road**. After six visits you can **Run the bread hatch**. Set out five trays, divide the filling and leave a window for oil. Take a copy of your own order home in Arabic and English.
+
+In the Council court, enter Rim’s contract room. Look at the contracts and choose **Find the missing line**. Use the edges of the receipts and the width of the carts to work out what the two children are counting.
+
+On **The long shelf**, choose **All books** and filter by **Two complete lengths**. The index has 4,088 or 24,162 Arabic words. How to get lost has eight chapters. At the Evening circle, try The guest who paid. Each version has its own ribbon. Use **Keep reading longer chapters** to stay with the longer copy for the rest of the visit.
+
 ## Two turns at the scale
 
-In the Makers’ Court of the Marketplace, look at the jars outside the pottery and choose **Join the broken seal**. Two witnesses remember the scale differently. Find the loose flagstone and ask the sweeper why he needed a second broom. Compare both weighings before you put the halves together. After six visits, come back to the jars.
+In the Makers’ Court of the Marketplace, look at the jars outside the pottery and choose **Join the broken seal**. Two witnesses remember the scale differently. Find the loose flagstone and ask the sweeper why he needed a second broom. Compare both weighings before you put the halves together. After six visits, come back to the jars or choose **Weigh bags with Iman** to try eight customers’ orders.
 
 In the Catalogue Hall at the Library, look at Dima’s index cabinet and choose **Follow the little fish**. After six visits, play **Carry the river books**. The places on the river change order and the baker might want a book on dyeing.
 

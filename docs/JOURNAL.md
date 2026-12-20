@@ -5268,4 +5268,10 @@ How a rule is made begins with pomegranate juice on a map. A week in the reading
 
 The final four longer chapters of How to get lost add 1,561 words, 47 passages and 16 word guides. The drawing in the margin and the pupils’ sieve come back at the end. Both lengths and their questions are reachable in Firefox. The release walk now visits a second length, carries Dima’s books, uses Iman’s scale, folds Sanaa’s bread and opens Rim’s contract.
 
-Where the story stands, 621 of 1,620 sittings meet the planned length. The 38 longer chapters have added 29,457 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,098,658. Language review and observed time are still open.
+### 723. Sanaa opens the bread hatch
+
+The first four orders are for a caravan, the well, five tables of schoolchildren and the extra ten people who arrived just as lunch was ready. At the Council court Ahmad and Zaynab have one contract and incompatible ideas about the driver’s afternoon. In the Makers’ Court Iman now has eight orders for the scale. The long shelf offers two lengths, a ribbon for each and the option to stay on the longer route between chapters.
+
+After a pause the public build moved to 24ff4684 from the local work at f8e24107. The frozen copy passed all 1,529 checks in 253 files. The opening, film, skip, recovery, quiet play, shelf and 22 destinations worked in silent Firefox. A fresh offline window reached Continue and the Palace on both the local and public copies. A broken pack was rejected and removing the download left the save intact. There are 2,004 assets in 25 packs covering 42,050,094 bytes, including 543 registered V4 recordings.
+
+Where the story stands, 1,817 subjects have public draft versions. The shelf has 134 books and 24 circles. Its 38 longer chapters add 29,457 Arabic words. 621 of 1,620 planned sittings reach the target length. A single path across 24 collections counts 991,654 reading words and 45,318 words in model answers. The longer chapters include shared paragraphs once. The text still needs teacher review. No route has 2,200 verified hours.
