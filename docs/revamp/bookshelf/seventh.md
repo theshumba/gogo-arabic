@@ -75,3 +75,15 @@ Coast · 5,136 Arabic words · 56 glossary entries
 Rana waves a map stitched inside her sleeve. Salma has lost a sandal on the quay. Thirty years of letters between two visits follow an orchard, a school and a grandmother who wants to wake when she likes.
 
 Coast · 5,200 Arabic words · 56 glossary entries
+
+## How a rule is made · SHE-7-13
+
+A drop of pomegranate juice adds a well to a map. Follow a complaint through the reading room, a gardener’s amendment, a seven-day trial and the cost of a cup of water. Each new instruction has to work for the people who come through the door.
+
+Palace · 5,149 Arabic words · 56 glossary entries
+
+## The patient council · SHE-7-14
+
+Four members of the textile council have to give one another’s reasons before voting on a village loan. Follow the green thread, a driver’s ten knots and a weaver’s comb through twelve separate acts of understanding.
+
+Palace · 5,147 Arabic words · 56 glossary entries

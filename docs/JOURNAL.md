@@ -5260,4 +5260,8 @@ This is the children’s teaching copy. It never changes a choice in Four of wha
 
 The interpreter’s notebook has 89 more passages, 2,892 Arabic words and 35 new guides. The two questions at each chapter ending were both reached on a quiet device. The board gives the number of books with every sitting at its planned length.
 
-Where the story stands, 617 of 1,620 sittings meet the planned length. The 34 longer chapters have added 27,896 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,110,506. Language review and observed time are still open.
+### 721. The patient council
+
+How a rule is made begins with pomegranate juice on a map. A week in the reading room brings out the cost of putting a rule into very few words. In The patient council, four speakers have to do justice to one another’s views before voting. The two shorter editions add 10,296 Arabic words in 56 sittings. Silent Firefox reached the recommendations after 230 and 231 pages.
+
+Where the story stands, the local shelf holds 134 books and 24 circles in 1,452 sittings. The base editions have 574,282 Arabic reading words. Longer chapters keep their own tally. 43 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

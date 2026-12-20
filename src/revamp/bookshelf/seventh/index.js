@@ -72,6 +72,18 @@ export const editions = [
     true,
     () => import('./shore.js'),
   ],
+  [
+    'SHE-7-13|Palace|How a rule is made|كَيْفَ تُوضَعُ الْقَاعِدَةُ؟|Sawsan|Cup|Bring a drink to the reading room. Before we finish this file I’ll need to know exactly where you put it.',
+    5149,
+    true,
+    () => import('./rule.js'),
+  ],
+  [
+    'SHE-7-14|Palace|The patient council|الْمَجْلِسُ الصَّبُورُ|Nabil|Thread|Four votes, twelve empty spaces and a runner long enough for the whole council to sit on. You may take my place at the slate.',
+    5147,
+    true,
+    () => import('./council.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -97,4 +109,8 @@ export const opening = {
     'Draw the harbour from Hanan’s chair. What must she lose to keep the whole clock in view?',
   'SHE-7-12':
     'Keep Salma’s first sum. Which of the girls’ assumptions will keep a family from travelling?',
+  'SHE-7-13':
+    'Keep Mrs Dahab’s two requests beside the subject line Sawsan writes. Whose name belongs in the register?',
+  'SHE-7-14':
+    'Draw Nabil’s four rows and cross out every square where a name meets itself. What do the remaining spaces mean?',
 };
