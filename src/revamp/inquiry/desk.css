@@ -561,3 +561,58 @@
 .iq-hatch .iq-task > button {
   margin-top: 0.6rem;
 }
+
+.iq-pockets .iq-receipts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.25rem;
+}
+.iq-pockets .iq-receipts button {
+  min-width: 0;
+  min-height: 44px;
+  gap: 0.12em;
+  align-items: center;
+  flex-direction: column;
+  padding: 0.32em 0.06em;
+}
+.iq-pockets .iq-receipts button:disabled {
+  opacity: 1;
+  cursor: default;
+}
+.iq-pockets .iq-receipts button[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--ink);
+}
+.iq-pockets .iq-findings button {
+  flex-direction: column;
+  min-width: 0;
+  gap: 0.15em;
+}
+.iq-pockets .iq-receipts button:focus-visible,
+.iq-pockets .iq-task button:focus-visible {
+  outline: 3px solid var(--accent-dark);
+  outline-offset: 2px;
+}
+.iq-pockets .iq-receipts small,
+.iq-pockets .iq-findings small {
+  display: block;
+  color: inherit;
+  font-size: 0.76em;
+  overflow-wrap: anywhere;
+}
+.iq-pockets .iq-ledger button {
+  display: block;
+  margin-bottom: 0.3em;
+}
+.iq-pockets .iq-findings {
+  display: grid;
+  gap: 0.4em;
+}
+.iq-pockets .iq-findings .kt-ar {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.iq-pockets .iq-ledger .kt-ar {
+  display: block;
+  overflow-wrap: anywhere;
+}

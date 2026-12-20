@@ -307,6 +307,85 @@ try {
           await btn('Leave the stone').tap();
           assert.equal(await save(), original);
         }
+        if (id === 'INQ-09') {
+          const marketKey = 'gogo-revamp:journal-v1';
+          const promise = () => p.evaluate((k) => localStorage.getItem(k), marketKey);
+          const oldPromise = await promise();
+          await btn('Keep Rim’s delivery book').tap();
+          const cover = panel.locator('.iq-pockets');
+          const pocket = (i) => cover.locator('[data-pocket="' + i + '"]');
+          const mark = (value) =>
+            cover.locator(value === '1' ? '[data-stamp]' : '[data-aside]').tap();
+          const focus = (b) => b.evaluate((el) => el === document.activeElement);
+          const report = cover.locator('[data-review]');
+          const picture = async (k) => {
+            await fits();
+            await cover.locator('h3').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+            assert(
+              await cover
+                .locator('[data-pocket] small')
+                .evaluateAll((nodes) =>
+                  nodes.every(
+                    (n) => n.clientHeight < parseFloat(getComputedStyle(n).fontSize) * 1.85
+                  )
+                ),
+              'One line per pocket label'
+            );
+            await shot(id + '-book-' + k);
+          };
+          const totals = [0, 1, 0, 2, 2, 1];
+          const slips = ['0100', '1001', '0110', '1001', '0001', '1011'];
+          for (const [n, series] of slips.entries()) {
+            if (n === 1) await p.setViewportSize({ width: 1220, height: 860 });
+            if (n === 4) await p.setViewportSize({ width: 360, height: 796 });
+            assert(await focus(btn('Seal the slip')));
+            if (n !== 2) await btn('Show the meanings').tap();
+            if (!n) await picture('first');
+            for (const [k, d] of [...series].entries()) {
+              assert.equal(await pocket(k).getAttribute('aria-pressed'), 'true');
+              if (!n && k === 2) {
+                await btn('Put the delivery book away').tap();
+                await btn('Keep Rim’s delivery book').tap();
+                assert.equal(await pocket(2).getAttribute('aria-pressed'), 'true');
+              }
+              if (n === 1 && k === 1) await p.keyboard.press('Enter');
+              else await mark(!n && !k ? '1' : n === 2 && k === 2 ? '0' : d);
+            }
+            assert(await focus(report));
+            await report.tap();
+            if (n < 3) {
+              await cover.locator('.rr-mistake').waitFor();
+              assert.equal(await pocket(n).getAttribute('aria-pressed'), 'true');
+              if (n === 1) {
+                await cover.getByText(/same delivery as slip 1/).waitFor();
+                await picture('copy');
+              }
+              await mark(series[n]);
+              await report.tap();
+            }
+            const finding = (i) => cover.locator('[data-finding="' + i + '"]');
+            await finding(0).waitFor();
+            assert(await focus(finding(0)));
+            await finding((totals[n] + 2) % 3).tap();
+            await cover.locator('.rr-mistake').waitFor();
+            if (n === 2 || n === 4) await picture(n);
+            if (n === 3) {
+              await pocket(3).tap();
+              await mark('1');
+              await report.tap();
+            }
+            await finding(totals[n]).tap();
+            const next = cover.locator('[data-tomorrow]');
+            await next.waitFor();
+            assert(await focus(next));
+            if (n === 1 || n === 5) await picture('done-' + n);
+            await next.tap();
+          }
+          await btn('Put the delivery book away').tap();
+          assert.equal(await save(), original);
+          assert.equal(await promise(), oldPromise);
+          await p.setViewportSize({ width: 390, height: 828 });
+        }
         if (id === 'INQ-08') {
           await btn('Run the bread hatch').tap();
           const hatch = panel.locator('.iq-hatch');

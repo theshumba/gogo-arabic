@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-20T10:10:59Z",
+  "stamp": "2026-12-20T10:12:59Z",
   "release": "24ff4684",
   "next": ["2026-12-20T12:00:00Z", "2026-12-20T12:45:00Z"],
-  "note": "The public game now has 1,817 draft subjects. The index, How to get lost and the first evening circle each have two complete readings.",
+  "note": "On the last page of the salt agreement, open Rim’s delivery book. Which papers tell you what actually arrived? Sort four pockets and write the day’s result.",
   "recent": "A tray of bread or a cart of salt. Look at the salt in Sanaa’s kitchen or the contracts in Rim’s room. On the long shelf, try Two complete lengths.",
-  "headline": "The bread hatch is open",
+  "headline": "Six Thursdays with Rim",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -17,13 +17,13 @@
     ["Inquiries", 177, 177, 192, "120 language patterns, 48 Palace hearings and 9 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-20T10:10:59Z", "24ff4684", "The bread hatch is open", "The public game now has 1,817 draft subjects. The index, How to get lost and the first evening circle each have two complete readings.", 55, 1817, 1817],
     ["2026-12-20T10:06:56Z", "ec5facd7", "The ferry has left", "The solo build is on its way to the public game. Eleven new subjects and 38 longer chapters are aboard. The earlier window passed during a pause.", 55, 1817, 1806],
     ["2026-12-20T01:17:41Z", "ec5facd7", "The next ferry is packed", "Eleven new writing subjects, 38 longer chapters, Iman’s scale and Sanaa’s bread hatch are on board. The last public build stays open while this one travels.", 55, 1817, 1806],
     ["2026-12-20T01:17:30Z", "ec5facd7", "The next ferry is packed", "Eleven new writing subjects, 38 longer chapters and three small games are on board. The last public build stays open while this one travels.", 55, 1817, 1806],
     ["2026-12-20T01:17:28Z", "ec5facd7", "A guide through the blue door", "All eight chapters of How to get lost can be read at two lengths. Rafa’s father may need both copies to find the blue house.", 55, 1817, 1806],
     ["2026-12-20T01:16:58Z", "ec5facd7", "The patient council", "Two Palace books join Grade Seven. The councillors have to earn twelve squares of cloth before they can vote.", 55, 1817, 1806],
-    ["2026-12-20T01:16:02Z", "ec5facd7", "Back in the Marketplace", "The previous release window passed during a pause. The next local build has Sanaa’s bread hatch, Rim’s four pebbles and a choice of reading lengths.", 55, 1815, 1806],
-    ["2026-12-18T10:11:44Z", "ec5facd7", "Seven ways to get down", "Manal recalls the marks in an interpreter’s notebook. In the first three longer chapters even getting down takes a little thought.", 55, 1815, 1806]
+    ["2026-12-20T01:16:02Z", "ec5facd7", "Back in the Marketplace", "The previous release window passed during a pause. The next local build has Sanaa’s bread hatch, Rim’s four pebbles and a choice of reading lengths.", 55, 1815, 1806]
   ],
   "work": [20,20,14,24,48,9],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],

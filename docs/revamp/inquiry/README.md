@@ -259,3 +259,7 @@ After the sixth visit, run the hatch. Each of six Arabic tickets asks for a diff
 ## The missing line in the agreement
 
 The ninth investigation has 4,467 draft Arabic reading words and 466 in its 54 model replies. All 150 steps, six pictures with three arrangements each and both returns at the contracts are playable locally. Language review and observed time are still open.
+
+## Six Thursdays with Rim
+
+After the final visit choose **Keep Rim’s delivery book**. Read four slips from right to left, file the ones needed for the day’s report and choose the Arabic finding. Either copy of a duplicated receipt works once. Before a correction, the reader can look at all four again. Later rounds use the same facts with the papers in a different order. Rim’s welcome reflects the player’s earlier salt choice in Four of what? Neither the order nor the exercise changes a save or adds study time.

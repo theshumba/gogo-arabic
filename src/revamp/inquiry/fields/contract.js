@@ -632,3 +632,96 @@ export function paintContract(plot, part, pos, take) {
   if (part === 3) return stub(g, pos);
   return account(g, pos);
 }
+
+// Rim's ledger has a sewn pocket for each slip. The marks are also
+// spelt out on the buttons so distinguishing colours is never necessary.
+export function paintPockets(plot, choices, selected, take) {
+  const g = chisels(studio(plot, 'market', take));
+  const { r, row, oval, line, polygon, dot, record } = g;
+  felt(g);
+  for (let i = 0; i < 4; i++) {
+    const x = 181 - i * 47;
+    const chosen = selected === i;
+    const st = choices[i],
+      high = st === 1;
+    const y = chosen ? 14 : 19;
+    const hide = st === 0;
+    r(x + 1, 33, 40, 37, 'night');
+    r(x - 1, 31, 40, 37, 'earth');
+    r(x, 32, 37, 34, 'burnt');
+    row(x, 31, 38, 'sand');
+    if (chosen) {
+      polygon(
+        [
+          [x + 13, 6],
+          [x + 24, 6],
+          [x + 19, 13],
+        ],
+        'gold'
+      );
+      row(x + 15, 7, 7, 'white');
+    }
+    const top = hide ? y + 8 : y;
+    sheet(g, x + 3, top, 32, 36, 3);
+    for (let n = 0; n <= i; n++) {
+      const a = x + 18 + 6 * n - 3 * i;
+      oval(a, top + 4, 2, 2, 'bank');
+      dot(a, top + 4, 'aqua');
+    }
+    if (high) {
+      r(x + 19, top + 7, 9, 22, 'red');
+      r(x + 20, top + 8, 3, 21, 'pink');
+      r(x + 25, top + 8, 1, 21, 'sand');
+    }
+    polygon(
+      [
+        [x - 1, 36],
+        [x + 18, 45],
+        [x + 38, 36],
+        [x + 38, 66],
+        [x - 1, 66],
+      ],
+      'earth'
+    );
+    polygon(
+      [
+        [x, 38],
+        [x + 18, 47],
+        [x + 36, 38],
+        [x + 36, 65],
+        [x, 65],
+      ],
+      chosen ? 'peach' : 'clay'
+    );
+    for (let j = 0; j < 9; j++) {
+      row(x + 1 + 2 * j, 39 + j, 2, 'chalk');
+      row(x + 34 - j * 2, 39 + j, 2, 'sand');
+    }
+    for (let j = 0; j < 9; j++) row(x + 1 + 4 * j, 63, 2, 'sand');
+    for (let j = 0; j < 6; j++) {
+      dot(x + 1, 42 + 3 * j, 'chalk');
+      dot(x + 35, 42 + 3 * j, 'sand');
+    }
+    if (high) ring(g, x + 18, 50, true);
+    if (hide) {
+      line(x + 9, 54, x + 27, 54, 'deep', 2);
+      row(x + 11, 53, 17, 'chalk');
+    }
+    if (!high && !hide) {
+      oval(x + 18, 55, 4, 4, 'earth');
+      oval(x + 18, 55, 3, 3, 'sand');
+      dot(x + 17, 53, 'paper');
+      dot(x + 18, 55, 'deep');
+    }
+    record(
+      (chosen ? 'Current · ' : '') +
+        (high ? 'Recorded' : hide ? 'Set aside' : 'To read') +
+        ' · ' +
+        (i + 1),
+      x - 1,
+      top,
+      41,
+      70 - top
+    );
+  }
+}

@@ -50,7 +50,11 @@ import { paintFish, paintFishRoom } from '../../../src/revamp/inquiry/fields/fis
 import { marketScale, counterSize } from '../../../src/revamp/inquiry/fields/goods.js';
 import { paintSeal, paintSealRoom } from '../../../src/revamp/inquiry/fields/seal.js';
 import { paintRecipe, paintRecipeRoom } from '../../../src/revamp/inquiry/fields/recipe.js';
-import { paintContract, paintContractRoom } from '../../../src/revamp/inquiry/fields/contract.js';
+import {
+  paintContract,
+  paintContractRoom,
+  paintPockets,
+} from '../../../src/revamp/inquiry/fields/contract.js';
 import { paintFigs } from '../../../src/revamp/inquiry/figs.js';
 import { paintPalms } from '../../../src/revamp/inquiry/palms.js';
 import { stillEvidence } from '../../../src/revamp/inquiry/tableArt.js';
@@ -555,5 +559,14 @@ for (let j = 0; j < 6; j++)
     sheet('contract-' + j + '-' + pos, 'The missing line', ...size, (plot, _paste, _actor, take) =>
       paintContract(plot, j, pos, take)
     );
+for (const [i, status] of [
+  [-1, -1, -1, -1],
+  [0, 1, -1, -1],
+  [0, 1, 0, 1],
+  [1, 0, 0, 1],
+].entries())
+  sheet('pockets-' + i, 'Rim’s delivery book', ...size, (plot, _paste, _actor, take) =>
+    paintPockets(plot, status, [0, 2, 3, -1][i], take)
+  );
 writeFileSync(resolve(dest, 'things.json'), JSON.stringify({ screens }, null, 2) + '\n');
 console.log(dest);

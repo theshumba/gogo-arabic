@@ -19,6 +19,7 @@ import Sister from './Sister.jsx';
 import River from './River.jsx';
 import Scale from './Scale.jsx';
 import Hatch from './Hatch.jsx';
+import Pockets from './Pockets.jsx';
 
 const roomFor = (court, id) =>
   id === 'HRG-48' ? 'chairs' : court ? 'court' : stations[id]?.scene || 'grove';
@@ -322,6 +323,7 @@ function KeptFile({ book, file, practise, open, log, sheet, change }) {
       {book.id === 'INQ-06' && <River />}
       {book.id === 'INQ-07' && <Scale />}
       {book.id === 'INQ-08' && <Hatch />}
+      {book.id === 'INQ-09' && <Pockets />}
       {trailFor(book.id) && (
         <p className="rr-quote">
           <strong>On your way back</strong> · {trailFor(book.id)}

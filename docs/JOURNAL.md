@@ -5274,4 +5274,8 @@ The first four orders are for a caravan, the well, five tables of schoolchildren
 
 After a pause the public build moved to 24ff4684 from the local work at f8e24107. The frozen copy passed all 1,529 checks in 253 files. The opening, film, skip, recovery, quiet play, shelf and 22 destinations worked in silent Firefox. A fresh offline window reached Continue and the Palace on both the local and public copies. A broken pack was rejected and removing the download left the save intact. There are 2,004 assets in 25 packs covering 42,050,094 bytes, including 543 registered V4 recordings.
 
-Where the story stands, 1,817 subjects have public draft versions. The shelf has 134 books and 24 circles. Its 38 longer chapters add 29,457 Arabic words. 621 of 1,620 planned sittings reach the target length. A single path across 24 collections counts 991,654 reading words and 45,318 words in model answers. The longer chapters include shared paragraphs once. The text still needs teacher review. No route has 2,200 verified hours.
+### 724. Six Thursdays with Rim
+
+The new book opens after the ninth investigation. At the school gate a blue rug may be on its way or already in the teacher’s hands. At the baker’s two slips can be one order. Each of six Thursdays has four slips and three Arabic findings. A welcome changes with the previous answer at the salt desk. The book accepts either of two copies of a receipt but counts the delivery only once.
+
+Where the story stands, silent Firefox reached every Thursday, the correction prompts and both visits back to the contracts. Pocket labels stay together on the phone. The exercise leaves the existing story and personal clock untouched. Draft Arabic still needs review.
