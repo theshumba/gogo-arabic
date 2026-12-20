@@ -86,12 +86,21 @@ try {
         bread: true,
       };
       localStorage.setItem(key, JSON.stringify(o));
-      // These two trips have their own full playthrough. Check that a finished
+      // These trips have their own full playthrough. Check that a finished
       // file on an older device can still open its extra game in the release.
       const complete = (choices) => ({ choices, marks: '0'.repeat(150), now: 0 });
       localStorage.setItem(
         'gogo-revamp:inquiry-v1',
-        JSON.stringify({ v: 1, files: { 'INQ-04': complete('010101'), 'INQ-05': complete('101010') } })
+        JSON.stringify({
+          v: 1,
+          files: {
+            'INQ-04': complete('010101'),
+            'INQ-05': complete('101010'),
+            'INQ-06': complete('110011'),
+            'INQ-07': complete('100110'),
+            'INQ-08': complete('001011'),
+          },
+        })
       );
     });
     await page.reload();
@@ -387,6 +396,46 @@ try {
         await page.locator('.iq-sister h3').evaluate(el => el.scrollIntoView({block:'start'}));
         await finishLines();
         await shot('sister-lesson');
+        const picture = async (name) => {
+          await page.locator('.iq-first h3').evaluate(el => el.scrollIntoView({block:'start'}));
+          await finishLines();
+          await shot(name);
+        };
+        await btn(/^All files$/);
+        await field('INQ-06');
+        await btn(/^Carry the river books$/);
+        await btn(/^Show the meanings$/);
+        for (const id of [1,2,0]) await page.locator('[data-volume="' + id + '"]').click();
+        await btn(/^Take the basket$/);
+        await page.getByRole('button', { name: 'Next crossing' }).waitFor();
+        await picture('river-books');
+        await btn(/^All files$/);
+        await field('INQ-07');
+        await btn(/^Weigh bags with Iman$/);
+        await btn(/^Show the meanings$/);
+        for (const id of [0,1]) await page.locator('[data-bag="' + id + '"]').click();
+        await btn(/^Weigh$/);
+        await page.locator('[data-weight="1"]').waitFor();
+        await page.waitForTimeout(680);
+        await picture('weigh-bags');
+        await btn(/^All files$/);
+        await field('INQ-08');
+        await btn(/^Run the bread hatch$/);
+        await btn(/^Show the meanings$/);
+        await page.locator('[data-dish="2"]').click();
+        await btn(/^Fill the bowl$/);
+        await page.locator('[data-dish="0"]').click();
+        await btn(/^Fold the bread$/);
+        await page.locator('[data-dish="1"]').click();
+        await picture('kitchen-window');
+        await btn(/^Check the ticket$/);
+        await btn(/^Serve the trays$/);
+        await page.getByRole('button', { name: 'Next order', exact: true }).waitFor();
+        await btn(/^All files$/);
+        await field('INQ-09');
+        await btn(/^Read the page/);
+        await finishLines();
+        await shot('four-pebbles');
         await page.setViewportSize({ width: 1280, height: 780 });
         assert.equal(await kept(), original);
       }
@@ -395,6 +444,23 @@ try {
         await btn(/^Show meaning$/);
         await page.waitForTimeout(1150);
         await shot('little-hens');
+        await btn(/^My shelf$/);
+        await btn(/^All books$/);
+        await page.getByLabel('Reading length').selectOption('both');
+        await page.getByRole('searchbox').fill('The index');
+        const choice = page.locator('.ls-grid button').filter({ hasText: 'The index' }).first();
+        await choice.waitFor();
+        assert((await choice.textContent()).includes('24,162'));
+        await choice.click();
+        await btn(/^Read the longer chapter$/);
+        await page.locator('.ls-extended h3').waitFor();
+        await btn(/^Show meaning$/);
+        await page.waitForTimeout(1200);
+        await shot('two-ribbons');
+        await btn(/^Turn the page$/);
+        await btn(/^Short edition$/);
+        await btn(/^Open longer ribbon$/);
+        await page.getByText(/^Page 2 of \d+$/).first().waitFor();
       }
       if (label === 'Writing room') {
         await btn(/^Open the first page$/);
