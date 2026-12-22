@@ -5290,4 +5290,10 @@ The harbour estimate adds the remaining lists when the writer is working alone. 
 
 A lane of baskets, a father’s bad knee and a cabinet that still smells of oranges belong to the story of the two villages. The short edition adds 5,010 Arabic reading words, 56 word guides and 28 chapters. The two kinds of question, a recommendation and the repair of a torn page were reached in muted Firefox across 236 pages.
 
-Where the story stands, the local shelf holds 135 books and 24 circles in 1,480 sittings. The base editions have 579,292 Arabic reading words. Longer chapters keep their own tally. 44 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 728. A village on a tray
+
+After the twelve houses came another delivery. At Rim’s table, the baker and Salma have kept a copy each of the same receipt. The right way to fill the pockets depends on who actually received a loaf. A second route through The partnership and four more chapters across The case of the light loaf and The interpreter’s notebook take the number of longer chapters to 50.
+
+The public version moved from 24ff4684 to 85ba444e with the work at fef37fda. The frozen copy passed all 1,533 checks in 254 files. The new Grade Seven reader, delivery book and 22 destinations opened in silent Firefox. Closing the game and starting again offline worked on the local and public copies. The download has 2,017 files in 25 packs and 42,140,964 bytes, with 543 registered V4 recordings.
+
+Where the story stands, 1,818 subjects have public draft versions. The shelf has 135 books and 24 circles. A full-length reading is available for 633 of the intended 1,620 sittings. The longer chapters add 35,853 Arabic words. A single path across 24 collections reaches 1,003,057 draft reading words and 45,318 words in model answers. These counts do not establish learning time or replace teacher review. No route has 2,200 verified hours.
