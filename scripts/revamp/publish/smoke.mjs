@@ -99,6 +99,7 @@ try {
             'INQ-06': complete('110011'),
             'INQ-07': complete('100110'),
             'INQ-08': complete('001011'),
+            'INQ-09': complete('101101'),
           },
         })
       );
@@ -433,9 +434,19 @@ try {
         await page.getByRole('button', { name: 'Next order', exact: true }).waitFor();
         await btn(/^All files$/);
         await field('INQ-09');
-        await btn(/^Read the page/);
         await finishLines();
         await shot('four-pebbles');
+        await btn(/^Keep Rim’s delivery book$/);
+        await btn(/^Show the meanings$/);
+        for (const move of ['aside','stamp','aside','aside']) await page.locator('[data-' + move + ']').click();
+        await page.locator('[data-review]').click();
+        await page.locator('[data-finding="0"]').click();
+        await btn(/^Next Thursday$/);
+        await btn(/^Show the meanings$/);
+        for (const move of ['stamp','stamp','aside','stamp']) await page.locator('[data-' + move + ']').click();
+        await page.locator('[data-review]').click();
+        await page.getByText(/same delivery as slip 1/).waitFor();
+        await picture('rim-pockets');
         await page.setViewportSize({ width: 1280, height: 780 });
         assert.equal(await kept(), original);
       }
@@ -461,6 +472,14 @@ try {
         await btn(/^Short edition$/);
         await btn(/^Open longer ribbon$/);
         await page.getByText(/^Page 2 of \d+$/).first().waitFor();
+        await btn(/^Short copy$/);
+        await btn(/^My shelf$/);
+        await btn(/^All books$/);
+        await page.getByRole('searchbox').fill('The village that moved');
+        await page.locator('.ls-grid button').filter({hasText:'The village that moved'}).first().click();
+        await btn(/^Show meaning$/);
+        await page.waitForTimeout(1300);
+        await shot('village-moved');
       }
       if (label === 'Writing room') {
         await btn(/^Open the first page$/);

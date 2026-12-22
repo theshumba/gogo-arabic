@@ -84,6 +84,12 @@ export const editions = [
     true,
     () => import('./council.js'),
   ],
+  [
+    'SHE-7-15|Oasis|The village that moved|الْقَرْيَةُ الَّتِي انْتَقَلَتْ|Shakir|Palm|When we moved the village my father gave me a whole house to carry. Even now people ask whether I ever got there with it.',
+    5010,
+    true,
+    () => import('./moving.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -113,4 +119,6 @@ export const opening = {
     'Keep Mrs Dahab’s two requests beside the subject line Sawsan writes. Whose name belongs in the register?',
   'SHE-7-14':
     'Draw Nabil’s four rows and cross out every square where a name meets itself. What do the remaining spaces mean?',
+  'SHE-7-15':
+    'Keep a list of stones that have two jobs. On the return journey see which jobs are still needed in the lower village.',
 };

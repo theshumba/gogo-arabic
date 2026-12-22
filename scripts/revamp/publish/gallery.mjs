@@ -27,6 +27,8 @@ const places=[
  ['river-books','The baker’s apron','At Dima’s index cabinet, follow the little fish and finish six visits. Take a basket of books across the river. Pack in delivery order.'],
  ['weigh-bags','At the little door','Look at the jars in the Makers’ Court. Join Salma’s broken seal. When you return, weigh bags with Iman. Can you prove which one is different?'],
  ['kitchen-window','A window for the oil','In Produce Square, look at the salt in the shared kitchen. Follow the salt road, then run Sanaa’s bread hatch. Each guest has a different order.'],
+ ['village-moved','The village that moved','In Grade Seven Shakir has to move his house uphill by noon. Look for a long pebble on a tray and a stone a neighbour keeps putting back in her wall.'],
+ ['rim-pockets','Six Thursdays with Rim','Finish the salt agreement. Open the delivery book. If Salma keeps one half and her baker the other, how many deliveries should you record?'],
  ['four-pebbles','Four of what?','Look at the contracts in Rim’s contract room. Ahmad sends the driver home. His sister sends him back for three more loads.'],
  ['two-ribbons','One story at two lengths','On The long shelf, choose All books and Two complete lengths. Open The index. Read the longer chapter and leave a ribbon of its own.'],
  ['little-hens','Three hens','Open The long shelf after Mum’s first errand. Sit with a book, hide a line and uncover the word you need.'],

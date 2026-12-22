@@ -5286,4 +5286,8 @@ The partnership now has all eight longer chapters, adding 3,090 Arabic words and
 
 The harbour estimate adds the remaining lists when the writer is working alone. A new waiting message replaces the countdown if the last update is over 45 minutes old. Both the Desktop and local copies fit in pocket view. The release command now lives with the source so closing a session cannot lose the steps for publishing the static game. Its dry run produced the same files as the live release.
 
-Where the story stands, 21 original drafts remain, plus twelve classical readings needing expert selection. A draft can still need a longer edition. Neither the foreground clock nor the amount of reading on offer proves the exercise time.
+### 727. The village that moved
+
+A lane of baskets, a father’s bad knee and a cabinet that still smells of oranges belong to the story of the two villages. The short edition adds 5,010 Arabic reading words, 56 word guides and 28 chapters. The two kinds of question, a recommendation and the repair of a torn page were reached in muted Firefox across 236 pages.
+
+Where the story stands, the local shelf holds 135 books and 24 circles in 1,480 sittings. The base editions have 579,292 Arabic reading words. Longer chapters keep their own tally. 44 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

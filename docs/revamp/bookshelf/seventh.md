@@ -87,3 +87,9 @@ Palace · 5,149 Arabic words · 56 glossary entries
 Four members of the textile council have to give one another’s reasons before voting on a village loan. Follow the green thread, a driver’s ten knots and a weaver’s comb through twelve separate acts of understanding.
 
 Palace · 5,147 Arabic words · 56 glossary entries
+
+## The village that moved · SHE-7-15
+
+Shakir agrees to carry his whole house uphill by noon. His sister has a use for one stone their father refuses to move. A year later an empty basin sends him down the long road with a measure made to fit a very small foot.
+
+Oasis · 5,010 Arabic words · 56 glossary entries
