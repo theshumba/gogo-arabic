@@ -90,6 +90,12 @@ export const editions = [
     true,
     () => import('./moving.js'),
   ],
+  [
+    'SHE-7-16|Home|The book that Sakina is writing|الْكِتَابُ الَّذِي تَكْتُبُهُ سَكِينَةُ|Sakina|Thread|Your mother fell asleep on the second leaf. Put a thread wherever you find me dull. I’d like to know if she made it as far as the spoon.',
+    5046,
+    true,
+    () => import('./sakina.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -121,4 +127,6 @@ export const opening = {
     'Draw Nabil’s four rows and cross out every square where a name meets itself. What do the remaining spaces mean?',
   'SHE-7-15':
     'Keep a list of stones that have two jobs. On the return journey see which jobs are still needed in the lower village.',
+  'SHE-7-16':
+    'Leave a blue thread where you lose interest or want Sakina to keep a line. Whose time is missing from her first account of the hour before the gate opens?',
 };

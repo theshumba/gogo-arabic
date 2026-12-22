@@ -5296,4 +5296,10 @@ After the twelve houses came another delivery. At Rim’s table, the baker and S
 
 The public version moved from 24ff4684 to 85ba444e with the work at fef37fda. The frozen copy passed all 1,533 checks in 254 files. The new Grade Seven reader, delivery book and 22 destinations opened in silent Firefox. Closing the game and starting again offline worked on the local and public copies. The download has 2,017 files in 25 packs and 42,140,964 bytes, with 543 registered V4 recordings.
 
-Where the story stands, 1,818 subjects have public draft versions. The shelf has 135 books and 24 circles. A full-length reading is available for 633 of the intended 1,620 sittings. The longer chapters add 35,853 Arabic words. A single path across 24 collections reaches 1,003,057 draft reading words and 45,318 words in model answers. These counts do not establish learning time or replace teacher review. No route has 2,200 verified hours.
+### 729. The book that Sakina is writing
+
+Mum fell asleep on the second page. Sakina would like to know exactly where her reader’s attention went. Her short book has 5,046 draft Arabic reading words, 28 chapters, 56 word guides and two replies to a blue thread in every chapter. Each of Halima’s six cloth strips has two valid cases and hears them in any order. Neither the strips nor the words in a private note travel with a save. The blue thread remembers the chapter and signed page number.
+
+At the manuscript stand and the bedroom shelf the same copy now opens beside the old activities. Sakina remembers both kinds of mark and who got to read it next. In muted Firefox, both routes back to the finished copy worked after 261 pages, the recommendation and mending. Reading all the public pages once for their dictionary entries keeps the shelf check within its time limit.
+
+Where the story stands, the local shelf holds 136 books and 24 circles in 1,508 sittings. The base editions have 584,338 Arabic reading words. Longer chapters keep their own tally. 45 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

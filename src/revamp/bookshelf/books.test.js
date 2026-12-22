@@ -203,12 +203,13 @@ it('checks the complete text, attached glossary, answers and evidence on every p
       expect([0, 1, 2]).toContain(t.find.drawer);
       good(t.find.clue.ar, t.id);
     }
+    // Walk each public page once. Keep identity, including ambiguous forms,
+    // so a different dictionary entry cannot stand in for the term under test.
+    const found = new Set();
+    for (const p of t.pages) if (p.pair) for (const w of p.pair.words) found.add(wordGuide(t, w));
     for (const v of t.vocabulary) {
       good(v.ar, t.id);
-      expect(
-        t.pages.some((p) => p.pair?.words.some((w) => wordGuide(t, w) === v)),
-        t.id + ' ' + v.ar
-      ).toBe(true);
+      expect(found.has(v), t.id + ' ' + v.ar).toBe(true);
     }
     for (const h of t.chapters) {
       if (h.variant) {

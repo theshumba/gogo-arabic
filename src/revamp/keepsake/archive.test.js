@@ -477,3 +477,28 @@ it('brings both balcony bookmarks and sealed letters along without written draft
   wipeSave(vi.fn(), storage);
   expect(f.has(k)).toBe(false);
 });
+
+it('takes Sakina’s threads to a second device and leaves the pages in the book', async () => {
+  const { o, storage, f } = fixture();
+  const before = snapshot(o, storage),
+    k = key('blue-thread-v1');
+  const leaves = Array(28).fill(0);
+  leaves[0] = -3;
+  leaves[27] = 7;
+  storage.setItem(k, JSON.stringify(leaves));
+  const copy = await decode(await encode(snapshot(o, storage)));
+  restore(before, copy, () => {}, storage);
+  expect(f.has(k)).toBe(false);
+  restore(copy, before, () => {}, storage);
+  expect(JSON.parse(f.get(k))).toEqual(leaves);
+  wipeSave(vi.fn(), storage);
+  expect(f.has(k)).toBe(false);
+  for (const bad of [
+    leaves.slice(1),
+    [...leaves, 0],
+    ...['my note', true, {}, 17, -17, 3.5].map((x) => [x, ...leaves.slice(1)]),
+  ]) {
+    storage.setItem(k, JSON.stringify(bad));
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+});

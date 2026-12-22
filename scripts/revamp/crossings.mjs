@@ -159,7 +159,7 @@ try {
   });
   await page.locator('.tb').waitFor();
   for (let i = 0; i < 10 && !(await page.locator('.tb-trip').count()); i++) await press();
-  await page.locator('.tb-trip').click({ timeout: 6000 });
+  await page.locator('.tb-trip').filter({hasText:'Read your pages'}).click({ timeout: 6000 });
   await page.locator('[data-slot="palace"]').waitFor();
   assert.equal(await page.locator('[data-slot]').count(), 8);
   await snap('second-visit');

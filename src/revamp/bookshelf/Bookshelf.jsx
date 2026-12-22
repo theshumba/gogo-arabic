@@ -8,6 +8,8 @@ import { hash } from '../study/text.js';
 import { findOnShelf } from './find.js';
 import { stall, width, height } from './stall.js';
 import { folio, plateWidth, plateHeight } from './folio.js';
+import Strip from './Strip.jsx';
+import BlueThread from './BlueThread.jsx';
 import Continuous from './Continuous.jsx';
 import LongRead from './LongRead.jsx';
 import { hasReading, unfold, lengthsFor } from './long.js';
@@ -307,10 +309,12 @@ function Bound({ t, yes, typed, reopen, another, practice, bind }) {
         </button>
       </div>
       <small>Rereading leaves your first choice in place.</small>
+      {t.replies && <BlueThread t={t} furthest={t.pages.length} />}
+      {t.rehearsals && Object.keys(t.rehearsals).map((n) => <Strip key={n} t={t} chapter={n} />)}
     </>
   );
 }
-export default function Bookshelf({ opening, placeId, onClose }) {
+export default function Bookshelf({ opening, placeId, entry, onClose }) {
   const [card, preview] = useState(null);
   const [ribbons, updateRibbons] = useState(readLongMarks);
   const [book, write] = useState(readBookshelf),
@@ -326,8 +330,13 @@ export default function Bookshelf({ opening, placeId, onClose }) {
   const home = nearby(opening, placeId);
   const unlocked = books.filter((t) => available(t, opening, placeId, journal, book));
   const ordered = arrange(unlocked, book, home);
+  // At a specific stand, present its invitation before the usual suggestions.
+  // Use only earned titles and preserve the order of the player's ribbons.
+  const requested = ordered.findIndex((item) => item.id === entry);
+  const invitations =
+    requested > 0 ? [ordered[requested], ...ordered.filter((_, i) => i !== requested)] : ordered;
   const finished = Object.values(book.marks).filter((m) => m[1]).length;
-  const picked = ordered[offset % ordered.length];
+  const picked = invitations[offset % invitations.length];
   const t = session?.t || (section !== 'Invitation' && card) || picked;
   const page = session?.reading ? t.pages[session.at] : null;
   const m = book.marks[t?.id] || [0, 0, 0, 0];
@@ -779,6 +788,12 @@ export default function Bookshelf({ opening, placeId, onClose }) {
                         <small>Underlined words have a gloss. Tap one or choose Word help.</small>
                       )}
                     </>
+                  )}
+                  {page.test && t.rehearsals && !session.recall && (
+                    <Strip t={t} chapter={page.chapter.index + 1} />
+                  )}
+                  {t.replies && !session.recall && (!session.long || page.test) && (
+                    <BlueThread t={t} page={page} furthest={Math.max(m[0], session.at)} />
                   )}
                   {session.at > 0 && (
                     <div className="ls-row">

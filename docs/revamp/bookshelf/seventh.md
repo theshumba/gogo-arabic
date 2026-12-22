@@ -93,3 +93,9 @@ Palace · 5,147 Arabic words · 56 glossary entries
 Shakir agrees to carry his whole house uphill by noon. His sister has a use for one stone their father refuses to move. A year later an empty basin sends him down the long road with a measure made to fit a very small foot.
 
 Oasis · 5,010 Arabic words · 56 glossary entries
+
+## The book that Sakina is writing · SHE-7-16
+
+Mum was asleep on the second page of Sakina’s book. In the hour before the Palace opens, a bone comb, an onion and the question of a girl’s missing lessons interrupt the manuscript. Leave one blue thread per chapter. The writer replies in Arabic, with a different letter for each of the two marks. At chapters 9, 11, 16, 21, 24 and 28, try Halima’s strip. Prepare a short speech from six lines and read the reply. A choice about the street or the repair changes the answer. The strips are also available from the finished copy. The journey file holds signed leaf numbers and never the words in a private note.
+
+Home · 5,046 Arabic words · 56 glossary entries

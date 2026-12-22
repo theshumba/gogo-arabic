@@ -480,6 +480,7 @@ try {
         await btn(/^Show meaning$/);
         await page.waitForTimeout(1300);
         await shot('village-moved');
+
       }
       if (label === 'Writing room') {
         await btn(/^Open the first page$/);
@@ -1026,6 +1027,24 @@ try {
     await btn(/^Close$/);
     await panel.waitFor({ state: 'hidden' });
     console.log('Three roads', errors.slice(0, 4));
+    await page.locator('.menu-btn').first().click();
+    await page.getByRole('menuitem', { name: 'The long shelf', exact: true }).click();
+
+    await btn(/^All books$/);
+    await page.getByRole('searchbox').fill('The book that Sakina is writing');
+    await page.locator('.ls-grid button').filter({hasText:'The book that Sakina is writing'}).first().click();
+    await btn(/^Turn the page$/);
+    await btn(/^This bit drags$/);
+    await page.getByText(/Page 2 · This bit drags/).waitFor();
+    await btn(/^My shelf$/);
+    await btn(/^Ribbons$/);
+    await page.locator('.ls-grid button').filter({hasText:'The book that Sakina is writing'}).first().click();
+    await page.getByText(/Page 2 · This bit drags/).waitFor();
+    await page.waitForTimeout(1100);
+    await shot('blue-thread');
+    await btn(/^Close$/);
+    await page.locator('.ls-frame').waitFor({state:'hidden'});
+    console.log('Sakina’s book', errors.slice(0,4));
     // A cold return can spend a few seconds waiting for a room. Simulate
     // that delay deterministically. A queued Escape must open exactly once.
     let resume;

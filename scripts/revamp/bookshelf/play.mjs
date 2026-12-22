@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import { firefox } from '../silent-firefox.mjs';
 import { unfold, hasReading, lengthsFor } from '../../../src/revamp/bookshelf/long.js';
 import { longKey, chapterKey } from '../../../src/revamp/bookshelf/longMarks.js';
+import { threadKey } from '../../../src/revamp/bookshelf/blueThread.js';
 import { bookshelfKey } from '../../../src/revamp/bookshelf/progress.js';
 import { cardLabel, loosePages } from '../../../src/revamp/bookshelf/binding.js';
 import { titleById as byId, openVolume } from '../../../src/revamp/bookshelf/volumes.js';
@@ -91,7 +92,14 @@ try {
             ...o.facts,
             errand: true,
             metMum: true,
-            ...(pal ? { boundManuscript: true, heardMumRoad: true } : {}),
+            ...(pal
+              ? {
+                  boundManuscript: true,
+                  heardMumRoad: true,
+                  roadOpen: true,
+                  royalMasterPassed: true,
+                }
+              : {}),
           },
         })
       );
@@ -125,6 +133,49 @@ try {
       if (i < start) continue;
       const h = row.chapter;
       if (row.test) {
+        if (t.rehearsals?.[h.index + 1]) {
+          const task = t.rehearsals[h.index + 1];
+          const box = paper.getByRole('region', { name: 'Halima’s strip' });
+          const line = (n) =>
+            box.locator('.ls-threads button').filter({ hasText: task.slips[n].ar }).tap();
+          const send = async () => {
+            await tap('Speak through the door');
+          };
+          await tap('Try Halima’s strip · ' + task.title);
+          await tap('Show meanings');
+          await line(0);
+          await line(2);
+          await line(4);
+          await send();
+          await box.getByText(task.slips[4].hint, { exact: true }).waitFor();
+          await line(4);
+          await line(1);
+          await send();
+          await box.getByText('A voice from the council').waitFor();
+          assert.equal(await box.locator('.ls-line').textContent(), task.after.ar);
+          await tap('Start another strip');
+          const order = [0, 1, 2].filter((k) => task.slips[k].role !== task.slips[3].role);
+          for (const n of [order[0], 3, order[1]]) await line(n);
+          await send();
+          await box.getByRole('button', { name: 'Show meaning', exact: true }).tap();
+          await box.getByText(task.slips[3].after.en, { exact: true }).waitFor();
+          await shot('strip-' + (h.index + 1), false);
+          await tap('Put the strip away · ' + task.title);
+        }
+        if (t.replies && [0, 1, 27].includes(h.index)) {
+          const box = paper.locator('.ls-thread');
+          await tap('Sakina’s replies · ' + (h.index === 27 ? 3 : h.index + 1));
+          const read = box.locator('.ls-line');
+          const reply = t.replies[h.index][h.index === 1 ? 1 : 0];
+          assert.equal(await read.textContent(), reply.ar);
+          await box.getByRole('button', { name: 'Show meaning' }).tap();
+          await box.getByText(reply.en, { exact: true }).waitFor();
+          await tap('Lay the original beside it');
+          assert.equal(await read.last().textContent(), h.lines[1].ar);
+          await shot('writing-back-' + h.index, false);
+          await tap('Cover the original');
+          await tap('Fold her reply · ' + (h.index === 27 ? 3 : h.index + 1));
+        }
         const offered = paper.locator('.ls-options button');
         await offered.first().waitFor();
         if (h.variant) {
@@ -162,6 +213,29 @@ try {
         } else await build(h.check.answer);
       } else {
         await paper.locator('.ls-line').waitFor();
+        if (t.replies && row.within === 1 && [0, 1, 27].includes(h.index)) {
+          const pen = () => p.evaluate((k) => JSON.parse(localStorage.getItem(k)), threadKey);
+          const mark = h.index === 1 ? 'Keep this bit' : 'This bit drags';
+          if (!h.index) {
+            await p.setViewportSize(small);
+            await tap('Keep this bit');
+            assert.equal((await pen())[0], 2);
+            await tap('Lift the thread');
+            assert.equal((await pen())[0], 0);
+          }
+          await tap(mark);
+          assert.equal((await pen())[h.index], h.index === 1 ? 2 : -2);
+          assert.equal((await status()).marks[t.id][0], i);
+          if (!h.index) {
+            await shot('loose-thread', false);
+            await tap('My shelf');
+            await boot(true);
+            await tap('Ribbons');
+            await find(t.title);
+            await paper.getByText(/Page 2 · This bit drags/).waitFor();
+            await p.setViewportSize(phone);
+          }
+        }
         if (!i && t.id === 'SHE-4-01') {
           await tap('Read continuously');
           await tap('Show all captions');
@@ -355,6 +429,17 @@ try {
       await build(selected.yes.model);
       assert.deepEqual((await status()).marks[selected.id], [selected.pages.length, 1, 0, 0]);
       await shot('finished-' + selected.id);
+      if (selected.replies) {
+        await p.setViewportSize(laptop);
+        await tap('Sakina’s replies · 3');
+        await paper.getByLabel('Letter from Sakina').selectOption('1');
+        const letter = paper.locator('.ls-thread');
+        await letter.getByRole('button', { name: 'Show meaning' }).tap();
+        assert.equal(await letter.locator('.ls-line').textContent(), selected.replies[1][1].ar);
+        await tap('Lay the original beside it');
+        await shot('three-threads', false);
+        await tap('Fold her reply · 3');
+      }
       await tap('Mend loose pages');
       if (selected.chapters.length > 1) {
         await tap('Next chapter');
@@ -383,6 +468,48 @@ try {
       if (ch.lines.length > 3) await tap('Another bundle');
       await tap('Finish mending');
       assert.deepEqual((await status()).marks[selected.id], [selected.pages.length, 1, 0, 0]);
+      if (selected.replies) {
+        for (const [room, label] of [
+          ['bedroom', 'bookshelf'],
+          ['manuscript-hall', 'the manuscript'],
+        ]) {
+          await tap('Close');
+          await p.waitForFunction(() => !window.__gogoRevamp.scene()?.frozen);
+          await p.setViewportSize(room === 'bedroom' ? phone : laptop);
+          await p.evaluate((placeId) => {
+            window.__gogoRevamp.scene().scene.restart({ placeId });
+          }, room);
+          await p.waitForFunction((id) => {
+            const s = window.__gogoRevamp.scene();
+            return s?.place?.id === id && s.walker && !s.leaving && !s.frozen;
+          }, room);
+          await p.waitForTimeout(500);
+          await p.evaluate((name) => {
+            const s = window.__gogoRevamp.scene();
+            const target = s.looks.find((x) => x.name === name);
+            for (const sq of target.squares) {
+              s.tap(...sq);
+              if (s.pendingFace || s.pendingStand || s.frozen) return;
+            }
+            throw Error('No approach to ' + name);
+          }, label);
+          await p.locator('.tb').waitFor({ timeout: 32000 });
+          for (let i = 0; i < 8 && !(await p.locator('.tb-trip').count()); i++) {
+            await p.keyboard.press('Space');
+            await p.waitForTimeout(180);
+          }
+          const link = p.locator('.tb-trip').filter({ hasText: 'Sakina’s last letter' });
+          await link.waitFor();
+          assert.equal(await p.locator('.tb-trip').count(), 2);
+          await p.screenshot({ path: join(folder, 'sakina-' + room + '.png') });
+          if (room === 'bedroom') await link.tap();
+          else await p.keyboard.press('t');
+          await paper.getByRole('heading', { name: selected.title, exact: true }).waitFor();
+          await tap('See your slip');
+          await paper.getByText(selected.yes.ending, { exact: true }).waitFor();
+          await shot('return-' + room);
+        }
+      }
       console.log(selected.id + ' finished', await status());
     } else {
       await boot(false);

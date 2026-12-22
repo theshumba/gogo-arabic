@@ -1,3 +1,4 @@
+import { authorNote } from '../bookshelf/packet.js';
 import { letHimTell } from '../road/palace.js';
 import { firstMorning, lining } from './basket.js';
 import { remember } from './morning.js';
@@ -249,7 +250,8 @@ function sakina(o) {
       {kind:'line',...SAKINA,en:'There you are again. The book opens at the first page all by itself now.'},
       ...margins,
       {kind:'ask',...SAKINA,en:message,options:[
-        {key:'stay',label:'Stay and read',then:()=>[{kind:'line',...SAKINA,en:'The book on the stand is yours to open. Choose any page.'}]},
+        {key:'stay',label:'Stay and read',then:()=>[{kind:'line',...SAKINA,en:'The book on the stand is yours to open. Choose any page.'},
+          ...(f.heardMumRoad?[{kind:'line',...SAKINA,...authorNote()}]:[]) ]},
         ...(f.heardMumRoad?[{
           key:'knots',label:'Tell her about the knots',then:()=>[
             {kind:'line',...SAKINA,ar:'مَاذَا قَالَتْ أُمُّكِ؟',en:'What did your mother say?'},

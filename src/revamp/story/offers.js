@@ -1,3 +1,4 @@
+import { packetAt } from '../bookshelf/packet.js';
 import { fieldStops } from '../inquiry/table.js';
 import { stations } from '../inquiry/fields/stations.js';
 import { knownPlace } from '../inquiry/entrance.js';
@@ -26,6 +27,7 @@ export function choicesAt(place, object, opening, panelFor, storage) {
     stopAt(place, object),
     glassAt(place, object, storage),
     questionAt(place, object, opening),
+    packetAt(place, object, opening, storage),
   ]) {
     if (!trip || !tripAvailable(trip.id, opening, panelFor)) continue;
     if (!choices.some((other) => other.id === trip.id && other.entry === trip.entry))
