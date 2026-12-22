@@ -5278,4 +5278,8 @@ After a pause the public build moved to 24ff4684 from the local work at f8e24107
 
 The new book opens after the ninth investigation. At the school gate a blue rug may be on its way or already in the teacher’s hands. At the baker’s two slips can be one order. Each of six Thursdays has four slips and three Arabic findings. A welcome changes with the previous answer at the salt desk. The book accepts either of two copies of a receipt but counts the delivery only once.
 
-Where the story stands, silent Firefox reached every Thursday, the correction prompts and both visits back to the contracts. Pocket labels stay together on the phone. The exercise leaves the existing story and personal clock untouched. Draft Arabic still needs review.
+### 725. The partnership
+
+The partnership now has all eight longer chapters, adding 3,090 Arabic words and 91 bilingual passages. On a paper bridge Iman asks her mother a question and gets a reply from her brother. The third chapter in The case of the light loaf adds 419 words. Three longer chapters of The interpreter’s notebook add 2,887 words. The new readings bring 199 bilingual passages. Silent Firefox reached each chapter’s two questions and picked up the separate ribbons on return.
+
+Where the story stands, 633 of 1,620 sittings meet the planned length. The 50 longer chapters have added 35,853 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,092,317. Language review and observed time are still open.

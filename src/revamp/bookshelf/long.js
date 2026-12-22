@@ -7,6 +7,18 @@ import { chapterKey, maxLine } from './longMarks.js';
 // Extra word counts keep the catalogue small. Each is compared with its
 // text in long.test.js, before any reader chooses a length.
 const inserts = [
+  ['SHE-6-02/6', 964, () => import('./sixth/long/SHE-6-02/06.js')],
+  ['SHE-6-02/5', 965, () => import('./sixth/long/SHE-6-02/05.js')],
+  ['SHE-6-02/4', 958, () => import('./sixth/long/SHE-6-02/04.js')],
+  ['SHE-4-05/3', 419, () => import('./long/SHE-4-05/03.js')],
+  ['SHE-4-03/8', 365, () => import('./long/SHE-4-03/08.js')],
+  ['SHE-4-03/7', 382, () => import('./long/SHE-4-03/07.js')],
+  ['SHE-4-03/6', 385, () => import('./long/SHE-4-03/06.js')],
+  ['SHE-4-03/5', 379, () => import('./long/SHE-4-03/05.js')],
+  ['SHE-4-03/4', 389, () => import('./long/SHE-4-03/04.js')],
+  ['SHE-4-03/3', 372, () => import('./long/SHE-4-03/03.js')],
+  ['SHE-4-03/2', 384, () => import('./long/SHE-4-03/02.js')],
+  ['SHE-4-03/1', 434, () => import('./long/SHE-4-03/01.js')],
   ['SHE-4-02/8', 387, () => import('./long/SHE-4-02/08.js')],
   ['SHE-4-02/7', 389, () => import('./long/SHE-4-02/07.js')],
   ['SHE-4-02/6', 398, () => import('./long/SHE-4-02/06.js')],
