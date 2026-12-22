@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-22T07:53:34Z",
+  "stamp": "2026-12-22T07:55:33Z",
   "release": "24ff4684",
   "next": ["2026-12-22T08:15:00Z", "2026-12-22T08:45:00Z"],
-  "note": "A drawing in a tailor’s shop leads back to an inkpot from school. Both lengths of all eight chapters are on the local shelf.",
+  "note": "The estimate for original drafts now includes both the remaining books and the investigations. The longer readings and the twelve classical selections have their own count.",
   "recent": "A tray of bread or a cart of salt. Look at the salt in Sanaa’s kitchen or the contracts in Rim’s room. On the long shelf, try Two complete lengths.",
-  "headline": "The partnership",
+  "headline": "One writer at work",
   "writing": [
     ["Story scenes", 182, 182, 182, "Sentences, Faris’s account, 48 evenings with Mum, 24 witness files, 36 handwriting lessons, 18 chapters of Three roads and 56 district scenes. Sentences also has a district retelling and counts once. Faris’s account also counts once."],
     ["Cases", 160, 160, 160, "Twenty per world. Mum’s extra file sits outside the list."],
@@ -17,14 +17,15 @@
     ["Inquiries", 177, 177, 192, "120 language patterns, 48 Palace hearings and 9 six-visit investigations."]
   ],
   "trail": [
+    ["2026-12-22T07:53:34Z", "24ff4684", "The partnership", "A drawing in a tailor’s shop leads back to an inkpot from school. Both lengths of all eight chapters are on the local shelf.", 55, 1817, 1817],
     ["2026-12-22T07:52:59Z", "24ff4684", "The partnership", "A drawing in a tailor’s shop leads back to an inkpot from school. Both lengths of all eight chapters are on the local shelf.", 55, 1817, 1817],
     ["2026-12-22T07:52:58Z", "24ff4684", "The partnership", "All eight chapters now offer two lengths. A drawing in a tailor’s shop leads back to an inkpot from school. The previous departure window passed during a pause.", 55, 1817, 1817],
     ["2026-12-20T10:12:59Z", "24ff4684", "Six Thursdays with Rim", "On the last page of the salt agreement, open Rim’s delivery book. Which papers tell you what actually arrived? Sort four pockets and write the day’s result.", 55, 1817, 1817],
     ["2026-12-20T10:10:59Z", "24ff4684", "The bread hatch is open", "The public game now has 1,817 draft subjects. The index, How to get lost and the first evening circle each have two complete readings.", 55, 1817, 1817],
     ["2026-12-20T10:06:56Z", "ec5facd7", "The ferry has left", "The solo build is on its way to the public game. Eleven new subjects and 38 longer chapters are aboard. The earlier window passed during a pause.", 55, 1817, 1806],
-    ["2026-12-20T01:17:41Z", "ec5facd7", "The next ferry is packed", "Eleven new writing subjects, 38 longer chapters, Iman’s scale and Sanaa’s bread hatch are on board. The last public build stays open while this one travels.", 55, 1817, 1806],
-    ["2026-12-20T01:17:30Z", "ec5facd7", "The next ferry is packed", "Eleven new writing subjects, 38 longer chapters and three small games are on board. The last public build stays open while this one travels.", 55, 1817, 1806]
+    ["2026-12-20T01:17:41Z", "ec5facd7", "The next ferry is packed", "Eleven new writing subjects, 38 longer chapters, Iman’s scale and Sanaa’s bread hatch are on board. The last public build stays open while this one travels.", 55, 1817, 1806]
   ],
+  "writers": 1,
   "work": [20,20,14,24,48,9],
   "estimates": [["Direct",8141760],["Exploring",9087880],["Quiet",8093760]],
   "inventory": ["24ff4684",["Mum’s road",38216,3142],["Three roads",27204,1275],["District stories",19392,360],["By the lamp",1571,0],["Handwriting",348,0],["Cases",13024,6219],["Evenings",132717,0],["Long letters",6027,2572],["Long shelf",603074,0],["At work",5198,1187],["Conversations",13015,2370],["Writing room",3376,6821],["Patterns",15288,5177],["Inquiries",101395,15488],["The green thread",773,0],["Basket line",169,182],["Brass scales",876,0],["Book of repairs",1154,0],["Workshop post",1080,0],["Glasshouse",285,0],["The borrowed sash",305,0],["Harbour Watch",852,0],["Year market",3840,0],["Two paths",2475,525]],

@@ -426,7 +426,8 @@
       same =
         Math.abs(d - stamp) < 86400000 &&
         time(d, false).slice(0, 6) === time(stamp, false).slice(0, 6);
-    insert('fresh', (same ? 'Updated ' : 'As of ') + time(stamp, same));
+    const stale = d - stamp > 45 * 60 * 1000;
+    insert('fresh', (same && !stale ? 'Updated ' : 'As of ') + time(stamp, same));
     insert('pocketFresh', $('fresh').textContent + ' UK');
     if (!current.next?.length) {
       countdown('To be set');
@@ -437,7 +438,17 @@
     const min = (x) => Math.ceil((x - d) / 60000);
     const oneDay = time(lo, false).slice(0, 6) === time(hi, false).slice(0, 6);
     const range = time(lo, false) + ' to ' + time(hi, oneDay);
-    if (d > hi) {
+    if (stale && d <= hi) {
+      countdown('Awaiting news');
+      insert(
+        'window',
+        'Last estimate · ' +
+          range +
+          '. No new checkpoint for ' +
+          waiting(Math.floor((d - stamp) / 60000)) +
+          '.'
+      );
+    } else if (d > hi) {
       countdown('Estimate passed');
       insert('window', 'Last target was ' + range + '. Waiting for a new checkpoint.');
     } else {
@@ -502,11 +513,19 @@
     const range = forecastRange;
     insert('draftHours', range(low, high));
     insert(
+      'teamEstimate',
+      view.writers === 1
+        ? 'One writer works through these lists. We add the time for all unfinished drafts.'
+        : 'Each list has a writer. The longest list in hours sets the range.'
+    );
+    insert(
       'workLeft',
       (count
         ? count +
           (count === 1 ? ' draft left' : ' drafts left') +
-          ' across four desks working in parallel.'
+          (view.writers === 1
+            ? ' for one writer. Breaks and work on longer editions are extra.'
+            : ' across four parallel lists.')
         : 'All the original subjects have a playable draft.') +
         (classics
           ? ' ' +

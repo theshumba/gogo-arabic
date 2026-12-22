@@ -1,7 +1,7 @@
-// Every row is a writing desk. Work on a desk is sequential, desks run together.
+// Earlier snapshots use one writer for each row. A solo run finishes the rows in turn.
 // Estimates are planning ranges for the current adaptations in minutes per title.
 // Nothing here is a reading-time estimate or a measurement of someone's play.
-globalThis.harbourForecast = function harbourForecast({ work, writing }) {
+globalThis.harbourForecast = function harbourForecast({ work, writing, writers = 4 }) {
   if (!work || !writing || work.length !== 6) return null;
   const [fifth, sixth, seventh, circles, hearings, investigations] = work;
   const serials = writing[2][2] - 216;
@@ -36,7 +36,10 @@ globalThis.harbourForecast = function harbourForecast({ work, writing }) {
     return { queue, count, low: minutes(2), high: minutes(3) };
   });
   const count = lanes.reduce((sum, row) => sum + row.count, 0);
-  const low = Math.max(...lanes.map((row) => row.low));
-  const high = Math.max(...lanes.map((row) => row.high));
-  return { lanes, low, high, count, classics };
+  if (writers !== 1 && writers !== 4) return null;
+  const total = (key) =>
+    writers === 1
+      ? lanes.reduce((sum, row) => sum + row[key], 0)
+      : Math.max(...lanes.map((row) => row[key]));
+  return { lanes, low: total('low'), high: total('high'), count, classics, writers };
 };

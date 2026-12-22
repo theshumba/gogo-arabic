@@ -45,3 +45,16 @@ test('Bad, stale or missing tallies cannot produce a countdown', () => {
   assert.equal(globalThis.harbourForecast(record([20, 21, 20, 24, 48, 24], 48)), null);
   assert.equal(globalThis.harbourForecast(record([20, 20, 20, 24, 48, 24], 48, 13)), null);
 });
+
+test('Solo writing adds each list once and excludes the twelve classical readings', () => {
+  const recordNow = record([20, 20, 14, 24, 48, 9], 48);
+  const one = globalThis.harbourForecast({ ...recordNow, writers: 1 });
+  assert.deepEqual(
+    [one.count, one.classics, one.low, one.high],
+    [21, 12, 15 * 30 + 6 * 30, 15 * 60 + 6 * 55]
+  );
+  const team = globalThis.harbourForecast({ ...recordNow, writers: 4 });
+  assert.equal(team.low, 15 * 30);
+  assert.equal(team.high, 15 * 60);
+  assert.equal(globalThis.harbourForecast({ ...recordNow, writers: 0 }), null);
+});

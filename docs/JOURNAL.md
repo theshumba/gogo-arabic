@@ -5282,4 +5282,8 @@ The new book opens after the ninth investigation. At the school gate a blue rug 
 
 The partnership now has all eight longer chapters, adding 3,090 Arabic words and 91 bilingual passages. On a paper bridge Iman asks her mother a question and gets a reply from her brother. The third chapter in The case of the light loaf adds 419 words. Three longer chapters of The interpreter’s notebook add 2,887 words. The new readings bring 199 bilingual passages. Silent Firefox reached each chapter’s two questions and picked up the separate ribbons on return.
 
-Where the story stands, 633 of 1,620 sittings meet the planned length. The 50 longer chapters have added 35,853 Arabic words to their shorter editions. The remaining word gap on the shelf is 1,092,317. Language review and observed time are still open.
+### 726. Time at one writing desk
+
+The harbour estimate adds the remaining lists when the writer is working alone. A new waiting message replaces the countdown if the last update is over 45 minutes old. Both the Desktop and local copies fit in pocket view. The release command now lives with the source so closing a session cannot lose the steps for publishing the static game. Its dry run produced the same files as the live release.
+
+Where the story stands, 21 original drafts remain, plus twelve classical readings needing expert selection. A draft can still need a longer edition. Neither the foreground clock nor the amount of reading on offer proves the exercise time.
