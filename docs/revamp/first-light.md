@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=3278da0a). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=3278da0a&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/Projects/Gogo-Arabic/Test Pages December 2026/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=4fe1eebb). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=4fe1eebb&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/Projects/Gogo-Arabic/Test Pages December 2026/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -47,6 +47,12 @@ After meeting Tasnim in the Script court, inspect the lesson board. Sit with Tas
 In Evening stories, visit Jaddah’s well over twenty-four nights. Try the longer reading on the first night. Find the ribbon, leave the room, then come back to that page. On the sixth night put the story back together from your choices.
 
 After you bind the manuscript and hear Mum’s account at home, look for The door she came home to in Writing room. Find a memory from one of the eight places and use a few of Mum’s words in your own paragraph. Keep a copy before you leave. The journey file remembers choices and leaves private writing behind.
+
+## A dot on page nine
+
+After reaching the Library, open **The long shelf** and search for **Basma** in **All books**. Try the unmarked drawer and follow Dima’s clue. Basma needs to know which gate has a jar of water for people carrying a book.
+
+At the questions in chapters 14, 19, 24 and 28 choose **Trace the forty copies**. Try the pairs Basma gathered, or select two names. Who owned each book? Who checked it? Who wrote it? In chapter 20 choose **Put page nine under the lamp**. Try the other light and then tilt the book. The description and the Arabic name change with the view. Both puzzles are also on the last page.
 
 ## A blue thread for Sakina
 

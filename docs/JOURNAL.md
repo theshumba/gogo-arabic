@@ -5314,4 +5314,10 @@ Basma follows a spelling from the booksellers’ stalls to the shade of the Wax 
 
 Silent Firefox opened the wrong drawer and then the right one. It reached both puzzles, the recommendation and the repair after 270 pages. On a wide desk the picture and the Close button stay in sight when the page scrolls. A long glossary can still scroll to its last entry. The phone keeps its full reading width.
 
-Where the story stands, the local shelf holds 137 books and 24 circles in 1,536 sittings. The base editions have 589,362 Arabic reading words. Longer chapters keep their own tally. 46 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.
+### 732. Two gates on the public shelf
+
+The first hidden Grade Seven book can be opened from Dima’s clue. A reader can now turn the pages without losing the picture when the text is longer than the desk. Visitors who return after finishing can still use the copyists’ box and lift the page towards the window.
+
+The new public copy 4fe1eebb came from fdeeb3da. Its 1,548 checks across 257 files passed. The Library drawer, the gilded page, two copyists, the reader’s threads and the opening all worked in silent Firefox. A new offline tab reached Continue and the Palace. The 25 packs hold 2,019 files, 42,241,929 bytes and 543 registered V4 recordings. The source branch and the public game continue to travel separately.
+
+Where the story stands, 1,820 drafts are playable publicly. The 137 books and 24 circles include 633 sittings at the proposed length. Across 24 collections one path counts 1,013,127 Arabic reading words and 45,318 model words. Teacher review, further recordings and 2,200 active hours per route remain open.
