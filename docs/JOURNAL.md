@@ -5308,4 +5308,10 @@ The bedroom shelf still gives Amal her letters and the stand in the Palace still
 
 The release at 3278da0a came from the work at 9ba59b12. All 1,545 checks in 256 files passed on that copy. Silent Firefox left a thread on page two, put the book down and found the same mark in Ribbons. The opening film, retry, return to the last room, 22 destinations and the new book worked. The public pack reopened offline at Continue and reached the Palace. The 25 packs cover 2,018 assets and 42,191,588 bytes, including 543 registered V4 recordings.
 
-Where the story stands, 1,819 of 1,850 subjects have playable public drafts. A single path across 24 collections counts 1,008,103 Arabic reading words and 45,318 model words. Of the proposed 1,620 sittings on the shelf, 633 reach the target length. The extra replies and alternative statements have been left out of the count. Teacher review, more recordings and the 2,200 active hours on each route remain open.
+### 731. The history of a mistake
+
+Basma follows a spelling from the booksellers’ stalls to the shade of the Wax House. Four illustrated spreads and three views of the same gilded leaf make the evidence visible. In the copyists’ box, compare any two out of forty Arabic slips. Ten suggested pairs include two hands who worked from the same book but checked each other’s work. The shorter copy has 5,024 Arabic words across 28 chapters with 56 word guides.
+
+Silent Firefox opened the wrong drawer and then the right one. It reached both puzzles, the recommendation and the repair after 270 pages. On a wide desk the picture and the Close button stay in sight when the page scrolls. A long glossary can still scroll to its last entry. The phone keeps its full reading width.
+
+Where the story stands, the local shelf holds 137 books and 24 circles in 1,536 sittings. The base editions have 589,362 Arabic reading words. Longer chapters keep their own tally. 46 books and 1 of the circles have shorter editions. Teacher review and observed time remain open.

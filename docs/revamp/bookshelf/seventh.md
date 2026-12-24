@@ -99,3 +99,9 @@ Oasis · 5,010 Arabic words · 56 glossary entries
 Mum was asleep on the second page of Sakina’s book. In the hour before the Palace opens, a bone comb, an onion and the question of a girl’s missing lessons interrupt the manuscript. Leave one blue thread per chapter. The writer replies in Arabic, with a different letter for each of the two marks. At chapters 9, 11, 16, 21, 24 and 28, try Halima’s strip. Prepare a short speech from six lines and read the reply. A choice about the street or the repair changes the answer. The strips are also available from the finished copy. The journey file holds signed leaf numbers and never the words in a private note.
 
 Home · 5,046 Arabic words · 56 glossary entries
+
+## The history of a mistake · SHE-7-17
+
+A courier follows a dot to the wrong end of town. Four double-page paintings show the gates, the fan maker’s line, the books and the road home. At chapters 14, 19, 24 and 28 open Ghanim’s box to trace any two of forty slips, or follow Basma’s ten pairs. At chapter 20 try the lamp, window and tilted leaf to compare the two readings of page nine. Both games are also in the finished copy.
+
+Library · 5,024 Arabic words · 56 glossary entries

@@ -162,6 +162,68 @@ try {
           await shot('strip-' + (h.index + 1), false);
           await tap('Put the strip away · ' + task.title);
         }
+        if (t.inspectLeaf && h.index === 19) {
+          await tap('Put page nine under the lamp');
+          const light = paper.getByRole('region', { name: 'Under the lamp' });
+          const face = () => light.locator('.ls-line').first().textContent();
+          assert.equal(await face(), 'بَابُ النَّخْلِ');
+          await light.getByRole('button', { name: 'Show meaning', exact: true }).tap();
+          await shot('lamp-light', false);
+          await tap('Window');
+          assert.equal(await face(), 'بَابُ النَّحْلِ');
+          await shot('window-light', false);
+          await tap('Tilt the book');
+          assert.equal(await face(), 'بَابُ النَّخْلِ');
+          await shot('edge-light', false);
+          await tap('See the three meanings');
+          await light.getByText('Lubna changed the leaf.', { exact: true }).tap();
+          await light.getByText(/Has this leaf moved/).waitFor();
+          await light.getByText('Something on the leaf reflects the light.', { exact: true }).tap();
+          await light.getByRole('button', { name: 'Show meaning', exact: true }).last().tap();
+          await light.getByText(/Follow the line, Basma/).waitFor();
+          await shot('the-knot', false);
+          await tap('Close the binding table');
+        }
+        if (t.sources && [13, 18, 23, 27].includes(h.index)) {
+          await tap('Trace the forty copies');
+          const box = paper.getByRole('region', { name: 'The copyists’ box' });
+          await tap('Match the four marks');
+          await box.getByText('Blue stitch · Nuha', { exact: true }).waitFor();
+          await tap('Cover the key');
+          await tap('Translate the choices');
+          const pair = box.getByRole('combobox');
+          assert.equal(await pair.first().locator('option').count(), 40);
+          const respond = async (k) =>
+            box
+              .getByText(t.sources.replies.find((r) => r.kind === k).en, { exact: true })
+              .first()
+              .tap();
+          await respond('first');
+          await box.getByText(t.sources.hints[0], { exact: true }).waitFor();
+          await respond('siblings');
+          await box.getByText(/Ghanim › Lubna › Rabab/).waitFor();
+          if (h.index === 13) {
+            await shot('two-hands', false);
+            for (const current of t.sources.visits.slice(1)) {
+              await tap('Draw another pair');
+              assert.deepEqual(
+                await pair.evaluateAll((ps) => ps.map((p) => Number(p.value))),
+                current
+              );
+              await respond(t.sources.closest(...current));
+              await box.getByText('Two lines back to the box').waitFor();
+            }
+            await tap('First pair');
+            await pair.first().selectOption('39');
+            await pair.last().selectOption('30');
+            await box.getByText('Your pair', { exact: true }).waitFor();
+            await respond('second');
+            await box.getByText(/Ghanim › Abu Hind › Muna/).waitFor();
+            await shot('new-pair', false);
+            await tap('Restore Basma’s pair');
+          }
+          await tap('Close the copyists’ box');
+        }
         if (t.replies && [0, 1, 27].includes(h.index)) {
           const box = paper.locator('.ls-thread');
           await tap('Sakina’s replies · ' + (h.index === 27 ? 3 : h.index + 1));
@@ -420,6 +482,12 @@ try {
         .waitFor();
       await find(title);
       if (selected.find) {
+        if (selected.sources) {
+          await tap('Left drawer');
+          await paper.getByText(/Read Dima’s clue again/).waitFor();
+          await tap('Show meaning');
+          await shot('drawer-' + selected.id);
+        }
         await tap(['Left drawer', 'Middle drawer', 'Right drawer'][selected.find.drawer]);
         await tap('Open this copy');
       }
@@ -429,6 +497,18 @@ try {
       await build(selected.yes.model);
       assert.deepEqual((await status()).marks[selected.id], [selected.pages.length, 1, 0, 0]);
       await shot('finished-' + selected.id);
+      if (selected.sources) {
+        await tap('Trace the forty copies');
+        await p.setViewportSize(laptop);
+        await tap('Next pair');
+        await shot('two-slip-desk', false);
+        await tap('Close the copyists’ box');
+        await tap('Put page nine under the lamp');
+        await tap('Window');
+        await tap('Tilt the book');
+        await shot('lamp-on-table', false);
+        await tap('Close the binding table');
+      }
       if (selected.replies) {
         await p.setViewportSize(laptop);
         await tap('Sakina’s replies · 3');

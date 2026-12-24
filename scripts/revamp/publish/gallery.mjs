@@ -27,6 +27,8 @@ const places=[
  ['river-books','The baker’s apron','At Dima’s index cabinet, follow the little fish and finish six visits. Take a basket of books across the river. Pack in delivery order.'],
  ['weigh-bags','At the little door','Look at the jars in the Makers’ Court. Join Salma’s broken seal. When you return, weigh bags with Iman. Can you prove which one is different?'],
  ['kitchen-window','A window for the oil','In Produce Square, look at the salt in the shared kitchen. Follow the salt road, then run Sanaa’s bread hatch. Each guest has a different order.'],
+ ['basma-gates','The history of a mistake','Reach the Library. In All books search for Basma and follow Dima’s clue. Which part of the city does the courier visit to find water?'],
+ ['basma-lamp','The gilded page','At chapter 20 or in the finished copy, compare the same page by lamplight and at the window. In the copyists’ box try Rabab and Marwan.'],
  ['blue-thread','Sakina’s request','After binding the manuscript and coming home to Mum, look at the bedroom bookshelf. Choose Read Sakina’s draft and place a blue thread where the story drags. Turn to the questions to hear what she thinks.'],
  ['village-moved','The village that moved','In Grade Seven Shakir has to move his house uphill by noon. Look for a long pebble on a tray and a stone a neighbour keeps putting back in her wall.'],
  ['rim-pockets','Six Thursdays with Rim','Finish the salt agreement. Open the delivery book. If Salma keeps one half and her baker the other, how many deliveries should you record?'],

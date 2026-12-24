@@ -1,3 +1,4 @@
+import { illustrate, views, inspectLeaf } from '../../../src/revamp/bookshelf/seventh/roadsArt.js';
 import { folio, plateHeight, plateWidth } from '../../../src/revamp/bookshelf/folio.js';
 import { scene } from '../../../src/revamp/conversations/halls.js';
 import { stall, width, height } from '../../../src/revamp/bookshelf/stall.js';
@@ -34,4 +35,24 @@ proof(
   plateHeight,
   plateWidth
 );
+proof(
+  '03-old-letter',
+  [{ key: 'Dot', total: 8, step: 2, tint: 1 }],
+  folio,
+  plateHeight,
+  plateWidth
+);
+for (const key of Object.keys(views)) {
+  proof(
+    '04-' + key,
+    [{ key, step: 2, total: 8, tint: 1 }],
+    (ctx, draft) => {
+      folio(ctx, draft);
+      illustrate(ctx, draft);
+    },
+    plateHeight,
+    plateWidth
+  );
+}
+for (let step = 0; step < 3; step++) proof('05-reading-' + step, [{ step }], inspectLeaf, 62, 156);
 finish();

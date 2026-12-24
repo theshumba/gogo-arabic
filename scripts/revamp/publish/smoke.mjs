@@ -480,6 +480,16 @@ try {
         await btn(/^Show meaning$/);
         await page.waitForTimeout(1300);
         await shot('village-moved');
+        await btn(/^My shelf$/);
+        await btn(/^All books$/);
+        await page.getByRole('searchbox').fill('The history of a mistake');
+        await page.locator('.ls-grid button').filter({hasText:'An unmarked drawer'}).first().click();
+        await btn(/^Left drawer$/);
+        await page.getByText(/Read Dima’s clue again/).waitFor();
+        await btn(/^Right drawer$/);
+        await btn(/^Open this copy$/);
+        await btn(/^Show meaning$/);
+        await shot('basma-gates');
 
       }
       if (label === 'Writing room') {
@@ -1003,6 +1013,13 @@ try {
       const copy = JSON.parse(localStorage.getItem(key));
       copy.facts.boundManuscript = true;
       copy.facts.heardMumRoad = true;
+      // Reopen a completed copy in this disposable save as well as a fresh drawer.
+      const shelfKey = 'gogo-revamp:bookshelf-v1';
+      const shelf = JSON.parse(localStorage.getItem(shelfKey));
+      const mark = shelf.marks['SHE-7-17'];
+      mark[0] = 270;
+      mark[1] = 1;
+      localStorage.setItem(shelfKey, JSON.stringify(shelf));
       localStorage.setItem(key, JSON.stringify(copy));
     });
     await page.reload();
@@ -1042,6 +1059,21 @@ try {
     await page.getByText(/Page 2 · This bit drags/).waitFor();
     await page.waitForTimeout(1100);
     await shot('blue-thread');
+    await btn(/^My shelf$/);
+    await btn(/^All books$/);
+    await page.getByRole('searchbox').fill('The history of a mistake');
+    await page.locator('.ls-grid button').filter({hasText:'The history of a mistake'}).first().click();
+    await btn(/^Trace the forty copies$/);
+    await btn(/^Translate the choices$/);
+    await btn(/Both copied directly from one volume/);
+    await page.getByText(/Ghanim › Lubna › Marwan/).waitFor();
+    await btn(/^Close the copyists’ box$/);
+    await btn(/^Put page nine under the lamp$/);
+    await btn(/^Window$/);
+    await btn(/^Tilt the book$/);
+    await page.getByText(/What can you show Lubna/).waitFor();
+    await page.locator('.ls-strip canvas').scrollIntoViewIfNeeded();
+    await shot('basma-lamp');
     await btn(/^Close$/);
     await page.locator('.ls-frame').waitFor({state:'hidden'});
     console.log('Sakina’s book', errors.slice(0,4));

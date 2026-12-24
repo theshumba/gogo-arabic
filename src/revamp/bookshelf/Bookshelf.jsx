@@ -8,6 +8,8 @@ import { hash } from '../study/text.js';
 import { findOnShelf } from './find.js';
 import { stall, width, height } from './stall.js';
 import { folio, plateWidth, plateHeight } from './folio.js';
+import Lamp from './seventh/Lamp.jsx';
+import Box from './seventh/Box.jsx';
 import Strip from './Strip.jsx';
 import BlueThread from './BlueThread.jsx';
 import Continuous from './Continuous.jsx';
@@ -30,12 +32,14 @@ function Illustration({ t, finished, page, stage, open }) {
   useEffect(() => {
     const ctx = ref.current.getContext('2d');
     if (plate) {
-      folio(ctx, {
+      const illumination = {
         key: page.chapter.picture,
         step: page.within,
         total: page.chapter.lines.length,
         tint: t.isCircle ? page.chapter.index : t.region,
-      });
+      };
+      folio(ctx, illumination);
+      t.paintLeaves?.(ctx, illumination);
       return;
     }
     let n = 0;
@@ -309,6 +313,8 @@ function Bound({ t, yes, typed, reopen, another, practice, bind }) {
         </button>
       </div>
       <small>Rereading leaves your first choice in place.</small>
+      {t.sources && <Box t={t} />}
+      {t.inspectLeaf && <Lamp t={t} />}
       {t.replies && <BlueThread t={t} furthest={t.pages.length} />}
       {t.rehearsals && Object.keys(t.rehearsals).map((n) => <Strip key={n} t={t} chapter={n} />)}
     </>
@@ -788,6 +794,13 @@ export default function Bookshelf({ opening, placeId, entry, onClose }) {
                         <small>Underlined words have a gloss. Tap one or choose Word help.</small>
                       )}
                     </>
+                  )}
+                  {page.test &&
+                    t.sources &&
+                    !session.recall &&
+                    [13, 18, 23, 27].includes(page.chapter.index) && <Box t={t} />}
+                  {page.test && t.inspectLeaf && page.chapter.index === 19 && !session.recall && (
+                    <Lamp t={t} />
                   )}
                   {page.test && t.rehearsals && !session.recall && (
                     <Strip t={t} chapter={page.chapter.index + 1} />

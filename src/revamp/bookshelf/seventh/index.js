@@ -96,6 +96,12 @@ export const editions = [
     true,
     () => import('./sakina.js'),
   ],
+  [
+    'SHE-7-17|Library|The history of a mistake|تَارِيخُ خَطَإٍ|Basma|Dot|One letter took forty copyists and a great many thirsty couriers to the wrong end of town. The man who knew the way was busy selling fans.',
+    5024,
+    true,
+    () => import('./mistake.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -129,4 +135,6 @@ export const opening = {
     'Keep a list of stones that have two jobs. On the return journey see which jobs are still needed in the lower village.',
   'SHE-7-16':
     'Leave a blue thread where you lose interest or want Sakina to keep a line. Whose time is missing from her first account of the hour before the gate opens?',
+  'SHE-7-17':
+    'Keep the old fan and the two names that change places. Do forty copies mean forty people agreed on the name of the gate?',
 };
