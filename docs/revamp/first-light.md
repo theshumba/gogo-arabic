@@ -1,6 +1,6 @@
 # GoGo Arabic on this Mac
 
-[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=4fe1eebb). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=4fe1eebb&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/Projects/Gogo-Arabic/Test Pages December 2026/GoGo-Arabic-December.html`.
+[Play the single-player preview](https://theshumba.github.io/gogo-arabic/play/?v=81f54b77). [Play quietly](https://theshumba.github.io/gogo-arabic/play/?v=81f54b77&quiet) for a silent visit. Your browser keeps its own save on this device. The live and development saves are separate. The local gallery is `~/Desktop/Projects/Gogo-Arabic/Test Pages December 2026/GoGo-Arabic-December.html`.
 
 After accepting Mum’s errand, inspect the basket or open Pause. After breakfast, the seven evenings card tells you which activities give Mum a new question. At the shelf downstairs, open The reading room. In the first case, read the notes and send word to Omar. Look for his ladder story at the storage jars. After the road opens, the posts beside the gate keep the smith’s story. Search for سجل الحضور on the shelf or look at the name pad in school to find Noor’s story. Open Letters after the village trial. No side activity is needed for a manuscript page.
 
@@ -47,6 +47,12 @@ After meeting Tasnim in the Script court, inspect the lesson board. Sit with Tas
 In Evening stories, visit Jaddah’s well over twenty-four nights. Try the longer reading on the first night. Find the ribbon, leave the room, then come back to that page. On the sixth night put the story back together from your choices.
 
 After you bind the manuscript and hear Mum’s account at home, look for The door she came home to in Writing room. Find a memory from one of the eight places and use a few of Mum’s words in your own paragraph. Keep a copy before you leave. The journey file remembers choices and leaves private writing behind.
+
+## A place by the fire
+
+At Camp, look at the writing table in the record tent and choose **Widad’s hidden book**. You can also open **The long shelf**, choose **All books** and search for **On not saying it**. Read Dima’s clue before opening a drawer.
+
+At the questions in chapters 3, 7, 11, 13, 19, 23 and 27, choose **Take Widad’s place**. In chapter 13 ask about the rider, then try sewing while Maha speaks. At the end of chapter 28 open **Widad’s last word**. Choose a name or **Leave a space** and turn the card towards Burhan. Ask him in the record tent what happened. His district lesson comes first if it is due. You can change the card in the finished book.
 
 ## A dot on page nine
 
@@ -243,6 +249,12 @@ The release packages 543 registered V4 recordings, 475 in Arabic and 68 in Engli
 RETURN has 492 requests across the nine dialogue and sound tables. They include 75 proposed matches, 64 possible reuses, 45 placeholders and 308 new needs. Of 145 referenced recording or job IDs, 144 exist in the registry. Rima’s tea-room job LIB-ENT-05 has no recorded clip. The 146 review questions include 19 first-priority decisions. Keep the written proposals separate from approved speech. The new English scenes retain Amal and use existing Arabic cards.
 
 ## Local checkpoint
+
+Widad’s short edition is SHE-7-18. To play her entire book in a disposable Firefox save, run `GOGO_BOOK=SHE-7-18 node scripts/revamp/bookshelf/play.mjs`. For a portable preview of the seven conversations and the last card, run `node scripts/revamp/bookshelf/studies.mjs` followed by `node scripts/revamp/bookshelf/widad.mjs`. Set GOGO_GALLERY_DIR to the existing test pages folder for both the preview and the December gallery.
+
+Next in List 5 is SHE-7-19, **Advice for the shipwrecked** on the Coast. The stern author has never been on a ship. The final book is SHE-7-20, **The last clerk** in the Palace. Both have 28 proposed chapters and a drawer clue. The next separate investigation is INQ-10, **The winter without salt** in Farmland.
+
+For a fresh release from an archive, include `experiments/five/shared`. The opening still uses its data. The Widad release had 592 word pictures under `assets/opening`, including 230 that were already public but absent from the source branch. Compare against the last Pages tree before packaging. Keep unpublished audio and review data out. The two verse tests need the local reference text at `asset-library/data/quran/quran-uthmani.txt` in the test checkout.
 
 The working branch is revamp/look-and-feel. The public branch gh-pages holds only a static game built by `node scripts/revamp/publish/build.mjs`. Keep the local artwork and voice files with this checkout. A clean clone lacks some source assets. Use `node scripts/revamp/publish/smoke.mjs` followed by the output directory or `--live`. To rebuild the Desktop gallery after that run, pass the release commit as GOGO_BUILD to `node scripts/revamp/publish/gallery.mjs`.
 
