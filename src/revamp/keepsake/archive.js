@@ -11,6 +11,7 @@ import { isHands } from '../hands/archive.js';
 import { isMumsRoad } from '../mumsRoad/archive.js';
 import { isInquiry } from '../inquiry/progress.js';
 import { isWriters } from '../writers/archive.js';
+import { isCard } from '../bookshelf/campCard.js';
 import { isThread } from '../bookshelf/blueThread.js';
 import { isLongMarks } from '../bookshelf/longMarks.js';
 import { isBookshelf } from '../bookshelf/progress.js';
@@ -37,6 +38,7 @@ export const portable = [
   'bookshelf-v1',
   'long-readings-v1',
   'blue-thread-v1',
+  'camp-seat-v1',
   'writers-v1',
   'inquiry-v1',
   'hands-v1',
@@ -119,6 +121,10 @@ function checkField(key, value) {
   }
   const data = JSON.parse(value);
   safeTree(data);
+  if (key === 'camp-seat-v1') {
+    valid(isCard(data) && String(data) === value);
+    return;
+  }
   if (key === 'blue-thread-v1') {
     valid(value.length <= 144 && isThread(data));
     return;

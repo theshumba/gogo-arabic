@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import { firefox } from '../silent-firefox.mjs';
 import { unfold, hasReading, lengthsFor } from '../../../src/revamp/bookshelf/long.js';
 import { longKey, chapterKey } from '../../../src/revamp/bookshelf/longMarks.js';
+import { cardKey, voices } from '../../../src/revamp/bookshelf/campCard.js';
 import { threadKey } from '../../../src/revamp/bookshelf/blueThread.js';
 import { bookshelfKey } from '../../../src/revamp/bookshelf/progress.js';
 import { cardLabel, loosePages } from '../../../src/revamp/bookshelf/binding.js';
@@ -133,6 +134,44 @@ try {
       if (i < start) continue;
       const h = row.chapter;
       if (row.test) {
+        const moment = t.moments?.[h.index + 1];
+        if (moment) {
+          if (h.index === 12) await p.setViewportSize(small);
+          const block = paper.getByRole('region', { name: moment.title });
+          await tap('Take Widad’s place · ' + moment.title);
+          await tap('Translate your lines');
+          assert.equal(await block.locator('.ls-line').first().textContent(), moment.opening.ar);
+          for (const [j, opt] of moment.turns.entries()) {
+            await block.locator('.ls-threads button').filter({ hasText: opt.ar }).tap();
+            const reply = block.locator('.ls-bank');
+            await reply.getByText(opt.after, { exact: true }).waitFor();
+            assert.equal(await reply.locator('.ls-line').textContent(), opt.reply.ar);
+            await reply.getByRole('button', { name: 'Show meaning', exact: true }).tap();
+            await reply.getByText(opt.reply.en, { exact: true }).waitFor();
+            if (j === 1) {
+              await shot('table-' + (h.index + 1), false);
+              await tap('Try a different turn');
+              assert(
+                await block
+                  .locator('.ls-threads button[aria-pressed="true"]')
+                  .evaluate((el) => document.activeElement === el)
+              );
+              if (h.index === 12) await shot('six-stitches', false);
+            }
+          }
+          await tap('Step back · ' + moment.title);
+          if (h.index === 12) await p.setViewportSize(phone);
+        }
+        if (t.moments && h.index === 27) {
+          await tap('Widad’s last word');
+          const card = paper.getByRole('region', { name: 'Tomorrow at the fire' });
+          await card.getByText('Leave a space', { exact: true }).tap();
+          await tap('Turn the card towards Burhan');
+          await card.getByText(/At the record tent/).waitFor();
+          assert.equal(await p.evaluate((k) => localStorage.getItem(k), cardKey), '4');
+          await shot('deliberate-blank', false);
+          await tap('Fold the card');
+        }
         if (t.rehearsals?.[h.index + 1]) {
           const task = t.rehearsals[h.index + 1];
           const box = paper.getByRole('region', { name: 'Halima’s strip' });
@@ -482,8 +521,8 @@ try {
         .waitFor();
       await find(title);
       if (selected.find) {
-        if (selected.sources) {
-          await tap('Left drawer');
+        if (selected.sources || selected.moments) {
+          await tap(selected.find.drawer === 0 ? 'Right drawer' : 'Left drawer');
           await paper.getByText(/Read Dima’s clue again/).waitFor();
           await tap('Show meaning');
           await shot('drawer-' + selected.id);
@@ -520,6 +559,24 @@ try {
         await shot('three-threads', false);
         await tap('Fold her reply · 3');
       }
+      if (selected.moments) {
+        await p.setViewportSize(laptop);
+        await tap('Widad’s last word');
+        const card = paper.getByRole('region', { name: 'Tomorrow at the fire' });
+        await card.getByText(/At the record tent · Leave a space/).waitFor();
+        await card.getByText('Maha', { exact: true }).tap();
+        await card.getByRole('button', { name: 'Show meaning', exact: true }).tap();
+        await card.getByText(/Maha will tell/).waitFor();
+        assert.equal(await p.evaluate((k) => localStorage.getItem(k), cardKey), '4');
+        await tap('Turn the card towards Burhan');
+        assert.equal(await p.evaluate((k) => localStorage.getItem(k), cardKey), '2');
+        await shot('maha-card', false);
+        await tap('Fold the card');
+        await tap('Take Widad’s place · The time it takes to sew');
+        await tap('Translate your lines');
+        await shot('first-words', false);
+        await tap('Step back · The time it takes to sew');
+      }
       await tap('Mend loose pages');
       if (selected.chapters.length > 1) {
         await tap('Next chapter');
@@ -548,11 +605,13 @@ try {
       if (ch.lines.length > 3) await tap('Another bundle');
       await tap('Finish mending');
       assert.deepEqual((await status()).marks[selected.id], [selected.pages.length, 1, 0, 0]);
-      if (selected.replies) {
-        for (const [room, label] of [
-          ['bedroom', 'bookshelf'],
-          ['manuscript-hall', 'the manuscript'],
-        ]) {
+      if (selected.replies || selected.moments) {
+        for (const [room, label] of selected.moments
+          ? [['record-tent', 'writing table']]
+          : [
+              ['bedroom', 'bookshelf'],
+              ['manuscript-hall', 'the manuscript'],
+            ]) {
           await tap('Close');
           await p.waitForFunction(() => !window.__gogoRevamp.scene()?.frozen);
           await p.setViewportSize(room === 'bedroom' ? phone : laptop);
@@ -578,16 +637,37 @@ try {
             await p.keyboard.press('Space');
             await p.waitForTimeout(180);
           }
-          const link = p.locator('.tb-trip').filter({ hasText: 'Sakina’s last letter' });
+          const link = p
+            .locator('.tb-trip')
+            .filter({ hasText: selected.moments ? 'Widad’s last word' : 'Sakina’s last letter' });
           await link.waitFor();
-          assert.equal(await p.locator('.tb-trip').count(), 2);
-          await p.screenshot({ path: join(folder, 'sakina-' + room + '.png') });
-          if (room === 'bedroom') await link.tap();
+          if (selected.replies) assert.equal(await p.locator('.tb-trip').count(), 2);
+          await p.screenshot({
+            path: join(folder, (selected.moments ? 'widad-' : 'sakina-') + room + '.png'),
+          });
+          if (room === 'bedroom' || selected.moments) await link.tap();
           else await p.keyboard.press('t');
           await paper.getByRole('heading', { name: selected.title, exact: true }).waitFor();
           await tap('See your slip');
           await paper.getByText(selected.yes.ending, { exact: true }).waitFor();
           await shot('return-' + room);
+          if (selected.moments) {
+            await tap('Widad’s last word');
+            await paper.getByText(/At the record tent · Maha/).waitFor();
+            await tap('Close');
+            await p.waitForFunction(() => !window.__gogoRevamp.scene()?.frozen);
+            await p.evaluate(() => {
+              const s = window.__gogoRevamp.scene();
+              const { x, y } = s.people.find((w) => w.id === 'burhan').walker.position;
+              s.tap(x, y);
+            });
+            const line = p.locator('.tb');
+            await line.waitFor({ timeout: 20000 });
+            await line.getByText(voices[1].en, { exact: true }).waitFor();
+            const spoken = await line.locator('.ar-line .w.on').allTextContents();
+            assert.equal(spoken.join(' '), voices[1].ar);
+            await p.screenshot({ path: join(folder, 'burhan.png') });
+          }
         }
       }
       console.log(selected.id + ' finished', await status());

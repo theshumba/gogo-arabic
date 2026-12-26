@@ -502,3 +502,23 @@ it('takes Sakina’s threads to a second device and leaves the pages in the book
     expect(() => snapshot(o, storage)).toThrow();
   }
 });
+
+it('keeps the reader’s invitation at the Camp through a move, including a deliberately blank card', async () => {
+  const { o, storage, f } = fixture();
+  const before = snapshot(o, storage),
+    k = key('camp-seat-v1');
+  for (const n of ['1', '2', '3', '4']) {
+    storage.setItem(k, n);
+    const copy = await decode(await encode(snapshot(o, storage)));
+    restore(before, copy, () => {}, storage);
+    expect(f.has(k)).toBe(false);
+    restore(copy, before, () => {}, storage);
+    expect(f.get(k)).toBe(n);
+  }
+  wipeSave(vi.fn(), storage);
+  expect(f.has(k)).toBe(false);
+  for (const bad of ['0', '5', ' 1', '1.0', 'true', '[1]', '"name"']) {
+    storage.setItem(k, bad);
+    expect(() => snapshot(o, storage)).toThrow();
+  }
+});

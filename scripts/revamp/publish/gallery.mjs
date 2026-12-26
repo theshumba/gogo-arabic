@@ -27,6 +27,8 @@ const places=[
  ['river-books','The baker’s apron','At Dima’s index cabinet, follow the little fish and finish six visits. Take a basket of books across the river. Pack in delivery order.'],
  ['weigh-bags','At the little door','Look at the jars in the Makers’ Court. Join Salma’s broken seal. When you return, weigh bags with Iman. Can you prove which one is different?'],
  ['kitchen-window','A window for the oil','In Produce Square, look at the salt in the shared kitchen. Follow the salt road, then run Sanaa’s bread hatch. Each guest has a different order.'],
+ ['widad-fire','On not saying it','Search for Widad in All books after reaching Camp. Dima walks around the desk before she points. Whose right is it?'],
+ ['widad-card','Tomorrow at the fire','Take Widad’s place while Maha sews. After chapter 28, leave Burhan a name or a blank. Ask him who spoke.'],
  ['basma-gates','The history of a mistake','Reach the Library. In All books search for Basma and follow Dima’s clue. Which part of the city does the courier visit to find water?'],
  ['basma-lamp','The gilded page','At chapter 20 or in the finished copy, compare the same page by lamplight and at the window. In the copyists’ box try Rabab and Marwan.'],
  ['blue-thread','Sakina’s request','After binding the manuscript and coming home to Mum, look at the bedroom bookshelf. Choose Read Sakina’s draft and place a blue thread where the story drags. Turn to the questions to hear what she thinks.'],

@@ -102,6 +102,12 @@ export const editions = [
     true,
     () => import('./mistake.js'),
   ],
+  [
+    'SHE-7-18|Camp|On not saying it|فِي السُّكُوتِ عَنِ الْكَلَامِ|Widad|Quiet|One space for one word. Leave it empty while I tell you what seven people had for dinner. There might have been fourteen of them.',
+    5042,
+    true,
+    () => import('./silence.js'),
+  ],
 ];
 export const opening = {
   'SHE-7-01':
@@ -137,4 +143,6 @@ export const opening = {
     'Leave a blue thread where you lose interest or want Sakina to keep a line. Whose time is missing from her first account of the hour before the gate opens?',
   'SHE-7-17':
     'Keep the old fan and the two names that change places. Do forty copies mean forty people agreed on the name of the gate?',
+  'SHE-7-18':
+    'Keep the bill for seven meals and turn it over. Whose question has Hanan answered? Try taking Widad’s place before you put a word on the last card.',
 };

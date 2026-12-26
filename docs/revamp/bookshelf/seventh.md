@@ -105,3 +105,9 @@ Home · 5,046 Arabic words · 56 glossary entries
 A courier follows a dot to the wrong end of town. Four double-page paintings show the gates, the fan maker’s line, the books and the road home. At chapters 14, 19, 24 and 28 open Ghanim’s box to trace any two of forty slips, or follow Basma’s ten pairs. At chapter 20 try the lamp, window and tilted leaf to compare the two readings of page nine. Both games are also in the finished copy.
 
 Library · 5,024 Arabic words · 56 glossary entries
+
+## On not saying it · SHE-7-18
+
+Widad charges herself for a dinner nobody ordered. Hanan can sew six stitches in the time it takes a friend to finish a line. Seven illustrated sections end by the story fire. In chapters 3, 7, 11, 13, 19, 23 and 27 the reader can step into a conversation and change its course. Each has three replies. The last card can go back to Burhan in the record tent, even if the reader deliberately leaves it blank. The invitation is separate from the school’s private letters and can be changed. The drawer at the writing table still needs Dima’s clue.
+
+Camp · 5,042 Arabic words · 56 glossary entries

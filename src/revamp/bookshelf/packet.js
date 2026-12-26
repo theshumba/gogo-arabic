@@ -1,5 +1,5 @@
-// These two stops share a single copy. The branch on the shelf and the
-// expression in the hall use only the mark on the published pages.
+// Take a marker, never a reader’s unpublished notes, back into the world.
+import { widadId } from './campCard.js';
 import { readBookshelf } from './progress.js';
 import { readThread } from './blueThread.js';
 export const sakinaId = 'SHE-7-16';
@@ -7,6 +7,14 @@ export function packetAt(place, object, opening, storage) {
   const home = place === 'bedroom' && object === 'bookshelf';
   const hall = place === 'manuscript-hall' && object === 'the manuscript';
   const f = opening?.facts;
+  if (place === 'record-tent' && object === 'writing table' && f?.errand) {
+    const m = readBookshelf(storage).marks[widadId];
+    return {
+      id: 'bookshelf',
+      entry: widadId,
+      label: m?.[1] ? 'Widad’s last word' : m ? 'Back to Widad’s table' : 'Widad’s hidden book',
+    };
+  }
   if ((!home && !hall) || !f?.boundManuscript || !f.heardMumRoad || !f.errand) return;
   const mark = readBookshelf(storage).marks[sakinaId];
   const label = mark?.[1]

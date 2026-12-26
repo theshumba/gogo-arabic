@@ -5320,4 +5320,10 @@ The first hidden Grade Seven book can be opened from Dima’s clue. A reader can
 
 The new public copy 4fe1eebb came from fdeeb3da. Its 1,548 checks across 257 files passed. The Library drawer, the gilded page, two copyists, the reader’s threads and the opening all worked in silent Firefox. A new offline tab reached Continue and the Palace. The 25 packs hold 2,019 files, 42,241,929 bytes and 543 registered V4 recordings. The source branch and the public game continue to travel separately.
 
-Where the story stands, 1,820 drafts are playable publicly. The 137 books and 24 circles include 633 sittings at the proposed length. Across 24 collections one path counts 1,013,127 Arabic reading words and 45,318 model words. Teacher review, further recordings and 2,200 active hours per route remain open.
+### 733. Six stitches
+
+The terminal closed with Widad’s last card still on the table. In her story a friend can sew six stitches before another girl finishes a sentence. In seven conversations the reader can step in, ask a question or give the speaker time. At the fire, an empty invitation lets the youngest person speak.
+
+The 28 chapters of On not saying it carry 5,042 draft Arabic words. In silent Firefox the reader tried all 21 replies, finished 298 pages, passed the book on and repaired it. The blank survived until the reader invited Maha. Her name changes the verb on the card. Back in the record tent Burhan had put a chair by the door for her.
+
+Where the story stands, 1,821 drafts are playable here and 1,820 drafts are playable publicly. The 137 books and 24 circles include 633 sittings at the proposed length. Across 24 collections one path counts 1,013,127 Arabic reading words and 45,318 model words. Teacher review, further recordings and 2,200 active hours per route remain open.

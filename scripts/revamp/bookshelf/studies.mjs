@@ -1,3 +1,4 @@
+import { illustrate as camp, openings } from '../../../src/revamp/bookshelf/seventh/campArt.js';
 import { illustrate, views, inspectLeaf } from '../../../src/revamp/bookshelf/seventh/roadsArt.js';
 import { folio, plateHeight, plateWidth } from '../../../src/revamp/bookshelf/folio.js';
 import { scene } from '../../../src/revamp/conversations/halls.js';
@@ -55,4 +56,27 @@ for (const key of Object.keys(views)) {
   );
 }
 for (let step = 0; step < 3; step++) proof('05-reading-' + step, [{ step }], inspectLeaf, 62, 156);
+proof(
+  '06-before-the-fire',
+  [{ key: 'Quiet', step: 6, total: 9, tint: 4 }],
+  folio,
+  plateHeight,
+  plateWidth
+);
+for (const key of openings)
+  proof(
+    '07-' + key,
+    [{ key, step: 6, total: 9, tint: 4 }],
+    (ctx, v) => {
+      folio(ctx, {
+        ...v,
+        put: (name, kind, ...box) => {
+          if (!['plate', 'ornament'].includes(kind)) v.put(name, kind, ...box);
+        },
+      });
+      camp(ctx, v);
+    },
+    plateHeight,
+    plateWidth
+  );
 finish();

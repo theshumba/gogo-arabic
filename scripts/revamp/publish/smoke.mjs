@@ -490,6 +490,14 @@ try {
         await btn(/^Open this copy$/);
         await btn(/^Show meaning$/);
         await shot('basma-gates');
+        await btn(/^My shelf$/);
+        await btn(/^All books$/);
+        await page.getByRole('searchbox').fill('On not saying it');
+        await page.locator('.ls-grid button').filter({hasText:'An unmarked drawer'}).first().click();
+        await btn(/^Left drawer$/);
+        await btn(/^Open this copy$/);
+        await btn(/^Show meaning$/);
+        await shot('widad-fire');
 
       }
       if (label === 'Writing room') {
@@ -1019,6 +1027,9 @@ try {
       const mark = shelf.marks['SHE-7-17'];
       mark[0] = 270;
       mark[1] = 1;
+      const camp = shelf.marks['SHE-7-18'];
+      camp[0] = 298;
+      camp[1] = 1;
       localStorage.setItem(shelfKey, JSON.stringify(shelf));
       localStorage.setItem(key, JSON.stringify(copy));
     });
@@ -1074,6 +1085,18 @@ try {
     await page.getByText(/What can you show Lubna/).waitFor();
     await page.locator('.ls-strip canvas').scrollIntoViewIfNeeded();
     await shot('basma-lamp');
+    await btn(/^My shelf$/);
+    await btn(/^All books$/);
+    await page.getByRole('searchbox').fill('On not saying it');
+    await page.locator('.ls-grid button').filter({hasText:'On not saying it'}).first().click();
+    await btn(/^Widad’s last word$/);
+    const card = page.getByRole('region', {name:'Tomorrow at the fire'});
+    await card.getByText('Maha', {exact:true}).click();
+    await card.getByText('وَفِي الْغَدِ سَتَرْوِي الْحِكَايَةَ مَهَا.', {exact:true}).waitFor();
+    await btn(/^Turn the card towards Burhan$/);
+    await card.getByText(/At the record tent · Maha/).waitFor();
+    await card.scrollIntoViewIfNeeded();
+    await shot('widad-card');
     await btn(/^Close$/);
     await page.locator('.ls-frame').waitFor({state:'hidden'});
     console.log('Sakina’s book', errors.slice(0,4));

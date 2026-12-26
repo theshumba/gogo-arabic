@@ -35,7 +35,15 @@ const cache = new WeakMap();
 export async function openVolume(t) {
   if (!t?.load) return t;
   if (cache.has(t)) return cache.get(t);
-  const { default: text, replies, rehearsals, paintLeaves, sources, inspectLeaf } = await t.load();
+  const {
+    default: text,
+    replies,
+    rehearsals,
+    paintLeaves,
+    sources,
+    inspectLeaf,
+    moments,
+  } = await t.load();
   const source = text.trim();
   if (source.split('\n')[0] !== t.heading) throw Error('Wrong volume ' + t.id);
   const entries = parseBooks(source);
@@ -52,6 +60,7 @@ export async function openVolume(t) {
   if (rehearsals) ready.rehearsals = rehearsals;
   if (paintLeaves) ready.paintLeaves = paintLeaves;
   if (inspectLeaf) ready.inspectLeaf = inspectLeaf;
+  if (moments) ready.moments = moments;
   if (sources) ready.sources = sources;
   cache.set(t, ready);
   return ready;

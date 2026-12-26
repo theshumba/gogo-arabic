@@ -414,17 +414,22 @@ function inkwell({ r, dot, oval, l }, step) {
 export function illustrate(ctx, { key, step = 0, put = () => {} }) {
   const labels = views[key];
   if (!labels) return;
-  const { r, tile, gem } = tools(ctx);
-  r(94, 14, 56, 58, glint);
-  r(103, 67, 39, 1, linen);
-  for (const end of [103, 141]) gem(end, 67, jade);
-  gem(122, 67, red);
   const pair = {
     Wax: [(m) => m.southern(), (m) => m.wax()],
     Handle: [fanStand, fan],
     Ink: [pageStack, inkwell],
     Delivery: [fountain, returnRoad],
   }[key];
+  paintPair(ctx, { step, put }, labels, pair);
+}
+
+// The two painted areas measure 48 by 40. Neither can bleed onto the ribbon.
+export function paintPair(ctx, { step = 0, put = () => {} }, labels, pair) {
+  const { r, tile, gem } = tools(ctx);
+  r(94, 14, 56, 58, glint);
+  r(103, 67, 39, 1, linen);
+  for (const end of [103, 141]) gem(end, 67, jade);
+  gem(122, 67, red);
   for (const [i, x] of [27, 98].entries()) {
     if (!i) r(24, 14, 54, 51, glint);
     r(x - 2, 15, 52, 50, red);

@@ -3,6 +3,7 @@ import { startOpeningTrial, leaveOpeningTrial } from '../../store/slices/opening
 import { WORDS, openingProgress } from '../../data/opening/learning.js';
 import { NATIVE_TRIALS } from '../../data/oasis/districtTrials.js';
 import { district } from './district.js';
+import { burhanReply } from '../bookshelf/campCard.js';
 
 // The Bedouin Camp, the fifth world, kept from Codex's six Camp districts (campWelcome, campHerds,
 // campWeavers, campStories, campStars, campDeparture) and Sufyan's world challenge in the council tent.
@@ -110,6 +111,16 @@ const STORIES = district({
   readyLine: 'Both accounts heard, the detail found, the record corrected. That is how a story stays true.',
   passedLine: 'Every word, rightly told. Nafisa on the watch ground is charting the road ahead.', doneLine: 'The watch ground is up the ridge path.',
 });
+
+// Keep Burhan's correction and lessons ahead of any invitation from Widad's table.
+const record = STORIES['record-tent'].talk;
+const correction = record.burhan;
+record.burhan = (o, storage) => {
+  const first = correction(o);
+  if (first?.some((step) => step.kind !== 'line') || o.trial?.status === 'active') return first;
+  const last = burhanReply(storage);
+  return last ? [...(first || []), last] : first;
+};
 
 const STARS = district({
   trial: 'campStars', label: 'Stars', readyAction: 'rememberBedouinStars',

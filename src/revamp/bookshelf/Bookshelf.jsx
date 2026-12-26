@@ -8,6 +8,7 @@ import { hash } from '../study/text.js';
 import { findOnShelf } from './find.js';
 import { stall, width, height } from './stall.js';
 import { folio, plateWidth, plateHeight } from './folio.js';
+import { Table, LastWord } from './seventh/Table.jsx';
 import Lamp from './seventh/Lamp.jsx';
 import Box from './seventh/Box.jsx';
 import Strip from './Strip.jsx';
@@ -313,6 +314,14 @@ function Bound({ t, yes, typed, reopen, another, practice, bind }) {
         </button>
       </div>
       <small>Rereading leaves your first choice in place.</small>
+      {t.moments && (
+        <>
+          <LastWord t={t} />
+          {Object.keys(t.moments).map((n) => (
+            <Table key={n} t={t} chapter={n} />
+          ))}
+        </>
+      )}
       {t.sources && <Box t={t} />}
       {t.inspectLeaf && <Lamp t={t} />}
       {t.replies && <BlueThread t={t} furthest={t.pages.length} />}
@@ -802,6 +811,14 @@ export default function Bookshelf({ opening, placeId, entry, onClose }) {
                   {page.test && t.inspectLeaf && page.chapter.index === 19 && !session.recall && (
                     <Lamp t={t} />
                   )}
+                  {page.test &&
+                    t.moments &&
+                    !session.recall &&
+                    (page.chapter.index === t.chapters.length - 1 ? (
+                      <LastWord t={t} />
+                    ) : (
+                      <Table t={t} chapter={page.chapter.index + 1} />
+                    ))}
                   {page.test && t.rehearsals && !session.recall && (
                     <Strip t={t} chapter={page.chapter.index + 1} />
                   )}
